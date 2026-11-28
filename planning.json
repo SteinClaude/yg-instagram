@@ -1049,6 +1049,23 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-02-k1-ys51",
+      "datum": "2026-12-02",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-1",
+      "beeld": [
+        "kanaal-1/YS51.mp4"
+      ],
+      "omslag": "kanaal-1/YS51.jpg",
+      "omslagMs": 1700,
+      "titel": "Kanaal 1 YS51: Why does popcorn pop?",
+      "tekst": "Why does popcorn pop?\n\nEvery kernel is a tiny pressure cooker: a small drop of water inside a hard shell. Heat turns that water into steam, and the pressure builds until the shell bursts. At 180 °C almost every kernel pops; at 170 °C only about a third do.\n\nThe soft starch puffs up and turns the kernel inside out. Scientists think the \"pop\" sound comes from the steam escaping, not from the shell cracking. And the jump? A little leg of starch pushes off the pan like a spring.\n\nAll of it happens in a few hundredths of a second.\n\nSources: Virot & Ponomarenko, Journal of the Royal Society Interface (2015); Scientific American; Purdue University; USDA National Agricultural Library; Popcorn Board.\n\nNew every day.\n\n#popcorn #science #physics #everydaythings #todayilearned",
+      "inhaaluren": 18,
+      "eenmalig": true
+    },
+    {
       "id": "2026-12-03-k1-ys37",
       "datum": "2026-12-03",
       "tijd": "12:00",
