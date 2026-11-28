@@ -11,15 +11,15 @@
   "plaatsen": [
     {
       "platform": "youtube",
-      "stand": "ingepland",
+      "stand": "geplaatst",
       "wanneer": "2026-11-28T20:00:00+01:00",
-      "noot": "Ingepland in YouTube Studio op za 28 nov 2026 ±17:02; Studio meldt \"Video gepland\" en in de lijst \"Gepland, 28 november 2026\" (20:00, GMT+01:00)."
+      "noot": "Openbaar om 20:00 zoals gepland (op de openbare kanaalpagina nagekeken, za 28 nov)."
     },
     {
       "platform": "instagram",
-      "stand": "ingepland",
-      "wanneer": "2026-11-28T20:00:00+01:00",
-      "noot": "Via de automaat (inplannen.cjs, item 2026-11-28-k1-ys48, commit 3d62105), za 28 nov 2026 17:08–17:11."
+      "stand": "geplaatst",
+      "wanneer": "2026-11-28T21:46:00+01:00",
+      "noot": "Geplaatst door de automaat (gedaan.json: 2026-11-28-k1-ys48, 21:46), na een ronde die Manon met de hand startte (\"Druk jij erop (Recommended)\")."
     }
   ]
 }

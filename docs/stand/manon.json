@@ -1,13 +1,15 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-28T20:15:00+01:00",
+  "tijd": "2026-11-28T21:56:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-28T21:50:00+01:00 YouTube Studio (kanaal 1 nagekeken): YS51 wo 2 dec en YS52 do 3 dec, elk 20:00; Studio meldt \"Video gepland\". YS48 staat sinds 20:00 openbaar op YouTube en sinds 21:46 op Instagram (gedaan.json).",
+    "2026-11-28T21:55:00+01:00 Schema kanaal 1 vastgelegd in docs/schema-kanaal-1.md (afspraken en per dag za 28 nov t/m za 5 dec).",
     "2026-11-28T19:45:00+01:00 Instagram kanaal 1 via de automaat: YS51 wo 2 dec en YS52 do 3 dec, elk 20:00 (na --proef, lijst met verboden woorden nagekeken; commits 04837e6 en e1ee2b5).",
     "2026-11-28T16:56:00+01:00 Pakketten YS51 (\"Why does popcorn pop?\", 38,9 s, wo 2 dec 20:00) en YS52 (\"Why is the Statue of Liberty green?\", 41,3 s, do 3 dec 20:00) ter keuring: duo-shorts in stijl 3, bronnen uitgezocht en nagekeken (docs/bronnen-voorraad.md), stemmen 530 en 591 tekens, kaarten vragen pakket OK en bijschrift OK.",
     "2026-11-28T17:06:00+01:00 YouTube Studio (kanaal 1 nagekeken: rood \"?\", eigen kanaal-ID): YS48 za 28 nov, YS49 zo 29 nov, YS50 ma 30 nov, elk 20:00 (GMT+01:00). Studio meldt bij alle drie \"Video gepland\" en in de lijst \"Gepland\" met die datum. Titel, beschrijving, tags, niet voor kinderen, geen betaalde promotie, AI-label ja, taal Engels, categorie Educatief, uit studio.txt.",
@@ -170,12 +172,12 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Na \"kunnen we nu alvast de voorraad in plannen …\": YS51/YS52 nu in Studio (buiten 17:00–17:45, op vraag van Andries), YS48 van vandaag 20:00 nakijken op YouTube en Instagram, afgesproken schema laten zien.",
-  "volgende": "Volgende tijdvak 17:00–17:45 (zo 29 of ma 30 nov): YS51 (wo 2 dec) en YS52 (do 3 dec) in Studio inplannen, kanaal 1 eerst nakijken. Andries: keuring YC01 en stijl OK YC, voorraadvraag. Daarna YC02 voor vr 4 dec en een week vooruit vanaf za 5 dec. Weekanalyse ma 30 nov zodra de cijfers er zijn. Instagram niet in de browser (eva-ig-stop-1).",
+  "bezig": null,
+  "volgende": "Andries: keuring YC01 (pakket OK, bijschrift OK) en stijl OK YC, voor di 1 dec 20:00. Daarna YC02 voor vr 4 dec en een duo-filmpje (YS53) voor za 5 dec. Weekanalyse ma 30 nov zodra de cijfers er zijn. Instagram niet in de browser (eva-ig-stop-1).",
   "kanNietVerder": null,
   "vragen": [
     {
-      "vraag": "De voorraad van 7 dagen staat bijna: om 20:00 staan YS48 (za 28), YS49 (zo 29), YS50 (ma 30 nov), YS51 (wo 2) en YS52 (do 3 dec) klaar; YC01 (di 1 dec) wacht op je keuring; vr 4 dec wordt YC02 (rechercheurs). Om 12:00 staat Instagram vol tot za 5 dec. Is het goed zo voor nu?",
+      "vraag": "De voorraad van 7 dagen staat bijna (schema in docs/schema-kanaal-1.md): om 20:00 staan YS48 (geplaatst), YS49, YS50, YS51 en YS52 ingepland; YC01 (di 1 dec) wacht op je keuring; vr 4 dec wordt YC02 en za 5 dec een nieuw duo-filmpje. Is het goed zo voor nu?",
       "aan": "andries",
       "keuzes": [
         "Ja, goed zo",
@@ -198,6 +200,10 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-28T21:44:00+01:00 Andries in de sessie, op \"YS48 staat sinds 20:00 op YouTube, op Instagram nog niet … Wie drukt op 'Run workflow'?\" (keuzes: Druk jij erop; Ik doe het zelf): \"Druk jij erop (Recommended)\"",
+    "2026-11-28T21:44:00+01:00 Andries in de sessie, op \"Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?\" (keuzes: Staat nu op kanaal 1; Later): \"Staat nu op kanaal 1\"",
+    "2026-11-28T21:45:00+01:00 GitHub Actions: ronde \"Plaatsen op Instagram\" (#522, main, zonder proefvideo) met de hand gestart in de Chrome van Andries. De automaat plaatste YS48 om 21:46 (gedaan.json, mediaId aanwezig).",
+    "2026-11-28T21:50:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1, buiten het tijdvak op zijn vraag): YS51 (wo 2 dec 20:00) en YS52 (do 3 dec 20:00) geüpload en ingepland; Studio meldt \"Video gepland\". Eigen tabbladen gesloten.",
     "2026-11-28T20:12:00+01:00 Andries in de sessie (eigen bericht): \"kunnen we nu alvast de voorraad in plannen, we moeten vandaag ook een post doen op youtube en instagram, zsm, de rest volgens het schema, laat ook het gemaakt afgesproken schema zien\" → Studio nu, buiten het tijdvak 17:00–17:45 (#90), voor YS51 en YS52; YS48 (vandaag 20:00) nakijken; schema laten zien.",
     "2026-11-28T19:45:00+01:00 Instagram kanaal 1: YS51 en YS52 ingepland via de automaat (inplannen.cjs). YouTube niet: het is buiten het tijdvak 17:00–17:45 (#90).",
     "2026-11-28T19:43:00+01:00 Andries in de sessie, op \"Keur je YS51 en YS52?\" (keuzes: Beide OK YS51 en YS52; Aanpassen): \"Beide OK YS51 en YS52\" → pakket OK en bijschrift OK voor YS51 (popcorn) en YS52 (Vrijheidsbeeld) (keuring.json, via sessie)",
@@ -820,6 +826,11 @@
     }
   ],
   "voorEva": [
+    {
+      "id": "V-manon-automaat-laat",
+      "aan": "eva",
+      "wat": "De automaat (Plaatsen op Instagram, cron elke 10 min) draait in de praktijk om de paar uur: op za 28 nov liep er na 17:48 geen geplande ronde meer tot de ronde die ik om ±21:45 met de hand startte (op \"Druk jij erop (Recommended)\" van Andries). YS48 (20:00) kwam daardoor pas om 21:46 op Instagram. Dit raakt alle accounts. Een oplossing (bijv. een externe aanroep van workflow_dispatch) is niet aan mij."
+    },
     {
       "id": "V-manon-automaat-7-klaar",
       "aan": "eva",

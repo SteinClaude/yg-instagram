@@ -1,3 +1,6 @@
+KLAAR: schema kanaal 1 in docs/schema-kanaal-1.md (afspraken en per dag t/m za 5 dec) · za 28 nov 21:55
+KLAAR: YS51 (wo 2 dec) en YS52 (do 3 dec) in YouTube Studio ingepland, 20:00; Studio meldt "Video gepland" · za 28 nov 21:50
+KLAAR: YS48 vandaag online: YouTube 20:00, Instagram 21:46 (ronde #522 met de hand gestart; de automaat draait om de paar uur, gemeld aan Eva) · za 28 nov 21:46
 KLAAR: YS51 en YS52 op Instagram ingepland via de automaat (wo 2 en do 3 dec 20:00); YouTube volgt in het volgende tijdvak 17:00–17:45 · za 28 nov 19:45
 KLAAR: Instagram kanaal 1 via de automaat: YS48–YS50 om 20:00 (28–30 nov) en de zeven overgeslagen Reels opnieuw om 12:00 (29 nov t/m 5 dec), na --proef en met de lijst met verboden woorden (eva-automaat-7) · za 28 nov 17:11
 KLAAR: YouTube Studio: YS48 (za 28), YS49 (zo 29) en YS50 (ma 30 nov), elk 20:00; Studio meldt "Gepland" · za 28 nov 17:06
@@ -256,6 +259,8 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- za 28 nov 2026 ±21:44, in de sessie, op "Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?" (keuzes: Staat nu op kanaal 1; Later): "Staat nu op kanaal 1" → YS51 en YS52 in Studio ingepland.
+- za 28 nov 2026 ±21:44, in de sessie, op "YS48 staat op YouTube, op Instagram nog niet … Wie drukt op 'Run workflow'?" (keuzes: Druk jij erop; Ik doe het zelf): "Druk jij erop (Recommended)" → ronde #522 met de hand gestart; YS48 om 21:46 op Instagram.
 - za 28 nov 2026 ±20:12, in de sessie (eigen bericht): "kunnen we nu alvast de voorraad in plannen, we moeten vandaag ook een post doen op youtube en instagram, zsm, de rest volgens het schema, laat ook het gemaakt afgesproken schema zien" → YS51 en YS52 nu in Studio, buiten het tijdvak 17:00–17:45; vandaag YS48 (20:00) op YouTube en Instagram nakijken; schema laten zien.
 - za 28 nov 2026 ±19:43, in de sessie, op "Keur je YS51 en YS52?" (keuzes: Beide OK YS51 en YS52; Aanpassen): "Beide OK YS51 en YS52" → pakket OK en bijschrift OK voor YS51 (waarom popcorn knalt) en YS52 (waarom het Vrijheidsbeeld groen is).
 - za 28 nov 2026 ±16:02, in de sessie, op "Hoe kom ik aan de namen voor de lijst?" (keuzes: Neem ze uit Studio; Ik typ ze hier): "Neem ze uit Studio (Recommended)" → kanaalnaam en handle van kanaal 1 uit YouTube Studio, met ygdigital, in een bestand buiten git; nooit in de repo.

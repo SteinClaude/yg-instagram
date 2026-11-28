@@ -1,0 +1,35 @@
+# Schema kanaal 1 (YouTube en Instagram)
+
+Bijgewerkt: za 28 nov 2026, 21:55 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
+
+## Wat er is afgesproken
+
+- **Elke dag één short om 20:00, op YouTube en op Instagram.** Het is steeds dezelfde video.
+- **Het duo (het Vraagteken en Peertje, reeks YS) en de rechercheurs (reeks YC) wisselen elkaar af op hetzelfde kanaal.**
+  - De rechercheurs komen 2 keer per week.
+  - Andries, wo 25 nov 2026: *"peertje en vraag tegen, en de recheurs gaan samen op de zelfde kanalen komen zo blijft het variabel en niet eentonig,"*
+  - Daarna: *"2 per week (Recommended)"*.
+- **Nieuwe duo-filmpjes maak ik al nu, niet pas na 14 dec.** Andries, wo 25 nov ±19:53: *"Ja, nu al"*.
+- **12:00 op Instagram is tot en met za 5 dec voor inhaal.** Daar komen de zeven Reels die de automaat op 28 nov oversloeg, één per dag (`eva-automaat-7`). Op YouTube staan die zeven al sinds 25 nov openbaar.
+- **Wanneer een short mag worden ingepland:**
+  - YouTube plant Manon in, in YouTube Studio, na *pakket OK* per code. Dat gebeurt tussen 17:00 en 17:45, behalve als Andries anders zegt. Op za 28 nov zei hij anders: *"kunnen we nu alvast de voorraad in plannen"*.
+  - Instagram gaat alleen via de automaat (`inplannen.cjs`), na *bijschrift OK* per code. Eerst draait altijd een proef, en elk bijschrift wordt nagekeken tegen de lijst met verboden woorden.
+
+## Per dag
+
+| Dag | Instagram 12:00 (inhaal) | 20:00 YouTube en Instagram | Stand |
+|---|---|---|---|
+| za 28 nov | — | YS48 · Why are flamingos pink? | Geplaatst. YouTube om 20:00, Instagram om 21:46 (de automaat liep laat). |
+| zo 29 nov | YS45 · Why are golf balls full of dents? | YS49 · Why do onions make you cry? | Ingepland op beide. |
+| ma 30 nov | YS46 · Why is the right side of a ship called "starboard"? | YS50 · Why are so many pencils yellow? | Ingepland op beide. |
+| di 1 dec | YS47 · Why do clocks go clockwise? | YC01 · Why do barber poles have red and white stripes? (rechercheurs) | YC01 wacht op *pakket OK*, *bijschrift OK* en *stijl OK YC*. |
+| wo 2 dec | YS36 · The recycling symbol was a student's contest entry | YS51 · Why does popcorn pop? | Ingepland op beide. |
+| do 3 dec | YS37 · Why the Olympic rings have exactly those colours | YS52 · Why is the Statue of Liberty green? | Ingepland op beide. |
+| vr 4 dec | YS38 · Sliced bread was invented by a jeweller | YC02 (rechercheurs) | Nog te maken, na de keuring van YC01. |
+| za 5 dec | YS39 · Why is the power button a 1 and a 0? | nog leeg | Er komt een nieuw duo-filmpje. |
+
+## Let op
+
+- **De automaat plaatst soms uren te laat.** GitHub start hem veel minder vaak dan de afgesproken tien minuten. Op za 28 nov liep er tussen 17:48 en de ronde die Manon om ±21:45 met de hand startte geen enkele ronde.
+  - Een Reel van 20:00 kan daardoor pas later online komen.
+  - Gemeld aan Eva: `V-manon-automaat-laat`.
