@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-28T22:53:00+01:00",
+  "tijd": "2026-11-28T22:56:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-11-28T22:55:00+01:00 Instagram kanaal 1 via de automaat: YC02 vr 4 dec en YS53 za 5 dec, elk 20:00 (na --proef; commits f58234e en f97b57a).",
     "2026-11-28T22:48:00+01:00 Pakketten YC02 (\"Why do lighthouses have stripes?\", 32,0 s, vr 4 dec 20:00; rechercheurs, vier clips uit Flow à 24 punten = 96, stem Lily 461 tekens, bronnen National Park Service) en YS53 (\"Why are carrots orange?\", 37,9 s, za 5 dec 20:00; duo stijl 3, 542 tekens, bronnen USDA ARS, Nature Plants, Live Science) ter keuring; kaarten vragen pakket OK en bijschrift OK. Schema bijgewerkt.",
     "2026-11-28T22:06:00+01:00 YC01 ingepland voor di 1 dec 2026 20:00: Instagram via de automaat (commit 82fa57e, na --proef) en YouTube Studio (kanaal 1 nagekeken; Studio meldt \"Video gepland\"). In src/accounts.cjs de code YC toegevoegd voor kanaal 1 (0ae43bf, toetsen 48 goed). Schema bijgewerkt.",
     "2026-11-28T21:50:00+01:00 YouTube Studio (kanaal 1 nagekeken): YS51 wo 2 dec en YS52 do 3 dec, elk 20:00; Studio meldt \"Video gepland\". YS48 staat sinds 20:00 openbaar op YouTube en sinds 21:46 op Instagram (gedaan.json).",
@@ -182,6 +183,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-28T22:56:00+01:00 YouTube Studio in Chrome stond op een ander account dan kanaal 1 (\"Je kunt deze pagina niet bekijken\"); niet zelf gewisseld, Andries gevraagd.",
     "2026-11-28T22:53:00+01:00 Andries in de sessie, op \"Keur je YC02 en YS53?\" (keuzes: Beide OK; Aanpassen): \"Beide OK\" → pakket OK en bijschrift OK voor YC02 (vuurtorens) en YS53 (wortels) (keuring.json, via sessie)",
     "2026-11-28T22:48:00+01:00 Google Flow (Chrome van Andries, project van de rechercheurs): vier video-aanvragen voor YC02, elk met \"Goedkeuren\" (24 punten per stuk, samen 96); geen instellingen of abonnement gewijzigd, niets gekocht. Clips in 1080p gedownload naar tools/ai-proef/flow/yc02/ (buiten git); tabbladen gesloten.",
     "2026-11-28T22:12:00+01:00 Andries in de sessie, op \"Zal ik YC02 en YS53 voor vr 4 en za 5 dec gaan maken?\" (keuzes: Ja, maak ze; Morgen): \"Ja, maak ze\"",

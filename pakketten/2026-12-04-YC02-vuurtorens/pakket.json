@@ -17,9 +17,9 @@
     },
     {
       "platform": "instagram",
-      "stand": "klaar",
+      "stand": "ingepland",
       "wanneer": "2026-12-04T20:00:00+01:00",
-      "noot": "Via de automaat (inplannen.cjs) na bijschrift OK YC02."
+      "noot": "Via de automaat (inplannen.cjs, commit f58234e), za 28 nov 2026 ±22:55, na --proef en de lijst met verboden woorden."
     }
   ]
 }
