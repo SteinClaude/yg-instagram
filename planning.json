@@ -930,23 +930,6 @@
       "eenmalig": true
     },
     {
-      "id": "2026-11-23-k1-ys39",
-      "datum": "2026-11-23",
-      "tijd": "12:00",
-      "soort": "bericht",
-      "taal": "en",
-      "account": "kanaal-1",
-      "beeld": [
-        "pakketten/2026-12-15-YS39-aan-uit/instagram/reel.mp4"
-      ],
-      "omslag": "pakketten/2026-12-15-YS39-aan-uit/instagram/omslag.jpg",
-      "omslagMs": 2100,
-      "titel": "Kanaal 1 YS39: Why is the power button a 1 and a 0?",
-      "tekst": "Why is the power button a 1 and a 0?\n\nThe power symbol combines a 1 and a 0: \"on\" and \"off\" in binary terms. The symbols are defined in an international standard, IEC 60417.\n\nFor years they existed only as pictures. In 2015, a proposal was accepted to add them to Unicode, so they could finally be typed and searched as text.\n\nSources: 99% Invisible (2017); Unicode proposal L2/14-009R (2014).\n\nNew every day.\n\n#history #design #technology #symbols #todayilearned",
-      "inhaaluren": 18,
-      "eenmalig": true
-    },
-    {
       "id": "2026-11-28-k1-ys48",
       "datum": "2026-11-28",
       "tijd": "20:00",
