@@ -11,15 +11,15 @@
   "plaatsen": [
     {
       "platform": "youtube",
-      "stand": "klaar",
+      "stand": "ingepland",
       "wanneer": "2026-11-30T20:00:00+01:00",
-      "noot": "Inplannen in Studio na pakket OK YS50, tussen 17:00 en 17:45 (kanaal 1 eerst nakijken). Inplannen in Studio za 28 nov tussen 17:00 en 17:45 voor 30 nov 20:00."
+      "noot": "Ingepland in YouTube Studio op za 28 nov 2026 ±17:06; Studio meldt \"Video gepland\" en in de lijst \"Gepland, 30 november 2026\" (20:00, GMT+01:00)."
     },
     {
       "platform": "instagram",
-      "stand": "klaar",
+      "stand": "ingepland",
       "wanneer": "2026-11-30T20:00:00+01:00",
-      "noot": "Via de automaat (inplannen.cjs) na bijschrift OK YS50, zodra de lijst met verboden woorden op de pc staat."
+      "noot": "Via de automaat (inplannen.cjs, item 2026-11-30-k1-ys50, commit 5af2370), za 28 nov 2026 17:08–17:11."
     }
   ]
 }

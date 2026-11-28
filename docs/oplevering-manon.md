@@ -1,3 +1,6 @@
+KLAAR: Instagram kanaal 1 via de automaat: YS48–YS50 om 20:00 (28–30 nov) en de zeven overgeslagen Reels opnieuw om 12:00 (29 nov t/m 5 dec), na --proef en met de lijst met verboden woorden (eva-automaat-7) · za 28 nov 17:11
+KLAAR: YouTube Studio: YS48 (za 28), YS49 (zo 29) en YS50 (ma 30 nov), elk 20:00; Studio meldt "Gepland" · za 28 nov 17:06
+KLAAR: pakketten YS51 (popcorn, 38,9 s) en YS52 (Vrijheidsbeeld, 41,3 s) ter keuring, voor wo 2 en do 3 dec 20:00 · za 28 nov 16:56
 KLAAR: pakketten YS49 (uien, 41,8 s) en YS50 (gele potloden, 40,3 s) ter keuring, voor vr 27 en za 28 nov 20:00; pakket OK en bijschrift OK per code gevraagd; voorraadvraag rechtgezet (12:00 is leeg, zo 29 en ma 30 nov nog open) · wo 25 nov 22:28
 KLAAR: YS20–YS39 (20 uitleg-shorts) openbaar in YouTube Studio op besluit van Andries; Studio meldt bij alle 20 "Openbaar, 25 nov 2026, Gepubliceerd"; 12:00 heeft nu geen voorraad meer · wo 25 nov 19:44
 KLAAR: voorraad 7 dagen (eva-voorraad-7): 12:00 elke dag ingepland tot 15 dec (YS20–YS39), 20:00 YS48 (do 26 nov) en YC01 (di 1 dec, ter keuring); vraag aan Andries gesteld, nog geen antwoord · wo 25 nov 19:01

@@ -1,5 +1,5 @@
 STUDIO.TXT — YS50 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS50" van Andries.
+Status: INGEPLAND in YouTube Studio voor maandag 30 november 2026, 20:00 (Amsterdam). Studio meldt "Gepland" (za 28 nov 2026 ±17:06).
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 30 fps, H.264, 40,3 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
