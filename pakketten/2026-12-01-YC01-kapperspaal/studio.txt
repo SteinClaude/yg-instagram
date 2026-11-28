@@ -1,5 +1,5 @@
 STUDIO.TXT — YC01 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YC01" en "stijl OK YC" van Andries.
+Status: INGEPLAND in YouTube Studio voor dinsdag 1 december 2026, 20:00 (Amsterdam). Studio meldt "Video gepland" (za 28 nov 2026 ±22:06). Pakket OK en stijl OK YC: "Beide OK + stijl OK" (za 28 nov ±21:57).
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 24 fps, H.264, ±34 s, eerste zaak van de rechercheurs in Wonderwick. Beeld: AI-gegenereerde getekende animatie (Google Flow, Omni Flash 1.2), verzonnen personages. Stem: ElevenLabs, Lily (Engels). Eigen geluidseffecten (whoosh, klap); geen muziek. Ingesproken tekst: bron/stem.txt

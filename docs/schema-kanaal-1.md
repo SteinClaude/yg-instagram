@@ -1,6 +1,6 @@
 # Schema kanaal 1 (YouTube en Instagram)
 
-Bijgewerkt: za 28 nov 2026, 21:55 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
+Bijgewerkt: za 28 nov 2026, 22:08 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
 
 ## Wat er is afgesproken
 
@@ -22,10 +22,10 @@ Bijgewerkt: za 28 nov 2026, 21:55 (Manon). Wat er staat, is ingepland. Wat nog w
 | za 28 nov | — | YS48 · Why are flamingos pink? | Geplaatst. YouTube om 20:00, Instagram om 21:46 (de automaat liep laat). |
 | zo 29 nov | YS45 · Why are golf balls full of dents? | YS49 · Why do onions make you cry? | Ingepland op beide. |
 | ma 30 nov | YS46 · Why is the right side of a ship called "starboard"? | YS50 · Why are so many pencils yellow? | Ingepland op beide. |
-| di 1 dec | YS47 · Why do clocks go clockwise? | YC01 · Why do barber poles have red and white stripes? (rechercheurs) | YC01 wacht op *pakket OK*, *bijschrift OK* en *stijl OK YC*. |
+| di 1 dec | YS47 · Why do clocks go clockwise? | YC01 · Why do barber poles have red and white stripes? (rechercheurs) | Ingepland op beide (*"Beide OK + stijl OK"*, za 28 nov ±21:57). |
 | wo 2 dec | YS36 · The recycling symbol was a student's contest entry | YS51 · Why does popcorn pop? | Ingepland op beide. |
 | do 3 dec | YS37 · Why the Olympic rings have exactly those colours | YS52 · Why is the Statue of Liberty green? | Ingepland op beide. |
-| vr 4 dec | YS38 · Sliced bread was invented by a jeweller | YC02 (rechercheurs) | Nog te maken, na de keuring van YC01. |
+| vr 4 dec | YS38 · Sliced bread was invented by a jeweller | YC02 (rechercheurs) | Nog te maken; de stijl van de reeks is goedgekeurd. |
 | za 5 dec | YS39 · Why is the power button a 1 and a 0? | nog leeg | Er komt een nieuw duo-filmpje. |
 
 ## Let op

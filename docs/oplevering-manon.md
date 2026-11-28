@@ -1,3 +1,4 @@
+KLAAR: YC01 (rechercheurs) ingepland voor di 1 dec 20:00 op YouTube en Instagram, na "Beide OK + stijl OK"; code YC toegevoegd aan de automaat · za 28 nov 22:06
 KLAAR: schema kanaal 1 in docs/schema-kanaal-1.md (afspraken en per dag t/m za 5 dec) · za 28 nov 21:55
 KLAAR: YS51 (wo 2 dec) en YS52 (do 3 dec) in YouTube Studio ingepland, 20:00; Studio meldt "Video gepland" · za 28 nov 21:50
 KLAAR: YS48 vandaag online: YouTube 20:00, Instagram 21:46 (ronde #522 met de hand gestart; de automaat draait om de paar uur, gemeld aan Eva) · za 28 nov 21:46
