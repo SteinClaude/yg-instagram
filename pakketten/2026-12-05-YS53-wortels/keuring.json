@@ -1,0 +1,25 @@
+{
+  "code": "YS53",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "Beide OK",
+      "tijd": "2026-11-28T22:53:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-11-28T22:48:00+01:00",
+      "opmerking": "Antwoord op \"Keur je YC02 en YS53?\" (keuzes: Beide OK; Aanpassen), met de vraag in de stand \"Per code: Beide OK YC02 en Beide OK YS53\" (pakket OK en bijschrift OK)."
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "Beide OK",
+      "tijd": "2026-11-28T22:53:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-11-28T22:48:00+01:00",
+      "opmerking": "Antwoord op \"Keur je YC02 en YS53?\" (keuzes: Beide OK; Aanpassen), met de vraag in de stand \"Per code: Beide OK YC02 en Beide OK YS53\" (pakket OK en bijschrift OK)."
+    }
+  ]
+}

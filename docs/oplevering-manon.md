@@ -261,6 +261,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- za 28 nov 2026 ±22:53, in de sessie, op "Keur je YC02 en YS53?" (keuzes: Beide OK; Aanpassen): "Beide OK" → pakket OK en bijschrift OK voor YC02 (waarom vuurtorens strepen hebben) en YS53 (waarom wortels oranje zijn).
 - za 28 nov 2026 ±22:12, in de sessie, op "Zal ik YC02 en YS53 voor vr 4 en za 5 dec gaan maken?" (keuzes: Ja, maak ze; Morgen): "Ja, maak ze" → YC02 (rechercheurs, vuurtorenstrepen) en YS53 (duo, oranje wortels).
 - za 28 nov 2026 ±21:57, in de sessie, op "Keur je YC01 en de stijl van de rechercheurs?" (keuzes: Beide OK + stijl OK; Eerst bekijken): "Beide OK + stijl OK" → pakket OK en bijschrift OK YC01 (de kapperspaal) en **stijl OK YC** voor de hele reeks van de rechercheurs (stem Lily, getekende stijl D, clips uit Flow), ook latere pakketten.
 - za 28 nov 2026 ±21:44, in de sessie, op "Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?" (keuzes: Staat nu op kanaal 1; Later): "Staat nu op kanaal 1" → YS51 en YS52 in Studio ingepland.
