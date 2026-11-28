@@ -77,3 +77,19 @@ Bronnen:
 
 Wat kan: de koperen huid is "3/32 of an inch, the thickness of two pennies placed together" (NPS); in 1886 was het beeld "more of a traditional brown color like an American penny" (NPS); "The Statue's copper has naturally oxidized to form the outer patina or green coating" (NPS); "It took about thirty years" (NPS; NPS Teachers: 25 tot 30 jaar); "This patina is as thick, in many places, as the copper behind it and protects the copper from naturally wearing away" (NPS); "Officials suggested trying to restore her to the original color, or painting her … after public outcry, they decided to just leave it the way it is" (PBS).
 Niet: "glanzend als een nieuwe cent" (NPS: bruin), "groen binnen 20 jaar", het jaar en bedrag van het verfplan, het gewicht van het koper, "verdigris".
+
+## Rechercheurs — Why do lighthouses have stripes? (YC02; uitgezocht za 28 nov 2026)
+
+Bronnen (National Park Service, vrij te citeren): Cape Hatteras "An Aid-to-Navigation" (14 apr 2015) https://www.nps.gov/caha/learn/historyculture/aidtonavigationfaqs.htm · Cape Lookout "1859 Lighthouse" (20 okt 2023) https://www.nps.gov/calo/learn/historyculture/1859lh.htm · Cape Lookout brochure (juli 2013) https://www.nps.gov/calo/planyourvisit/upload/Lighthouse_07-2013_color-rev2_508.pdf
+
+Wat kan: daymark om torens overdag uit elkaar te houden; de torens leken "virtually identical in appearance from a distance at sea"; Hatteras spiraal en Lookout ruiten, beide 1873; 's nachts "flash at different rates". Niet: het verhaal van de verwisselde patronen (volksverhaal), "alle vuurtorens zijn geschilderd", precieze knipperritmes. Uitgewerkt in pakketten/2026-12-04-YC02-vuurtorens/bron/bronnen.md.
+
+## Short — Why are carrots orange? (YS53; uitgezocht za 28 nov 2026)
+
+Bronnen:
+- P.W. Simon (USDA ARS / University of Wisconsin), "Simon: Carrot Facts", USDA Agricultural Research Service (bijgewerkt 17 aug 2020): https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts/
+- Coe e.a., "Population genomics identifies genetic signatures of carrot domestication and improvement and uncovers the origin of high-carotenoid orange carrots", Nature Plants 9 (28 sep 2023, open access, CC BY 4.0): https://www.nature.com/articles/s41477-023-01526-6
+- USDA ARS, publicatierecord (samenvatting Simon 2023): https://www.ars.usda.gov/research/publications/publication/?seqNo115=404907
+- Benjamin Plackett, "Are carrots orange because of a Dutch revolutionary?", Live Science (5 sep 2020), alleen voor de legende: https://www.livescience.com/why-are-carrots-orange.html
+
+Wat kan: "yellow and purple were the original colors of carrots in Central Asia (especially Afghanistan) over 1000 years ago" (ARS); oranje werd zo'n 500 jaar geleden gekweekt, "probably in western Europe" (Nature Plants), met gele wortels uit Nederland (of België) als voorouders; de legende van Willem van Oranje: "no documentary evidence" (Live Science, conservator); oranje door alfa- en bètacaroteen, dat het lichaam omzet in vitamine A (ARS); "carotene" is vernoemd naar de wortel: "initially isolated from carrot juice extracts in the 1800s" (Nature Plants). Niet: de legende als feit, "alle wortels waren paars", "5000 jaar geleden", "Romeinse oranje wortels", wortels en nachtzicht.

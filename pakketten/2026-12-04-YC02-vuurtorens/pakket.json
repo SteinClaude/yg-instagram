@@ -1,0 +1,25 @@
+{
+  "code": "YC02",
+  "titel": "Why do lighthouses have stripes?",
+  "soort": "short",
+  "video": "pakketten/2026-12-04-YC02-vuurtorens/video.mp4",
+  "vraagt": {
+    "pakket": "2026-11-28T22:39:00+01:00",
+    "bijschrift": "2026-11-28T22:39:00+01:00"
+  },
+  "opmerking": "Tweede zaak van de rechercheurs (reeks YC) in Wonderwick, 32 s. Haak: \"Our lighthouse is plain stone. So why do so many others wear stripes?\" Slot: \"a name tag, made to be read from far out at sea. Case closed.\" Vier nieuwe getekende AI-clips uit Flow (96 punten) en de vaste clip van het bureau; stem Lily (461 tekens). Bronnen: National Park Service (Cape Hatteras en Cape Lookout). Het volksverhaal over verwisselde patronen blijft eruit. Stijl OK YC is er al (\"Beide OK + stijl OK\", za 28 nov ±21:57); pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor vr 4 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "klaar",
+      "wanneer": "2026-12-04T20:00:00+01:00",
+      "noot": "Inplannen in Studio na pakket OK YC02 (kanaal 1 eerst nakijken)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "klaar",
+      "wanneer": "2026-12-04T20:00:00+01:00",
+      "noot": "Via de automaat (inplannen.cjs) na bijschrift OK YC02."
+    }
+  ]
+}
