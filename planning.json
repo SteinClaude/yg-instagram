@@ -1015,6 +1015,23 @@
       "eenmalig": true
     },
     {
+      "id": "2026-11-30-k3-g03",
+      "datum": "2026-11-30",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/G03.mp4"
+      ],
+      "omslag": "account-3/G03.jpg",
+      "omslagMs": 800,
+      "titel": "Account 3 G03: Jason and Lucia, explained",
+      "tekst": "Jason and Lucia, explained\n\nWho are Jason Duval and Lucia Caminos? Everything in this video comes from Rockstar's official Grand Theft Auto VI site. Sources: the official GTA VI site and its Only in Leonida page.\n\nNot affiliated with Rockstar Games or Take-Two Interactive. All visuals are original animation. Voices: AI-generated.\n\n#gta6 #gtavi #jasonduval #luciacaminos #grandtheftauto",
+      "inhaaluren": 18,
+      "eenmalig": true
+    },
+    {
       "id": "2026-11-30-k1-ys50",
       "datum": "2026-11-30",
       "tijd": "20:00",
