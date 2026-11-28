@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is the Statue of Liberty green?
+2. [antwoord, Liam] Here's the twist: she wasn't green at first. She was brown, like a penny!
+3. [antwoord, Liam] Her skin is copper, only as thick as two pennies.
+4. [vraag, Laura] So what happened?
+5. [antwoord, Liam] Copper slowly reacts with the air, and a green coat called a patina forms on top.
+6. [antwoord, Liam] It took about thirty years for her to turn fully green.
+7. [vraag, Laura] Why don't they clean it off?
+8. [antwoord, Liam] Because the green protects the copper. In many places, it's as thick as the copper itself!
+9. [vraag, Laura] Did anyone want to paint her?
+10. [antwoord, Liam] Yes! Officials once suggested painting her. But after a public outcry, they left her green.
+11. [antwoord, Liam] So that green isn't damage. It's her armor!

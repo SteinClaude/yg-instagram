@@ -1,0 +1,25 @@
+{
+  "code": "YS52",
+  "titel": "Why is the Statue of Liberty green?",
+  "soort": "short",
+  "video": "pakketten/2026-12-03-YS52-vrijheidsbeeld/video.mp4",
+  "vraagt": {
+    "pakket": "2026-11-28T16:56:00+01:00",
+    "bijschrift": "2026-11-28T16:56:00+01:00"
+  },
+  "opmerking": "Duo-short in stijl 3 met watermerk, 41,3 s: het Vraagteken en Peertje. Haak: \"Why is the Statue of Liberty green?\" Twist: in 1886 was ze bruin, als een cent. Slot: \"So that green isn't damage. It's her armor!\" Eigen eenvoudige tekening van het beeld (geen foto), plus cent, koperplaat, lagen, schild en verfpot. Bronnen: National Park Service (FAQ, bijgewerkt 26 mrt 2026; Statue Statistics) en PBS Reactions / American Chemical Society (2017). Stemmen 591 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram (instagram/bijschrift.txt) en de bijschriften voor TikTok en Snapchat (tiktok-snapchat/). Bedoeld voor do 3 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "klaar",
+      "wanneer": "2026-12-03T20:00:00+01:00",
+      "noot": "Inplannen in Studio na pakket OK YS52, tussen 17:00 en 17:45 (kanaal 1 eerst nakijken)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "klaar",
+      "wanneer": "2026-12-03T20:00:00+01:00",
+      "noot": "Via de automaat (inplannen.cjs) na bijschrift OK YS52."
+    }
+  ]
+}

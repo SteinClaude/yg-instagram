@@ -1,0 +1,49 @@
+STUDIO.TXT — YS52 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS52" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 41,3 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (9,0 MB; H.264 twee passen, 1708kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (35/100 tekens):
+Why is the Statue of Liberty green?
+
+Beschrijving:
+She wasn't green at first. In 1886 the Statue of Liberty was brown, like a penny. Her copper skin slowly formed a green patina, and that green coat now protects her.
+
+What the sources say:
+- Upon completion in 1886, the statue "was more of a traditional brown color like an American penny." (National Park Service)
+- The copper skin is "3/32 of an inch, the thickness of two pennies placed together." (National Park Service)
+- "The Statue's copper has naturally oxidized to form the outer patina or green coating." (National Park Service)
+- "It took about thirty years for the Statue of Liberty to fully oxidize and form a patina." (National Park Service)
+- "This patina is as thick, in many places, as the copper behind it and protects the copper from naturally wearing away." (National Park Service)
+- "Officials suggested trying to restore her to the original color, or painting her." After public outcry, they left it. (PBS Reactions, American Chemical Society)
+
+Sources:
+National Park Service, "Frequently Asked Questions – Statue Of Liberty National Monument" (last updated March 26, 2026): https://www.nps.gov/stli/faqs.htm
+National Park Service, "Statue Statistics" (last updated December 30, 2024): https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm
+PBS Digital Studios and the American Chemical Society, "Why is the Statue of Liberty Green?", Reactions (June 29, 2017): https://www.pbs.org/video/why-is-the-statue-of-liberty-green-k31x0j
+
+#Shorts #statueofliberty #history #everydaythings
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+statue of liberty, why is the statue of liberty green, copper, patina, oxidation, chemistry, new york, history facts, everyday science, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: donderdag 3 december 2026, 20:00 (Amsterdam)
