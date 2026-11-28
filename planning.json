@@ -1066,6 +1066,23 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-01-k3-g10",
+      "datum": "2026-12-01",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/G10.mp4"
+      ],
+      "omslag": "account-3/G10.jpg",
+      "omslagMs": 800,
+      "titel": "Account 3 G10: Yes, GTA 6 runs on Xbox One",
+      "tekst": "Yes, GTA 6 runs on Xbox One\n\nCan you play Grand Theft Auto VI on an Xbox One? Officially: yes, through Xbox Cloud Gaming. Plus everything Rockstar confirmed about how GTA 6 runs on day one: the 30 fps target, PS5 Pro extras, DualSense haptics and Remote Play. Every fact comes from Rockstar: the Rockstar Newswire post of Nov 10, 2026.\n\nNot affiliated with Rockstar Games, Take-Two Interactive, Sony or Microsoft. All visuals are original animation. Voices: AI-generated.\n\n#gta6 #gtavi #xboxone #ps5pro #grandtheftauto",
+      "inhaaluren": 18,
+      "eenmalig": true
+    },
+    {
       "id": "2026-12-02-k1-ys36",
       "datum": "2026-12-02",
       "tijd": "12:00",
