@@ -1,3 +1,4 @@
+KLAAR: YS51 en YS52 op Instagram ingepland via de automaat (wo 2 en do 3 dec 20:00); YouTube volgt in het volgende tijdvak 17:00–17:45 · za 28 nov 19:45
 KLAAR: Instagram kanaal 1 via de automaat: YS48–YS50 om 20:00 (28–30 nov) en de zeven overgeslagen Reels opnieuw om 12:00 (29 nov t/m 5 dec), na --proef en met de lijst met verboden woorden (eva-automaat-7) · za 28 nov 17:11
 KLAAR: YouTube Studio: YS48 (za 28), YS49 (zo 29) en YS50 (ma 30 nov), elk 20:00; Studio meldt "Gepland" · za 28 nov 17:06
 KLAAR: pakketten YS51 (popcorn, 38,9 s) en YS52 (Vrijheidsbeeld, 41,3 s) ter keuring, voor wo 2 en do 3 dec 20:00 · za 28 nov 16:56

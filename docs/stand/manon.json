@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-28T19:46:00+01:00",
+  "tijd": "2026-11-28T19:48:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-28T19:45:00+01:00 Instagram kanaal 1 via de automaat: YS51 wo 2 dec en YS52 do 3 dec, elk 20:00 (na --proef, lijst met verboden woorden nagekeken; commits 04837e6 en e1ee2b5).",
     "2026-11-28T16:56:00+01:00 Pakketten YS51 (\"Why does popcorn pop?\", 38,9 s, wo 2 dec 20:00) en YS52 (\"Why is the Statue of Liberty green?\", 41,3 s, do 3 dec 20:00) ter keuring: duo-shorts in stijl 3, bronnen uitgezocht en nagekeken (docs/bronnen-voorraad.md), stemmen 530 en 591 tekens, kaarten vragen pakket OK en bijschrift OK.",
     "2026-11-28T17:06:00+01:00 YouTube Studio (kanaal 1 nagekeken: rood \"?\", eigen kanaal-ID): YS48 za 28 nov, YS49 zo 29 nov, YS50 ma 30 nov, elk 20:00 (GMT+01:00). Studio meldt bij alle drie \"Video gepland\" en in de lijst \"Gepland\" met die datum. Titel, beschrijving, tags, niet voor kinderen, geen betaalde promotie, AI-label ja, taal Engels, categorie Educatief, uit studio.txt.",
     "2026-11-28T17:11:00+01:00 Instagram kanaal 1 via de automaat ingepland (inplannen.cjs, eerst --proef, lijst met verboden woorden nagekeken, 4 regels): YS48 za 28, YS49 zo 29, YS50 ma 30 nov om 20:00; de zeven overgeslagen Reels eerst ingetrokken en opnieuw om 12:00: YS45 zo 29, YS46 ma 30 nov, YS47 di 1, YS36 wo 2, YS37 do 3, YS38 vr 4, YS39 za 5 dec (commits 8514818 t/m f475279, eva-automaat-7).",
@@ -169,12 +170,12 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS51 en YS52 inplannen na \"Beide OK YS51 en YS52\": Instagram via inplannen.cjs nu; YouTube in Studio in het volgende tijdvak (17:00–17:45).",
-  "volgende": "Andries: keuring YS51 en YS52, YC01 en stijl OK YC, en de voorraadvraag. Na keuring: YS51/YS52 inplannen (Studio 17:00–17:45, Instagram via inplannen.cjs); YC01 di 1 dec. Daarna YC02 voor vr 4 dec en weer een week vooruit (vanaf za 5 dec). Weekanalyse ma 30 nov zodra de cijfers er zijn. Instagram niet in de browser (eva-ig-stop-1).",
+  "bezig": null,
+  "volgende": "Volgende tijdvak 17:00–17:45 (zo 29 of ma 30 nov): YS51 (wo 2 dec) en YS52 (do 3 dec) in Studio inplannen, kanaal 1 eerst nakijken. Andries: keuring YC01 en stijl OK YC, voorraadvraag. Daarna YC02 voor vr 4 dec en een week vooruit vanaf za 5 dec. Weekanalyse ma 30 nov zodra de cijfers er zijn. Instagram niet in de browser (eva-ig-stop-1).",
   "kanNietVerder": null,
   "vragen": [
     {
-      "vraag": "De voorraad van 7 dagen staat bijna: om 20:00 staan YS48 (za 28), YS49 (zo 29) en YS50 (ma 30 nov) ingepland; YC01 (di 1 dec), YS51 (wo 2) en YS52 (do 3) wachten op je keuring; vr 4 dec wordt YC02 (rechercheurs). Om 12:00 staat Instagram vol tot za 5 dec. Is het goed zo voor nu?",
+      "vraag": "De voorraad van 7 dagen staat bijna: om 20:00 staan YS48 (za 28), YS49 (zo 29), YS50 (ma 30 nov), YS51 (wo 2) en YS52 (do 3 dec) klaar; YC01 (di 1 dec) wacht op je keuring; vr 4 dec wordt YC02 (rechercheurs). Om 12:00 staat Instagram vol tot za 5 dec. Is het goed zo voor nu?",
       "aan": "andries",
       "keuzes": [
         "Ja, goed zo",
@@ -197,6 +198,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-28T19:45:00+01:00 Instagram kanaal 1: YS51 en YS52 ingepland via de automaat (inplannen.cjs). YouTube niet: het is buiten het tijdvak 17:00–17:45 (#90).",
     "2026-11-28T19:43:00+01:00 Andries in de sessie, op \"Keur je YS51 en YS52?\" (keuzes: Beide OK YS51 en YS52; Aanpassen): \"Beide OK YS51 en YS52\" → pakket OK en bijschrift OK voor YS51 (popcorn) en YS52 (Vrijheidsbeeld) (keuring.json, via sessie)",
     "2026-11-28T17:06:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1): YS48, YS49 en YS50 geüpload (video-upload.mp4) en ingepland voor 28, 29 en 30 nov 20:00; Studio meldt \"Gepland\". Eigen tabblad daarna gesloten.",
     "2026-11-28T17:07:00+01:00 Lijst met verboden woorden gemaakt buiten git (%USERPROFILE%yg-geheim\u000berboden-woorden.txt, 4 regels: kanaalnaam en handle van kanaal 1 uit YouTube Studio, plus ygdigital) en gebruikersvariabele YG_VERBODEN_WOORDEN gezet, op \"kan jij dit doen?\" en \"Neem ze uit Studio (Recommended)\". De namen staan niet in de repo.",
