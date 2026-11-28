@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-28T19:48:00+01:00",
+  "tijd": "2026-11-28T20:15:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-28T19:45:00+01:00 Instagram kanaal 1 via de automaat: YS51 wo 2 dec en YS52 do 3 dec, elk 20:00 (na --proef, lijst met verboden woorden nagekeken; commits 04837e6 en e1ee2b5).",
     "2026-11-28T16:56:00+01:00 Pakketten YS51 (\"Why does popcorn pop?\", 38,9 s, wo 2 dec 20:00) en YS52 (\"Why is the Statue of Liberty green?\", 41,3 s, do 3 dec 20:00) ter keuring: duo-shorts in stijl 3, bronnen uitgezocht en nagekeken (docs/bronnen-voorraad.md), stemmen 530 en 591 tekens, kaarten vragen pakket OK en bijschrift OK.",
@@ -170,7 +170,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "Na \"kunnen we nu alvast de voorraad in plannen …\": YS51/YS52 nu in Studio (buiten 17:00–17:45, op vraag van Andries), YS48 van vandaag 20:00 nakijken op YouTube en Instagram, afgesproken schema laten zien.",
   "volgende": "Volgende tijdvak 17:00–17:45 (zo 29 of ma 30 nov): YS51 (wo 2 dec) en YS52 (do 3 dec) in Studio inplannen, kanaal 1 eerst nakijken. Andries: keuring YC01 en stijl OK YC, voorraadvraag. Daarna YC02 voor vr 4 dec en een week vooruit vanaf za 5 dec. Weekanalyse ma 30 nov zodra de cijfers er zijn. Instagram niet in de browser (eva-ig-stop-1).",
   "kanNietVerder": null,
   "vragen": [
@@ -198,6 +198,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-28T20:12:00+01:00 Andries in de sessie (eigen bericht): \"kunnen we nu alvast de voorraad in plannen, we moeten vandaag ook een post doen op youtube en instagram, zsm, de rest volgens het schema, laat ook het gemaakt afgesproken schema zien\" → Studio nu, buiten het tijdvak 17:00–17:45 (#90), voor YS51 en YS52; YS48 (vandaag 20:00) nakijken; schema laten zien.",
     "2026-11-28T19:45:00+01:00 Instagram kanaal 1: YS51 en YS52 ingepland via de automaat (inplannen.cjs). YouTube niet: het is buiten het tijdvak 17:00–17:45 (#90).",
     "2026-11-28T19:43:00+01:00 Andries in de sessie, op \"Keur je YS51 en YS52?\" (keuzes: Beide OK YS51 en YS52; Aanpassen): \"Beide OK YS51 en YS52\" → pakket OK en bijschrift OK voor YS51 (popcorn) en YS52 (Vrijheidsbeeld) (keuring.json, via sessie)",
     "2026-11-28T17:06:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1): YS48, YS49 en YS50 geüpload (video-upload.mp4) en ingepland voor 28, 29 en 30 nov 20:00; Studio meldt \"Gepland\". Eigen tabblad daarna gesloten.",
