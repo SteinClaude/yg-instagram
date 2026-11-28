@@ -259,6 +259,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- za 28 nov 2026 ±21:57, in de sessie, op "Keur je YC01 en de stijl van de rechercheurs?" (keuzes: Beide OK + stijl OK; Eerst bekijken): "Beide OK + stijl OK" → pakket OK en bijschrift OK YC01 (de kapperspaal) en **stijl OK YC** voor de hele reeks van de rechercheurs (stem Lily, getekende stijl D, clips uit Flow), ook latere pakketten.
 - za 28 nov 2026 ±21:44, in de sessie, op "Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?" (keuzes: Staat nu op kanaal 1; Later): "Staat nu op kanaal 1" → YS51 en YS52 in Studio ingepland.
 - za 28 nov 2026 ±21:44, in de sessie, op "YS48 staat op YouTube, op Instagram nog niet … Wie drukt op 'Run workflow'?" (keuzes: Druk jij erop; Ik doe het zelf): "Druk jij erop (Recommended)" → ronde #522 met de hand gestart; YS48 om 21:46 op Instagram.
 - za 28 nov 2026 ±20:12, in de sessie (eigen bericht): "kunnen we nu alvast de voorraad in plannen, we moeten vandaag ook een post doen op youtube en instagram, zsm, de rest volgens het schema, laat ook het gemaakt afgesproken schema zien" → YS51 en YS52 nu in Studio, buiten het tijdvak 17:00–17:45; vandaag YS48 (20:00) op YouTube en Instagram nakijken; schema laten zien.

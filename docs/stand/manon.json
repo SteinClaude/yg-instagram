@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-28T21:56:00+01:00",
+  "tijd": "2026-11-28T21:59:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-28T21:50:00+01:00 YouTube Studio (kanaal 1 nagekeken): YS51 wo 2 dec en YS52 do 3 dec, elk 20:00; Studio meldt \"Video gepland\". YS48 staat sinds 20:00 openbaar op YouTube en sinds 21:46 op Instagram (gedaan.json).",
     "2026-11-28T21:55:00+01:00 Schema kanaal 1 vastgelegd in docs/schema-kanaal-1.md (afspraken en per dag za 28 nov t/m za 5 dec).",
@@ -172,7 +172,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "YC01 inplannen voor di 1 dec 20:00 na \"Beide OK + stijl OK\": Instagram via inplannen.cjs, YouTube in Studio (voorraad nu inplannen, Andries ±20:12).",
   "volgende": "Andries: keuring YC01 (pakket OK, bijschrift OK) en stijl OK YC, voor di 1 dec 20:00. Daarna YC02 voor vr 4 dec en een duo-filmpje (YS53) voor za 5 dec. Weekanalyse ma 30 nov zodra de cijfers er zijn. Instagram niet in de browser (eva-ig-stop-1).",
   "kanNietVerder": null,
   "vragen": [
@@ -186,20 +186,11 @@
       "advies": "Ja; ik maak YC02 voor vr 4 dec zodra YC01 en de stijl van de rechercheurs gekeurd zijn.",
       "blokkeert": false
     },
-    {
-      "vraag": "Keur je YC01 (pakket OK YC01, bijschrift OK YC01) en de stijl van de nieuwe reeks (stijl OK YC)?",
-      "aan": "andries",
-      "keuzes": [
-        "pakket OK YC01",
-        "Aanpassen"
-      ],
-      "advies": "Keuren; dan plan ik hem in voor di 1 dec 20:00 op YouTube en Instagram.",
-      "blokkeert": true
-    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-28T21:57:00+01:00 Andries in de sessie, op \"Keur je YC01 en de stijl van de rechercheurs?\" (keuzes: Beide OK + stijl OK; Eerst bekijken): \"Beide OK + stijl OK\" → pakket OK en bijschrift OK YC01 (keuring.json, via sessie) en stijl OK YC (stem Lily, getekende stijl D, beeldaanpak met clips uit Flow; geldt voor alle pakketten van de reeks YC)",
     "2026-11-28T21:44:00+01:00 Andries in de sessie, op \"YS48 staat sinds 20:00 op YouTube, op Instagram nog niet … Wie drukt op 'Run workflow'?\" (keuzes: Druk jij erop; Ik doe het zelf): \"Druk jij erop (Recommended)\"",
     "2026-11-28T21:44:00+01:00 Andries in de sessie, op \"Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?\" (keuzes: Staat nu op kanaal 1; Later): \"Staat nu op kanaal 1\"",
     "2026-11-28T21:45:00+01:00 GitHub Actions: ronde \"Plaatsen op Instagram\" (#522, main, zonder proefvideo) met de hand gestart in de Chrome van Andries. De automaat plaatste YS48 om 21:46 (gedaan.json, mediaId aanwezig).",
