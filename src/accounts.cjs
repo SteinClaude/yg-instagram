@@ -28,7 +28,7 @@
 
 const ACCOUNTS = [
   { naam: 'ygdigital', label: '@ygdigital.nl', openbaar: true, geheim: 'IG_TOKEN', geheimId: 'IG_USER_ID', codes: /^[A-Z]\d{2}$/, voorbeeld: 'R17', taal: 'nl' },
-  { naam: 'kanaal-1', label: 'kanaal 1', kort: 'k1', geheim: 'IG_TOKEN_K1', geheimId: 'IG_USER_ID_K1', codes: /^Y[SL]\d{2}$/, voorbeeld: 'YS48 of YL02', keuringen: ['pakket', 'bijschrift'], maker: 'Manon', taal: 'en' },
+  { naam: 'kanaal-1', label: 'kanaal 1', kort: 'k1', geheim: 'IG_TOKEN_K1', geheimId: 'IG_USER_ID_K1', codes: /^Y[SLC]\d{2}$/, voorbeeld: 'YS48 of YL02 of YC01', keuringen: ['pakket', 'bijschrift'], maker: 'Manon', taal: 'en' },
   { naam: 'kanaal-2', label: 'kanaal 2', kort: 'k2', geheim: 'IG_TOKEN_K2', geheimId: 'IG_USER_ID_K2', codes: /^K2-[A-Z]+\d+$/, voorbeeld: 'K2-W06', keuringen: ['pakket'], maker: 'Finn', taal: 'en' },
   { naam: 'account-3', label: 'account 3', kort: 'k3', geheim: 'IG_TOKEN_K3', geheimId: 'IG_USER_ID_K3', codes: /^G\d+$/, voorbeeld: 'G11', keuringen: ['pakket'], maker: 'Koen', taal: 'en' },
 ];
