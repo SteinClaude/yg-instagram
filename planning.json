@@ -1338,6 +1338,23 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-04-k1-yc02",
+      "datum": "2026-12-04",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-1",
+      "beeld": [
+        "kanaal-1/YC02.mp4"
+      ],
+      "omslag": "kanaal-1/YC02.jpg",
+      "omslagMs": 800,
+      "titel": "Kanaal 1 YC02: Why do lighthouses have stripes?",
+      "tekst": "Why do lighthouses have stripes?\n\nThat paint has a name: a daymark. Back in the 1800s, many tall coastal towers looked almost identical from a ship at sea. So each one got its own pattern: spiral stripes, diamonds, bands. At night you can't see the paint, so each light flashes in its own rhythm instead.\n\nSo those stripes are a name tag, made to be read from far out at sea.\n\nSources: National Park Service (Cape Hatteras and Cape Lookout National Seashores).\n\nNew every day.\n\n#lighthouse #history #everydaythings #todayilearned #wonderwick",
+      "inhaaluren": 18,
+      "eenmalig": true
+    },
+    {
       "id": "2026-12-05-k1-ys39",
       "datum": "2026-12-05",
       "tijd": "12:00",
