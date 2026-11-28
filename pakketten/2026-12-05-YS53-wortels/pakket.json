@@ -1,0 +1,25 @@
+{
+  "code": "YS53",
+  "titel": "Why are carrots orange?",
+  "soort": "short",
+  "video": "pakketten/2026-12-05-YS53-wortels/video.mp4",
+  "vraagt": {
+    "pakket": "2026-11-28T22:48:00+01:00",
+    "bijschrift": "2026-11-28T22:48:00+01:00"
+  },
+  "opmerking": "Duo-short in stijl 3 met watermerk, 37,9 s: het Vraagteken en Peertje. Haak: \"Why are carrots orange?\" met de twist \"The first carrots weren't orange at all.\" De legende van het Huis van Oranje staat erin als legende zonder bewijs. Slot: \"a 500-year-old makeover!\" Eigen getekende wortels, wereldbol, molen, kroon en molecuul. Bronnen: USDA ARS (Simon), Nature Plants (2023), Live Science (alleen de legende). Stemmen 542 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor za 5 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "klaar",
+      "wanneer": "2026-12-05T20:00:00+01:00",
+      "noot": "Inplannen in Studio na pakket OK YS53 (kanaal 1 eerst nakijken)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "klaar",
+      "wanneer": "2026-12-05T20:00:00+01:00",
+      "noot": "Via de automaat (inplannen.cjs) na bijschrift OK YS53."
+    }
+  ]
+}

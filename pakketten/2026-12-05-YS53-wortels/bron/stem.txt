@@ -1,0 +1,12 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why are carrots orange?
+2. [antwoord, Liam] Because people made them that way! The first carrots weren't orange at all.
+3. [antwoord, Liam] Over a thousand years ago, carrots in Central Asia were purple and yellow.
+4. [vraag, Laura] So who made them orange?
+5. [antwoord, Liam] About 500 years ago, growers in Western Europe bred orange ones, probably from Dutch yellow carrots.
+6. [vraag, Laura] To honor the Dutch royal family, the House of Orange?
+7. [antwoord, Liam] That's a famous legend, but there's no evidence for it!
+8. [vraag, Laura] Then what makes them orange?
+9. [antwoord, Liam] A pigment called carotene. Your body turns it into vitamin A.
+10. [antwoord, Liam] So your orange carrot is a 500-year-old makeover!
