@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T21:31:00+01:00",
+  "tijd": "2026-11-29T21:37:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-29T21:29:00+01:00 YS55 op Instagram ingepland via de automaat (ma 7 dec 20:00, commit 8a6a45b, na --proef en de lijst met verboden woorden). YouTube volgt in het volgende Studio-tijdvak, samen met YS54.",
     "2026-11-29T21:26:00+01:00 Pakket YS55 (\"Why do we get goosebumps?\", 39,5 s, ma 7 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,8 MB), instagram/ (reel 9,0 MB, omslag op 3800 ms met \"One tiny muscle!\" en de loep, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema kanaal 1 bijgewerkt t/m za 12 dec.",
@@ -188,7 +188,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "YC03 (Mona Lisa, di 8 dec): script, stem (Lily), 4 clips in Flow (stijl D, 96 punten), echte foto van het schilderij (Wikimedia Commons, publiek domein), proefversie.",
   "volgende": "YS54 (zo 6 dec) en YS55 (ma 7 dec) in YouTube Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken). Video 3 (YC03, Mona Lisa, di 8 dec): plan met Andries doorlopen (bronnen PBS, HISTORY, NYT 2019). Daarna YS56, YS57, YC04, YS58. YK02 logo: keuze later.",
   "kanNietVerder": null,
   "vragen": [
@@ -196,6 +196,8 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T21:36:00+01:00 Andries in de sessie, op \"Video 3 (di 8 dec, rechercheurs): Why is the Mona Lisa so famous? Welke haak opent de short?\" (keuzes: A de diefstal; B verrassend feit; C onbekend gezicht): \"A, de diefstal (Recommended)\" → opening met de werkman in een witte kiel die met het paneel de Louvre uit loopt.",
+    "2026-11-29T21:36:00+01:00 Andries in de sessie, op \"Plan YC03 (rechercheurs, stem Lily, ±35 s) … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
     "2026-11-29T21:27:00+01:00 Andries in de sessie, op \"Pakket YS55 … Keur je het?\" (keuzes: Beide OK YS55; Aanpassen): \"Beide OK YS55\" → pakket OK en bijschrift OK YS55 (keuring.json, via sessie).",
     "2026-11-29T21:23:00+01:00 Andries in de sessie, op \"Proefversie 3 van YS55 (kippenvel, 39,5 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YS55 afmaken ter keuring (pakket OK en bijschrift OK vraag ik apart).",
     "2026-11-29T20:11:00+01:00 Andries in de sessie, op \"Wat moet er nog anders aan proefversie 2 van YS55 (kippenvel)?\" (meerkeuze): \"Tekeningen nog niet goed\" → kat, muis, arm en loep opnieuw, in de stijl van het duo; eerst een voorbeeldblad.",

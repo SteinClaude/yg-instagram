@@ -273,6 +273,8 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±21:36, in de sessie, op het plan voor video 3 (YC03, Mona Lisa): "Goed, maak proefversie (Recommended)".
+- zo 29 nov 2026 ±21:36, in de sessie, op "Welke haak opent de short?" (YC03): "A, de diefstal (Recommended)".
 - zo 29 nov 2026 ±21:27, in de sessie, op "Pakket YS55 … Keur je het?": "Beide OK YS55" → pakket OK en bijschrift OK YS55.
 - zo 29 nov 2026 ±21:23, in de sessie, op "Proefversie 3 van YS55 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YS55 afmaken ter keuring.
 - zo 29 nov 2026 ±20:11, in de sessie, op "Wat moet er nog anders aan proefversie 2 van YS55 (kippenvel)?": "Tekeningen nog niet goed" → tekeningen opnieuw in de stijl van het duo, eerst een voorbeeldblad.
