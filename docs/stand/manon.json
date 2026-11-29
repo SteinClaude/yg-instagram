@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T20:50:00+01:00",
+  "tijd": "2026-11-29T20:53:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-29T20:48:00+01:00 Proefversie 3 van YS55 (39,5 s, -14,2 LUFS) na \"Tekeningen nog niet goed\": kat (nu een rode kater), muis, arm met getekende hand, vacht en loep opnieuw getekend in de stijl van het duo (dikke inktrand, schaduwsikkel, glans, ogen met lichtpuntjes, blosjes, zachte pluizige randen); het spiertje in de loep heeft een gezichtje dat zichtbaar knijpt. Zelfde tekst en stem. De overgang naar de muisscène zonder zweep: resvg liep daar vast (beeld 864), zoals bij YS48; alle beelden daarna vooraf nagekeken.",
     "2026-11-29T20:22:00+01:00 Proefversie 2 van YS55 (\"Why do we get goosebumps?\", 39,5 s, -14,3 LUFS) na de keuzes van Andries: haak C (\"Every goosebump has a tiny muscle inside, pulling one hair straight up!\" met een grote loep op de huid), alles in het winterdecor, de uitleg in drie genummerde stappen in de loep (spiertje, zenuwsignaal, knijpen: haar rechtop en bultje), kat, vachtarm en muis opnieuw getekend met schaduw en glans, slot terug naar de opening. Scène \"Blame the cold\" eruit om binnen 40 s te blijven. ElevenLabs deze ronde 355 + 377 + 41 tekens. Generator: optioneel scene.bronY en YG_DUUR (fca16eb).",
@@ -186,24 +186,15 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "Pakket YS55 afmaken (studio.txt, bronnen, upload, Instagram-versie, bijschrift, TikTok/Snapchat, kaart).",
   "volgende": "YS55: proefversie 3 aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YS55\" vragen. YC03 (Mona Lisa, di 8 dec): plan voorleggen (bronnen PBS, HISTORY, NYT 2019). YK02 logo: keuze later. YS54 in YouTube Studio in het volgende tijdvak 17:00–17:45.",
   "kanNietVerder": null,
   "vragen": [
-    {
-      "vraag": "Is proefversie 3 van YS55 (kippenvel, nieuwe tekeningen in de stijl van het duo) goed?",
-      "aan": "andries",
-      "keuzes": [
-        "Goed, maak af",
-        "Aanpassen"
-      ],
-      "advies": "Goed, maak af",
-      "blokkeert": true
-    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T20:52:00+01:00 Andries in de sessie, op \"Proefversie 3 van YS55 (kippenvel, 39,5 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YS55 afmaken ter keuring (pakket OK en bijschrift OK vraag ik apart).",
     "2026-11-29T20:30:00+01:00 Andries in de sessie, op \"Wat moet er nog anders aan proefversie 2 van YS55 (kippenvel)?\" (meerkeuze): \"Tekeningen nog niet goed\" → kat, muis, arm en loep opnieuw, in de stijl van het duo; eerst een voorbeeldblad.",
     "2026-11-29T20:27:00+01:00 Andries in de sessie, op \"Proefversie 2 van YS55 (kippenvel, 39,5 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er nog anders moet.",
     "2026-11-29T19:30:00+01:00 Andries in de sessie, op \"Nieuwe haak voor YS55 (kippenvel). Welke opening wordt het?\" (keuzes: A de kat; B help, een kip; C verrassend feit): \"C, verrassend feit\" → opening met een grote loep op de huid, één haartje schiet rechtop, en het feit over het spiertje.",
