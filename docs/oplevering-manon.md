@@ -267,6 +267,8 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±17:46, in de sessie, op het plan voor video 2 (YS55, kippenvel): "Goed, maak proefversie".
+- zo 29 nov 2026 ±17:46, in de sessie, op "Pakket YS54 … Keur je het?": "Beide OK YS54" → pakket OK en bijschrift OK YS54.
 - zo 29 nov 2026 ±17:44, in de sessie, op "Is proefversie 3 van video 1 zo goed?": "Goed, maak af" → pakket YS54 afgemaakt ter keuring.
 - zo 29 nov 2026 ±17:34, in de sessie (eigen bericht, op proefversie 2 van YS54): "ik wil dat het momemnt dat het over het onderwerp gaat de  animatie naar een boederij gaat," → nieuw decor boerderij; de scènes over hooi en melken spelen daar.
 - zo 29 nov 2026 ±16:54, in de sessie, op "Is de proefversie van video 1 (YS54) zo goed?": "Aanpassen"; daarna (eigen bericht): "de uitleg en weergave moet beter dus betere animaties gebruiken voor de uitleg" → proefversie 2 met een groot uitlegvlak en een animatie per stap.
