@@ -263,6 +263,9 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±16:21, in de sessie, op "Wat moet er anders aan video 1 (YS54)?": "laat voorbeeld eerst zien,De haak" → eerst een proefversie van YS54, met een sterkere haak.
+- zo 29 nov 2026 ±16:21, in de sessie, op "Video 1 (YS54, Why does Swiss cheese have holes?) … Is dit goed?": "Aanpassen".
+- zo 29 nov 2026 ±16:21, in de sessie (eigen bericht): "ik wil per video specifiek door lopen hoe en wat" → per video onderwerp, haak, verhaal en aanpak voorleggen voor ik hem maak.
 - zo 29 nov 2026 ±16:18, in de sessie, op "Zal ik de week vanaf zo 6 dec gaan maken?" (keuzes: Ja, maak ze; Later): "Ja, maak ze" → zeven shorts voor zo 6 t/m za 12 dec: duo YS54–YS58, rechercheurs YC03 (di 8) en YC04 (vr 11).
 - zo 29 nov 2026 ±16:08, in de sessie (eigen vraag: "hoe zit het met de planning doen we om en om met peertje en recheeurs?"), op "Hoe vaak komen de rechercheurs op kanaal 1?" (keuzes: 2 per week; 3 per week; Om en om): "2 per week (Recommended)" → rechercheurs di en vr 20:00, de andere dagen het duo; na de cijfers van YC01 en YC02 opnieuw bekijken.
 - zo 29 nov 2026 ±00:59, in de sessie, op "Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?" (keuzes: Staat nu op kanaal 1; Later): "Staat nu op kanaal 1" → YC02 en YS53 in Studio ingepland.

@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T16:18:00+01:00",
+  "tijd": "2026-11-29T16:21:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -177,7 +177,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Week zo 6 t/m za 12 dec maken (na \"Ja, maak ze\"): duo YS54–YS58 en rechercheurs YC03 (di 8) en YC04 (vr 11); bronnen eerst.",
+  "bezig": "Per video met Andries doorlopen (\"ik wil per video specifiek door lopen hoe en wat\"). Video 1 (YS54, gaten in Zwitserse kaas): eerst een proefversie met een sterkere haak; bronnen worden nagekeken.",
   "volgende": "Kanaal 1 staat t/m za 5 dec vol (schema in docs/schema-kanaal-1.md). Volgende: een week vooruit vanaf zo 6 dec maken (duo en rechercheurs 2 per week), ter keuring. Weekanalyse ma 30 nov zodra de cijfers er zijn. Automaat draait soms uren te laat (V-manon-automaat-laat). Instagram niet in de browser (eva-ig-stop-1).",
   "kanNietVerder": null,
   "vragen": [
@@ -185,6 +185,9 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T16:21:00+01:00 Andries in de sessie (eigen bericht): \"ik wil per video specifiek door lopen hoe en wat\" → per video onderwerp, haak, verhaal en aanpak voorleggen voor ik hem maak.",
+    "2026-11-29T16:21:00+01:00 Andries in de sessie, op \"Video 1 (YS54, Why does Swiss cheese have holes?) … Is dit goed?\" (keuzes: Goed zo; Ander onderwerp; Aanpassen): \"Aanpassen\"",
+    "2026-11-29T16:21:00+01:00 Andries in de sessie, op \"Wat moet er anders aan video 1 (YS54)?\" (keuzes: De haak; Het verhaal; Het slot; Beeld of lengte; Other): \"laat voorbeeld eerst zien,De haak\" → eerst een proefversie van YS54 laten zien, met een sterkere haak.",
     "2026-11-29T16:18:00+01:00 Andries in de sessie, op \"Zal ik de week vanaf zo 6 dec gaan maken?\" (keuzes: Ja, maak ze; Later): \"Ja, maak ze\"",
     "2026-11-29T16:08:00+01:00 Andries in de sessie (na \"hoe zit het met de planning doen we om en om met peertje en recheeurs?\"), op \"Hoe vaak komen de rechercheurs op kanaal 1?\" (keuzes: 2 per week; 3 per week; Om en om): \"2 per week (Recommended)\" → rechercheurs blijven di en vr om 20:00, de andere dagen het duo; na de cijfers van YC01 en YC02 opnieuw bekijken.",
     "2026-11-29T00:59:00+01:00 Andries in de sessie, op \"Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?\" (keuzes: Staat nu op kanaal 1; Later): \"Staat nu op kanaal 1\"",
