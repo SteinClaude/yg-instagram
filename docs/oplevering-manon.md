@@ -269,6 +269,8 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±19:23, in de sessie, op "Proefversie video 2, YS55 … Is deze proefversie goed?": "Aanpassen" → ik vraag wat er anders moet.
+- zo 29 nov 2026 ±19:23, in de sessie, op "Nieuw kanaallogo (YK02) … Welke wordt het?": "Nog niet kiezen" → de drie voorstellen blijven staan; eerst de video's.
 - zo 29 nov 2026 ±18:05, in de sessie (eigen bericht, terwijl YS55 renderde): "logo van kanaal verbeteren ook straks" → drie voorstellen voor een nieuw kanaallogo (YK02), keuze A/B/C volgt; plaatsen pas na "pakket OK YK02".
 - zo 29 nov 2026 ±17:46, in de sessie, op het plan voor video 2 (YS55, kippenvel): "Goed, maak proefversie".
 - zo 29 nov 2026 ±17:46, in de sessie, op "Pakket YS54 … Keur je het?": "Beide OK YS54" → pakket OK en bijschrift OK YS54.

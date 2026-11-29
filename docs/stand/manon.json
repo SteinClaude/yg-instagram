@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T19:20:00+01:00",
+  "tijd": "2026-11-29T19:24:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-29T19:18:00+01:00 Proefversie YS55 (\"Why do we get goosebumps?\", 37,8 s, -14,3 LUFS) gemaakt na \"Goed, maak proefversie\": haak \"Why does my skin look like a plucked chicken?\", winterdecor bij kou, vacht, kat en muis; groot uitlegvlak met de doorsnede van de huid (haar, spiertje, zenuwsignaal, spiertje knijpt, haar rechtop, huid bolt op). Bronnen NIH (2020), Harvard Gazette (2020), Scientific American (2003); \"in mice\" en geen \"nutteloos\". Nagekeken met een blad per seconde. Stemmen 527 tekens. Nog geen pakket, niets ingepland.",
     "2026-11-29T18:28:00+01:00 Drie voorstellen voor een nieuw kanaallogo van kanaal 1 (YK02, op vraag van Andries): A het rode vraagteken met loep op een gele zon, B het duo, C het vraagteken verbaasd met gloed op donkerblauw; keuzeblad met groot, 98 px en 40 px (pakketten/2026-11-29-YK02-kanaallogo/keuze.jpg, uitleg in keuze.txt). Advies A. Nog niets op het kanaal gezet.",
@@ -188,31 +188,12 @@
   "volgende": "YS55: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YS55\" vragen. YK02: keuze A/B/C van Andries. YC03 (Mona Lisa, di 8 dec): plan voorleggen; bronnen PBS en HISTORY gelezen, tweede bron voor een paar punten nog nakijken. YS54 in YouTube Studio in het volgende tijdvak 17:00–17:45.",
   "kanNietVerder": null,
   "vragen": [
-    {
-      "vraag": "Is de proefversie van YS55 (kippenvel) goed?",
-      "aan": "andries",
-      "keuzes": [
-        "Goed, maak af",
-        "Aanpassen"
-      ],
-      "advies": "Goed, maak af",
-      "blokkeert": true
-    },
-    {
-      "vraag": "Welk nieuw kanaallogo (YK02): A vraagteken op geel, B het duo of C aha-moment?",
-      "aan": "andries",
-      "keuzes": [
-        "A",
-        "B",
-        "C"
-      ],
-      "advies": "A",
-      "blokkeert": false
-    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T19:23:00+01:00 Andries in de sessie, op \"Proefversie video 2, YS55 … Is deze proefversie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er anders moet.",
+    "2026-11-29T19:23:00+01:00 Andries in de sessie, op \"Nieuw kanaallogo (YK02) … Welke wordt het?\" (keuzes: A, B, C, Nog niet kiezen): \"Nog niet kiezen\" → voorstellen blijven staan, eerst de video's.",
     "2026-11-29T18:05:00+01:00 Andries in de sessie (eigen bericht, terwijl YS55 renderde): \"logo van kanaal verbeteren ook straks\" → drie voorstellen voor een nieuw kanaallogo (YK02) gemaakt; keuze en pakket OK volgen.",
     "2026-11-29T17:46:00+01:00 Andries in de sessie, op \"Pakket YS54 … Keur je het?\" (keuzes: Beide OK YS54; Aanpassen): \"Beide OK YS54\" → pakket OK en bijschrift OK YS54 (keuring.json, via sessie)",
     "2026-11-29T17:46:00+01:00 Andries in de sessie, op \"Video 2 (ma 7 dec, YS55): Why do we get goosebumps? … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen; Ander onderwerp): \"Goed, maak proefversie\"",
