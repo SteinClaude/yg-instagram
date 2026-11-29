@@ -1,7 +1,7 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-29T02:14:00+01:00",
+  "tijd": "2026-11-29T11:57:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-11-29T01:00:00+01:00"
@@ -42,7 +42,7 @@
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
   "bezig": null,
-  "volgende": "Antwoorden van Andries op de 4 vragen over account 4 vastleggen; ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7), YPP 2027 (V-manon-ypp-2027) en de uitkomst van de proef van account 3",
+  "volgende": "Meeting (brainstorm) met Andries over de mogelijkheden voor account 4; daarna verder schrijven. Ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7), YPP 2027 en de uitkomst van de proef van account 3",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -118,50 +118,6 @@
       ],
       "advies": "Ja: zo zegt de proef op zo 29 nov nog iets",
       "blokkeert": false
-    },
-    {
-      "vraag": "Welke opzet wordt account 4? (Met de scheidsrechter ga je ook akkoord met de afwijkingen van 15 nov: YouTube eerst, Shorts onder 1 minuut, standaard getekend.)",
-      "aan": "andries",
-      "keuzes": [
-        "De scheidsrechter",
-        "De cartoonduif",
-        "Fragment als kern"
-      ],
-      "advies": "De scheidsrechter",
-      "blokkeert": true
-    },
-    {
-      "vraag": "Komt er echt beeld van anderen in de Replay Booth van account 4?",
-      "aan": "andries",
-      "keuzes": [
-        "Eerst niet, vanaf week 5 hoogstens 1 per week op YouTube",
-        "Ja, vanaf de start",
-        "Nee, altijd getekend"
-      ],
-      "advies": "Eerst niet",
-      "blokkeert": true
-    },
-    {
-      "vraag": "Wat mag de maker van account 4 doen om virale momenten te vinden?",
-      "aan": "andries",
-      "keuzes": [
-        "Uitzondering: alleen kijken op YouTube en TikTok, zonder inloggen, nooit Instagram, niets downloaden",
-        "Jij draagt elk moment aan met een link",
-        "Replay Booth later; start met de andere twee"
-      ],
-      "advies": "De uitzondering",
-      "blokkeert": true
-    },
-    {
-      "vraag": "Wat gebeurt er als account 4 niet in het stemtegoed past?",
-      "aan": "andries",
-      "keuzes": [
-        "Tegoed erbij (geldbesluit in de sessie)",
-        "Vast deel; een ander kanaal maakt minder",
-        "Account 4 wacht"
-      ],
-      "advies": "Eerst de rekensom vanaf 22 dec; past het niet, dan tegoed erbij",
-      "blokkeert": true
     }
   ],
   "buitenGit": [
@@ -388,6 +344,10 @@
     {
       "tijd": "2026-11-29T02:14:00+01:00",
       "wat": "Namen voor account 4 en de figuur alleen in de sessie voorgesteld, niet nagekeken"
+    },
+    {
+      "tijd": "2026-11-29T11:57:00+01:00",
+      "wat": "Andries op de 4 vragen over account 4: opzet \"laten we hier over brainstormen over de mogelijkheden\"; fragmenten \"Ja, vanaf de start\"; momenten vinden en stemtegoed: geen voorkeur. Daarna: \"we gaan eerst meeting doen daarna veder schrijven\""
     }
   ],
   "voorEva": [

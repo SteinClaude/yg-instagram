@@ -6,6 +6,13 @@
 
 **Openbare repo.** Het kanaal heet hier "account 4" en de figuur "de scheidsrechter". Namen voor het kanaal en de figuur noem ik alleen in de sessie. Er staan geen bedragen in.
 
+## Antwoorden van Andries op de 4 vragen (zo 29 nov 2026 ±11:57, sessie Jesse)
+
+- **1. Opzet:** *"laten we hier over brainstormen over de mogelijkheden"*. De opzet is dus nog niet gekozen; eerst een brainstorm over de mogelijkheden.
+- **2. Echt beeld in de Replay Booth:** *"Ja, vanaf de start"*. Geldt alleen als de scheidsrechter de opzet wordt, met de regels uit deel 5 (hoogstens 8 s per video, alleen op YouTube, per clip een OK van Andries).
+- **3. Virale momenten vinden** en **4. Stemtegoed:** geen voorkeur gegeven.
+- Daarna: *"we gaan eerst meeting doen daarna veder schrijven"*. Jesse schrijft niet verder tot na de meeting.
+
 ## Wat Andries vroeg (letterlijk, zo 29 nov 2026, sessie Jesse)
 
 - *"ik wil nog eeen instagram kanaal en youtube kanaal maken/bedenken, ik wil het met 3themas maken, net zo als bij  [weggelaten], aleen 3 themas(verschilende soort filmpjes)"* ([weggelaten]: de naam van kanaal 1)
