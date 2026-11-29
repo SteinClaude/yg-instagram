@@ -1,13 +1,13 @@
 {
  "stand": "in orde",
- "bericht": "Verbonden met @ygdigital.nl, kanaal 1, kanaal 2 en account 3.",
- "sinds": "2026-11-28 15:50",
+ "bericht": "Verbonden met kanaal 1, kanaal 2 en account 3. Doet nu niet mee, er staat niets voor in de planning: @ygdigital.nl (niet ingesteld).",
+ "sinds": "2026-11-29 11:53",
  "accounts": {
   "ygdigital": {
    "naam": "@ygdigital.nl",
-   "stand": "in orde",
-   "bericht": "Verbonden.",
-   "sinds": "2026-11-28 12:09"
+   "stand": "niet ingesteld",
+   "bericht": "IG_TOKEN en IG_USER_ID ontbreken bij de geheimen van de repo.",
+   "sinds": "2026-11-29 11:53"
   },
   "kanaal-1": {
    "naam": "kanaal 1",
