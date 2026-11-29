@@ -6,6 +6,12 @@
 
 **Openbare repo.** Het kanaal heet hier "account 4" en de figuur "de scheidsrechter". Namen voor het kanaal en de figuur noem ik alleen in de sessie. Er staan geen bedragen in.
 
+> **Voor de brainstorm, na de meeting van zo 29 nov (±16:12–16:16, `meeting-2026-11-29.md`):**
+> - **B, strikte scheiding:** kanaal 2 is nu "alledaagse sketches zonder GTA". De scheidsrechter met kleine chaos op alledaagse plekken (terras, parkeerplaats, wasserette) ligt daar dicht bij. Die overlap hoort op de agenda.
+> - **F, hoogstens 1 short per dag per kanaal per platform,** geldt ook voor account 4. Het ritme van deel 2 past daarin (de thema's staan op verschillende dagen).
+> - **C, het doel blijft:** 1.000 abonnees vóór 31 mrt 2027 en geld uit Shorts.
+> - **Het stemtegoed:** de som in dit stuk gaat uit van de oude ritmes. Account 3 maakt nu elke dag een short (E), dus die som moet opnieuw.
+
 ## Antwoorden van Andries op de 4 vragen (zo 29 nov 2026 ±11:57, sessie Jesse)
 
 - **1. Opzet:** *"laten we hier over brainstormen over de mogelijkheden"*. De opzet is dus nog niet gekozen; eerst een brainstorm over de mogelijkheden.

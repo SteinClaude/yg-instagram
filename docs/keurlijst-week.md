@@ -8,6 +8,15 @@ De stand per kanaal staat in `docs/manager/status-kanalen-2026-11-19.md`.
 
 **Het dringendst:** punt 3.2. Zonder besluit over de stem valt alles met een stem stil: kanaal 2 vanaf zo 22 nov, de reeks van 20:00 van kanaal 1 vanaf di 24 nov en account 3 vanaf do 26 nov.
 
+## Bijgewerkt zo 29 nov 16:28: na de meeting YG-Social
+
+Andries beantwoordde zo 29 nov ±16:12–16:16 de besluitvragen van de meeting (`docs/manager/meeting-2026-11-29.md`). Daardoor is een deel van de wat-vragen hieronder achterhaald:
+- **3.1 (Instagram op tijd):** achterhaald. Andries, zo 29 nov 12:00, in de sessie van Eva: *"ja op de vaste start tijden van de automaat."* (`eva-automaat-8`).
+- **3.2 (de stem):** achterhaald. Het stemabonnement staat sinds 25 nov op het hogere plan, en account 3 maakt nu elke dag een short (E). Ik reken het ma 30 nov opnieuw uit.
+- **3.3 (tijdvakken):** het Chrome-profiel per kanaal is besloten bij A (account 3 probeert het eerst). Alleen de vaste tijdvakken staan nog open.
+- **3.5 (YS11–YS32 om 12:00):** achterhaald door F: na za 5 dec past er naast 20:00 geen tweede Reel per dag.
+- **3.7 (lat voor volgers in de proef):** vervallen. De meeting beoordeelde de proef op YouTube; Andries beantwoordde deze vraag niet. Welke lat nu geldt voor account 3, is een nieuwe vraag.
+
 ## Bijgewerkt vr 20 nov 16:43: Instagram
 
 - **Kanaal 1:** de sleutel van de automaat wordt sinds 10:55 geweigerd. Er gaat niets uit tot Andries een nieuwe sleutel zet (stappen van Eva).

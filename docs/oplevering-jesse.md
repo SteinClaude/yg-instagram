@@ -1,5 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
+KLAAR: besluitvragen A–F van de meeting beantwoord en vastgelegd in docs/manager/meeting-2026-11-29.md; keurlijst en account 4 bijgewerkt; jesse-32 t/m jesse-35; nieuwe vragen: YL en F, lat account 3 · zo 29 nov 16:28
 KLAAR: meeting YG-Social (eva-meeting-social-1): docs/manager/meeting-2026-11-29.md, cijfers, verbeterpunten en besluitvragen A–F; aan Andries voorgelegd, antwoorden open · f90f813 · zo 29 nov 15:57
 KLAAR: account 4 met 3 thema's ter beslissing: docs/manager/opdracht-account-4-drie-themas.md (scheidsrechter: Replay Booth, The Standings, Match Report; 4 vragen) · zo 29 nov 02:14
 KLAAR: nieuw Instagram-account account 3 bestaat (Andries zelf); vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31 · vr 20 nov 16:54
@@ -169,6 +170,7 @@ Akkoord op het ritme zoals hierboven, met de keurzitting op **vrijdagavond**. De
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±16:12–16:16 (sessie Jesse, vragenknoppen), meeting YG-Social: A *"Vast blok ma en do (Recommended)"* · B *"Strikte scheiding (Recommended)"* · C *"Doel blijft zoals het is"* · F *"Vaste regel (Recommended)"* · D *"OK voor de proef (Recommended)"* · E *"Eerst 1 per dag"* · wat doen we met 12:00 op Instagram van kanaal 1 t/m za 5 dec: *"Inhaal mag nog t/m 5 dec"* → meeting-2026-11-29.md (F geldt meteen; alleen die inhaal mag nog), jesse-32 t/m jesse-35.
 - zo 29 nov 2026 ±11:57 (sessie Jesse), account 4: opzet *"laten we hier over brainstormen over de mogelijkheden"* · fragmenten *"Ja, vanaf de start"* · momenten en stemtegoed: geen voorkeur · *"we gaan eerst meeting doen daarna veder schrijven"* → opdracht-account-4-drie-themas.md.
 - zo 29 nov 2026 ±01:00 (sessie Jesse): *"ik wil nog eeen instagram kanaal en youtube kanaal maken/bedenken, ik wil het met 3themas maken, net zo als bij  [weggelaten], aleen 3 themas(verschilende soort filmpjes)"* · *"wat was het voice over idee"* · thema's: geen voorkeur · doel *"Geld via YouTube"* · *"Account 4 met 3 thema's"* → opdracht-account-4.md (3 thema's, ter beslissing).
 - vr 20 nov 2026 ±16:54 (sessie Jesse), op "nieuw Instagram-account nu of na 29 nov": *"is al gemaakt"* → het account bestaat; docs/manager/instagram-account-3-nieuw.md, jesse-31.

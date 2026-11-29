@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-29T15:57:00+01:00",
+  "tijd": "2026-11-29T16:28:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-11-29T01:00:00+01:00"
   },
   "status": "wacht",
   "af": [
+    "2026-11-29T16:28:00+01:00 Besluitvragen A–F van de meeting beantwoord door Andries en vastgelegd in docs/manager/meeting-2026-11-29.md (letterlijk, met de knopteksten, en wat het per kanaal betekent); keurlijst en account 4 bijgewerkt; jesse-32 t/m jesse-35; twee nieuwe vragen (YL en F, lat account 3). Vooraf tegengelezen door twee hulpen (alleen lezen); hun 17 punten verwerkt",
     "2026-11-29T15:57:00+01:00 Meeting YG-Social (eva-meeting-social-1): docs/manager/meeting-2026-11-29.md met cijfers per kanaal, ronde 1 en 2, verbeterpunten en besluitvragen A–F (f90f813, uit een meetingsessie van Jesse in de cloud); in de pc-sessie aan Andries voorgelegd",
     "2026-11-29T02:14:00+01:00 Account 4 met 3 thema's uitgewerkt in docs/manager/opdracht-account-4-drie-themas.md: een scheidsrechter met Replay Booth, The Standings en Match Report; geld via kijkuren met lange video's; 4 vragen voor Andries. Twee workflowrondes (onderzoek, 4 opzetten, toetsing, synthese, tegenlezer, nieuw thema 2, herstel, eindcontrole)",
     "2026-11-20T16:54:00+01:00 Nieuw Instagram-account voor account 3 bestaat (door Andries zelf aangemaakt; niet door mij nagekeken): vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31",
@@ -43,40 +44,17 @@
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
   "bezig": null,
-  "volgende": "Antwoorden van Andries op de besluitvragen A–F van de meeting (docs/manager/meeting-2026-11-29.md) letterlijk vastleggen en wat een maker raakt in voorEva; D (formule Finn) en E (script OK en stopregel Koen) gaan langs de sessie van de maker. Daarna verder met account 4 (brainstorm over de opzet). Ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7)",
+  "volgende": "Account 4 verder: brainstorm met Andries over de opzet (de meeting is geweest; de overlap met kanaal 2 na B staat bovenaan het stuk). Ma 30 nov weekoverzicht: voorraad per kanaal (eva-voorraad-7), stand tegen het doel van 1.000 abonnees vóór 31 mrt 2027, of het stemtegoed elke dag een short op account 3 aankan, en de tijd van Andries. Do 3 dec het eerste meetblok met Studio verwerken",
   "kanNietVerder": null,
   "vragen": [
     {
-      "vraag": "Instagram van kanaal 1 komt elke dag 2 tot 4 uur te laat, ook na de extra starttijden. Wat doen we?",
-      "aan": "andries",
-      "keuzes": [
-        "Een wekker van buiten laten bouwen door Manon",
-        "Zo laten",
-        "Geen vaste uren meer beloven in de bio"
-      ],
-      "advies": "Een wekker van buiten: kost geen geld, hoogstens 10 minuten van jou als er een account nodig is",
-      "blokkeert": false
-    },
-    {
-      "vraag": "Het stemtegoed is op tot 14 dec en de afgesproken ritmes vragen ruim drie keer het tegoed. Leggen we een verdeling per kanaal vast (kanaal 1 16.000, account 3 14.000, kanaal 2 10.000 tekens) en vullen we de gaten tot 14 dec met video's zonder nieuwe stem? (Meer tegoed is geld: dat gaat in een sessie, niet hier.)",
-      "aan": "andries",
-      "keuzes": [
-        "Ja, verdeling en gaten vullen zonder nieuwe stem",
-        "Verdeling ja, gaten laten",
-        "Eerst in een sessie bespreken"
-      ],
-      "advies": "Ja: anders valt alles met een stem tussen 22 en 26 nov stil",
-      "blokkeert": true
-    },
-    {
-      "vraag": "De drie makers lopen vast in de gedeelde Chrome (verkeerd kanaal actief, geminimaliseerd). Vaste tijdvakken?",
+      "vraag": "Vaste tijdvakken in YouTube Studio voor de drie makers? Het Chrome-profiel per kanaal is al besloten bij A (zo 29 nov ±16:12; account 3 probeert het eerst), en het meetblok op ma en do valt in deze tijdvakken.",
       "aan": "andries",
       "keuzes": [
         "Manon 17:00, Finn 17:45, Koen 18:30",
-        "Eén Chrome-profiel per kanaal uitproberen",
         "Zo laten"
       ],
-      "advies": "De drie tijdvakken nu, en een profiel per kanaal uitproberen met één kanaal",
+      "advies": "De drie tijdvakken: Koen plant nu elke dag in Studio en heeft nog geen vast tijdvak",
       "blokkeert": false
     },
     {
@@ -87,16 +65,6 @@
         "Nee, apart bijschrift OK per code"
       ],
       "advies": "Ja (voorstel Eva): geen extra keuring",
-      "blokkeert": false
-    },
-    {
-      "vraag": "Instagram van kanaal 1 heeft om 12:00 na ma 23 nov niets meer. YS11–YS32 (oude stijl, staan al op YouTube) toch op Instagram zetten?",
-      "aan": "andries",
-      "keuzes": [
-        "Ja, YS11–YS32 op Instagram",
-        "Nee, 12:00 leeg laten"
-      ],
-      "advies": "Ja: vult 12:00 tot half december; het bijschrift keur je per code in één zitting",
       "blokkeert": false
     },
     {
@@ -111,56 +79,24 @@
       "blokkeert": false
     },
     {
-      "vraag": "Proef account 3: het Instagram-account is weg en een nieuw account begint op nul. Tellen we in de proef volgers en abonnees alleen op YouTube, en houden we Instagram buiten de proef?",
+      "vraag": "Telt de video van 16:00 op kanaal 1 (reeks YL, 65–90 s) mee voor F, hoogstens 1 short per dag per platform?",
       "aan": "andries",
       "keuzes": [
-        "Ja, alleen YouTube tellen",
-        "Nee, de proef opnieuw starten als het nieuwe account er is"
+        "Ja, YL telt mee: op een dag met een YL geen short om 20:00",
+        "Nee, YL mag naast de short van 20:00"
       ],
-      "advies": "Ja: zo zegt de proef op zo 29 nov nog iets",
+      "advies": "Ja: een YL van 65–90 s is op YouTube ook een Short, en de les uit de meeting is één per dag. Het haast niet: er staat nu geen YL ingepland",
       "blokkeert": false
     },
     {
-      "vraag": "Meeting A: een vast meetmoment met Studio per kanaal?",
+      "vraag": "Welke lat geldt voor account 3 nu het meteen elke dag een short maakt, zonder stopregel?",
       "aan": "andries",
       "keuzes": [
-        "Ma en do een vast blok: jij zet Studio per kanaal om, elke maker leest 15 min",
-        "Alleen openbare cijfers via Eva",
-        "Een eigen Chrome-profiel per kanaal"
+        "De lat van Koen: 200 weergaven in 72 uur, 60 % weergegeven, 3 abonnees per 1.000",
+        "De lat van de kaart: minstens 1 short met 5.000 weergaven",
+        "Geen lat; beoordelen op ma 4 jan"
       ],
-      "advies": "Het vaste blok nu (eerste keer do 3 dec), en een profiel per kanaal uitproberen met één kanaal",
-      "blokkeert": true
-    },
-    {
-      "vraag": "Meeting B: overlap tussen de kanalen?",
-      "aan": "andries",
-      "keuzes": [
-        "Strikte scheiding: account 3 GTA, kanaal 2 alledaagse sketches zonder GTA, kanaal 1 waarom-uitleg",
-        "Zoals de makers voorstellen",
-        "Account 3 blijft uitleg"
-      ],
-      "advies": "Strikte scheiding",
-      "blokkeert": true
-    },
-    {
-      "vraag": "Meeting C: het gelddoel 2027 (partnerprogramma met Shorts is met de huidige cijfers niet haalbaar)?",
-      "aan": "andries",
-      "keuzes": [
-        "Het doel blijft",
-        "1.000 abonnees blijft het doel voor bereik; geen geld uit Shorts in 2027 verwachten",
-        "Beslissen op ma 4 jan"
-      ],
-      "advies": "Het tweede, met een controle op ma 4 jan",
-      "blokkeert": false
-    },
-    {
-      "vraag": "Meeting F: nooit meer een reeks in één keer openbaar?",
-      "aan": "andries",
-      "keuzes": [
-        "Vaste regel: hoogstens 1 per dag per kanaal per platform",
-        "Per geval beslissen"
-      ],
-      "advies": "Vaste regel",
+      "advies": "De lat van Koen, gemeten in het meetblok, met een eerste oordeel op ma 7 dec: die is in Studio te meten en zegt per short iets",
       "blokkeert": false
     }
   ],
@@ -396,6 +332,26 @@
     {
       "tijd": "2026-11-29T15:57:00+01:00",
       "wat": "Meetingsessie van Jesse in de cloud (f90f813, zo 29 nov ±12:39) schreef docs/manager/meeting-2026-11-29.md op basis van de cijfers en de rondes van Eva; in de pc-sessie gelezen en aan Andries samengevat op zijn vraag \"wat is de uitslag van de meeting vammidag\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Andries (vragenknoppen, zo 29 nov ±16:12): A \"Vast blok ma en do (Recommended)\"; B \"Strikte scheiding (Recommended)\"; C \"Doel blijft zoals het is\"; F \"Vaste regel (Recommended)\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Andries (vragenknoppen, zo 29 nov ±16:13): D \"OK voor de proef (Recommended)\"; E \"Eerst 1 per dag\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Andries (vragenknoppen, zo 29 nov ±16:16), op de vraag wat we doen met 12:00 op Instagram van kanaal 1 van ma 30 nov t/m za 5 dec (botsing met F): \"Inhaal mag nog t/m 5 dec\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Uit mijn vragen gehaald, achterhaald: \"Instagram van kanaal 1 komt te laat\" (vaste starttijden, eva-automaat-8), \"Het stemtegoed is op tot 14 dec\" (hoger plan sinds 25 nov; account 3 elke dag door E; nieuwe som ma 30 nov), \"YS11–YS32 om 12:00\" (F: na za 5 dec geen tweede Reel per dag). \"Proef account 3: alleen YouTube tellen?\" is ook weg: Andries beantwoordde die vraag niet; de meeting beoordeelde de proef alleen op YouTube, en met E verandert de uitkomst niets meer aan wat account 3 doet. De vraag over de tijdvakken is herschreven (het profiel is besloten bij A)"
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Tegenlezing van de vastlegging door twee hulpen (workflow, alleen lezen in deze repo): 17 punten, waaronder de startdatum van F, knopteksten letterlijk, de bio van kanaal 1, de bedoeling van account 3 en achterhaalde vragen; alles verwerkt"
     }
   ],
   "voorEva": [
@@ -533,6 +489,26 @@
       "id": "jesse-31",
       "aan": "Eva (Koen, Manon)",
       "wat": "Vervangt het advies in jesse-30: Andries vr 20 nov in mijn sessie: \"is al gemaakt\". Het nieuwe Instagram-account voor account 3 bestaat (door hem zelf aangemaakt; niemand van de crew heeft het nagekeken). Nodig: (1) de koppelstappen voor dit account zodra hij ja zegt voor main; nakijken dat het een professioneel account is; (2) de vorm van het bijschrift voor de automaat voor Koen; (3) Koen krijgt de handle van Andries in zijn sessie en legt de bio voor. Afspraken voor het account (alleen via de automaat, hoogstens 1 Reel per dag, geen bulk, naam niet meer wijzigen, niets met de hand in Chrome) staan in docs/manager/instagram-account-3-nieuw.md. eva-ig-stop-1 blijft gelden."
+    },
+    {
+      "id": "jesse-32",
+      "aan": "Eva (Manon)",
+      "wat": "Besluiten van Andries uit de meeting YG-Social (zo 29 nov ±16:12–16:16, sessie Jesse; letterlijk, met de knopteksten, in docs/manager/meeting-2026-11-29.md). (1) A \"Vast blok ma en do (Recommended)\": meetblok op ma en do met Studio, eerste keer do 3 dec; Andries zet Studio om, Manon leest 15 min, alleen lezen. Hoe (Jesse): in de eerste 15 min van haar tijdvak, vanaf 17:00. (2) B \"Strikte scheiding (Recommended)\", knop: \"Kanaal 1: waarom-uitleg met bron.\" Het duo en de rechercheurs blijven, volgens de besluiten van 24 en 25 nov. (3) F \"Vaste regel (Recommended)\": hoogstens 1 short per dag per platform en nooit een reeks in één keer, meteen; alleen de inhaal om 12:00 op Instagram mag nog t/m za 5 dec (\"Inhaal mag nog t/m 5 dec\"). Het schema met één short om 20:00 past. (4) Gevolg (Jesse, geen besluit): de bio's van kanaal 1 (Instagram, en v2 voor TikTok en Snapchat) noemen 12:00, 16:00 en 20:00 en kloppen na za 5 dec niet meer; een nieuwe tekst voorleggen voor \"bio OK\" in haar sessie. Of de YL van 16:00 meetelt voor F, vraagt Jesse aan Andries. (5) Antwoord op V-manon-ypp-2027: \"Doel blijft zoals het is\": 1.000 abonnees vóór 31 mrt 2027 en geld uit Shorts blijven het doel."
+    },
+    {
+      "id": "jesse-33",
+      "aan": "Eva (Finn)",
+      "wat": "Besluiten van Andries uit de meeting YG-Social (zo 29 nov ±16:12–16:16, sessie Jesse; letterlijk, met de knopteksten, in docs/manager/meeting-2026-11-29.md). (1) A \"Vast blok ma en do (Recommended)\": meetblok op ma en do met Studio, eerste keer do 3 dec; Andries zet Studio op kanaal 2, Finn leest 15 min, alleen lezen. Hoe (Jesse): in de eerste 15 min van zijn tijdvak, vanaf 17:45. Werkafspraak (Jesse, geen besluit): W08 en de niet-zichtbare shorts in het eerste meetblok nakijken. (2) B \"Strikte scheiding (Recommended)\", knop: \"Kanaal 2: alledaagse sketches zonder GTA.\" (3) D \"OK voor de proef (Recommended)\", knop: \"W16–W18 met zijn lat, YouTube en Instagram apart gemeten. De dialoog blijft, de vertelde vorm stopt. Elk pakket keur je nog per code in de sessie van Finn.\" Voor Eva: de Instagram-cijfers van de proef mag niemand in de Chrome van Andries aflezen (eva-ig-stop-1); komen ze via jou (zoals W08) of via de automaat? Anders meet de proef op Instagram niets. (4) F \"Vaste regel (Recommended)\": geldt meteen. (5) C \"Doel blijft zoals het is\"."
+    },
+    {
+      "id": "jesse-34",
+      "aan": "Eva (Koen)",
+      "wat": "Besluiten van Andries uit de meeting YG-Social (zo 29 nov ±16:12–16:16, sessie Jesse; letterlijk, met de knopteksten, in docs/manager/meeting-2026-11-29.md). (1) A \"Vast blok ma en do (Recommended)\": meetblok op ma en do met Studio, eerste keer do 3 dec; Andries zet Studio op account 3, Koen leest 15 min, alleen lezen. Hoe (Jesse): in zijn Studio-tijdvak (nog open, voorstel 18:30); account 3 probeert als eerste een eigen Chrome-profiel. (2) B \"Strikte scheiding (Recommended)\", knop: \"Account 3: alles over GTA, met eigen figuren.\" De bedoeling blijft \"informatief + hype\" (bedoeling-per-kanaal.md): \"ook grappig\" stond op een andere knop, die Andries niet koos. Grappig worden is eerst een vraag aan Andries, vóór de scripts. (3) E \"Eerst 1 per dag\", knop: \"Zoals Koen voorstelt: meteen elke dag een short (de afspraak van 13 nov was 3 per week).\" De vraag ging over YouTube. De stopregel hoorde bij een andere knop en geldt niet. Welke lat geldt, is niet beslist; Jesse vraagt het aan Andries. Script OK en pakket OK per code blijven in zijn sessie; bijschrift OK voor Instagram staat open (keurlijst 3.4). (4) F \"Vaste regel (Recommended)\": geldt meteen. (5) C \"Doel blijft zoals het is\". Jesse rekent ma 30 nov na of het stemtegoed elke dag een short op account 3 aankan."
+    },
+    {
+      "id": "jesse-35",
+      "aan": "Eva",
+      "wat": "Na de meeting (zie jesse-32 t/m jesse-34) heb ik uit mijn vragen gehaald wat achterhaald is: Instagram te laat (vaste starttijden, eva-automaat-8), het stemtegoed tot 14 dec, YS11–YS32 om 12:00 (botst met F) en de proef van account 3 (niet beantwoord, nu zonder gevolg). De vraag over de tijdvakken is herschreven. Nieuw op de plaat: telt de YL van 16:00 mee voor F, en welke lat geldt voor account 3. Keurlijst bijgewerkt (blok \"Bijgewerkt zo 29 nov\")."
     }
   ],
   "ontvangen": [
