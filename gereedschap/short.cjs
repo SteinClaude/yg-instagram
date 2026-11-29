@@ -268,8 +268,8 @@ function bronStempel(tekst, t, start, nacht, y = 1326) {
     + `<text x="${x + 12}" y="${y + 34}" font-family="IBM Plex Mono" font-weight="700" font-size="${gl}" fill="#FFFFFF">${lab}</text>`
     + `<text x="${(x + lb + 16).toFixed(1)}" y="${y + 34}" font-family="IBM Plex Mono" font-size="${g}" fill="${nacht ? '#E8E4DA' : K.inkt}" xml:space="preserve">${esc(tekst)}</text></g>`;
 }
-function bronRegel(tekst, t, start, nacht, stijl = 1) {
-  if (stijl >= 2) return bronStempel(tekst, t, start, nacht, stijl >= 3 ? 1040 : 1326);   // stijl 3: boven de figuren
+function bronRegel(tekst, t, start, nacht, stijl = 1, y = null) {
+  if (stijl >= 2) return bronStempel(tekst, t, start, nacht, y ?? (stijl >= 3 ? 1040 : 1326));   // stijl 3: boven de figuren; scene.bronY kan hem verplaatsen
   const p = fase(t, start, 0.5); if (p <= 0 || !tekst) return '';
   return blok('Source: ' + tekst, { y: 1330, g: 30, gewicht: 'mono', kleur: nacht ? '#C9C6BC' : K.grijs, accent: K.signaal, t, start, max: 800, regelHoogte: 1.3 }).svg;
 }
@@ -297,14 +297,14 @@ function beeldVan(script, scene, t, abs = 0) {
     const zoom = scene.shot === 'dichtbij' && d ? ` transform="translate(540 1250) scale(1.75) translate(${-d.x} -1300)"` : '';
     return `<rect width="${W}" height="${H}" fill="${K.nacht}"/><g transform="${cam}"><image href="${DECORBEELD[scene.decor]}" x="-60" y="-60" width="1200" height="2040"${zoom}/>` +
       `${kaart(scene)}${inhoud}${voortgang(script, scene, abs)}</g>` +
-      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>${merk(script)}`;
+      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>${merk(script)}`;
   }
   if ((script.stijl || 1) >= 2) {   // stijl 2: geen kop; voortgangsbalk boven het licht
     return `${kader(script, scene, t, abs)}${licht}<g transform="${B.camera(t, scene.duur, { ...scene.camera, drift: abs })}">${inhoud}</g>${voortgang(script, scene, abs)}` +
-      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
+      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
   }
   return `${kader(script, scene, t, abs)}${licht}<g transform="${B.camera(t, scene.duur, scene.camera)}">${inhoud}</g>` +
-    `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
+    `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
 }
 // Stijl 3 (vanaf YS40, Andries za 14 nov 2026): het vaste duo. `script.duo` = { vloer, vraag: { code, x, spiegel, fase },
 // antwoord: {...} }; elke scène heeft `wie: 'vraag' | 'antwoord'` (wie er praat), optioneel `pose: { vraag, antwoord }`
@@ -575,6 +575,7 @@ async function maak(code, alleenBeelden, opties = {}) {
   if ((script.stijl || 1) >= 3 && script.watermerk) await bereidMerk();
   const duur = totaal(script), n = Math.round(duur * FPS);
   console.log(`${code}: ${duur.toFixed(1)} s, ${n} beelden -> ${path.relative(WORTEL, map)}`);
+  if (process.env.YG_DUUR) console.log('duur per scène: ' + script.scenes.map((s, i) => `${i + 1}:${s.duur.toFixed(2)}`).join(' '));
 
   // Controlebeelden: het eind van elke scene (alles staat dan in beeld) -> overzicht.jpg
   const momenten = []; let t0 = 0;
