@@ -1,3 +1,4 @@
+KLAAR: pakket YS54 (gaten in Zwitserse kaas, 35,5 s) ter keuring, voor zo 6 dec 20:00 · zo 29 nov 17:44
 KLAAR: proefversie 3 van YS54 met nieuw decor boerderij (hooi, emmers, melken en slot op de boerderij), ter beoordeling · zo 29 nov 17:34
 KLAAR: proefversie 2 van YS54 met betere uitleg-animaties (groot uitlegvlak, animatie per stap), ter beoordeling · zo 29 nov 16:54
 KLAAR: proefversie YS54 (gaten in Zwitserse kaas, 35,5 s) met sterkere haak, ter beoordeling; nog geen pakket · zo 29 nov 16:32
@@ -266,6 +267,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±17:44, in de sessie, op "Is proefversie 3 van video 1 zo goed?": "Goed, maak af" → pakket YS54 afgemaakt ter keuring.
 - zo 29 nov 2026 ±17:34, in de sessie (eigen bericht, op proefversie 2 van YS54): "ik wil dat het momemnt dat het over het onderwerp gaat de  animatie naar een boederij gaat," → nieuw decor boerderij; de scènes over hooi en melken spelen daar.
 - zo 29 nov 2026 ±16:54, in de sessie, op "Is de proefversie van video 1 (YS54) zo goed?": "Aanpassen"; daarna (eigen bericht): "de uitleg en weergave moet beter dus betere animaties gebruiken voor de uitleg" → proefversie 2 met een groot uitlegvlak en een animatie per stap.
 - zo 29 nov 2026 ±16:21, in de sessie, op "Wat moet er anders aan video 1 (YS54)?": "laat voorbeeld eerst zien,De haak" → eerst een proefversie van YS54, met een sterkere haak.
