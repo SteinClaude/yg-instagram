@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T19:27:00+01:00",
+  "tijd": "2026-11-29T19:31:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -184,7 +184,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "YS55 proefversie 2: figuren opnieuw tekenen (loep met doorsnede, arm, kat, muis, thermometer), script herschrijven (haak C, alles in het winterdecor, uitleg in 3 stappen, slot terug naar het begin).",
   "volgende": "YS55: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YS55\" vragen. YK02: keuze A/B/C van Andries. YC03 (Mona Lisa, di 8 dec): plan voorleggen; bronnen PBS en HISTORY gelezen, tweede bron voor een paar punten nog nakijken. YS54 in YouTube Studio in het volgende tijdvak 17:00–17:45.",
   "kanNietVerder": null,
   "vragen": [
@@ -192,6 +192,8 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T19:30:00+01:00 Andries in de sessie, op \"Nieuwe haak voor YS55 (kippenvel). Welke opening wordt het?\" (keuzes: A de kat; B help, een kip; C verrassend feit): \"C, verrassend feit\" → opening met een grote loep op de huid, één haartje schiet rechtop, en het feit over het spiertje.",
+    "2026-11-29T19:30:00+01:00 Andries in de sessie, op \"Nieuwe opbouw van YS55 … Is dit plan goed?\" (keuzes: Goed, maak proefversie 2; Aanpassen): \"Goed, maak proefversie 2 (Recommended)\"",
     "2026-11-29T19:26:00+01:00 Andries in de sessie, op \"Wat moet er anders aan de proefversie van YS55 (kippenvel)?\" (meerkeuze): \"Haak sterker,Uitleg duidelijker,Meer in het decor,Tekeningen mooier\" → nieuw plan voor YS55 (haak, uitleg in stappen, alles in het winterdecor, mooiere tekeningen); eerst de haak en de opbouw laten kiezen.",
     "2026-11-29T19:23:00+01:00 Andries in de sessie, op \"Proefversie video 2, YS55 … Is deze proefversie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er anders moet.",
     "2026-11-29T19:23:00+01:00 Andries in de sessie, op \"Nieuw kanaallogo (YK02) … Welke wordt het?\" (keuzes: A, B, C, Nog niet kiezen): \"Nog niet kiezen\" → voorstellen blijven staan, eerst de video's.",
