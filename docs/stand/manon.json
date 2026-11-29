@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T16:08:00+01:00",
+  "tijd": "2026-11-29T16:18:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-29T15:58:00+01:00 Voorraadoverzicht kanaal 1 bijgewerkt (docs/voorraad-kanaal-1.jpg): 20:00 YS48 (geplaatst) en YS49–YS53, YC01, YC02 ingepland t/m za 5 dec; 12:00 Instagram-inhaal YS45 (geplaatst 29 nov 12:01) en YS46, YS47, YS36–YS39 ingepland t/m za 5 dec. Vaste starttijden van de automaat (12:05, 16:05, 20:05; eva-automaat-8) passen bij onze tijden 12:00 en 20:00.",
     "2026-11-29T01:10:00+01:00 YouTube Studio (kanaal 1 nagekeken): YC02 vr 4 dec en YS53 za 5 dec, elk 20:00; Studio meldt \"Video gepland\". De lijst in Studio toont YS49–YS53, YC01 en YC02 als \"Gepland\" (29 nov t/m 5 dec); YS48 staat openbaar sinds 28 nov. Schema kanaal 1 t/m za 5 dec helemaal ingepland op YouTube en Instagram.",
@@ -177,7 +177,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "Week zo 6 t/m za 12 dec maken (na \"Ja, maak ze\"): duo YS54–YS58 en rechercheurs YC03 (di 8) en YC04 (vr 11); bronnen eerst.",
   "volgende": "Kanaal 1 staat t/m za 5 dec vol (schema in docs/schema-kanaal-1.md). Volgende: een week vooruit vanaf zo 6 dec maken (duo en rechercheurs 2 per week), ter keuring. Weekanalyse ma 30 nov zodra de cijfers er zijn. Automaat draait soms uren te laat (V-manon-automaat-laat). Instagram niet in de browser (eva-ig-stop-1).",
   "kanNietVerder": null,
   "vragen": [
@@ -185,6 +185,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T16:18:00+01:00 Andries in de sessie, op \"Zal ik de week vanaf zo 6 dec gaan maken?\" (keuzes: Ja, maak ze; Later): \"Ja, maak ze\"",
     "2026-11-29T16:08:00+01:00 Andries in de sessie (na \"hoe zit het met de planning doen we om en om met peertje en recheeurs?\"), op \"Hoe vaak komen de rechercheurs op kanaal 1?\" (keuzes: 2 per week; 3 per week; Om en om): \"2 per week (Recommended)\" → rechercheurs blijven di en vr om 20:00, de andere dagen het duo; na de cijfers van YC01 en YC02 opnieuw bekijken.",
     "2026-11-29T00:59:00+01:00 Andries in de sessie, op \"Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?\" (keuzes: Staat nu op kanaal 1; Later): \"Staat nu op kanaal 1\"",
     "2026-11-29T01:10:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1): YC02 en YS53 geüpload en ingepland voor 4 en 5 dec 20:00; Studio meldt \"Video gepland\". Eigen tabbladen gesloten.",
