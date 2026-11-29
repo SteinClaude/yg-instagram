@@ -2,7 +2,9 @@
 
 **Jesse, manager YG-Social · zo 29 nov 2026.** Uitbreiding van `opdracht-account-4.md`.
 
-> **STATUS: TER BESLISSING, NIET UITVOEREN.** Er wordt niets aangemaakt, gemaakt of opgezet tot Andries de 4 vragen onderaan heeft beantwoord en letterlijk "start" zegt.
+> **VERVALLEN, zo 29 nov 2026 ±17:18.** Andries koos in de brainstorm een andere richting: *"het 4e kanaal word aleen op instrgram, en dit word ditgital artworks, de naam van het profiel heeft  [weggelaten], we gaan dus digitale art work maken"*. Account 4 wordt een Instagram-profiel met digitale artworks uit eigen code (zie `opdracht-account-4.md`). Dit stuk blijft staan als geschiedenis.
+
+> ~~STATUS: TER BESLISSING, NIET UITVOEREN.~~ Er wordt niets aangemaakt, gemaakt of opgezet tot Andries de 4 vragen onderaan heeft beantwoord en letterlijk "start" zegt.
 
 **Openbare repo.** Het kanaal heet hier "account 4" en de figuur "de scheidsrechter". Namen voor het kanaal en de figuur noem ik alleen in de sessie. Er staan geen bedragen in.
 

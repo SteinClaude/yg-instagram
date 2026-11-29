@@ -4,7 +4,17 @@
 
 > **STATUS: KLAAR, NIET UITVOEREN.** Deze opdracht ligt klaar. Er wordt niets aangemaakt, gemaakt of opgezet tot Andries letterlijk zegt dat account 4 mag starten. De keuzes van Andries staan in punt 8 (zo 15 nov).
 
-> **Nieuw, zo 29 nov 2026 ±01:00: account 4 krijgt 3 thema's.** Andries wil een YouTube-kanaal en een Instagram-account met 3 soorten filmpjes, zoals kanaal 1 meerdere reeksen heeft, en het doel is geld via YouTube. De uitwerking staat in `opdracht-account-4-drie-themas.md` (ter beslissing, 4 vragen). De status blijft: **niet uitvoeren** tot Andries "start" zegt.
+> **NIEUW, zo 29 nov 2026 ±17:18: account 4 wordt een Instagram-profiel met digitale artworks** (Andries, brainstorm in de sessie van Jesse, vragenknoppen):
+> - Op de vraag welke opzet hij verder wil uitwerken: *"het 4e kanaal word aleen op instrgram, en dit word ditgital artworks, de naam van het profiel heeft  [weggelaten], we gaan dus digitale art work maken"* ([weggelaten]: de naam van het profiel)
+> - Op de vraag hoe de stem moet zijn en wat het zwaarst weegt: allebei "iets anders", zonder toelichting
+> - Wie is de naam achter het profiel? *"Een verzonnen kunstenaar"*
+> - Wat voor artworks? *"Gemaakt met code (Recommended)"* (generatieve kunst uit eigen code)
+> - Wat moet het opleveren? *"Portfolio"*
+> - Bestaat het profiel al? *"Ja, het bestaat al"*
+>
+> Dit vervangt de opzetten met video en stem (YouTube, de scheidsrechter, geld via YouTube). De status blijft **niet uitvoeren** tot Andries letterlijk "start" zegt.
+
+> **Achterhaald (zie hierboven): zo 29 nov 2026 ±01:00: account 4 krijgt 3 thema's.** Andries wil een YouTube-kanaal en een Instagram-account met 3 soorten filmpjes, zoals kanaal 1 meerdere reeksen heeft, en het doel is geld via YouTube. De uitwerking staat in `opdracht-account-4-drie-themas.md` (ter beslissing, 4 vragen). De status blijft: **niet uitvoeren** tot Andries "start" zegt.
 
 ## Wat Andries vroeg (letterlijk)
 

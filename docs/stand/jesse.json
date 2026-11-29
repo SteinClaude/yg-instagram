@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-29T16:28:00+01:00",
+  "tijd": "2026-11-29T17:18:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-11-29T01:00:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
+    "2026-11-29T17:18:00+01:00 Brainstorm account 4 met Andries: 15 opzetten (workflow, 9 hulpen) en 3 sterkste voorgelegd; Andries koos iets anders: een Instagram-profiel met digitale artworks uit eigen code, verzonnen kunstenaar, als portfolio; het profiel bestaat al. opdracht-account-4-drie-themas.md vervallen",
     "2026-11-29T16:28:00+01:00 Besluitvragen A–F van de meeting beantwoord door Andries en vastgelegd in docs/manager/meeting-2026-11-29.md (letterlijk, met de knopteksten, en wat het per kanaal betekent); keurlijst en account 4 bijgewerkt; jesse-32 t/m jesse-35; twee nieuwe vragen (YL en F, lat account 3). Vooraf tegengelezen door twee hulpen (alleen lezen); hun 17 punten verwerkt",
     "2026-11-29T15:57:00+01:00 Meeting YG-Social (eva-meeting-social-1): docs/manager/meeting-2026-11-29.md met cijfers per kanaal, ronde 1 en 2, verbeterpunten en besluitvragen A–F (f90f813, uit een meetingsessie van Jesse in de cloud); in de pc-sessie aan Andries voorgelegd",
     "2026-11-29T02:14:00+01:00 Account 4 met 3 thema's uitgewerkt in docs/manager/opdracht-account-4-drie-themas.md: een scheidsrechter met Replay Booth, The Standings en Match Report; geld via kijkuren met lange video's; 4 vragen voor Andries. Twee workflowrondes (onderzoek, 4 opzetten, toetsing, synthese, tegenlezer, nieuw thema 2, herstel, eindcontrole)",
@@ -43,8 +44,8 @@
     "2026-11-13T12:20:00+01:00 Eerste keurlijst van de week: docs/keurlijst-week.md",
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
-  "bezig": null,
-  "volgende": "Account 4 verder: brainstorm met Andries over de opzet (de meeting is geweest; de overlap met kanaal 2 na B staat bovenaan het stuk). Ma 30 nov weekoverzicht: voorraad per kanaal (eva-voorraad-7), stand tegen het doel van 1.000 abonnees vóór 31 mrt 2027, of het stemtegoed elke dag een short op account 3 aankan, en de tijd van Andries. Do 3 dec het eerste meetblok met Studio verwerken",
+  "bezig": "Account 4 als Instagram-profiel met digitale artworks uit eigen code uitwerken (ter beslissing)",
+  "volgende": "Uitwerking account 4 (Instagram, digitale artworks uit eigen code, portfolio) ter beslissing aan Andries; ma 30 nov weekoverzicht (voorraad per kanaal, doel 1.000 abonnees, stemtegoed met account 3 elke dag, tijd van Andries); do 3 dec eerste meetblok",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -352,6 +353,18 @@
     {
       "tijd": "2026-11-29T16:28:00+01:00",
       "wat": "Tegenlezing van de vastlegging door twee hulpen (workflow, alleen lezen in deze repo): 17 punten, waaronder de startdatum van F, knopteksten letterlijk, de bio van kanaal 1, de bedoeling van account 3 en achterhaalde vragen; alles verwerkt"
+    },
+    {
+      "tijd": "2026-11-29T17:18:00+01:00",
+      "wat": "Andries (vragenknoppen, brainstorm account 4): \"het 4e kanaal word aleen op instrgram, en dit word ditgital artworks, de naam van het profiel heeft  [weggelaten], we gaan dus digitale art work maken\"; stem en wat het zwaarst weegt: \"iets anders\", zonder toelichting"
+    },
+    {
+      "tijd": "2026-11-29T17:18:00+01:00",
+      "wat": "Andries (vragenknoppen): wie is de naam achter het profiel \"Een verzonnen kunstenaar\"; soort \"Gemaakt met code (Recommended)\"; doel \"Portfolio\"; bestaat het al \"Ja, het bestaat al\". De naam en de handle staan alleen in de sessie"
+    },
+    {
+      "tijd": "2026-11-29T17:18:00+01:00",
+      "wat": "Workflow brainstorm account 4 (9 hulpen, alleen lezen en webbronnen): kroniekschrijver, audiogids en makelaar van het heelal als sterkste; tegenlezer vond o.a. gelijkenis van een knikkerrace-opzet met een groot bestaand kanaal. Niet gekozen; uitkomst alleen in de sessie"
     }
   ],
   "voorEva": [
