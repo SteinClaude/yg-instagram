@@ -1,0 +1,11 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Who poked all these holes in the cheese?
+2. [antwoord, Liam] Nobody! It all starts with tiny bits of hay.
+3. [antwoord, Liam] Cows used to be milked into open buckets, and tiny bits of hay got into the milk.
+4. [vraag, Laura] Hay? In my cheese?
+5. [antwoord, Liam] Each speck carries a tiny air bubble. Then bacteria make gas that blows the bubble up into a hole.
+6. [vraag, Laura] So why do some cheeses have fewer holes?
+7. [antwoord, Liam] Modern milking machines are closed. Less hay gets in, so fewer holes form.
+8. [antwoord, Liam] Scientists showed that a pinch of hay dust brings the holes back.
+9. [antwoord, Liam] So the holes in your cheese start in the barn!

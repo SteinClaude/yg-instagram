@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T16:21:00+01:00",
+  "tijd": "2026-11-29T16:32:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-29T16:32:00+01:00 Proefversie YS54 (\"Why does Swiss cheese have holes?\", 35,5 s) gemaakt met de nieuwe haak \"Who poked all these holes in the cheese?\" / \"Nobody! It all starts with tiny bits of hay.\" Bronnen: Agroscope (2015) en Scientific American (2015); de mythe \"hooi, geen bacteriën\" blijft eruit. Stemmen 506 tekens. Nog geen pakket, niets ingepland.",
     "2026-11-29T15:58:00+01:00 Voorraadoverzicht kanaal 1 bijgewerkt (docs/voorraad-kanaal-1.jpg): 20:00 YS48 (geplaatst) en YS49–YS53, YC01, YC02 ingepland t/m za 5 dec; 12:00 Instagram-inhaal YS45 (geplaatst 29 nov 12:01) en YS46, YS47, YS36–YS39 ingepland t/m za 5 dec. Vaste starttijden van de automaat (12:05, 16:05, 20:05; eva-automaat-8) passen bij onze tijden 12:00 en 20:00.",
     "2026-11-29T01:10:00+01:00 YouTube Studio (kanaal 1 nagekeken): YC02 vr 4 dec en YS53 za 5 dec, elk 20:00; Studio meldt \"Video gepland\". De lijst in Studio toont YS49–YS53, YC01 en YC02 als \"Gepland\" (29 nov t/m 5 dec); YS48 staat openbaar sinds 28 nov. Schema kanaal 1 t/m za 5 dec helemaal ingepland op YouTube en Instagram.",
     "2026-11-28T22:55:00+01:00 Instagram kanaal 1 via de automaat: YC02 vr 4 dec en YS53 za 5 dec, elk 20:00 (na --proef; commits f58234e en f97b57a).",
@@ -177,10 +178,20 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Per video met Andries doorlopen (\"ik wil per video specifiek door lopen hoe en wat\"). Video 1 (YS54, gaten in Zwitserse kaas): eerst een proefversie met een sterkere haak; bronnen worden nagekeken.",
-  "volgende": "Kanaal 1 staat t/m za 5 dec vol (schema in docs/schema-kanaal-1.md). Volgende: een week vooruit vanaf zo 6 dec maken (duo en rechercheurs 2 per week), ter keuring. Weekanalyse ma 30 nov zodra de cijfers er zijn. Automaat draait soms uren te laat (V-manon-automaat-laat). Instagram niet in de browser (eva-ig-stop-1).",
+  "bezig": null,
+  "volgende": "Andries: oordeel over de proefversie van YS54. Daarna video 2 (YS55, kippenvel) bespreken, enzovoort, per video.",
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Is de proefversie van video 1 (YS54, gaten in Zwitserse kaas) zo goed?",
+      "aan": "andries",
+      "keuzes": [
+        "Goed, maak hem af",
+        "Aanpassen"
+      ],
+      "advies": "Goed: dan maak ik het pakket af ter keuring en bespreken we video 2.",
+      "blokkeert": true
+    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],

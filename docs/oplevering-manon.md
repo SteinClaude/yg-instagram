@@ -1,3 +1,4 @@
+KLAAR: proefversie YS54 (gaten in Zwitserse kaas, 35,5 s) met sterkere haak, ter beoordeling; nog geen pakket · zo 29 nov 16:32
 KLAAR: voorraadoverzicht kanaal 1 (docs/voorraad-kanaal-1.jpg), stand zo 29 nov 15:56: t/m za 5 dec alles ingepland; eva-automaat-8 ontvangen · zo 29 nov 15:58
 KLAAR: YC02 (vr 4 dec) en YS53 (za 5 dec) ingepland op YouTube (Studio meldt "Video gepland") en Instagram; kanaal 1 staat t/m za 5 dec vol · zo 29 nov 01:10
 KLAAR: pakketten YC02 (vuurtorens, 32,0 s) en YS53 (wortels, 37,9 s) ter keuring, voor vr 4 en za 5 dec 20:00 · za 28 nov 22:48
