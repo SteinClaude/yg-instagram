@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T20:25:00+01:00",
+  "tijd": "2026-11-29T20:28:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-29T20:22:00+01:00 Proefversie 2 van YS55 (\"Why do we get goosebumps?\", 39,5 s, -14,3 LUFS) na de keuzes van Andries: haak C (\"Every goosebump has a tiny muscle inside, pulling one hair straight up!\" met een grote loep op de huid), alles in het winterdecor, de uitleg in drie genummerde stappen in de loep (spiertje, zenuwsignaal, knijpen: haar rechtop en bultje), kat, vachtarm en muis opnieuw getekend met schaduw en glans, slot terug naar de opening. Scène \"Blame the cold\" eruit om binnen 40 s te blijven. ElevenLabs deze ronde 355 + 377 + 41 tekens. Generator: optioneel scene.bronY en YG_DUUR (fca16eb).",
     "2026-11-29T19:18:00+01:00 Proefversie YS55 (\"Why do we get goosebumps?\", 37,8 s, -14,3 LUFS) gemaakt na \"Goed, maak proefversie\": haak \"Why does my skin look like a plucked chicken?\", winterdecor bij kou, vacht, kat en muis; groot uitlegvlak met de doorsnede van de huid (haar, spiertje, zenuwsignaal, spiertje knijpt, haar rechtop, huid bolt op). Bronnen NIH (2020), Harvard Gazette (2020), Scientific American (2003); \"in mice\" en geen \"nutteloos\". Nagekeken met een blad per seconde. Stemmen 527 tekens. Nog geen pakket, niets ingepland.",
@@ -189,20 +189,11 @@
   "volgende": "YS55: proefversie 2 aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YS55\" vragen. YC03 (Mona Lisa, di 8 dec): plan voorleggen (bronnen PBS, HISTORY, NYT 2019). YK02 logo: keuze later. YS54 in YouTube Studio in het volgende tijdvak 17:00–17:45.",
   "kanNietVerder": null,
   "vragen": [
-    {
-      "vraag": "Is proefversie 2 van YS55 (kippenvel) goed?",
-      "aan": "andries",
-      "keuzes": [
-        "Goed, maak af",
-        "Aanpassen"
-      ],
-      "advies": "Goed, maak af",
-      "blokkeert": true
-    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T20:27:00+01:00 Andries in de sessie, op \"Proefversie 2 van YS55 (kippenvel, 39,5 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er nog anders moet.",
     "2026-11-29T19:30:00+01:00 Andries in de sessie, op \"Nieuwe haak voor YS55 (kippenvel). Welke opening wordt het?\" (keuzes: A de kat; B help, een kip; C verrassend feit): \"C, verrassend feit\" → opening met een grote loep op de huid, één haartje schiet rechtop, en het feit over het spiertje.",
     "2026-11-29T19:30:00+01:00 Andries in de sessie, op \"Nieuwe opbouw van YS55 … Is dit plan goed?\" (keuzes: Goed, maak proefversie 2; Aanpassen): \"Goed, maak proefversie 2 (Recommended)\"",
     "2026-11-29T19:26:00+01:00 Andries in de sessie, op \"Wat moet er anders aan de proefversie van YS55 (kippenvel)?\" (meerkeuze): \"Haak sterker,Uitleg duidelijker,Meer in het decor,Tekeningen mooier\" → nieuw plan voor YS55 (haak, uitleg in stappen, alles in het winterdecor, mooiere tekeningen); eerst de haak en de opbouw laten kiezen.",
