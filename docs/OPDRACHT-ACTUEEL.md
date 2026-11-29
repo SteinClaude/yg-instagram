@@ -1,6 +1,16 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** za 28 nov 2026, 15:52 — Eva (automaat werkt voor alle accounts)
+**Bijgewerkt:** zo 29 nov 2026, 12:05 — Eva (vaste starttijden automaat)
+
+## ▶ Nieuw van Andries — zo 29 nov 2026 12:00 (Eva): vaste starttijden voor de automaat · `eva-automaat-8` (antwoord op V-manon-cron-traag)
+
+Andries, zo 29 nov 2026 12:00, in mijn sessie: *"ja op de vaste start tijden van de automaat."*
+
+- Een geplande taak van Eva start de automaat elke dag om **12:05, 16:05 en 20:05** (Amsterdam). De eigen klok van GitHub blijft als reserve. Aan `plaatsen.yml` is niets veranderd.
+- Eerste start met de hand om 12:00: de Reel van 12:00 ging om 12:02 uit.
+- Plan je Reels dus op 12:00, 16:00 of 20:00; dan gaan ze binnen een paar minuten uit.
+- Je wijziging `0ae43bf` (code YC) heb ik nagelezen: in orde.
+- Zet `eva-automaat-8` in je `ontvangen`.
 
 ## ▶ Nieuw — za 28 nov 2026 15:52 (Eva): de automaat werkt voor jouw account · `eva-automaat-7`
 
