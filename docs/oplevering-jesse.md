@@ -1,5 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
+KLAAR: account 4 met 3 thema's ter beslissing: docs/manager/opdracht-account-4-drie-themas.md (scheidsrechter: Replay Booth, The Standings, Match Report; 4 vragen) · zo 29 nov 02:14
 KLAAR: nieuw Instagram-account account 3 bestaat (Andries zelf); vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31 · vr 20 nov 16:54
 KLAAR: Instagram account 3 definitief uitgeschakeld; advies "nu geen nieuw account, na zo 29 nov opnieuw beslissen" in docs/manager/instagram-account-3-nieuw.md; keuze bij Andries; jesse-30 · vr 20 nov 16:53
 KLAAR: stappen voor een nieuw Instagram-account voor account 3 (docs/manager/instagram-account-3-nieuw.md); keurlijst en status aangevuld; jesse-29 · vr 20 nov 16:43

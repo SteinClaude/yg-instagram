@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-29T01:00:00+01:00",
+  "tijd": "2026-11-29T02:14:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-11-29T01:00:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-29T02:14:00+01:00 Account 4 met 3 thema's uitgewerkt in docs/manager/opdracht-account-4-drie-themas.md: een scheidsrechter met Replay Booth, The Standings en Match Report; geld via kijkuren met lange video's; 4 vragen voor Andries. Twee workflowrondes (onderzoek, 4 opzetten, toetsing, synthese, tegenlezer, nieuw thema 2, herstel, eindcontrole)",
     "2026-11-20T16:54:00+01:00 Nieuw Instagram-account voor account 3 bestaat (door Andries zelf aangemaakt; niet door mij nagekeken): vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31",
     "2026-11-20T16:53:00+01:00 Instagram account 3: definitief uitgeschakeld (Andries). Advies in docs/manager/instagram-account-3-nieuw.md: nu geen nieuw account, eerst kanaal 1 en 2 stabiel, na zo 29 nov opnieuw beslissen; keuze ligt bij Andries",
     "2026-11-20T16:43:00+01:00 Nieuw Instagram-account voor account 3: stappen voor Andries, wat Koen klaarzet en de gevolgen in docs/manager/instagram-account-3-nieuw.md; keurlijst en status aangevuld met de stand van Instagram op vr 20 nov",
@@ -40,8 +41,8 @@
     "2026-11-13T12:20:00+01:00 Eerste keurlijst van de week: docs/keurlijst-week.md",
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
-  "bezig": "Account 4 met 3 thema's uitwerken (doel: geld via YouTube); onderzoek en opzetten lopen",
-  "volgende": "Opzet account 4 met 3 thema's ter beslissing aan Andries; ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7) en YPP 2027 (V-manon-ypp-2027)",
+  "bezig": null,
+  "volgende": "Antwoorden van Andries op de 4 vragen over account 4 vastleggen; ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7), YPP 2027 (V-manon-ypp-2027) en de uitkomst van de proef van account 3",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -117,6 +118,50 @@
       ],
       "advies": "Ja: zo zegt de proef op zo 29 nov nog iets",
       "blokkeert": false
+    },
+    {
+      "vraag": "Welke opzet wordt account 4? (Met de scheidsrechter ga je ook akkoord met de afwijkingen van 15 nov: YouTube eerst, Shorts onder 1 minuut, standaard getekend.)",
+      "aan": "andries",
+      "keuzes": [
+        "De scheidsrechter",
+        "De cartoonduif",
+        "Fragment als kern"
+      ],
+      "advies": "De scheidsrechter",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Komt er echt beeld van anderen in de Replay Booth van account 4?",
+      "aan": "andries",
+      "keuzes": [
+        "Eerst niet, vanaf week 5 hoogstens 1 per week op YouTube",
+        "Ja, vanaf de start",
+        "Nee, altijd getekend"
+      ],
+      "advies": "Eerst niet",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Wat mag de maker van account 4 doen om virale momenten te vinden?",
+      "aan": "andries",
+      "keuzes": [
+        "Uitzondering: alleen kijken op YouTube en TikTok, zonder inloggen, nooit Instagram, niets downloaden",
+        "Jij draagt elk moment aan met een link",
+        "Replay Booth later; start met de andere twee"
+      ],
+      "advies": "De uitzondering",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Wat gebeurt er als account 4 niet in het stemtegoed past?",
+      "aan": "andries",
+      "keuzes": [
+        "Tegoed erbij (geldbesluit in de sessie)",
+        "Vast deel; een ander kanaal maakt minder",
+        "Account 4 wacht"
+      ],
+      "advies": "Eerst de rekensom vanaf 22 dec; past het niet, dan tegoed erbij",
+      "blokkeert": true
     }
   ],
   "buitenGit": [
@@ -335,6 +380,14 @@
     {
       "tijd": "2026-11-29T01:00:00+01:00",
       "wat": "Workflow gestart (onderzoek met webbronnen, 4 opzetten, toetsing, synthese, tegenlezer) voor account 4 met 3 thema's; alleen lezen, niets aangemaakt"
+    },
+    {
+      "tijd": "2026-11-29T02:14:00+01:00",
+      "wat": "Workflows (20 hulpagenten, alleen lezen en webbronnen): ronde 1 gaf een advies met 14 fouten en 9 gaten (tegenlezer); ronde 2 herstelde die en verving thema 2; de eindcontrole vond nog 13 punten, die Jesse zelf in het stuk heeft verwerkt. Verouderde feiten nagekeken: stemabonnement op het hogere plan sinds 25 nov (nieuwe periode 22 dec) en de rechercheurs op kanaal 1 (25 nov ±17:12)"
+    },
+    {
+      "tijd": "2026-11-29T02:14:00+01:00",
+      "wat": "Namen voor account 4 en de figuur alleen in de sessie voorgesteld, niet nagekeken"
     }
   ],
   "voorEva": [

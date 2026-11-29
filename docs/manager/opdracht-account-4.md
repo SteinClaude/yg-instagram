@@ -4,7 +4,7 @@
 
 > **STATUS: KLAAR, NIET UITVOEREN.** Deze opdracht ligt klaar. Er wordt niets aangemaakt, gemaakt of opgezet tot Andries letterlijk zegt dat account 4 mag starten. De keuzes van Andries staan in punt 8 (zo 15 nov).
 
-> **Nieuw, zo 29 nov 2026 ±01:00: account 4 krijgt 3 thema's.** Andries wil een YouTube-kanaal en een Instagram-account met 3 soorten filmpjes, zoals kanaal 1 meerdere reeksen heeft, en het doel is geld via YouTube. Jesse werkt de opzet uit (ter beslissing). De status blijft: **niet uitvoeren** tot Andries "start" zegt.
+> **Nieuw, zo 29 nov 2026 ±01:00: account 4 krijgt 3 thema's.** Andries wil een YouTube-kanaal en een Instagram-account met 3 soorten filmpjes, zoals kanaal 1 meerdere reeksen heeft, en het doel is geld via YouTube. De uitwerking staat in `opdracht-account-4-drie-themas.md` (ter beslissing, 4 vragen). De status blijft: **niet uitvoeren** tot Andries "start" zegt.
 
 ## Wat Andries vroeg (letterlijk)
 
