@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T18:30:00+01:00",
+  "tijd": "2026-11-29T19:20:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-29T19:18:00+01:00 Proefversie YS55 (\"Why do we get goosebumps?\", 37,8 s, -14,3 LUFS) gemaakt na \"Goed, maak proefversie\": haak \"Why does my skin look like a plucked chicken?\", winterdecor bij kou, vacht, kat en muis; groot uitlegvlak met de doorsnede van de huid (haar, spiertje, zenuwsignaal, spiertje knijpt, haar rechtop, huid bolt op). Bronnen NIH (2020), Harvard Gazette (2020), Scientific American (2003); \"in mice\" en geen \"nutteloos\". Nagekeken met een blad per seconde. Stemmen 527 tekens. Nog geen pakket, niets ingepland.",
     "2026-11-29T18:28:00+01:00 Drie voorstellen voor een nieuw kanaallogo van kanaal 1 (YK02, op vraag van Andries): A het rode vraagteken met loep op een gele zon, B het duo, C het vraagteken verbaasd met gloed op donkerblauw; keuzeblad met groot, 98 px en 40 px (pakketten/2026-11-29-YK02-kanaallogo/keuze.jpg, uitleg in keuze.txt). Advies A. Nog niets op het kanaal gezet.",
     "2026-11-29T17:55:00+01:00 YS54 op Instagram ingepland via de automaat (zo 6 dec 20:00, commit c3bf1a9). YouTube volgt in het volgende Studio-tijdvak. Nieuw decor \"winter\" (besneeuwd park, open midden) in gereedschap/short/decor.cjs voor YS55.",
     "2026-11-29T17:44:00+01:00 Pakket YS54 (\"Why does Swiss cheese have holes?\", 35,5 s, zo 6 dec 20:00) afgemaakt: studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag met de hele vraag, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt; bronnen in docs/bronnen-voorraad.md.",
@@ -183,10 +184,31 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS55 (kippenvel): proefversie opnieuw renderen na kleine verbeteringen (labels COLD!, HAIR en STEM CELLS niet meer achter het bronlabel; spiertje trekt direct na het zenuwsignaal aan). Daarna aan Andries laten zien, samen met de logovoorstellen (YK02).",
-  "volgende": "YS55: proefversie aan Andries (goed of aanpassen), dan pakket afmaken en \"Beide OK YS55\" vragen. YK02: keuze A/B/C van Andries, dan profielfoto (en banner, watermerk) als pakket ter \"pakket OK YK02\". YS54 in YouTube Studio in het volgende tijdvak 17:00–17:45. Daarna video 3 (YC03, Mona Lisa) met Andries doorlopen.",
+  "bezig": null,
+  "volgende": "YS55: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YS55\" vragen. YK02: keuze A/B/C van Andries. YC03 (Mona Lisa, di 8 dec): plan voorleggen; bronnen PBS en HISTORY gelezen, tweede bron voor een paar punten nog nakijken. YS54 in YouTube Studio in het volgende tijdvak 17:00–17:45.",
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Is de proefversie van YS55 (kippenvel) goed?",
+      "aan": "andries",
+      "keuzes": [
+        "Goed, maak af",
+        "Aanpassen"
+      ],
+      "advies": "Goed, maak af",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Welk nieuw kanaallogo (YK02): A vraagteken op geel, B het duo of C aha-moment?",
+      "aan": "andries",
+      "keuzes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "advies": "A",
+      "blokkeert": false
+    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],

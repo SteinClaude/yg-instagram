@@ -30,13 +30,14 @@ const pijl = (x1, y1, x2, y2, kleur = I, op = 1) => { const a = Math.atan2(y2 - 
 
 // Doorsnede van de huid met één haar; k 0..1 = hoe ver het spiertje samentrekt (haar rechtop, bultje)
 const huid = (x, y, s = 1, k = 0) => { const hoek = -55 + 50 * k, bult = 26 * k, dik = 10 + 8 * k, kort = 1 - 0.25 * k, top = -90 - bult;
+  const L = 260 - (s > 0.8 ? 110 : 0) * k;   // groot rechtop iets korter, zodat het haar binnen het uitlegvlak blijft
   const ax = Math.cos((hoek - 90) * Math.PI / 180), ay = Math.sin((hoek - 90) * Math.PI / 180);
   return `<g transform="translate(${x} ${y}) scale(${s})">`
     + `<path d="M -260 -90 L -70 -90 Q 0 ${-90 - 2 * bult} 70 -90 L 260 -90 L 260 120 L -260 120 Z" fill="${DERMIS}" stroke="${I}" stroke-width="6" stroke-linejoin="round"/>`
     + `<path d="M -260 -90 L -70 -90 Q 0 ${-90 - 2 * bult} 70 -90 L 260 -90 L 260 -60 L 70 -60 Q 0 ${-60 - 2 * bult} -70 -60 L -260 -60 Z" fill="${HUID}" stroke="${I}" stroke-width="4"/>`
     + `<path d="M -22 120 Q -30 40 -12 ${top + 20} L 12 ${top + 20} Q 30 40 22 120 Z" fill="#E8B79A" stroke="${I}" stroke-width="4"/>`
     + `<path d="M 16 70 Q ${70 * kort} ${30 - 10 * k} ${120 * kort} ${-55 - 10 * k}" fill="none" stroke="${SPIER}" stroke-width="${dik.toFixed(1)}" stroke-linecap="round"/>`
-    + `<path d="M 0 60 L ${(ax * 260).toFixed(1)} ${(ay * 260 + 40).toFixed(1)}" stroke="#3A2A20" stroke-width="9" stroke-linecap="round"/></g>`; };
+    + `<path d="M 0 60 L ${(ax * L).toFixed(1)} ${(ay * L + 40).toFixed(1)}" stroke="#3A2A20" stroke-width="9" stroke-linecap="round"/></g>`; };
 // Arm met kippenvel (n 0..1: hoeveel bultjes)
 const arm = (x, y, s = 1, n = 1) => { let b = ''; for (let i = 0; i < 18; i++) { if (i / 18 >= n) break; const bx = -150 + (i % 6) * 60 + (i % 2) * 20, by = -30 + Math.floor(i / 6) * 32; b += `<circle cx="${bx}" cy="${by}" r="7" fill="${HUIDD}" stroke="${I}" stroke-width="2"/>`; }
   return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-200" y="-70" width="400" height="140" rx="70" fill="${HUID}" stroke="${I}" stroke-width="6"/>${b}</g>`; };

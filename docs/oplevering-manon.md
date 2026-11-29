@@ -1,3 +1,4 @@
+KLAAR: proefversie YS55 (kippenvel, 37,8 s) ter beoordeling; nog geen pakket · zo 29 nov 19:18
 KLAAR: drie voorstellen nieuw kanaallogo (YK02: A vraagteken op geel, B duo, C aha-moment; advies A), ter keuze · zo 29 nov 18:28
 KLAAR: pakket YS54 (gaten in Zwitserse kaas, 35,5 s) ter keuring, voor zo 6 dec 20:00 · zo 29 nov 17:44
 KLAAR: proefversie 3 van YS54 met nieuw decor boerderij (hooi, emmers, melken en slot op de boerderij), ter beoordeling · zo 29 nov 17:34
