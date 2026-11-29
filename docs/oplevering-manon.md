@@ -1,4 +1,4 @@
-KLAAR: pakket YS55 (kippenvel, 39,5 s) ter keuring, voor ma 7 dec 20:00 · zo 29 nov 21:30
+KLAAR: pakket YS55 (kippenvel, 39,5 s) ter keuring, voor ma 7 dec 20:00 · zo 29 nov 21:26
 KLAAR: proefversie 3 YS55 (kippenvel, 39,5 s, tekeningen in de stijl van het duo) ter beoordeling · zo 29 nov 20:46
 KLAAR: proefversie 2 YS55 (kippenvel, 39,5 s: haak C, loep met 3 stappen, winterdecor, nieuwe tekeningen) ter beoordeling · zo 29 nov 20:00
 KLAAR: proefversie YS55 (kippenvel, 37,8 s) ter beoordeling; nog geen pakket · zo 29 nov 19:18
@@ -272,6 +272,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±21:27, in de sessie, op "Pakket YS55 … Keur je het?": "Beide OK YS55" → pakket OK en bijschrift OK YS55.
 - zo 29 nov 2026 ±21:23, in de sessie, op "Proefversie 3 van YS55 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YS55 afmaken ter keuring.
 - zo 29 nov 2026 ±20:11, in de sessie, op "Wat moet er nog anders aan proefversie 2 van YS55 (kippenvel)?": "Tekeningen nog niet goed" → tekeningen opnieuw in de stijl van het duo, eerst een voorbeeldblad.
 - zo 29 nov 2026 ±20:09, in de sessie, op "Proefversie 2 van YS55 … Is deze versie goed?": "Aanpassen" → ik vraag wat er nog anders moet.
