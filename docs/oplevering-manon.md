@@ -1,5 +1,6 @@
-KLAAR: proefversie 3 YS55 (kippenvel, 39,5 s, tekeningen in de stijl van het duo) ter beoordeling · zo 29 nov 20:48
-KLAAR: proefversie 2 YS55 (kippenvel, 39,5 s: haak C, loep met 3 stappen, winterdecor, nieuwe tekeningen) ter beoordeling · zo 29 nov 20:22
+KLAAR: pakket YS55 (kippenvel, 39,5 s) ter keuring, voor ma 7 dec 20:00 · zo 29 nov 21:30
+KLAAR: proefversie 3 YS55 (kippenvel, 39,5 s, tekeningen in de stijl van het duo) ter beoordeling · zo 29 nov 20:46
+KLAAR: proefversie 2 YS55 (kippenvel, 39,5 s: haak C, loep met 3 stappen, winterdecor, nieuwe tekeningen) ter beoordeling · zo 29 nov 20:00
 KLAAR: proefversie YS55 (kippenvel, 37,8 s) ter beoordeling; nog geen pakket · zo 29 nov 19:18
 KLAAR: drie voorstellen nieuw kanaallogo (YK02: A vraagteken op geel, B duo, C aha-moment; advies A), ter keuze · zo 29 nov 18:28
 KLAAR: pakket YS54 (gaten in Zwitserse kaas, 35,5 s) ter keuring, voor zo 6 dec 20:00 · zo 29 nov 17:44
@@ -271,11 +272,11 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
-- zo 29 nov 2026 ±20:52, in de sessie, op "Proefversie 3 van YS55 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YS55 afmaken ter keuring.
-- zo 29 nov 2026 ±20:30, in de sessie, op "Wat moet er nog anders aan proefversie 2 van YS55 (kippenvel)?": "Tekeningen nog niet goed" → tekeningen opnieuw in de stijl van het duo, eerst een voorbeeldblad.
-- zo 29 nov 2026 ±20:27, in de sessie, op "Proefversie 2 van YS55 … Is deze versie goed?": "Aanpassen" → ik vraag wat er nog anders moet.
-- zo 29 nov 2026 ±19:30, in de sessie, op "Nieuwe opbouw van YS55 … Is dit plan goed?": "Goed, maak proefversie 2 (Recommended)".
-- zo 29 nov 2026 ±19:30, in de sessie, op "Nieuwe haak voor YS55 (kippenvel). Welke opening wordt het?": "C, verrassend feit".
+- zo 29 nov 2026 ±21:23, in de sessie, op "Proefversie 3 van YS55 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YS55 afmaken ter keuring.
+- zo 29 nov 2026 ±20:11, in de sessie, op "Wat moet er nog anders aan proefversie 2 van YS55 (kippenvel)?": "Tekeningen nog niet goed" → tekeningen opnieuw in de stijl van het duo, eerst een voorbeeldblad.
+- zo 29 nov 2026 ±20:09, in de sessie, op "Proefversie 2 van YS55 … Is deze versie goed?": "Aanpassen" → ik vraag wat er nog anders moet.
+- zo 29 nov 2026 ±19:28, in de sessie, op "Nieuwe opbouw van YS55 … Is dit plan goed?": "Goed, maak proefversie 2 (Recommended)".
+- zo 29 nov 2026 ±19:28, in de sessie, op "Nieuwe haak voor YS55 (kippenvel). Welke opening wordt het?": "C, verrassend feit".
 - zo 29 nov 2026 ±19:26, in de sessie, op "Wat moet er anders aan de proefversie van YS55 (kippenvel)?": "Haak sterker,Uitleg duidelijker,Meer in het decor,Tekeningen mooier" → nieuw plan YS55, haak en opbouw eerst ter keuze.
 - zo 29 nov 2026 ±19:23, in de sessie, op "Proefversie video 2, YS55 … Is deze proefversie goed?": "Aanpassen" → ik vraag wat er anders moet.
 - zo 29 nov 2026 ±19:23, in de sessie, op "Nieuw kanaallogo (YK02) … Welke wordt het?": "Nog niet kiezen" → de drie voorstellen blijven staan; eerst de video's.

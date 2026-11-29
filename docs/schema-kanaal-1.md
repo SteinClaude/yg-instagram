@@ -27,6 +27,13 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 | do 3 dec | YS37 · Why the Olympic rings have exactly those colours | YS52 · Why is the Statue of Liberty green? | Ingepland op beide. |
 | vr 4 dec | YS38 · Sliced bread was invented by a jeweller | YC02 · Why do lighthouses have stripes? (rechercheurs) | Ingepland op beide (*"Beide OK"*, za 28 nov ±22:53). |
 | za 5 dec | YS39 · Why is the power button a 1 and a 0? | YS53 · Why are carrots orange? | Ingepland op beide (*"Beide OK"*, za 28 nov ±22:53). |
+| zo 6 dec | — | YS54 · Why does Swiss cheese have holes? | Instagram ingepland; YouTube in het volgende Studio-tijdvak (*"Beide OK YS54"*, zo 29 nov ±17:46). |
+| ma 7 dec | — | YS55 · Why do we get goosebumps? | Pakket klaar (zo 29 nov), wacht op *"Beide OK YS55"*. |
+| di 8 dec | — | YC03 · Mona Lisa (rechercheurs) | In de maak: eerst het plan met Andries. |
+| wo 9 dec | — | YS56 · baker's dozen | In de maak. |
+| do 10 dec | — | YS57 · maanillusie | In de maak. |
+| vr 11 dec | — | YC04 · toren van Pisa (rechercheurs) | In de maak. |
+| za 12 dec | — | YS58 · zebrastrepen | In de maak. |
 
 ## Let op
 
