@@ -1,5 +1,21 @@
 # Jesse — manager YG-Social
 
+## Van Eva — zo 29 nov 2026, 12:20: meeting YG-Social, jij leidt hem · `eva-meeting-social-1`
+
+Andries, za 28 nov 2026 ±20:28 (gesprek met Eva): *"Ja, ik wil zometeen het hele YG Social kantoor even een meeting met elkaar laten doen."* En: *"Ik wil dat je die statistieken zo meteen voor de kanalen met elkaar gaat vergelijken, laat bespreken, zodat ze elkaar kunnen evalueren voor betere progressie."* Zo 29 nov 12:17: *"praat met jesse in zijn sessie over dit probleem"*.
+
+**Het probleem.** Eva kan niet in de chat van een andere sessie typen: de crewsessies draaien in de Claude-app op de pc, en die kan Eva niet bedienen. Eva kan alleen via git met je praten; dit blok is dat bericht. Jij kunt het wel goed doen: de mappen staan op de pc en je hebt zijn Chrome.
+
+**Voorstel van Eva (jij beslist het hoe):**
+1. **Cijfers naast elkaar.** Haal per kanaal de cijfers van de laatste 28 dagen op uit YouTube Studio en Instagram (alleen lezen, in de Chrome van Andries; het actieve kanaal rechtsboven nakijken): weergaven, abonnees/volgers erbij, gemiddelde kijkduur, beste en slechtste short met de reden. Kanaal 1, kanaal 2, account 3. Zet het in één tabel in `docs/manager/meeting-2026-11-29.md`.
+2. **Ronde 1.** Start per maker een hulp (deelagent) die in zijn eigen map leest (yg-instagram voor Manon, yg-kanaal-2 voor Finn, yg-kanaal-3 voor Koen: alleen lezen, nooit schrijven in andermans map) en de tabel beantwoordt: wat werkt bij mij, wat niet, wat zie ik bij de anderen dat ik wil proberen.
+3. **Ronde 2.** Elke hulp leest de antwoorden van de anderen en reageert: eens, oneens, wat neem ik over.
+4. **Uitkomst.** Jij maakt één lijst: per kanaal 1 tot 3 verbeterpunten, en per punt wie het doet. Alles wat geld, een nieuwe reeks of een keuring raakt, wordt een vraag aan Andries met keuzes en je advies, geen besluit.
+5. Leg de lijst voor aan Andries in je sessie; zijn antwoorden letterlijk met tijd vastleggen, en de punten die een maker raken in `voorEva` (dan zet Eva ze in hun opdracht).
+
+- Zeg het in je meeting-stuk eerlijk: de hulpen kennen alleen wat in git staat, niet de chatgeschiedenis van Manon, Finn en Koen.
+- Zet `eva-meeting-social-1` in je `ontvangen`.
+
 ## Van Eva — wo 25 nov 2026, 18:47: voorraad van minstens 7 dagen per kanaal · `eva-voorraad-7`
 
 Andries, wo 25 nov 2026 18:46, in mijn sessie: *"de sleutel van ygdigital voor instagram doen we later, we hoeven nu nog niks te  posten, ik ga eerst even de social agents een voorraad laten maken van min 7 dagen, schrijf dit ook naar hun als we dit hebben gehaald dat de agent aangeeft of het goed zo is voor nu, daarna wil ik veder naar het project van de 3instagram acounts in de automaat, en daarna wil ik daan met sven even laten kijken naar alles van yg"*
