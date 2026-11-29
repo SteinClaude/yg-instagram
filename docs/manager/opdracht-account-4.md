@@ -4,12 +4,19 @@
 
 > **STATUS: KLAAR, NIET UITVOEREN.** Deze opdracht ligt klaar. Er wordt niets aangemaakt, gemaakt of opgezet tot Andries letterlijk zegt dat account 4 mag starten. De keuzes van Andries staan in punt 8 (zo 15 nov).
 
+> **Nieuw, zo 29 nov 2026 ±01:00: account 4 krijgt 3 thema's.** Andries wil een YouTube-kanaal en een Instagram-account met 3 soorten filmpjes, zoals kanaal 1 meerdere reeksen heeft, en het doel is geld via YouTube. Jesse werkt de opzet uit (ter beslissing). De status blijft: **niet uitvoeren** tot Andries "start" zegt.
+
 ## Wat Andries vroeg (letterlijk)
 
 - zo 15 nov 2026, in de sessie van Jesse: *"we gaan ook een nieuw kanaal maken waar een voice over komt over grappige videos en andere leuke filmpjes of viral videos"*
 - zo 15 nov 2026 ±17:43: *"ik wil hier een opdracht voor klaar maken maar nog niet uitvoeren, dus alles wel door nemen ect"*
 
 ---
+
+- zo 29 nov 2026 ±01:00, in de sessie van Jesse: *"ik wil nog eeen instagram kanaal en youtube kanaal maken/bedenken, ik wil het met 3themas maken, net zo als bij  [weggelaten], aleen 3 themas(verschilende soort filmpjes)"* ([weggelaten]: de naam van kanaal 1)
+- Op "Is het nieuwe kanaal met 3 thema's het rechercheurs-account, of een ander kanaal?": *"wat was het voice over idee"*; na uitleg van het voice-over-idee: *"Account 4 met 3 thema's"*
+- Op "Heb je de 3 thema's al in gedachten?": geen voorkeur (dus Jesse stelt ze voor)
+- Op "Wat moet het nieuwe kanaal vooral opleveren?": *"Geld via YouTube"*
 
 ## 1. Idee
 

@@ -1,12 +1,12 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-20T16:54:00+01:00",
+  "tijd": "2026-11-29T01:00:00+01:00",
   "sessie": {
     "plek": "pc",
-    "sinds": "2026-11-20T16:43:00+01:00"
+    "sinds": "2026-11-29T01:00:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-20T16:54:00+01:00 Nieuw Instagram-account voor account 3 bestaat (door Andries zelf aangemaakt; niet door mij nagekeken): vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31",
     "2026-11-20T16:53:00+01:00 Instagram account 3: definitief uitgeschakeld (Andries). Advies in docs/manager/instagram-account-3-nieuw.md: nu geen nieuw account, eerst kanaal 1 en 2 stabiel, na zo 29 nov opnieuw beslissen; keuze ligt bij Andries",
@@ -40,8 +40,8 @@
     "2026-11-13T12:20:00+01:00 Eerste keurlijst van de week: docs/keurlijst-week.md",
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
-  "bezig": null,
-  "volgende": "Wacht op Andries: handle aan Koen, bio OK account 3 IG, ja voor main en koppelen; nieuwe sleutel kanaal 1; in Studio wisselen naar account 3 voor G07. Keurlijst doornemen; bedrag stemabonnement in de sessie vragen; ma 23 nov weekoverzicht; zo 29 nov einde proef account 3",
+  "bezig": "Account 4 met 3 thema's uitwerken (doel: geld via YouTube); onderzoek en opzetten lopen",
+  "volgende": "Opzet account 4 met 3 thema's ter beslissing aan Andries; ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7) en YPP 2027 (V-manon-ypp-2027)",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -323,6 +323,18 @@
     {
       "tijd": "2026-11-20T16:54:00+01:00",
       "wat": "Bericht aan de sessie van Koen (cross-session): het nieuwe account bestaat; handle komt van Andries; bio voorleggen; afspraken voor het account"
+    },
+    {
+      "tijd": "2026-11-29T01:00:00+01:00",
+      "wat": "Andries: \"ik wil nog eeen instagram kanaal en youtube kanaal maken/bedenken, ik wil het met 3themas maken, net zo als bij  [weggelaten], aleen 3 themas(verschilende soort filmpjes)\""
+    },
+    {
+      "tijd": "2026-11-29T01:00:00+01:00",
+      "wat": "Andries (vragenknoppen): \"wat was het voice over idee\"; thema's: geen voorkeur; doel: \"Geld via YouTube\"; na uitleg: \"Account 4 met 3 thema's\""
+    },
+    {
+      "tijd": "2026-11-29T01:00:00+01:00",
+      "wat": "Workflow gestart (onderzoek met webbronnen, 4 opzetten, toetsing, synthese, tegenlezer) voor account 4 met 3 thema's; alleen lezen, niets aangemaakt"
     }
   ],
   "voorEva": [
@@ -483,7 +495,11 @@
     "eva-automaat-5",
     "plaat-jesse-clip-account",
     "eva-plaat-1",
-    "plaat-jesse-elevenlabs"
+    "plaat-jesse-elevenlabs",
+    "eva-voorraad-7",
+    "V-manon-nieuw-account",
+    "eva-ronde-20nov",
+    "V-manon-ypp-2027"
   ],
   "raakt": [
     ".claude/crew.json (stop-hook, gedeeld met Manon)"

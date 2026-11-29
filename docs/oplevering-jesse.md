@@ -167,6 +167,7 @@ Akkoord op het ritme zoals hierboven, met de keurzitting op **vrijdagavond**. De
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±01:00 (sessie Jesse): *"ik wil nog eeen instagram kanaal en youtube kanaal maken/bedenken, ik wil het met 3themas maken, net zo als bij  [weggelaten], aleen 3 themas(verschilende soort filmpjes)"* · *"wat was het voice over idee"* · thema's: geen voorkeur · doel *"Geld via YouTube"* · *"Account 4 met 3 thema's"* → opdracht-account-4.md (3 thema's, ter beslissing).
 - vr 20 nov 2026 ±16:54 (sessie Jesse), op "nieuw Instagram-account nu of na 29 nov": *"is al gemaakt"* → het account bestaat; docs/manager/instagram-account-3-nieuw.md, jesse-31.
 - vr 20 nov 2026 ±16:53 (sessie Jesse), over het oude Instagram-account van account 3: *"Ja, het is uitgeschakeld"* · reden: *"Geen reden genoemd"* · bezwaar: *"Nee, het is definitief"* → docs/manager/instagram-account-3-nieuw.md; de keuze voor een nieuw account is nog niet gemaakt.
 - vr 20 nov 2026 ±16:40 (sessie Jesse): *"we moeten koen even een nieuwe insta geven omdat [weggelaten] weg is"* → docs/manager/instagram-account-3-nieuw.md, jesse-29.
