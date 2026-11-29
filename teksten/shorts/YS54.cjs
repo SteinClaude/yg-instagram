@@ -25,6 +25,11 @@ const label = (x, y, tekst, kleur, op = 1, grootte = 40) =>
 const paneel = (kop = '', op = 1) => `<rect x="80" y="622" width="940" height="420" rx="30" fill="#000000" fill-opacity="0.18"/>`
   + `<rect x="70" y="610" width="940" height="420" rx="30" fill="${VLAK}" stroke="${I}" stroke-width="7"/>`
   + (kop ? label(540, 668, kop, GRIJS, op, 30) : '');
+// Op de boerderij (Andries zo 29 nov 2026: "ik wil dat het momemnt dat het over het onderwerp gaat de  animatie naar een boederij gaat"):
+// geen wit vlak, de tekeningen staan in de wei; teksten krijgen een licht bordje zodat ze leesbaar blijven.
+const tag = (x, y, tekst, kleur, op = 1, grootte = 30) => { const w = tekst.length * grootte * 0.62 + 28;
+  return `<g opacity="${op}"><rect x="${(x - w / 2).toFixed(1)}" y="${(y - grootte * 0.95).toFixed(1)}" width="${w.toFixed(1)}" height="${(grootte * 1.35).toFixed(1)}" rx="10" fill="#FBF7EC" stroke="${I}" stroke-width="4"/>${label(x, y, tekst, kleur, 1, grootte)}</g>`; };
+const veld = (kop = '', op = 1) => kop ? tag(540, 690, kop, GRIJS, op, 30) : '';
 // Kaaspunt met gaten (n 0..1: hoeveel gaten zichtbaar), midden op (x, y)
 const GATEN = [[-60, 10, 16], [-10, -20, 22], [40, 20, 14], [70, -10, 10], [-40, 50, 12], [20, 55, 18], [-80, -15, 9]];
 const kaas = (x, y, s = 1, n = 1) => `<g transform="translate(${x} ${y}) scale(${s})">`
@@ -82,15 +87,15 @@ const vraag1 = h => { const q = pop(h, 0, 0.35), X = 540, Y = 860, S = 1.5, n = 
 // Scène 2 (atelier): loep op één gat: in het midden zit een hooisprietje
 const loep = h => { const q = pop(h, 0, 0.35), m = h.zacht(klem((h.t - 0.5) / 0.6)), hz = pop(h, h.op('hay', 1.6)), gx = 290 + (-10) * 1.1, gy = 860 + (-20) * 1.1;
   const R = 150 * m, cx = 720, cy = 830;
-  return paneel() + sch(290, 860, q, kaas(290, 860, 1.1, 1))
+  return veld() + sch(290, 860, q, kaas(290, 860, 1.1, 1))
     + (m > 0.02 ? `<path d="M ${gx} ${gy} L ${cx - R * 0.7} ${cy + R * 0.7}" stroke="${I}" stroke-width="5" stroke-opacity="${m.toFixed(3)}" stroke-dasharray="10 10"/>`
       + `<circle cx="${cx}" cy="${cy}" r="${R.toFixed(1)}" fill="${KAAS}" stroke="${I}" stroke-width="8"/>`
       + `<circle cx="${cx}" cy="${cy}" r="${(95 * m).toFixed(1)}" fill="${KAASD}" stroke="${I}" stroke-width="4"/>`
       + `<path d="M ${cx + R * 0.7} ${cy + R * 0.7} L ${cx + R * 0.7 + 50 * m} ${cy + R * 0.7 + 50 * m}" stroke="${I}" stroke-width="16" stroke-linecap="round"/>` : '')
-    + (hz > 0 ? spriet(cx, cy, -20, 100 * Math.min(1.2, hz), '#8A6A22') + label(935, 720, 'HAY!', '#8A6A22', Math.min(1, hz).toFixed(3), 44) : ''); };
+    + (hz > 0 ? spriet(cx, cy, -20, 100 * Math.min(1.2, hz), '#8A6A22') + tag(935, 720, 'HAY!', '#8A6A22', Math.min(1, hz).toFixed(3), 40) : ''); };
 // Scène 3 (atelier): hooi dwarrelt van de koe en de baal in de open emmer
 const emmers = h => { const q = pop(h, 0, 0.35), t0 = h.op('hay', 2.2), S = [[0, -60, 30], [0.25, 20, -40], [0.5, -20, 70], [0.75, 40, 10], [1.0, -40, -60]];
-  let s = paneel('THEN: OPEN BUCKETS', zicht(h, h.op('open', 1.2))) + sch(230, 820, q, koe(230, 820, 1.25)) + sch(430, 955, q, baal(430, 955, 1.0))
+  let s = veld('THEN: OPEN BUCKETS', zicht(h, h.op('open', 1.2))) + sch(230, 820, q, koe(230, 820, 1.25)) + sch(430, 955, q, baal(430, 955, 1.0))
     + sch(770, 900, pop(h, h.op('open', 1.2)), emmer(770, 900, 1.4));
   for (const [d, dx, r] of S) { const u = klem((h.t - t0 - d * 0.8) / 1.0); if (u <= 0) continue;
     const x = 470 + (300 + dx * 0.6) * u, y = 880 - 64 * u - 130 * Math.sin(Math.PI * u);
@@ -110,25 +115,25 @@ const bellen = h => { const a = h.zacht(klem((h.t - h.op('air', 1.0)) / 0.5)), b
   return s; };
 // Scène 7 (green): toen (open emmer, veel gaten) en nu (gesloten machine, weinig gaten)
 const toenNu = h => { const q = pop(h, 0, 0.35), c = pop(h, h.op('closed', 1.0)), f = pop(h, h.op('fewer', 2.4)), u = (h.t * 0.8) % 1;
-  let s = paneel() + `<path d="M 540 640 L 540 1010" stroke="${I}" stroke-width="5" stroke-opacity="0.35" stroke-dasharray="14 12"/>`
-    + label(305, 668, 'THEN', GRIJS, '1', 32) + label(775, 668, 'NOW', GRIJS, zicht(h, h.op('closed', 1.0)), 32)
+  let s = `<path d="M 540 650 L 540 1010" stroke="${I}" stroke-width="5" stroke-opacity="0.45" stroke-dasharray="14 12"/>`
+    + tag(305, 690, 'THEN', GRIJS, '1', 32) + tag(775, 690, 'NOW', GRIJS, zicht(h, h.op('closed', 1.0)), 32)
     + sch(215, 880, q, emmer(215, 880, 1.0)) + spriet(215, 700 + 110 * u, 40 + 300 * u) + sch(405, 900, q, kaas(405, 900, 0.75, 1));
   if (c > 0) { const v = (h.t * 0.8 + 0.3) % 1, yb = v < 0.6 ? 700 + 80 * v / 0.6 : 780 - 120 * (v - 0.6) / 0.4;
     s += sch(670, 880, c, machine(670, 880, 0.9)) + spriet(670 + (v < 0.6 ? 0 : 90 * (v - 0.6) / 0.4), yb - 10, 40 + 300 * v); }
-  if (f > 0) s += sch(875, 900, f, kaas(875, 900, 0.75, 0.28)) + label(775, 1000, 'FEWER HOLES', ROOD, Math.min(1, f).toFixed(3), 28);
+  if (f > 0) s += sch(875, 900, f, kaas(875, 900, 0.75, 0.28)) + tag(775, 1010, 'FEWER HOLES', ROOD, Math.min(1, f).toFixed(3), 28);
   return s; };
 // Scène 8 (green): een snufje hooistof in de melk, en de gaten ploppen terug
 const snufje = h => { const p = klem((h.t - h.op('pinch', 1.0)) / 1.4), n = h.zacht(klem((h.t - h.op('back', 2.4)) / 0.9));
-  let s = paneel('A PINCH OF HAY DUST', zicht(h, h.op('pinch', 1.0))) + sch(300, 920, pop(h, 0, 0.35), emmer(300, 920, 1.0))
+  let s = veld('A PINCH OF HAY DUST', zicht(h, h.op('pinch', 1.0))) + sch(300, 920, pop(h, 0, 0.35), emmer(300, 920, 1.0))
     + `<g transform="translate(300 ${(720 + 10 * Math.sin(h.t * 8)).toFixed(1)})"><ellipse cx="-16" cy="0" rx="18" ry="30" fill="#F2C7A5" stroke="${I}" stroke-width="4" transform="rotate(20 -16 0)"/><ellipse cx="16" cy="0" rx="18" ry="30" fill="#F2C7A5" stroke="${I}" stroke-width="4" transform="rotate(-20 16 0)"/></g>`;
   if (p > 0) for (let k = 0; k < 10; k++) { const u = (p * 2 + k * 0.1) % 1; s += `<circle cx="${(290 + 30 * Math.sin(k * 2.3)).toFixed(1)}" cy="${(750 + 100 * u).toFixed(1)}" r="4" fill="#8A6A22"/>`; }
   s += sch(760, 880, pop(h, 0, 0.35), kaas(760, 880, 0.95, Math.max(0.01, 0.15 + 0.85 * n)));
-  if (n > 0) s += pijl(430, 880, 590, 880, I, Math.min(1, n * 2).toFixed(3)) + label(540, 1000, '5-10 MG PER 1,000 KG OF MILK', I, zicht(h, h.op('back', 2.4)), 24);
+  if (n > 0) s += pijl(430, 880, 590, 880, I, Math.min(1, n * 2).toFixed(3)) + tag(540, 1015, '5-10 MG PER 1,000 KG OF MILK', I, zicht(h, h.op('back', 2.4)), 24);
   return s; };
 // Scène 9 (kamer): slot: van de stal naar de kaas
 const slot = h => { const q = pop(h, 0, 0.35), b = pop(h, h.op('barn', 1.6));
-  return paneel() + sch(280, 860, q, stal(280, 860, 1.05)) + sch(780, 860, q, kaas(780, 860, 1.0, 1))
-    + pijl(420, 860, 600, 860, I, zicht(h, h.op('start', 0.8))) + label(280, 1000, 'THE BARN!', GROEN, Math.min(1, b).toFixed(3), 34); };
+  return sch(720, 880, q, kaas(720, 880, 1.15, 1))
+    + pijl(300, 900, 520, 890, I, zicht(h, h.op('start', 0.8))) + tag(150, 760, 'THE BARN!', GROEN, Math.min(1, b).toFixed(3), 34); };
 
 module.exports = {
   code: 'YS54',
@@ -172,21 +177,21 @@ module.exports = {
   scenes: [
     { wie: 'vraag', decor: 'kamer', duur: 2.4, stem: 'Who poked all these holes in the cheese?', stemStart: 0.05, camera: { zoom: [1, 1.05], stoot: [0.15] }, geluid: [[0.12, 'klap'], [0.12, 'boem', 0.7], ['holes', 'pop', 0.5]],
       teken: h => vraag1(h) + h.kin('Who made these *holes*?', { y: 300, g: 100, t: h.t, start: 0, stap: 0.07 }).svg },
-    { wie: 'antwoord', decor: 'atelier', duur: 3.0, stem: 'Nobody! It all starts with tiny bits of hay.', in: 'zweep', bron: AG, bronStart: 'starts', camera: { zoom: [1, 1.05] }, geluid: [['Nobody', 'klap', 0.4], ['hay', 'pop', 0.5]],
+    { wie: 'antwoord', decor: 'boerderij', duur: 3.0, stem: 'Nobody! It all starts with tiny bits of hay.', in: 'zweep', bron: AG, bronStart: 'starts', camera: { zoom: [1, 1.05] }, geluid: [['Nobody', 'klap', 0.4], ['hay', 'pop', 0.5]],
       teken: h => loep(h) + h.kin('It starts with *hay*!', { y: 300, g: 104, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', decor: 'atelier', duur: 3.8, stem: 'Cows used to be milked into open buckets, and tiny bits of hay got into the milk.', bron: AG, bronStart: 'open', camera: { zoom: [1.02, 1.06] }, geluid: [['open', 'tik', 0.5], ['hay', 'whoosh', 0.4]],
+    { wie: 'antwoord', decor: 'boerderij', duur: 3.8, stem: 'Cows used to be milked into open buckets, and tiny bits of hay got into the milk.', bron: AG, bronStart: 'open', camera: { zoom: [1.02, 1.06] }, geluid: [['open', 'tik', 0.5], ['hay', 'whoosh', 0.4]],
       teken: h => emmers(h) + h.kin('*Open* buckets.', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
-    { wie: 'vraag', decor: 'atelier', shot: 'dichtbij', duur: 1.6, stem: 'Hay? In my cheese?', pose: { vraag: 'verbaasd' }, camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
+    { wie: 'vraag', decor: 'boerderij', shot: 'dichtbij', duur: 1.6, stem: 'Hay? In my cheese?', pose: { vraag: 'verbaasd' }, camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
       teken: h => h.kin('*Hay*? In my cheese?', { y: 300, g: 104, t: h.t, start: 0.05 }).svg },
     { wie: 'antwoord', decor: 'klas', duur: 4.2, stem: 'Each speck carries a tiny air bubble. Then bacteria make gas that blows the bubble up into a hole.', in: 'zweep', bron: AG, bronStart: 'air', camera: { zoom: [1, 1.05] }, geluid: [['air', 'pop', 0.5], ['gas', 'stijg', 0.4], ['hole', 'pop', 0.5]],
       teken: h => bellen(h) + h.kin('Gas blows them *up*.', { y: 300, g: 104, t: h.t, start: 0.05 }).svg },
     { wie: 'vraag', decor: 'klas', shot: 'dichtbij', duur: 1.8, stem: 'So why do some cheeses have fewer holes?', pose: { vraag: 'verbaasd' }, camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
       teken: h => h.kin('Why *fewer* holes?', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', decor: 'green', duur: 3.6, stem: 'Modern milking machines are closed. Less hay gets in, so fewer holes form.', in: 'zweep', bron: AG, bronStart: 'closed', camera: { zoom: [1.02, 1.06] }, geluid: [['closed', 'klap', 0.4], ['fewer', 'pop', 0.5]],
+    { wie: 'antwoord', decor: 'boerderij', duur: 3.6, stem: 'Modern milking machines are closed. Less hay gets in, so fewer holes form.', in: 'zweep', bron: AG, bronStart: 'closed', camera: { zoom: [1.02, 1.06] }, geluid: [['closed', 'klap', 0.4], ['fewer', 'pop', 0.5]],
       teken: h => toenNu(h) + h.kin('Too *clean* for holes!', { y: 300, g: 104, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', decor: 'green', duur: 3.4, stem: 'Scientists showed that a pinch of hay dust brings the holes back.', bron: AG, bronStart: 'pinch', camera: { zoom: [1, 1.05] }, geluid: [['pinch', 'tik', 0.5], ['back', 'pop', 0.5]],
+    { wie: 'antwoord', decor: 'boerderij', duur: 3.4, stem: 'Scientists showed that a pinch of hay dust brings the holes back.', bron: AG, bronStart: 'pinch', camera: { zoom: [1, 1.05] }, geluid: [['pinch', 'tik', 0.5], ['back', 'pop', 0.5]],
       teken: h => snufje(h) + h.kin('A *pinch* of hay.', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', decor: 'kamer', duur: 3.0, stem: 'So the holes in your cheese start in the barn!', pose: { antwoord: 'verbaasd' }, bron: AG, bronStart: 'holes', camera: { zoom: [1.03, 1.0] }, geluid: [['barn', 'stijg', 0.4], [-0.6, 'stijg', 0.5]],
+    { wie: 'antwoord', decor: 'boerderij', duur: 3.0, stem: 'So the holes in your cheese start in the barn!', pose: { antwoord: 'verbaasd' }, bron: AG, bronStart: 'holes', camera: { zoom: [1.03, 1.0] }, geluid: [['barn', 'stijg', 0.4], [-0.6, 'stijg', 0.5]],
       teken: h => slot(h) + h.kin('It starts in the *barn*!', { y: 300, g: 100, t: h.t, start: 0.05 }).svg },
   ],
 };

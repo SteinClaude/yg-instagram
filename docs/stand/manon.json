@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T16:54:00+01:00",
+  "tijd": "2026-11-29T17:34:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-11-29T17:34:00+01:00 Proefversie 3 van YS54: nieuw decor \"boerderij\" in gereedschap/short/decor.cjs (schuur, silo, wei met koe, hek, hooibalen; geen bord, open land in het midden). Scènes 2–4 en 7–9 spelen op de boerderij, de tekeningen staan in de wei; de uitleg in de kaas (scène 5) blijft op het uitlegvlak. Zelfde tekst en stem.",
     "2026-11-29T16:54:00+01:00 Proefversie 2 van YS54 (35,5 s): groot uitlegvlak boven het bord en per stap een animatie van het proces (vinger prikt gaten, loep op het hooisprietje, hooi dwarrelt in de open emmer, luchtbel → bacteriën maken gas → gat, toen/nu met emmer en gesloten machine, snufje hooistof, stal → kaas). Zelfde tekst en stem (geen nieuw tegoed).",
     "2026-11-29T16:32:00+01:00 Proefversie YS54 (\"Why does Swiss cheese have holes?\", 35,5 s) gemaakt met de nieuwe haak \"Who poked all these holes in the cheese?\" / \"Nobody! It all starts with tiny bits of hay.\" Bronnen: Agroscope (2015) en Scientific American (2015); de mythe \"hooi, geen bacteriën\" blijft eruit. Stemmen 506 tekens. Nog geen pakket, niets ingepland.",
     "2026-11-29T15:58:00+01:00 Voorraadoverzicht kanaal 1 bijgewerkt (docs/voorraad-kanaal-1.jpg): 20:00 YS48 (geplaatst) en YS49–YS53, YC01, YC02 ingepland t/m za 5 dec; 12:00 Instagram-inhaal YS45 (geplaatst 29 nov 12:01) en YS46, YS47, YS36–YS39 ingepland t/m za 5 dec. Vaste starttijden van de automaat (12:05, 16:05, 20:05; eva-automaat-8) passen bij onze tijden 12:00 en 20:00.",
@@ -184,7 +185,7 @@
   "kanNietVerder": null,
   "vragen": [
     {
-      "vraag": "Is proefversie 2 van video 1 (YS54, gaten in Zwitserse kaas, met de nieuwe uitleg-animaties) zo goed? Zo ja: zo maak ik voortaan de uitleg in elke video.",
+      "vraag": "Is proefversie 3 van video 1 (YS54, nu met de scènes over het hooi en het melken op de boerderij) zo goed?",
       "aan": "andries",
       "keuzes": [
         "Goed, maak hem af",
@@ -197,6 +198,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T17:34:00+01:00 Andries in de sessie (eigen bericht, op proefversie 2 van YS54): \"ik wil dat het momemnt dat het over het onderwerp gaat de  animatie naar een boederij gaat,\" → nieuw decor boerderij; de scènes over hooi, emmers, melken en het slot spelen op de boerderij, zonder wit vlak.",
     "2026-11-29T16:54:00+01:00 Andries in de sessie, op \"Is de proefversie van video 1 (YS54) zo goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\"; daarna (eigen bericht): \"de uitleg en weergave moet beter dus betere animaties gebruiken voor de uitleg\" → YS54 versie 2: groot uitlegvlak en een animatie per stap.",
     "2026-11-29T16:21:00+01:00 Andries in de sessie (eigen bericht): \"ik wil per video specifiek door lopen hoe en wat\" → per video onderwerp, haak, verhaal en aanpak voorleggen voor ik hem maak.",
     "2026-11-29T16:21:00+01:00 Andries in de sessie, op \"Video 1 (YS54, Why does Swiss cheese have holes?) … Is dit goed?\" (keuzes: Goed zo; Ander onderwerp; Aanpassen): \"Aanpassen\"",
@@ -837,6 +839,11 @@
     }
   ],
   "voorEva": [
+    {
+      "id": "V-manon-decor-boerderij",
+      "aan": "eva",
+      "wat": "Nieuw decor \"boerderij\" toegevoegd aan gereedschap/short/decor.cjs (alleen toegevoegd, andere decors ongewijzigd), op vraag van Andries voor YS54."
+    },
     {
       "id": "V-manon-accounts-yc",
       "aan": "eva",
