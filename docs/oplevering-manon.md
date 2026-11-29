@@ -1,3 +1,4 @@
+KLAAR: proefversie YC03 (Mona Lisa, rechercheurs, 35,7 s) ter beoordeling; 4 clips in Flow (96 punten) · zo 29 nov 21:48
 KLAAR: YS55 op Instagram ingepland (ma 7 dec 20:00, automaat, 8a6a45b); YouTube volgt in het Studio-tijdvak · zo 29 nov 21:29
 KLAAR: pakket YS55 (kippenvel, 39,5 s) ter keuring, voor ma 7 dec 20:00 · zo 29 nov 21:26
 KLAAR: proefversie 3 YS55 (kippenvel, 39,5 s, tekeningen in de stijl van het duo) ter beoordeling · zo 29 nov 20:46

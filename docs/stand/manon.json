@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T21:37:00+01:00",
+  "tijd": "2026-11-29T21:50:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-29T21:48:00+01:00 Proefversie YC03 (\"Why is the Mona Lisa so famous?\", rechercheurs, 35,7 s, -14,9 LUFS): stem Lily (539 tekens), vier nieuwe clips in Google Flow (werkman met het schilderij onder zijn kiel, lege muur met bewaker, menigte bij de lege plek, Florence 1913; elk met \"Goedkeuren\", samen 96 punten), de vaste bureauclip, en de Mona Lisa als foto uit Wikimedia Commons (publiek domein). Bronnen PBS, HISTORY, NYT 2019 in bron/bronnen.md. Clips en stem buiten git in tools/ai-proef/flow/yc03/.",
     "2026-11-29T21:29:00+01:00 YS55 op Instagram ingepland via de automaat (ma 7 dec 20:00, commit 8a6a45b, na --proef en de lijst met verboden woorden). YouTube volgt in het volgende Studio-tijdvak, samen met YS54.",
     "2026-11-29T21:26:00+01:00 Pakket YS55 (\"Why do we get goosebumps?\", 39,5 s, ma 7 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,8 MB), instagram/ (reel 9,0 MB, omslag op 3800 ms met \"One tiny muscle!\" en de loep, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema kanaal 1 bijgewerkt t/m za 12 dec.",
     "2026-11-29T20:46:00+01:00 Proefversie 3 van YS55 (39,5 s, -14,2 LUFS) na \"Tekeningen nog niet goed\": kat (nu een rode kater), muis, arm met getekende hand, vacht en loep opnieuw getekend in de stijl van het duo (dikke inktrand, schaduwsikkel, glans, ogen met lichtpuntjes, blosjes, zachte pluizige randen); het spiertje in de loep heeft een gezichtje dat zichtbaar knijpt. Zelfde tekst en stem. De overgang naar de muisscène zonder zweep: resvg liep daar vast (beeld 864), zoals bij YS48; alle beelden daarna vooraf nagekeken.",
@@ -188,14 +189,25 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YC03 (Mona Lisa, di 8 dec): script, stem (Lily), 4 clips in Flow (stijl D, 96 punten), echte foto van het schilderij (Wikimedia Commons, publiek domein), proefversie.",
-  "volgende": "YS54 (zo 6 dec) en YS55 (ma 7 dec) in YouTube Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken). Video 3 (YC03, Mona Lisa, di 8 dec): plan met Andries doorlopen (bronnen PBS, HISTORY, NYT 2019). Daarna YS56, YS57, YC04, YS58. YK02 logo: keuze later.",
+  "bezig": null,
+  "volgende": "YC03: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YC03\" vragen. YS54 en YS55 in YouTube Studio in het tijdvak 17:00–17:45. Daarna YS56 (baker's dozen) met Andries doorlopen.",
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Is de proefversie van YC03 (Mona Lisa) goed?",
+      "aan": "andries",
+      "keuzes": [
+        "Goed, maak af",
+        "Aanpassen"
+      ],
+      "advies": "Goed, maak af",
+      "blokkeert": true
+    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-29T21:45:00+01:00 Google Flow (Chrome van Andries): vier videogeneraties voor YC03, elk na de vraag van Flow met \"Goedkeuren\" (24 punten per clip, samen 96; nooit \"Altijd goedkeuren\"); gedownload in 1080p naar tools/ai-proef/flow/yc03/ (buiten git). Mona Lisa-foto (publiek domein) van Wikimedia Commons naar tools/ai-proef/flow/yc03/beeld/.",
     "2026-11-29T21:36:00+01:00 Andries in de sessie, op \"Video 3 (di 8 dec, rechercheurs): Why is the Mona Lisa so famous? Welke haak opent de short?\" (keuzes: A de diefstal; B verrassend feit; C onbekend gezicht): \"A, de diefstal (Recommended)\" → opening met de werkman in een witte kiel die met het paneel de Louvre uit loopt.",
     "2026-11-29T21:36:00+01:00 Andries in de sessie, op \"Plan YC03 (rechercheurs, stem Lily, ±35 s) … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
     "2026-11-29T21:27:00+01:00 Andries in de sessie, op \"Pakket YS55 … Keur je het?\" (keuzes: Beide OK YS55; Aanpassen): \"Beide OK YS55\" → pakket OK en bijschrift OK YS55 (keuring.json, via sessie).",
