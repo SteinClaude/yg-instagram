@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-29T11:57:00+01:00",
+  "tijd": "2026-11-29T15:57:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-11-29T01:00:00+01:00"
   },
   "status": "wacht",
   "af": [
+    "2026-11-29T15:57:00+01:00 Meeting YG-Social (eva-meeting-social-1): docs/manager/meeting-2026-11-29.md met cijfers per kanaal, ronde 1 en 2, verbeterpunten en besluitvragen A–F (f90f813, uit een meetingsessie van Jesse in de cloud); in de pc-sessie aan Andries voorgelegd",
     "2026-11-29T02:14:00+01:00 Account 4 met 3 thema's uitgewerkt in docs/manager/opdracht-account-4-drie-themas.md: een scheidsrechter met Replay Booth, The Standings en Match Report; geld via kijkuren met lange video's; 4 vragen voor Andries. Twee workflowrondes (onderzoek, 4 opzetten, toetsing, synthese, tegenlezer, nieuw thema 2, herstel, eindcontrole)",
     "2026-11-20T16:54:00+01:00 Nieuw Instagram-account voor account 3 bestaat (door Andries zelf aangemaakt; niet door mij nagekeken): vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31",
     "2026-11-20T16:53:00+01:00 Instagram account 3: definitief uitgeschakeld (Andries). Advies in docs/manager/instagram-account-3-nieuw.md: nu geen nieuw account, eerst kanaal 1 en 2 stabiel, na zo 29 nov opnieuw beslissen; keuze ligt bij Andries",
@@ -42,7 +43,7 @@
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
   "bezig": null,
-  "volgende": "Meeting (brainstorm) met Andries over de mogelijkheden voor account 4; daarna verder schrijven. Ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7), YPP 2027 en de uitkomst van de proef van account 3",
+  "volgende": "Antwoorden van Andries op de besluitvragen A–F van de meeting (docs/manager/meeting-2026-11-29.md) letterlijk vastleggen en wat een maker raakt in voorEva; D (formule Finn) en E (script OK en stopregel Koen) gaan langs de sessie van de maker. Daarna verder met account 4 (brainstorm over de opzet). Ma 30 nov weekoverzicht met voorraad per kanaal (eva-voorraad-7)",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -117,6 +118,49 @@
         "Nee, de proef opnieuw starten als het nieuwe account er is"
       ],
       "advies": "Ja: zo zegt de proef op zo 29 nov nog iets",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Meeting A: een vast meetmoment met Studio per kanaal?",
+      "aan": "andries",
+      "keuzes": [
+        "Ma en do een vast blok: jij zet Studio per kanaal om, elke maker leest 15 min",
+        "Alleen openbare cijfers via Eva",
+        "Een eigen Chrome-profiel per kanaal"
+      ],
+      "advies": "Het vaste blok nu (eerste keer do 3 dec), en een profiel per kanaal uitproberen met één kanaal",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Meeting B: overlap tussen de kanalen?",
+      "aan": "andries",
+      "keuzes": [
+        "Strikte scheiding: account 3 GTA, kanaal 2 alledaagse sketches zonder GTA, kanaal 1 waarom-uitleg",
+        "Zoals de makers voorstellen",
+        "Account 3 blijft uitleg"
+      ],
+      "advies": "Strikte scheiding",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Meeting C: het gelddoel 2027 (partnerprogramma met Shorts is met de huidige cijfers niet haalbaar)?",
+      "aan": "andries",
+      "keuzes": [
+        "Het doel blijft",
+        "1.000 abonnees blijft het doel voor bereik; geen geld uit Shorts in 2027 verwachten",
+        "Beslissen op ma 4 jan"
+      ],
+      "advies": "Het tweede, met een controle op ma 4 jan",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Meeting F: nooit meer een reeks in één keer openbaar?",
+      "aan": "andries",
+      "keuzes": [
+        "Vaste regel: hoogstens 1 per dag per kanaal per platform",
+        "Per geval beslissen"
+      ],
+      "advies": "Vaste regel",
       "blokkeert": false
     }
   ],
@@ -348,6 +392,10 @@
     {
       "tijd": "2026-11-29T11:57:00+01:00",
       "wat": "Andries op de 4 vragen over account 4: opzet \"laten we hier over brainstormen over de mogelijkheden\"; fragmenten \"Ja, vanaf de start\"; momenten vinden en stemtegoed: geen voorkeur. Daarna: \"we gaan eerst meeting doen daarna veder schrijven\""
+    },
+    {
+      "tijd": "2026-11-29T15:57:00+01:00",
+      "wat": "Meetingsessie van Jesse in de cloud (f90f813, zo 29 nov ±12:39) schreef docs/manager/meeting-2026-11-29.md op basis van de cijfers en de rondes van Eva; in de pc-sessie gelezen en aan Andries samengevat op zijn vraag \"wat is de uitslag van de meeting vammidag\""
     }
   ],
   "voorEva": [
@@ -512,7 +560,8 @@
     "eva-voorraad-7",
     "V-manon-nieuw-account",
     "eva-ronde-20nov",
-    "V-manon-ypp-2027"
+    "V-manon-ypp-2027",
+    "eva-meeting-social-1"
   ],
   "raakt": [
     ".claude/crew.json (stop-hook, gedeeld met Manon)"

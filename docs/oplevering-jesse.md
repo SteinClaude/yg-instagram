@@ -1,5 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
+KLAAR: meeting YG-Social (eva-meeting-social-1): docs/manager/meeting-2026-11-29.md, cijfers, verbeterpunten en besluitvragen A–F; aan Andries voorgelegd, antwoorden open · f90f813 · zo 29 nov 15:57
 KLAAR: account 4 met 3 thema's ter beslissing: docs/manager/opdracht-account-4-drie-themas.md (scheidsrechter: Replay Booth, The Standings, Match Report; 4 vragen) · zo 29 nov 02:14
 KLAAR: nieuw Instagram-account account 3 bestaat (Andries zelf); vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31 · vr 20 nov 16:54
 KLAAR: Instagram account 3 definitief uitgeschakeld; advies "nu geen nieuw account, na zo 29 nov opnieuw beslissen" in docs/manager/instagram-account-3-nieuw.md; keuze bij Andries; jesse-30 · vr 20 nov 16:53
