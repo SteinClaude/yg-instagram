@@ -12,7 +12,7 @@
 > - Wat moet het opleveren? *"Portfolio"*
 > - Bestaat het profiel al? *"Ja, het bestaat al"*
 >
-> Dit vervangt de opzetten met video en stem (YouTube, de scheidsrechter, geld via YouTube). De status blijft **niet uitvoeren** tot Andries letterlijk "start" zegt.
+> Dit vervangt de opzetten met video en stem (YouTube, de scheidsrechter, geld via YouTube). De uitwerking staat in `opdracht-account-4-artworks.md` (ter beslissing, 6 vragen). De status blijft **niet uitvoeren** tot Andries letterlijk "start" zegt.
 
 > **Achterhaald (zie hierboven): zo 29 nov 2026 ±01:00: account 4 krijgt 3 thema's.** Andries wil een YouTube-kanaal en een Instagram-account met 3 soorten filmpjes, zoals kanaal 1 meerdere reeksen heeft, en het doel is geld via YouTube. De uitwerking staat in `opdracht-account-4-drie-themas.md` (ter beslissing, 4 vragen). De status blijft: **niet uitvoeren** tot Andries "start" zegt.
 

@@ -1,5 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
+KLAAR: uitwerking account 4 als Instagram-profiel met digitale artworks ter beslissing: docs/manager/opdracht-account-4-artworks.md (Coral, Pendulum, Weave; 6 vragen; niet uitvoeren tot "start") · zo 29 nov 18:11
 KLAAR: besluitvragen A–F van de meeting beantwoord en vastgelegd in docs/manager/meeting-2026-11-29.md; keurlijst en account 4 bijgewerkt; jesse-32 t/m jesse-35; nieuwe vragen: YL en F, lat account 3 · zo 29 nov 16:28
 KLAAR: meeting YG-Social (eva-meeting-social-1): docs/manager/meeting-2026-11-29.md, cijfers, verbeterpunten en besluitvragen A–F; aan Andries voorgelegd, antwoorden open · f90f813 · zo 29 nov 15:57
 KLAAR: account 4 met 3 thema's ter beslissing: docs/manager/opdracht-account-4-drie-themas.md (scheidsrechter: Replay Booth, The Standings, Match Report; 4 vragen) · zo 29 nov 02:14
