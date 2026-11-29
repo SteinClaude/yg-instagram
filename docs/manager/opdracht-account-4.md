@@ -12,7 +12,7 @@
 > - Wat moet het opleveren? *"Portfolio"*
 > - Bestaat het profiel al? *"Ja, het bestaat al"*
 >
-> Dit vervangt de opzetten met video en stem (YouTube, de scheidsrechter, geld via YouTube). De uitwerking staat in `opdracht-account-4-artworks.md` (ter beslissing, 6 vragen). De status blijft **niet uitvoeren** tot Andries letterlijk "start" zegt.
+> Dit vervangt de opzetten met video en stem (YouTube, de scheidsrechter, geld via YouTube). De uitwerking staat in `opdracht-account-4-artworks.md`. Andries beantwoordde de 6 vragen op zo 29 nov ±17:35–18:48: reeksen *"passend biji yg digital"* · *"yg digital doet veel meer als aleen websites voor ondernemers."* · vakken *"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"* · band *"Bio én elk bijschrift (Recommended)"* · klank *"Eigen tonen (Recommended)"* · start *"Ma 14 dec (Recommended)"* · kunstenaar *"Open schuilnaam (Recommended)"* · maker *"Nieuw crewlid (Recommended)"* · naamcheck *"Nee, niet nodig"*. Dus: vier reeksen (Coral, Trace, Rule, Weave), eerste post ma 14 dec, een nieuw crewlid als maker. De status blijft **niet uitvoeren** tot Andries letterlijk "start" zegt.
 
 > **Achterhaald (zie hierboven): zo 29 nov 2026 ±01:00: account 4 krijgt 3 thema's.** Andries wil een YouTube-kanaal en een Instagram-account met 3 soorten filmpjes, zoals kanaal 1 meerdere reeksen heeft, en het doel is geld via YouTube. De uitwerking staat in `opdracht-account-4-drie-themas.md` (ter beslissing, 4 vragen). De status blijft: **niet uitvoeren** tot Andries "start" zegt.
 

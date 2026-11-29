@@ -4,6 +4,17 @@
 
 **Jesse, manager YG-Social · zo 29 nov 2026.** Dit is een openbare repo. Daarom staan hier geen naam van de kunstenaar, geen handle en geen bedragen. Ik schrijf "de kunstenaar" en "account 4".
 
+> **Beslist door Andries, zo 29 nov 2026 ±17:35–18:47** (vragenknoppen in de sessie van Jesse, letterlijk):
+> - Reeksen: *"passend biji yg digital"*; daarna: *"yg digital doet veel meer als aleen websites voor ondernemers."*; welke vakken: *"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"* → **vier reeksen, één per vak**
+> - Band met YG Digital: *"Bio én elk bijschrift (Recommended)"*
+> - Klank: *"Eigen tonen (Recommended)"* (uitzondering op de muziekregel, alleen voor account 4)
+> - Eerste post: *"Ma 14 dec (Recommended)"*
+> - De kunstenaar: *"Open schuilnaam (Recommended)"*
+> - Maker: *"Nieuw crewlid (Recommended)"*
+> - Naam en handle op internet nazoeken: *"Nee, niet nodig"*
+>
+> Dit stuk is daarop aangepast. Een antwoord is nog geen start: alles wacht op "start".
+
 **Besluit van Andries** (zo 29 nov 2026 ±17:18, brainstorm in de sessie van Jesse; letterlijk in `opdracht-account-4.md`):
 - account 4 komt alleen op Instagram;
 - het wordt een profiel met digitale artworks uit eigen code;
@@ -17,34 +28,38 @@ Dit stuk komt uit een workflow van 7 hulpen (onderzoek, twee opzetten, synthese 
 
 ## 1. In het kort
 
-1. Account 4 toont kunst uit eigen code, in drie vaste reeksen: **Coral** (groei), **Pendulum** (lijn) en **Weave** (tegels).
-2. In elke post zie je het werk ontstaan: een Reel van ±15 s met eigen klank uit code (vraag 3), zonder stem of tekst in beeld.
+1. Account 4 toont kunst uit eigen code, in vier vaste reeksen, één per vak van YG Digital: **Coral** (websites en webshops), **Trace** (software en apps), **Rule** (AI en automatisering) en **Weave** (huisstijl en social).
+2. In elke post zie je het werk ontstaan: een Reel van ±15 s met eigen tonen uit code (beslist), zonder stem of tekst in beeld.
 3. We beginnen met alleen Reels, want die kan de automaat nu al plaatsen. Carrousels komen erbij zodra de automaat ze aankan.
-4. We bouwen rustig op: 3 posts per week (ma, wo, vr om 19:00), hoogstens 1 per dag, alleen via de automaat en nooit in Chrome.
-5. De kunstenaar is een open schuilnaam: geen gezicht en geen levensverhaal (vraag 5). De band met YG Digital staat in de bio én kort in elk bijschrift (vraag 2).
-6. Eerste post op zijn vroegst ma 14 dec: na twee weken zonder melding op het nieuwe Instagram-account van account 3 (vraag 4).
+4. We bouwen rustig op: 4 posts per week (ma, wo, vr, zo om 19:00; één per reeks), hoogstens 1 per dag, alleen via de automaat en nooit in Chrome.
+5. De kunstenaar is een open schuilnaam: geen gezicht en geen levensverhaal. De band met YG Digital staat in de bio én kort in elk bijschrift (beide beslist).
+6. Eerste post ma 14 dec, na twee weken zonder melding op het nieuwe Instagram-account van account 3 (beslist). De maker wordt een nieuw crewlid (beslist).
 
 ---
 
-## 2. De 3 reeksen
+## 2. De 4 reeksen
 
-| | **Coral** (groei) | **Pendulum** (lijn) | **Weave** (tegels) |
-|---|---|---|---|
-| Code | 4C01, 4C02 … | 4P01, 4P02 … | 4W01, 4W02 … |
-| Wat je ziet | Een patroon dat uit een paar stippen uitgroeit tot koraal of doolhof | Eén doorlopende lijn, getekend door een pen aan twee slingers | Tegels met kwartcirkels die samen lange slingerpaden vormen |
-| Techniek | Reactie-diffusie (Gray-Scott), in pixels | Harmonograaf, vector (SVG) | Truchet-tegels, vector (SVG) |
-| Ontstaan in de Reel | Het patroon vertakt en vult het vlak | De penpunt tekent. De figuur draait en krimpt | Een golf draait de tegels op hun plek. Daarna loopt een licht langs het langste pad |
-| Laat zien voor YG Digital | Texturen voor achtergronden en het grote beeld bovenaan een website | Lijnmerken en emblemen, scherp op elk formaat | Naadloze patronen voor websites en huisstijl |
-| Vakplaat (fase 2, in de carrousel) | "Same rule, three screens": dezelfde regel in 16:9, 1:1 en 9:16 | "One line, sharp at 6x": een detail 6x ingezoomd, nog steeds scherp | "Repeats without a seam": het werk 3x3 herhaald, zonder naad |
-| Palet | Pruim, perzik, oudroze | Dennengroen, zeegroen, salie, abrikoos | Inktblauw, lichtgrijs, oker |
-| Dag (week 1–2) | Maandag 19:00 | Woensdag 19:00 | Vrijdag 19:00 |
+| | **Coral** (groei) | **Trace** (sporen) | **Rule** (regel) | **Weave** (tegels) |
+|---|---|---|---|---|
+| Vak van YG Digital | Websites en webshops | Software en apps | AI en automatisering | Huisstijl en social |
+| Code | 4C01, 4C02 … | 4T01, 4T02 … | 4R01, 4R02 … | 4W01, 4W02 … |
+| Wat je ziet | Een patroon dat uit een paar stippen uitgroeit tot koraal of doolhof | Lijnen die als sporen op een printplaat van punt naar punt lopen, zonder elkaar te raken | Een raster van cellen dat één "mier" met één regel beschildert: eerst chaos, dan ineens orde | Tegels met kwartcirkels die samen lange slingerpaden vormen |
+| Techniek | Reactie-diffusie (Gray-Scott), in pixels | Routering op een raster met bochten van 45°, vector (SVG) | Turmieten (de mier van Langton en varianten), cellen | Truchet-tegels, vector (SVG) |
+| Ontstaan in de Reel | Het patroon vertakt en vult het vlak | De sporen groeien tegelijk vanuit hun beginpunt; daarna loopt een signaal langs de langste verbinding | De mier loopt; na duizenden stappen ontstaat uit de chaos een vaste vorm | Een golf draait de tegels op hun plek. Daarna loopt een licht langs het langste pad |
+| Laat zien voor YG Digital | Texturen voor achtergronden en het grote beeld bovenaan een website of webshop | Systemen die verbinden: wat software en apps achter het scherm doen | Eén regel die zelf doorwerkt: wat automatisering en AI doen | Naadloze patronen voor huisstijl, verpakking en social |
+| Vakplaat (fase 2, in de carrousel) | "Same rule, three screens": hetzelfde werk in 16:9, 1:1 en 9:16 | "Sharp at 6x": een detail 6x ingezoomd, nog steeds scherp | "Step 1 · 5,000 · 12,000": drie momenten van dezelfde regel naast elkaar | "Repeats without a seam": het werk 3x3 herhaald, zonder naad |
+| Palet | Pruim, perzik, oudroze | Dennengroen, zeegroen, salie, koper | Antraciet, ivoor, leisteen, goud | Inktblauw, lichtgrijs, oker |
+| Dag (week 1–2) | Maandag 19:00 | Woensdag 19:00 | Vrijdag 19:00 | Zondag 19:00 |
 
-**Waarom deze drie** (de keuze tussen de twee opzetten):
+**Waarom deze vier:**
+- **Eén reeks per vak.** Andries koos vier vakken van YG Digital (*"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"*). Elke reeks laat er één zien, als kunst en niet als aanbod.
+- **Pendulum valt af.** Die reeks (een lijn van een pen aan twee slingers) past bij geen van de vier vakken als eigen reeks. De lijn kan later terugkomen als beeldmerk binnen Weave.
+- **Rule in de kleuren van YG Digital.** Antraciet, ivoor en goud knipogen naar de huisstijl, zonder logo, letters of medaillon. Zo lijkt account 4 niet op het account van YG Digital HQ.
 - **De technieken uit "groei eerst".** Reactie-diffusie, de harmonograaf en truchet-tegels zijn van niemand.
-- **De naam Coral.** In "groei eerst" heette deze reeks Bloom. Dat is al de naam van een bekend generatief werk van Brian Eno en Peter Chilvers (een app uit 2008 waarin beelden groeien onder losse tonen), en dat lijkt te veel op deze reeks. Ook Coral, Pendulum en Weave zijn nog niet nagekeken op botsingen; dat doe ik vóór de bio ter keuring gaat.
+- **De naam Coral.** In "groei eerst" heette deze reeks Bloom. Dat is al de naam van een bekend generatief werk van Brian Eno en Peter Chilvers (een app uit 2008 waarin beelden groeien onder losse tonen), en dat lijkt te veel op deze reeks. Ook Coral, Trace, Rule en Weave zijn nog niet nagekeken op botsingen; dat doe ik vóór de bio ter keuring gaat.
 - **Field valt af.** Field is de reeks met stromingslijnen uit "drie vakken". Die ligt het dichtst bij bekende reeksen van levende kunstenaars, zoals Fidenza. Dat geeft meer stijlrisico en meer keurwerk.
 - **Uit "drie vakken" de vakplaat.** Die laat zien waar het werk voor dient, zonder reclame.
-- **Ook uit "drie vakken" de paletten.** Die wijken bewust af van kanaal 1 en van YG Digital HQ. In "groei eerst" stond Pendulum op warm wit, en dat lag te dicht bij het crème papier van kanaal 1.
+- **Ook uit "drie vakken" de paletten.** Die wijken bewust af van kanaal 1 en van YG Digital HQ. Warm wit vermijden we: dat ligt te dicht bij het crème papier van kanaal 1.
 - **Codes met een 4 ervoor.** Dan zie je meteen dat een werk van account 4 is. Een code met alleen een W kun je verwarren met kanaal 2 (W08).
 - **Het patroon van sterke accounts.** Die werken met een vast ritme, klein werk en laten het proces zien [29]. Hun beeld nemen we niet over, alleen de opbouw.
 
@@ -67,20 +82,23 @@ Seed 48213 · A YG Digital project
 #generativeart #creativecoding #reactiondiffusion #codeart
 ```
 
-### Voorbeeld Pendulum 001 · code 4P01 · zaadje 20917
+### Voorbeeld Trace 001 · code 4T01 · zaadje 20917
 
-- **Beeld:** één lijn van ±24.000 punten, getekend door een virtuele pen aan twee slingers. De slingers bewegen in verhouding 3:2, met een kleine afwijking. Daardoor draait de figuur langzaam en krimpt hij naar het midden.
-- **Maat:** de figuur is 900 px breed. Het midden ligt op 46 % van de hoogte van het werkvlak. De lijn is 2,5 px dik en heeft ronde uiteinden.
-- **Palet:** grond #0F2420 (dennengroen). De lijn verloopt van #5FA08A (zeegroen) naar #CFE3D6 (licht salie). De penpunt is een stip van 10 px in #F2994A (abrikoos). In het laatste beeld is de stip weg.
-- **Klank:** twee tonen in dezelfde verhouding als de figuur (330 en 220 Hz), met dezelfde kleine afwijking. Je hoort een trage zweving. Het volume neemt af met de slinger. Je hoort dus de code die je ziet.
-- **Rekentijd:** naar verwachting minder dan 1 min. Dat is een aanname, want resvg is nog niet gemeten.
+- **Beeld:** een raster van 54 x 72 vakjes van 20 px. Vanuit ±40 beginpunten (kleine ronde eilandjes) lopen sporen met alleen rechte stukken en bochten van 45°. Een spoor stopt bij een ander eilandje of als het geen ruimte meer heeft. Sporen raken elkaar nooit; dat houdt een bezettingsraster bij.
+- **Lijnen:** 6 px dik met ronde hoeken, eilandjes van 14 px met een gat. Alles is vector, dus scherp op elk formaat.
+- **Palet:** grond #0F2420 (dennengroen). Sporen #5FA08A (zeegroen) en #CFE3D6 (licht salie). Het signaal en de eilandjes van de langste verbinding in #C8834B (koper).
+- **Ontstaan:**
+  - alle sporen groeien tegelijk, een paar vakjes per beeld;
+  - als alles ligt, loopt een lichtje (het signaal) langs de langste verbinding, van begin tot eind.
+- **Klank (eigen tonen):** een zachte tik bij elke bocht; bij elke verbinding die sluit een korte toon. Het signaal krijgt een lange, stijgende toon.
+- **Rekentijd:** naar verwachting minder dan 1 min (aanname; vector, de maker meet het in de proef).
 - **Bijschrift:**
 ```
-Pendulum 001
-One sage-green line slowly spiralling inward.
-Two swinging pendulums, one pen, ratio 3:2.
+Trace 001
+Sage-green traces on deep pine, one copper signal.
+40 points, 45-degree turns, no crossings.
 Seed 20917 · A YG Digital project
-#generativeart #creativecoding #harmonograph #codeart
+#generativeart #creativecoding #codeart #generative
 ```
 
 ### Voorbeeld Weave 001 · code 4W01 · zaadje 77104
@@ -112,27 +130,45 @@ Seed 77104 · A YG Digital project
 #generativeart #creativecoding #truchet #codeart
 ```
 
+### Voorbeeld Rule 001 · code 4R01 · regel RL
+
+- **Beeld:** een raster van 180 x 240 cellen van 6 px. Eén mier begint in het midden. De regel: op een lichte cel draait ze rechtsaf, op een donkere linksaf; ze keert de kleur van de cel om en stapt door. Dat is de mier van Langton (1986).
+- **Wat er gebeurt:** ±10.000 stappen lang lijkt het chaos. Daarna bouwt de mier ineens een rechte "snelweg" die zich eindeloos herhaalt. Eén regel, en het systeem vindt zelf orde: dat is het verhaal van automatisering.
+- **Latere werken:** varianten met meer kleuren (bijvoorbeeld RLR of LLRR) en soms twee mieren. Welke regels mooie vormen geven, test de maker; elk werk krijgt de regel als naam.
+- **Palet:** grond #1B1D22 (antraciet), cellen #E8E4D8 (ivoor) en #7A8CA3 (leisteen), de mier en de snelweg in #D9B44A (goud).
+- **Ontstaan:** eerst langzaam (je ziet de mier lopen), dan steeds sneller, tot honderden stappen per beeld. Als de snelweg begint, vertraagt het beeld even.
+- **Klank (eigen tonen):** elke kleur een toon uit een vijftonige toonladder, heel zacht; de stappen worden een ruisend tapijt. Bij de snelweg komt één heldere toon die blijft.
+- **Rekentijd:** naar verwachting enkele seconden tot ±1 min (aanname; cellen zijn goedkoop te rekenen).
+- **Bijschrift:**
+```
+Rule 001 · RL
+Gold and ivory cells on charcoal; chaos, then a straight road.
+One ant, one rule: right on light, left on dark.
+A YG Digital project
+#generativeart #creativecoding #langtonsant #codeart
+```
+
 ### Stijlen die we vermijden
 
 In Nederland is een stijl niet beschermd, een concreet werk wel [21]. Onze regel is strenger: een portfolio dat op een bekende kunstenaar lijkt, schaadt YG Digital. We gebruiken ook geen code of paletten van anderen.
 
 | Bekend werk | Kenmerk | Raakt | Onze regel |
 |---|---|---|---|
-| Fidenza (Tyler Hobbs) | Dikke gebogen banden langs een stromingsveld, die elkaar niet raken | Pendulum | Eén dunne lijn, geen banden |
-| Ringers (Dmitri Cherniak) | Een touw om pinnen | Pendulum | Geen pinnen of touwvormen |
-| Chromie Squiggle (Erick Calderon) | Eén dikke kronkel met regenboogverloop | Pendulum | Dunne lijn, eigen palet, geen regenboog |
+| Fidenza (Tyler Hobbs) | Dikke gebogen banden langs een stromingsveld, die elkaar niet raken | Trace | Eén dunne lijn, geen banden |
+| Ringers (Dmitri Cherniak) | Een touw om pinnen | Trace | Geen pinnen of touwvormen |
+| Chromie Squiggle (Erick Calderon) | Eén dikke kronkel met regenboogverloop | Trace | Dunne lijn, eigen palet, geen regenboog |
 | Substrate (Jared Tarbell) | Lijnen die doorgroeien en haaks aftakken | Weave, Coral | Bogen en koraal, geen haakse scheuren |
-| Inconvergent (Anders Hoff) | Dichte zwart-witte lijnwebben uit groei | Coral, Pendulum | Altijd kleur, nooit alleen zwart-wit |
+| Inconvergent (Anders Hoff) | Dichte zwart-witte lijnwebben uit groei | Coral, Trace | Altijd kleur, nooit alleen zwart-wit |
 | Refik Anadol | Vloeiende, kleurige wolken van deeltjes | Coral | Geen deeltjeswolken |
-| Bridget Riley | Zwart-witte golvende strepen die lijken te trillen | Pendulum, Weave | Geen evenwijdige trillende strepen |
-| Platenhoes met pulsardata | Gestapelde witte bergkamlijnen op zwart | Pendulum | Geen gestapelde lijnen |
+| Bridget Riley | Zwart-witte golvende strepen die lijken te trillen | Trace, Weave | Geen evenwijdige trillende strepen |
+| Platenhoes met pulsardata | Gestapelde witte bergkamlijnen op zwart | Trace | Geen gestapelde lijnen |
 | Stippenraster (Hirst; Kusama) | Gelijke stippen in een regelmatig raster | Coral | Koraal of doolhof, nooit losse stippen in een raster |
 
 - Riley heeft in 2026 nog tentoonstellingen [24].
 - Kusama is op 14 aug 2026 overleden [23]. Haar stippen vermijden we toch.
 - Of de anderen nog leven, is niet per persoon nagekeken.
 - De bron voor de platenhoes en het stippenraster is niet nagekeken (aanname).
-- De namen Coral, Pendulum en Weave zijn ook nog niet nagekeken op botsingen.
+- De namen Coral, Trace, Rule en Weave zijn ook nog niet nagekeken op botsingen. Dat doe ik vóór de bio ter keuring gaat (alleen de reeksnamen; de naam van het profiel kijk ik niet na, zei Andries).
 
 ---
 
@@ -140,17 +176,17 @@ In Nederland is een stijl niet beschermd, een concreet werk wel [21]. Onze regel
 
 ### 3.1 Techniek
 
-Het maken kan met wat er al is: Node, @resvg/resvg-js, sharp en ffmpeg. Het patroon komt uit `gereedschap/short.cjs` en `gereedschap/short/geluid.cjs`. Nieuw te maken: de drie generatoren en een eigen rasterproef (zie punt 8).
+Het maken kan met wat er al is: Node, @resvg/resvg-js, sharp en ffmpeg. Het patroon komt uit `gereedschap/short.cjs` en `gereedschap/short/geluid.cjs`. Nieuw te maken: de vier generatoren en een eigen rasterproef (zie punt 8).
 
 | Stap | Wat | Waarmee |
 |---|---|---|
 | 1. Zaadje | Elk werk start met een zaadje en vaste parameters. Hetzelfde zaadje geeft precies hetzelfde werk | Node |
-| 2. Rekenen | Coral rekent in pixels (Float32Array). Pendulum en Weave zijn vector (SVG) | Node, resvg |
+| 2. Rekenen | Coral rekent in pixels (Float32Array), Rule in cellen. Trace en Weave zijn vector (SVG) | Node, resvg |
 | 3. Beelden | Per beeld tekent de maker alleen wat nieuw is, in een vaste buffer. Een volle SVG per beeld wordt steeds trager. Meer kernen kan via worker_threads, want resvg tekent synchroon | resvg |
 | 4. Video | De ruwe beelden gaan via stdin naar ffmpeg, zoals in short.cjs (r. 609–626). Er komen geen losse PNG's op schijf | ffmpeg: libx264, preset slow, crf 18, maxrate 6M met bufsize 12M (zonder bufsize negeert libx264 de maxrate), yuv420p, +faststart, 30 fps |
 | 5. Klank | Eigen klank, zie 3.3 | ffmpeg en Node |
 | 6. Omslag | Het laatste beeld, als JPEG van 1080x1920 | sharp |
-| 7. Still | Pendulum en Weave: getekend op 2x (2160x2700) en verkleind naar JPEG sRGB 1080x1350. Coral: uit dezelfde berekening als de Reel (een ander rooster geeft een ander patroon). Voor het archief en later voor de carrousel | sharp |
+| 7. Still | Trace en Weave: getekend op 2x (2160x2700) en verkleind naar JPEG sRGB 1080x1350. Coral: uit dezelfde berekening als de Reel (een ander rooster geeft een ander patroon). Voor het archief en later voor de carrousel | sharp |
 | 8. Werkkaart | `werk.json`: zaadje, parameters, commit, palet en stijlregel ("lijkt niet op …") | — |
 
 **Valkuilen van resvg** (uit eerder werk, `short/beweging.cjs` en `docs/stand/manon.json`):
@@ -185,9 +221,9 @@ Waarom Reels: een Reel haalt 36 % meer bereik dan een carrousel [2]. Een account
 - **Achtergrond:** één effen kleur, ook boven en onder het werkvlak.
 - **Nooit in beeld:** tekst, handtekening, logo, rand, gezicht, figuur of vertelstem. Zo blijft account 4 los van kanaal 1, kanaal 2 en account 3 (besluit B).
 
-### 3.3 Eigen geluid (vraag 3: een uitzondering op de muziekregel)
+### 3.3 Eigen geluid (beslist: eigen tonen, een uitzondering op de muziekregel)
 
-**Let op:** de tonen, tokkels en akkoorden hieronder zijn muziek, ook al komen ze uit code. De staande regel is: muziek alleen uit de gratis bibliotheek van het platform. `geluid.cjs` maakt daarom alleen klank zonder toonhoogte (tik, ruis, galm). Eigen tonen op account 4 zijn dus een uitzondering die Andries moet geven (vraag 3).
+**Let op:** de tonen, tokkels en akkoorden hieronder zijn muziek, ook al komen ze uit code. De staande regel is: muziek alleen uit de gratis bibliotheek van het platform. `geluid.cjs` maakt daarom alleen klank zonder toonhoogte (tik, ruis, galm). Andries gaf die uitzondering voor account 4: *"Eigen tonen (Recommended)"* (zo 29 nov). Voor de andere kanalen blijft de regel.
 
 - **Muziek uit de bibliotheek kan niet via onze automaat.** De Audio API van Instagram werkt alleen met Facebook Login en een gekoppelde Facebook-pagina [6]. Onze automaat werkt met Instagram Login.
 - **Een geluidsspoor is altijd nodig.** `inplannen.cjs` eist AAC. Zonder klank wordt dat een stil spoor.
@@ -205,29 +241,26 @@ Waarom Reels: een Reel haalt 36 % meer bereik dan een carrousel [2]. Een account
 
 ### 4.1 Raster
 
-- **Vaste volgorde:** Coral, Pendulum, Weave, en dan weer Coral.
-  - Bij elke nieuwe post schuift alles een plek op.
-  - Toch blijft elke kolom één reeks (eigen rekensom).
-  - Elke kolom heeft een eigen grondkleur: pruim, dennengroen of inktblauw.
-- **Valt een werk uit,** dan wacht de volgende in de volgorde. We slaan nooit een reeks over, want dan raken de kolommen gemengd.
-- **Vastzetten:** bij de start niets. Wil Andries later toch iets vastzetten, dan alleen drie posts die direct na elkaar kwamen (één ronde). Andere vastgezette posts mengen de kolommen.
-  - Dat is mijn rekensom, en die is niet getoetst.
-  - Een vastgezette post verdwijnt van zijn oude plek [27].
+- **Vaste volgorde:** Coral, Trace, Rule, Weave, en dan weer Coral.
+  - Met vier reeksen en drie kolommen loopt elke reeks schuin door het raster; één kolom per reeks kan dus niet.
+  - Elke reeks heeft wel een eigen grondkleur (pruim, dennengroen, antraciet, inktblauw), zodat je de vier vakken in één blik ziet.
+- **Valt een werk uit,** dan wacht de volgende in de volgorde. We slaan nooit een reeks over.
+- **Vastzetten:** bij de start niets. Een vastgezette post verdwijnt van zijn oude plek [27].
 - **Formaat:** via de API kan hoogstens 4:5 (1080x1350) [4]. 3:4 kan alleen in de app. Daarom staat de kern van het werk in het midden: in de tegel valt ±34 px per kant weg.
 
 ### 4.2 Profielfoto en bio
 
 - **Profielfoto:** een uitsnede van Weave 001. Geen gezicht, geen persoon.
-- **Bio (voorstel, Engels, 122 van de 150 tekens met de regelovergangen):**
+- **Bio (voorstel, Engels, ±125 van de 150 tekens met de regelovergangen):**
 ```
 Art made with code. Watch each piece unfold.
-Three series: Coral · Pendulum · Weave
+Four series: Coral · Trace · Rule · Weave
 A generative art project by YG Digital
 ```
-(De lengte telt opnieuw na de naamcheck.)
+(De maker telt de lengte na; hoogstens 150 tekens.)
 - **Waarom deze woorden:** "project" in plaats van "studio project", omdat dat eenvoudig is en klopt. "Made with code" klopt ook. "Handmade" of "no AI" klopt niet (zie punt 5).
 - **Keuring:** als "bio OK account 4 IG". Daarna vult Andries bio en profielfoto **in één keer** in, op de telefoon.
-- **Naam en handle** blijven zoals ze zijn, met één uitzondering: blijkt vóór de eerste post dat de naam van een bestaande kunstenaar is, dan beslist Andries over één wijziging, voordat er iets geplaatst is (zie punt 5). Daarna nooit meer.
+- **Naam en handle** blijven zoals ze zijn. We wijzigen ze nooit meer.
 
 ### 4.3 Hooglichten
 
@@ -264,7 +297,7 @@ A generative art project by YG Digital
 
 ## 5. De verzonnen kunstenaar: eerlijk en binnen de regels (advies)
 
-**Advies:** maak de kunstenaar een open schuilnaam, geen nagespeelde persoon. Andries koos "een verzonnen kunstenaar"; hoe ver die persoon gaat (alleen een naam, of ook een eigen verhaal en stem), is een wat-keuze en staat als vraag 5 onderaan.
+**Advies:** maak de kunstenaar een open schuilnaam, geen nagespeelde persoon. Andries koos "een verzonnen kunstenaar", en daarna de open schuilnaam: *"Open schuilnaam (Recommended)"*.
 
 | Wel | Niet |
 |---|---|
@@ -280,7 +313,7 @@ A generative art project by YG Digital
 *"Every piece is rendered by our own code; we write that code with the help of AI tools."*
 
 **Waarom zo:**
-- **Schuilnaam:** Instagram staat een schuilnaam toe. Je mag niemand nadoen, en je gegevens moeten kloppen [10]. De naam mag dus niet van een bestaande kunstenaar zijn. Dat kijk ik na vóór de koppeling (stap 0 in 7.4), op internet, als Andries dat goedvindt. Botst de naam, dan is één wijziging nu, vóór de eerste post, de enige uitzondering op "nooit wijzigen" (Meta ziet herhaalde naamswijzigingen als signaal [11]); dat beslist Andries. De naam komt nooit in de repo.
+- **Schuilnaam:** Instagram staat een schuilnaam toe. Je mag niemand nadoen, en je gegevens moeten kloppen [10]. De naam mag dus niet van een bestaande kunstenaar zijn. Op de vraag of ik dat op internet mag nazoeken, zei Andries: *"Nee, niet nodig"*. Er komt dus geen naamcheck. De naam komt nooit in de repo.
 - **Nep-identiteit:** Meta noemt misleidende profielinformatie en stockfoto's als tekenen van een nep-identiteit [11].
 - **AI-label op het profiel:** sinds 31 aug 2026 bestaat het label "AI-generated profile", voor accounts waarvan de persoon met AI is gemaakt. Zonder dat label krijgt zo'n account minder bereik [8]. Zonder AI-persoon geldt het label niet.
 - **AI-label op de posts:** Meta eist een label alleen bij fotorealistische video of echt klinkend geluid [7]. Abstracte kunst uit code valt daar niet onder. De parameter `is_ai_generated` blijft dus uit.
@@ -288,7 +321,7 @@ A generative art project by YG Digital
 - **Reclame:** zodra het profiel YG Digital helpt, is het commerciële communicatie.
   - Een "onafhankelijke" kunstenaar die stil voor YG Digital werkt, raakt aan de zwarte lijst van de EU-richtlijn (bijlage I punt 22, art. 6:193g BW) en aan art. 7(2) [17].
   - Een relevante relatie moet *in de uiting zelf* staan (RSM 2022: "dient dat uitdrukkelijk in de uiting te worden vermeld") [18].
-  - Een Reel bereikt vooral niet-volgers, en die zien de bio niet. De bio alleen is dus niet genoeg. Daarom staat "A YG Digital project" ook in elk bijschrift (vraag 2). Kanaal 1 doet iets vergelijkbaars met het watermerk van YG Digital in elke video (sinds 15 nov).
+  - Een Reel bereikt vooral niet-volgers, en die zien de bio niet. De bio alleen is dus niet genoeg. Daarom staat "A YG Digital project" ook in elk bijschrift (beslist). Kanaal 1 doet iets vergelijkbaars met het watermerk van YG Digital in elke video (sinds 15 nov).
 - **Tussen bedrijven:** de klanten van YG Digital zijn ondernemers. Een verzonnen persoon met verzonnen kwaliteiten die diensten helpt verkopen, kan onder art. 6:194 BW vallen [31].
 - **AI-verordening:** vaste code die regels uitvoert, valt volgens de richtsnoeren waarschijnlijk buiten de definitie van een AI-systeem [30].
   - Dat is **mijn lezing**.
@@ -303,11 +336,11 @@ A generative art project by YG Digital
 
 | Wat | Waarom |
 |---|---|
-| Het raster als etalage: drie kolommen, elke kolom een vaardigheid | Een bezoeker ziet in één blik wat er kan |
+| Het raster als etalage: vier reeksen, elk een vak van YG Digital | Een bezoeker ziet in één blik wat er kan |
 | De vakplaat in de carrousel (fase 2) | Bewijs zonder reclame: werkt op elk scherm, blijft scherp, herhaalt zonder naad |
 | Alleen eigen, nieuw werk, nooit iets opnieuw geplaatst | Sinds 30 apr 2026 beveelt Instagram accounts met vooral niet-origineel werk niet meer aan [9] |
 | Een archief buiten Instagram: elk werk met `werk.json` in git, plus een still op 2x | Accounts kunnen zomaar verdwijnen, zoals in de golf van juni 2025 [15] |
-| Werken exact opnieuw maken, ook groter. Pendulum en Weave zijn vector | Klaar voor later gebruik. Bij Coral geeft een ander formaat een verwant patroon, dus de still op 2x bewaren we |
+| Werken exact opnieuw maken, ook groter. Trace en Weave zijn vector | Klaar voor later gebruik. Bij Coral geeft een ander formaat een verwant patroon, dus de still op 2x bewaren we |
 | Elke maand één contactblad met alle werken, per reeks | Zo kan Andries de etalage ook buiten Instagram laten zien |
 | Later een eigen portfoliopagina | Een aparte wat-vraag, met een go voor de deploy en geen kosten zonder OK |
 
@@ -349,7 +382,7 @@ A generative art project by YG Digital
 
 | Fase | Wanneer | Wat | Per week |
 |---|---|---|---|
-| 1 | Week 1–2 (de proef, punt 10) | Alleen Reels: ma Coral, wo Pendulum, vr Weave, om 19:00 | 3 |
+| 1 | Week 1–2 (de proef, punt 10) | Alleen Reels: ma Coral, wo Trace, vr Rule, zo Weave, om 19:00 | 4 |
 | 1b | Vanaf week 3, als de proef slaagt | Nog steeds Reels. De volgorde loopt door, de dag per reeks schuift dan op | Hoogstens 5 (ma–vr) |
 | 2 | Zodra de automaat carrousels kan | Elke week 1 Reel (om de beurt per reeks), de rest carrousels van 5 platen | 3 tot 5 |
 
@@ -369,16 +402,18 @@ A generative art project by YG Digital
 
 ### 7.3 De eerste twee weken
 
-Week 1 is de eerste week na de koppeling. Die valt op zijn vroegst op ma 14 dec (advies bij vraag 4).
+Week 1 begint op ma 14 dec (*"Ma 14 dec (Recommended)"*), als alles dan gekeurd en gekoppeld is.
 
 | Week | Dag | Code | Werk | Vorm |
 |---|---|---|---|---|
-| 1 | ma 19:00 | 4C01 | Coral 001 | Reel |
-| 1 | wo 19:00 | 4P01 | Pendulum 001 | Reel |
-| 1 | vr 19:00 | 4W01 | Weave 001 | Reel |
-| 2 | ma 19:00 | 4C02 | Coral 002 | Reel |
-| 2 | wo 19:00 | 4P02 | Pendulum 002 | Reel |
-| 2 | vr 19:00 | 4W02 | Weave 002 | Reel |
+| 1 | ma 14 dec 19:00 | 4C01 | Coral 001 | Reel |
+| 1 | wo 16 dec 19:00 | 4T01 | Trace 001 | Reel |
+| 1 | vr 18 dec 19:00 | 4R01 | Rule 001 | Reel |
+| 1 | zo 20 dec 19:00 | 4W01 | Weave 001 | Reel |
+| 2 | ma 21 dec 19:00 | 4C02 | Coral 002 | Reel |
+| 2 | wo 23 dec 19:00 | 4T02 | Trace 002 | Reel |
+| 2 | vr 25 dec 19:00 | 4R02 | Rule 002 | Reel |
+| 2 | zo 27 dec 19:00 | 4W02 | Weave 002 | Reel |
 
 **In deze twee weken niet:** verhalen, hooglichten, vastzetten, een link, volgen, liken of reageren. Ook geen wijziging van naam of handle, en niets in bulk.
 
@@ -388,16 +423,16 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 
 | Stap | Wat | Tijd (schatting) |
 |---|---|---|
-| 0 | Jesse kijkt na of de naam en de handle niet van een bestaande kunstenaar zijn (met OK van Andries om dat op internet te zoeken). Andries zegt of er al iets op het profiel staat | ±5 min |
+| 0 | Andries zegt of er al iets op het profiel staat (het bestaat al) | ±1 min |
 | 1 | Nakijken dat het profiel een professioneel account is (maker of bedrijf). Instagram Login werkt zonder Facebook-pagina | ±2 min |
 | 2 | Account 4 de rol van Instagram Tester geven, een sleutel maken en de twee geheimen in GitHub zetten | ±15 min |
 | 3 | De naam en handle van de kunstenaar in de lijst met verboden woorden zetten (`YG_VERBODEN_WOORDEN`, buiten git). Dan glipt de naam nooit in een bijschrift | ±2 min |
 | 4 | Na "bio OK account 4 IG": bio en profielfoto in één keer invullen, op de telefoon | ±3 min |
 
 **Wat Manon of Eva doet, op een tak.** Eva kijkt de tak na, daarna geeft Andries zijn ja voor `main`.
-- **Voor fase 1:** een volledige regel `account-4` in `src/accounts.cjs`: naam, label, kort, geheim, geheimId, codes `/^4[CPW]\d{2}$/`, voorbeeld, keuringen, maker en taal Engels. Ontbreekt een veld (bijvoorbeeld maker), dan geeft `accounts.cjs` bij het laden een fout en staat de automaat voor álle accounts stil. Daarom eerst `node gereedschap/toets-automaat.cjs`, dan pas het ja voor `main`.
+- **Voor fase 1:** een volledige regel `account-4` in `src/accounts.cjs`: naam, label, kort, geheim, geheimId, codes `/^4[CTRW]\d{2}$/`, voorbeeld, keuringen, maker en taal Engels. Ontbreekt een veld (bijvoorbeeld maker), dan geeft `accounts.cjs` bij het laden een fout en staat de automaat voor álle accounts stil. Daarom eerst `node gereedschap/toets-automaat.cjs`, dan pas het ja voor `main`.
 - **Ook voor fase 1:** items van account 4 krijgen hoogstens 5 inhaaluren (nu 18, `inplannen.cjs` r. 528). Een post van 19:00 gaat dan uiterlijk om 24:00 uit of wordt overgeslagen, en schuift nooit naar de volgende dag (besluit F).
-- **De maker:** wie account 4 maakt, staat nog open (vraag 6). Is het een nieuw crewlid, dan zet Eva dat eerst op (eigen repo, regels, de map in het paneel); dat zit in de tijd tot de eerste post.
+- **De maker:** een nieuw crewlid (*"Nieuw crewlid (Recommended)"*). Eva zet dat eerst op (eigen repo, regels, de map in het paneel); dat zit in de tijd tot de eerste post.
 - **Voor fase 2:**
   - in `inplannen.cjs` ook een foto en een carrousel voor account 4, met alt-tekst per plaat;
   - alt-tekst ook bij een losse foto;
@@ -411,19 +446,19 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 
 | Keuring | Wanneer | Wat het dekt | Tijd (schatting) |
 |---|---|---|---|
-| "stijl OK Coral", "stijl OK Pendulum", "stijl OK Weave" | Eén keer, vóór de eerste post | Palet, regel en aanpak van de hele reeks. Per reeks 3 werken met 3 zaadjes, een rasterproef en de vergelijking met de lijst uit punt 2 | ±5 min per reeks |
+| "stijl OK Coral", "stijl OK Trace", "stijl OK Rule", "stijl OK Weave" | Eén keer, vóór de eerste post | Palet, regel en aanpak van de hele reeks. Per reeks 3 werken met 3 zaadjes, een rasterproef en de vergelijking met de lijst uit punt 2 | ±5 min per reeks |
 | "bio OK account 4 IG" | Eén keer | Bio en profielfoto | ±2 min |
 | "pakket OK 4C01" (per code) | Elke week, in één keurlijst | Video, omslag en bijschrift. In fase 2 ook de platen en de alt-tekst | ±3 min per pakket |
 
 - **Eén woord per code.** Mijn voorstel: "pakket OK" dekt ook het bijschrift. Wil Andries het bijschrift apart keuren met "bijschrift OK 4C01", dan kan dat. Dat kost wel een tweede blik.
 - **Eén versie per code.** Het zaadje kiest de maker zelf (een hoe-keuze; de stijl ligt al vast met "stijl OK <reeks>"). Andries ziet per code één versie en zegt "pakket OK 4C01" of "niet OK". Een keuze tussen varianten past niet in het keurmodel (C15) en zou een tweede keurronde kosten.
 - **Op tijd.** De keurlijst voor week n+1 ligt er uiterlijk op vrijdag van week n.
-- **Elk pakket bevat:** `video.mp4`, `omslag.jpg`, `bijschrift.txt`, `werk.json` en `pakket.json` (de kaart voor het paneel), plus een rasterproef. `raster-preview.cjs` werkt alleen voor het profiel van YG Digital HQ (vaste kop en tegels); de maker maakt een eigen script dat de omslagen in 3:4 knipt (y 240–1680) en in de volgorde Coral, Pendulum, Weave zet.
+- **Elk pakket bevat:** `video.mp4`, `omslag.jpg`, `bijschrift.txt`, `werk.json` en `pakket.json` (de kaart voor het paneel), plus een rasterproef. `raster-preview.cjs` werkt alleen voor het profiel van YG Digital HQ (vaste kop en tegels); de maker maakt een eigen script dat de omslagen in 3:4 knipt (y 240–1680) en in de volgorde Coral, Trace, Rule, Weave zet.
 
 | Tijd van Andries | Hoeveel (schatting) |
 |---|---|
-| Eenmalig | ±40 min: koppelen ±22 min, 3x stijl OK ±15 min, bio ±3 min |
-| Per week bij 3 posts | ±10 min keuren |
+| Eenmalig | ±45 min: koppelen ±22 min, 4x stijl OK ±20 min, bio ±3 min |
+| Per week bij 4 posts | ±12 min keuren |
 | Per week bij 5 posts | ±15 min keuren |
 | Cijfers, als de API ze niet geeft | ±2 min per meetblok (ma en do), in de app op de telefoon |
 
@@ -438,7 +473,7 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 | Muziek en stock | Geen | Eigen klank uit code, geen beeld van anderen |
 | Software | Geen | Node, resvg, sharp en ffmpeg staan er al. Een eventueel gratis open-bronpakket (zoals simplex-noise, MIT) is een wijziging in de repo van de maker |
 | Rendertijd | Minuten per week | Zie de tabel hieronder |
-| Tijd van Andries | ±40 min eenmalig, daarna ±10 min per week | Zie punt 8 |
+| Tijd van Andries | ±45 min eenmalig, daarna ±12 min per week | Zie punt 8 |
 | Later mogelijk | Alleen met OK per bedrag | Een eigen portfoliopagina, juridisch advies over licenties |
 
 **Rendertijd op deze pc** (Node 22, ffmpeg met libx264, 16 kernen; NVENC werkt niet, libx264 is ruim genoeg):
@@ -452,14 +487,15 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 | Coral-still | Uit dezelfde berekening als de Reel | — |
 | Klank van 15 s, met galm, loudnorm en AAC | 0,9 s | Gemeten |
 | Slechtste geval bestand: 15 s volle ruis | 15,7 MB bij 8 Mbit/s | Gemeten; dat blijft onder de 25 MB. Met maxrate 6M en bufsize 12M is er extra marge |
-| resvg per beeld (Pendulum, Weave) | Naar verwachting seconden | Aanname, nog niet gemeten. Dit is de eerste proef van de maker |
-| Totaal per week bij 3 Reels | Naar verwachting minder dan 30 min pc-tijd | Schatting |
+| resvg per beeld (Trace, Weave) | Naar verwachting seconden | Aanname, nog niet gemeten. Dit is de eerste proef van de maker |
+| Rule (cellen) per Reel | Naar verwachting seconden tot ±1 min | Aanname |
+| Totaal per week bij 4 Reels | Naar verwachting minder dan 40 min pc-tijd | Schatting |
 
 ---
 
 ## 10. Proef van 2 weken
 
-**Wat:** 6 Reels in 2 weken (punt 7.3). De criteria liggen vast vóór de eerste post.
+**Wat:** 8 Reels in 2 weken (punt 7.3), elke reeks 2 keer. De criteria liggen vast vóór de eerste post.
 
 **Meten zonder Instagram in de browser:**
 - **Proces:** `planning.json` en `gedaan.json` staan in git.
@@ -470,7 +506,7 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 
 | # | Criterium | Lat | Hoe gemeten |
 |---|---|---|---|
-| 1 | Alle posts via de automaat, op de geplande dag en tijd | 6 van 6 | `gedaan.json` |
+| 1 | Alle posts via de automaat, op de geplande dag en tijd | 8 van 8 | `gedaan.json` |
 | 2 | Nooit 2 posts op één dag, nooit een reeks in één keer | 0 keer | `planning.json` en `gedaan.json` |
 | 3 | Geen melding of beperking op account 4 of op een ander Instagram-account van YG-Social | 0 | Andries, in de app, in het meetblok |
 | 4 | Keurtijd van Andries | Hoogstens ±15 min per week | Andries zegt het in het meetblok |
@@ -493,9 +529,9 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 | Uitkomst | Wat er gebeurt |
 |---|---|
 | Een melding (criterium 3) | Niets nieuws inplannen. Andries beslist |
-| Criterium 1, 2 of 4 niet gehaald | Eerst oplossen. Het blijft 3 per week |
+| Criterium 1, 2 of 4 niet gehaald | Eerst oplossen. Het blijft 4 per week |
 | A gehaald, B 2 of 3 | Vanaf week 3 hoogstens 5 per week, hoogstens 1 per dag. Fase 2 zodra de automaat dat kan |
-| A gehaald, B 0 of 1 | Het blijft 3 per week. De maker past de opening of de klank van de zwakste reeks aan. Geen reeks valt af. Een nieuwe proef van 2 weken |
+| A gehaald, B 0 of 1 | Het blijft 4 per week. De maker past de opening of de klank van de zwakste reeks aan. Geen reeks valt af. Een nieuwe proef van 2 weken |
 
 ---
 
@@ -503,7 +539,7 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 
 | Risico | Kans of gevolg | Wat we doen |
 |---|---|---|
-| **Account 4 wordt uitgeschakeld** (het grootste risico) | Account 4 heeft dezelfde eigenaar als het Instagram-account van account 3 dat op 20 nov definitief werd uitgeschakeld, en het nieuwe account van account 3 zit nog in zijn eerste twee weken (sinds za 28 nov via de automaat). Wie een account kwijtraakt wegens een overtreding, mag Instagram volgens de voorwaarden niet opnieuw gebruiken [10]. Volgens blogs, niet volgens Meta zelf, telt gedeelde eigendom mee [12]. Andere inhoud verlaagt de kans, maar die wordt niet nul (aanname) | Alleen eigen werk, alleen de automaat, 3 per week, geen bulk. Naam en handle niet wijzigen. Geen onderling volgen of liken. Geen link bij de start. De startregel uit vraag 4 |
+| **Account 4 wordt uitgeschakeld** (het grootste risico) | Account 4 heeft dezelfde eigenaar als het Instagram-account van account 3 dat op 20 nov definitief werd uitgeschakeld, en het nieuwe account van account 3 zit nog in zijn eerste twee weken (sinds za 28 nov via de automaat). Wie een account kwijtraakt wegens een overtreding, mag Instagram volgens de voorwaarden niet opnieuw gebruiken [10]. Volgens blogs, niet volgens Meta zelf, telt gedeelde eigendom mee [12]. Andere inhoud verlaagt de kans, maar die wordt niet nul (aanname) | Alleen eigen werk, alleen de automaat, 4 per week, geen bulk. Naam en handle niet wijzigen. Geen onderling volgen of liken. Geen link bij de start. Start pas op ma 14 dec, na twee weken zonder melding op account 3 |
 | Een uitschakeling raakt ook de andere accounts | Accounts op één toestel hangen voor Instagram waarschijnlijk aan elkaar. Dat komt uit ervaringen van anderen, niet uit de regels (aanname) | Zoals hierboven. Ook geen extra toestel of extra account erbij |
 | Het portfolio raakt weg | Accounts verdwenen in juni 2025 zonder duidelijke reden [15] | Archief in git met `werk.json` en een still op 2x. Later een eigen pagina |
 | De automaat kan nog geen carrousels of foto's voor account 4 | Zonder de tak alleen Reels | Fase 1 met Reels. De tak voor fase 2 (Eva kijkt na, ja van Andries) |
@@ -514,7 +550,7 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 | Het raster raakt uit zijn patroon | Door een post buiten de volgorde, een overgeslagen reeks of verkeerd vastzetten | Een vaste volgorde. Niets vastzetten bij de start |
 | Techniek | resvg crasht op opacity en op filters van 0. Bestanden kunnen te groot worden. loudnorm in één pas wijkt af. Een AAC-spoor is altijd nodig. 3:4 kan niet via de API | De regels uit punt 3. Eerst één proefbeeld van resvg timen |
 | We meten blind | Of de sleutel cijfers mag lezen, is niet nagekeken | Eva kijkt het na. Tot dan leest Andries af in de app (±2 min) |
-| Er komt te veel keurwerk | Andries' tijd is krap | 3 pakketten per week, één woord per code. Naar 5 alleen als het past |
+| Er komt te veel keurwerk | Andries' tijd is krap | 4 pakketten per week, één woord per code. Naar 5 alleen als het past |
 | Groei is niet zeker | Generatieve kunst is een niche. De opening met het af werk is een aanname | De proef met een lat vooraf. Later proef-Reels |
 | Toegankelijkheid | Reels krijgen via de API geen alt-tekst | Regel 2 van het bijschrift beschrijft wat je ziet. In fase 2 alt-tekst per plaat |
 | Een naam lekt in de openbare repo | Een naam of handle in een bijschrift of item | De lijst met verboden woorden. Geen samenwerkers (collaborators), want dan staat er een handle in het item |
@@ -522,7 +558,19 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 
 ---
 
-## 12. Vragen aan Andries
+## 12. Vragen aan Andries (beantwoord zo 29 nov 2026)
+
+| Vraag | Antwoord Andries (letterlijk) | Gevolg |
+|---|---|---|
+| 1. Reeksen | *"passend biji yg digital"*; *"yg digital doet veel meer als aleen websites voor ondernemers."*; vakken: *"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"* | Vier reeksen, één per vak: Coral, Trace, Rule, Weave |
+| 2. Band met YG Digital | *"Bio én elk bijschrift (Recommended)"* | Bio én een vaste regel in elk bijschrift |
+| 3. Klank | *"Eigen tonen (Recommended)"* | Eigen tonen uit code; uitzondering op de muziekregel, alleen account 4 |
+| 4. Eerste post | *"Ma 14 dec (Recommended)"* | Ma 14 dec, na twee weken zonder melding op account 3 |
+| 5. De kunstenaar | *"Open schuilnaam (Recommended)"* | Geen gezicht, geen levensverhaal, geen "I am …" |
+| 6. Maker | *"Nieuw crewlid (Recommended)"* | Eva zet een nieuw crewlid op |
+| Naamcheck | *"Nee, niet nodig"* | Geen naamcheck van het profiel |
+
+Hieronder de vragen zoals ze werden voorgelegd (geschiedenis).
 
 Een antwoord op deze vragen is nog geen start. Alles wacht op "start". Daarnaast vraag ik in de sessie of ik op internet mag nazoeken of de naam en de handle al van een bestaande kunstenaar zijn (stap 0 in 7.4).
 
