@@ -1,12 +1,13 @@
 Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
 Ingesproken tekst per scène:
-1. [vraag, Laura] Why does my skin look like a plucked chicken?
-2. [antwoord, Liam] Blame the cold, and your furry ancestors!
-3. [antwoord, Liam] Under every hair sits a tiny muscle. When you're cold or scared, your nerves tell it to squeeze.
-4. [antwoord, Liam] The hair stands up, and the skin around it pops into a little bump.
-5. [vraag, Laura] But why do we have that?
-6. [antwoord, Liam] For furry animals, standing hair traps warm air. And a scared cat looks bigger!
-7. [vraag, Laura] And for us?
-8. [antwoord, Liam] We lost most of our fur, so for us it's mostly a leftover.
-9. [antwoord, Liam] But in mice, the same nerves wake up hair stem cells, and new fur grows!
-10. [antwoord, Liam] Not bad for a little chicken skin!
+1. [antwoord, Liam] Every goosebump has a tiny muscle inside, pulling one hair straight up!
+2. [vraag, Laura] Wait, why?
+3. [antwoord, Liam] Here's how: each hair has its own muscle.
+4. [antwoord, Liam] Cold or scared? A nerve sends a signal.
+5. [antwoord, Liam] The muscle squeezes: hair up, skin bumps up!
+6. [vraag, Laura] But what's that for?
+7. [antwoord, Liam] In thick fur, it traps warm air. And a scared cat looks bigger!
+8. [vraag, Laura] And for us?
+9. [antwoord, Liam] We lost most of our fur, so it's mostly a leftover.
+10. [antwoord, Liam] But in mice, the same nerves wake hair stem cells, and new fur grows!
+11. [antwoord, Liam] So every goosebump? One tiny muscle, one hair, straight up!
