@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-29T17:46:00+01:00",
+  "tijd": "2026-11-29T17:58:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-11-29T17:55:00+01:00 YS54 op Instagram ingepland via de automaat (zo 6 dec 20:00, commit c3bf1a9). YouTube volgt in het volgende Studio-tijdvak. Nieuw decor \"winter\" (besneeuwd park, open midden) in gereedschap/short/decor.cjs voor YS55.",
     "2026-11-29T17:44:00+01:00 Pakket YS54 (\"Why does Swiss cheese have holes?\", 35,5 s, zo 6 dec 20:00) afgemaakt: studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag met de hele vraag, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt; bronnen in docs/bronnen-voorraad.md.",
     "2026-11-29T17:34:00+01:00 Proefversie 3 van YS54: nieuw decor \"boerderij\" in gereedschap/short/decor.cjs (schuur, silo, wei met koe, hek, hooibalen; geen bord, open land in het midden). Scènes 2–4 en 7–9 spelen op de boerderij, de tekeningen staan in de wei; de uitleg in de kaas (scène 5) blijft op het uitlegvlak. Zelfde tekst en stem.",
     "2026-11-29T16:54:00+01:00 Proefversie 2 van YS54 (35,5 s): groot uitlegvlak boven het bord en per stap een animatie van het proces (vinger prikt gaten, loep op het hooisprietje, hooi dwarrelt in de open emmer, luchtbel → bacteriën maken gas → gat, toen/nu met emmer en gesloten machine, snufje hooistof, stal → kaas). Zelfde tekst en stem (geen nieuw tegoed).",
@@ -182,7 +183,7 @@
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
   "bezig": "YS54 inplannen (Instagram nu; YouTube in Studio); video 2 (YS55, kippenvel) als proefversie maken na \"Goed, maak proefversie\".",
-  "volgende": "Andries: keuring YS54. Daarna video 2 (YS55, ma 7 dec) bespreken: wat en hoe, met dezelfde aanpak (groot uitlegvlak, animatie per stap, decor dat bij het onderwerp past).",
+  "volgende": "Video 2 (YS55, kippenvel): bronnen afwachten, script, proefversie met winterdecor, aan Andries laten zien. YS54 in Studio in het volgende tijdvak 17:00–17:45.",
   "kanNietVerder": null,
   "vragen": [
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
@@ -836,7 +837,7 @@
     {
       "id": "V-manon-decor-boerderij",
       "aan": "eva",
-      "wat": "Nieuw decor \"boerderij\" toegevoegd aan gereedschap/short/decor.cjs (alleen toegevoegd, andere decors ongewijzigd), op vraag van Andries voor YS54."
+      "wat": "Nieuwe decors \"boerderij\" (YS54) en \"winter\" (YS55) toegevoegd aan gereedschap/short/decor.cjs (alleen toegevoegd, andere decors ongewijzigd), op vraag van Andries: het beeld gaat naar een plek die bij het onderwerp past."
     },
     {
       "id": "V-manon-accounts-yc",

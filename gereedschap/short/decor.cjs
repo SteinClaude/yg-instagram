@@ -403,9 +403,33 @@ function boerderij() {
   return s;
 }
 
-const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij };
+// ------------------------------------------------------------------ winter: besneeuwd park met dennen, bankje en lantaarn (YS55)
+// Zelfde idee als boerderij: geen bord, open ruimte in het midden voor de tekeningen van de short.
+function winter() {
+  let s = `<rect x="-60" y="-60" width="1200" height="1300" fill="#DCE7F0"/>`;
+  s += [[240, 600, 1], [870, 640, 0.8]].map(([x, y, k]) => `<g fill="#F4F7FA" opacity="0.95"><ellipse cx="${x}" cy="${y}" rx="${100 * k}" ry="${34 * k}"/><ellipse cx="${x - 44 * k}" cy="${y - 24 * k}" rx="${52 * k}" ry="${30 * k}"/><ellipse cx="${x + 34 * k}" cy="${y - 28 * k}" rx="${60 * k}" ry="${34 * k}"/></g>`).join('');
+  // besneeuwde heuvels in de verte
+  s += `<path d="M -60 1040 Q 220 960 480 1020 Q 760 950 1140 1010 L 1140 1480 L -60 1480 Z" fill="#EEF3F7" ${o(5)}/>`;
+  s += `<path d="M -60 1150 Q 320 1100 640 1140 Q 900 1110 1140 1140 L 1140 1480 L -60 1480 Z" fill="#F7FAFC" ${o(5)}/>`;
+  // dennen met sneeuw
+  const den = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><rect x="-12" y="0" width="24" height="60" fill="#6E4627" ${o(5)}/>`
+    + [[-110, 0, 110, 0, 0, -120], [-90, -80, 90, -80, 0, -200], [-66, -160, 66, -160, 0, -270]].map(([a, b, c, d, e, f]) => `<path d="M ${a} ${b} L ${c} ${d} L ${e} ${f} Z" fill="#2F6B4A" ${o(6)}/><path d="M ${a + 20} ${b - 6} Q ${e} ${b - 30} ${c - 20} ${d - 6} L ${e} ${f + 30} Z" fill="#FFFFFF" opacity="0.85"/>`).join('') + `</g>`;
+  s += den(40, 1240, 1.15) + den(1030, 1220, 1.05) + den(170, 1180, 0.7) + den(910, 1170, 0.65);
+  // lantaarn rechts, bankje links
+  s += `<rect x="954" y="980" width="16" height="320" fill="#2B2F36" ${o(4)}/><path d="M 936 980 L 988 980 L 978 930 L 946 930 Z" fill="#F2D27A" ${o(5)}/><path d="M 940 930 L 962 906 L 984 930 Z" fill="#2B2F36" ${o(4)}/>`;
+  s += `<rect x="40" y="1300" width="200" height="22" rx="6" fill="#8A5A34" ${o(5)}/><rect x="40" y="1262" width="200" height="22" rx="6" fill="#8A5A34" ${o(5)}/><path d="M 60 1322 L 60 1360 M 220 1322 L 220 1360" ${o(8)}/><path d="M 40 1262 Q 140 1246 240 1262" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>`;
+  // voorgrond: sneeuw
+  s += `<rect x="-60" y="1470" width="1200" height="520" fill="#F4F7FA"/>`;
+  for (let i = 0; i < 24; i++) { const x = (i * 211) % 1180 - 50, y = 1520 + (i * 97) % 440; s += `<ellipse cx="${x}" cy="${y}" rx="${30 + (i % 3) * 14}" ry="6" fill="#DCE6EE"/>`; }
+  s += `<path d="M -60 1470 L 1140 1470" ${o()}/>`;
+  // vallende sneeuw (stil in het decor)
+  for (let i = 0; i < 46; i++) { const x = (i * 157) % 1180 - 50, y = (i * 211) % 1400 - 40; s += `<circle cx="${x}" cy="${y}" r="${4 + (i % 3) * 2}" fill="#FFFFFF" opacity="0.9"/>`; }
+  return s;
+}
+
+const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter };
 // kleur voor tekst en tekeningen op het vlak
-const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A' };
+const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A' };
 const svg = naam => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}</svg>`; };
 
