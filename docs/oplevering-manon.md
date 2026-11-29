@@ -1,3 +1,4 @@
+KLAAR: drie voorstellen nieuw kanaallogo (YK02: A vraagteken op geel, B duo, C aha-moment; advies A), ter keuze · zo 29 nov 18:28
 KLAAR: pakket YS54 (gaten in Zwitserse kaas, 35,5 s) ter keuring, voor zo 6 dec 20:00 · zo 29 nov 17:44
 KLAAR: proefversie 3 van YS54 met nieuw decor boerderij (hooi, emmers, melken en slot op de boerderij), ter beoordeling · zo 29 nov 17:34
 KLAAR: proefversie 2 van YS54 met betere uitleg-animaties (groot uitlegvlak, animatie per stap), ter beoordeling · zo 29 nov 16:54
@@ -267,6 +268,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±18:05, in de sessie (eigen bericht, terwijl YS55 renderde): "logo van kanaal verbeteren ook straks" → drie voorstellen voor een nieuw kanaallogo (YK02), keuze A/B/C volgt; plaatsen pas na "pakket OK YK02".
 - zo 29 nov 2026 ±17:46, in de sessie, op het plan voor video 2 (YS55, kippenvel): "Goed, maak proefversie".
 - zo 29 nov 2026 ±17:46, in de sessie, op "Pakket YS54 … Keur je het?": "Beide OK YS54" → pakket OK en bijschrift OK YS54.
 - zo 29 nov 2026 ±17:44, in de sessie, op "Is proefversie 3 van video 1 zo goed?": "Goed, maak af" → pakket YS54 afgemaakt ter keuring.

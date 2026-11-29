@@ -73,11 +73,11 @@ const vraag1 = h => { const n = klem((h.t - 0.2) / 1.0), c = pop(h, h.op('chicke
 // Scène 2 (winter): het wordt koud, het kippenvel komt op
 const koud = h => { const lvl = 0.85 - 0.65 * h.zacht(klem((h.t - 0.2) / 1.4)), n = klem((h.t - h.op('cold', 0.6)) / 1.0);
   return sch(250, 860, pop(h, 0, 0.3), thermo(250, 860, lvl)) + sch(660, 860, pop(h, 0, 0.3), arm(660, 860, 1.0, Math.max(0.01, n)))
-    + tag(250, 1060, 'COLD!', BLAUW, zicht(h, h.op('cold', 0.6)), 32); };
+    + tag(660, 740, 'COLD!', BLAUW, zicht(h, h.op('cold', 0.6)), 32); };
 // Scène 3 (klas, uitlegvlak): onder elk haar zit een spiertje; de zenuwen laten het samenknijpen
-const spier = h => { const m = h.op('muscle', 1.2), z = h.op('nerves', 2.6), k = h.zacht(klem((h.t - h.op('squeeze', 3.4)) / 0.6)), u = klem((h.t - z) / 0.8);
+const spier = h => { const m = h.op('muscle', 1.2), z = h.op('nerves', 2.6), k = h.zacht(klem((h.t - z - 0.5) / 0.5)), u = klem((h.t - z) / 0.5);
   let s = paneel(k > 0 ? 'THE MUSCLE SQUEEZES' : 'UNDER EVERY HAIR', 1) + huid(540, 826, 1.25, k);
-  s += label(300, 748, 'HAIR', '#3A2A20', zicht(h, 0.3), 30);
+  s += label(170, 700, 'HAIR', '#3A2A20', zicht(h, 0.3), 30);
   s += `<g opacity="${zicht(h, m)}">${pijl(830, 975, 650, 870, SPIER)}${label(870, 1012, 'TINY MUSCLE', SPIER, '1', 28)}</g>`;
   if (h.t > z && k < 1) s += flits(925, 755, 690, 850, u) + label(850, 728, 'NERVE SIGNAL', '#7A5CC9', zicht(h, z), 26);
   return s; };
@@ -100,8 +100,8 @@ const rest = h => { const q = pop(h, 0, 0.3), r = pop(h, h.op('leftover', 2.2));
 // Scène 9 (winter): bij muizen maken dezelfde zenuwen haarstamcellen wakker
 const muizen = h => { const gl = h.zacht(klem((h.t - h.op('stem', 1.6)) / 0.6)), g = h.zacht(klem((h.t - h.op('grows', 2.8)) / 0.8));
   return sch(300, 870, pop(h, 0, 0.3), thermo(300, 870, 0.2)) + sch(640, 880, pop(h, 0, 0.3), muis(640, 880, 1.6, gl, g))
-    + tag(540, 690, 'IN MICE', I, zicht(h, h.op('mice', 0.2)), 30)
-    + tag(640, 1060, g > 0.3 ? 'NEW FUR!' : 'STEM CELLS WAKE UP', g > 0.3 ? GROEN : '#B8860B', zicht(h, h.op('stem', 1.6)), 28); };
+    + tag(300, 690, 'IN MICE', I, zicht(h, h.op('mice', 0.2)), 30)
+    + tag(710, 690, g > 0.3 ? 'NEW FUR!' : 'STEM CELLS WAKE UP', g > 0.3 ? GROEN : '#B8860B', zicht(h, h.op('stem', 1.6)), 28); };
 // Scène 10 (kamer): slot: arm en kip, kippenvel
 const slot = h => { const q = pop(h, 0, 0.3);
   return paneel() + sch(330, 840, q, arm(330, 840, 1.0, 1)) + sch(800, 860, q, kip(800, 860, 1.0)) + label(540, 1000, 'CHICKEN SKIN!', ROOD, zicht(h, h.op('chicken', 1.6)), 34); };
