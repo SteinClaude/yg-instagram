@@ -8,7 +8,7 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 - **Het duo (het Vraagteken en Peertje, reeks YS) en de rechercheurs (reeks YC) wisselen elkaar af op hetzelfde kanaal.**
   - De rechercheurs komen 2 keer per week.
   - Andries, wo 25 nov 2026: *"peertje en vraag tegen, en de recheurs gaan samen op de zelfde kanalen komen zo blijft het variabel en niet eentonig,"*
-  - Daarna: *"2 per week (Recommended)"*.
+  - Daarna: *"2 per week (Recommended)"*. Bevestigd zo 29 nov 2026 (op de vraag om en om of niet): *"2 per week (Recommended)"*: de rechercheurs op di en vr, de andere dagen het duo.
 - **Nieuwe duo-filmpjes maak ik al nu, niet pas na 14 dec.** Andries, wo 25 nov ±19:53: *"Ja, nu al"*.
 - **12:00 op Instagram is tot en met za 5 dec voor inhaal.** Daar komen de zeven Reels die de automaat op 28 nov oversloeg, één per dag (`eva-automaat-7`). Op YouTube staan die zeven al sinds 25 nov openbaar.
 - **Wanneer een short mag worden ingepland:**

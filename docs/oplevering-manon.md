@@ -263,6 +263,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±16:08, in de sessie (eigen vraag: "hoe zit het met de planning doen we om en om met peertje en recheeurs?"), op "Hoe vaak komen de rechercheurs op kanaal 1?" (keuzes: 2 per week; 3 per week; Om en om): "2 per week (Recommended)" → rechercheurs di en vr 20:00, de andere dagen het duo; na de cijfers van YC01 en YC02 opnieuw bekijken.
 - zo 29 nov 2026 ±00:59, in de sessie, op "Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?" (keuzes: Staat nu op kanaal 1; Later): "Staat nu op kanaal 1" → YC02 en YS53 in Studio ingepland.
 - za 28 nov 2026 ±22:53, in de sessie, op "Keur je YC02 en YS53?" (keuzes: Beide OK; Aanpassen): "Beide OK" → pakket OK en bijschrift OK voor YC02 (waarom vuurtorens strepen hebben) en YS53 (waarom wortels oranje zijn).
 - za 28 nov 2026 ±22:12, in de sessie, op "Zal ik YC02 en YS53 voor vr 4 en za 5 dec gaan maken?" (keuzes: Ja, maak ze; Morgen): "Ja, maak ze" → YC02 (rechercheurs, vuurtorenstrepen) en YS53 (duo, oranje wortels).
