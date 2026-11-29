@@ -1,3 +1,4 @@
+KLAAR: YC02 (vr 4 dec) en YS53 (za 5 dec) ingepland op YouTube (Studio meldt "Video gepland") en Instagram; kanaal 1 staat t/m za 5 dec vol · zo 29 nov 01:10
 KLAAR: pakketten YC02 (vuurtorens, 32,0 s) en YS53 (wortels, 37,9 s) ter keuring, voor vr 4 en za 5 dec 20:00 · za 28 nov 22:48
 KLAAR: YC01 (rechercheurs) ingepland voor di 1 dec 20:00 op YouTube en Instagram, na "Beide OK + stijl OK"; code YC toegevoegd aan de automaat · za 28 nov 22:06
 KLAAR: schema kanaal 1 in docs/schema-kanaal-1.md (afspraken en per dag t/m za 5 dec) · za 28 nov 21:55
@@ -261,6 +262,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±00:59, in de sessie, op "Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?" (keuzes: Staat nu op kanaal 1; Later): "Staat nu op kanaal 1" → YC02 en YS53 in Studio ingepland.
 - za 28 nov 2026 ±22:53, in de sessie, op "Keur je YC02 en YS53?" (keuzes: Beide OK; Aanpassen): "Beide OK" → pakket OK en bijschrift OK voor YC02 (waarom vuurtorens strepen hebben) en YS53 (waarom wortels oranje zijn).
 - za 28 nov 2026 ±22:12, in de sessie, op "Zal ik YC02 en YS53 voor vr 4 en za 5 dec gaan maken?" (keuzes: Ja, maak ze; Morgen): "Ja, maak ze" → YC02 (rechercheurs, vuurtorenstrepen) en YS53 (duo, oranje wortels).
 - za 28 nov 2026 ±21:57, in de sessie, op "Keur je YC01 en de stijl van de rechercheurs?" (keuzes: Beide OK + stijl OK; Eerst bekijken): "Beide OK + stijl OK" → pakket OK en bijschrift OK YC01 (de kapperspaal) en **stijl OK YC** voor de hele reeks van de rechercheurs (stem Lily, getekende stijl D, clips uit Flow), ook latere pakketten.

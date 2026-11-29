@@ -1,6 +1,6 @@
 # Schema kanaal 1 (YouTube en Instagram)
 
-Bijgewerkt: za 28 nov 2026, 22:50 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
+Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
 
 ## Wat er is afgesproken
 
@@ -25,8 +25,8 @@ Bijgewerkt: za 28 nov 2026, 22:50 (Manon). Wat er staat, is ingepland. Wat nog w
 | di 1 dec | YS47 · Why do clocks go clockwise? | YC01 · Why do barber poles have red and white stripes? (rechercheurs) | Ingepland op beide (*"Beide OK + stijl OK"*, za 28 nov ±21:57). |
 | wo 2 dec | YS36 · The recycling symbol was a student's contest entry | YS51 · Why does popcorn pop? | Ingepland op beide. |
 | do 3 dec | YS37 · Why the Olympic rings have exactly those colours | YS52 · Why is the Statue of Liberty green? | Ingepland op beide. |
-| vr 4 dec | YS38 · Sliced bread was invented by a jeweller | YC02 · Why do lighthouses have stripes? (rechercheurs) | Gemaakt; wacht op *pakket OK* en *bijschrift OK YC02*. |
-| za 5 dec | YS39 · Why is the power button a 1 and a 0? | YS53 · Why are carrots orange? | Gemaakt; wacht op *pakket OK* en *bijschrift OK YS53*. |
+| vr 4 dec | YS38 · Sliced bread was invented by a jeweller | YC02 · Why do lighthouses have stripes? (rechercheurs) | Ingepland op beide (*"Beide OK"*, za 28 nov ±22:53). |
+| za 5 dec | YS39 · Why is the power button a 1 and a 0? | YS53 · Why are carrots orange? | Ingepland op beide (*"Beide OK"*, za 28 nov ±22:53). |
 
 ## Let op
 

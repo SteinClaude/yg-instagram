@@ -1,5 +1,5 @@
 STUDIO.TXT — YS53 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS53" van Andries.
+Status: INGEPLAND in YouTube Studio voor zaterdag 5 december 2026, 20:00 (Amsterdam). Studio meldt "Video gepland" (zo 29 nov 2026 ±01:10). Pakket OK en bijschrift OK: "Beide OK" (za 28 nov ±22:53).
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 30 fps, H.264, 37,9 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
