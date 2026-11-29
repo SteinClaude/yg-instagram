@@ -2,7 +2,9 @@
 
 **Jesse, manager YG-Social · zo 15 nov 2026 17:44.**
 
-> **STATUS: KLAAR, NIET UITVOEREN.** Deze opdracht ligt klaar. Er wordt niets aangemaakt, gemaakt of opgezet tot Andries letterlijk zegt dat account 4 mag starten. De keuzes van Andries staan in punt 8 (zo 15 nov).
+> **GESTART, zo 29 nov 2026 ±19:35.** Andries, in de sessie van Jesse: *"Start"*. Account 4 wordt het Instagram-profiel met digitale artworks uit `opdracht-account-4-artworks.md` (vier reeksen naar het vak: Web Study, App Study, Agent Study, Brand Study; *"Naar het vak (Recommended)"*). Eerste post ma 14 dec 19:00.
+
+> ~~STATUS: KLAAR, NIET UITVOEREN.~~ Deze opdracht ligt klaar. Er wordt niets aangemaakt, gemaakt of opgezet tot Andries letterlijk zegt dat account 4 mag starten. De keuzes van Andries staan in punt 8 (zo 15 nov).
 
 > **NIEUW, zo 29 nov 2026 ±17:18: account 4 wordt een Instagram-profiel met digitale artworks** (Andries, brainstorm in de sessie van Jesse, vragenknoppen):
 > - Op de vraag welke opzet hij verder wil uitwerken: *"het 4e kanaal word aleen op instrgram, en dit word ditgital artworks, de naam van het profiel heeft  [weggelaten], we gaan dus digitale art work maken"* ([weggelaten]: de naam van het profiel)

@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-29T18:48:00+01:00",
+  "tijd": "2026-11-29T19:44:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-11-29T01:00:00+01:00"
   },
   "status": "wacht",
   "af": [
+    "2026-11-29T19:44:00+01:00 Account 4 GESTART (Andries ±19:35: \"Start\"). Reeksnamen nagekeken: Bloom, Coral, Trace en Weave botsten met bestaand werk; nieuw naar het vak: Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B). Planning tot de eerste post op ma 14 dec in opdracht-account-4-artworks.md (punt 0); jesse-37",
     "2026-11-29T18:48:00+01:00 Antwoorden van Andries op de 6 vragen van account 4 vastgelegd en de uitwerking aangepast: vier reeksen, één per vak van YG Digital (Coral: websites en webshops; Trace: software en apps; Rule: AI en automatisering; Weave: huisstijl en social), 4 per week om 19:00, eerste post ma 14 dec, eigen tonen, open schuilnaam, nieuw crewlid; jesse-36",
     "2026-11-29T18:11:00+01:00 Uitwerking account 4 (Instagram, digitale artworks uit eigen code, portfolio) ter beslissing: docs/manager/opdracht-account-4-artworks.md, met drie reeksen (Coral, Pendulum, Weave), plaatsen via de automaat, keuren, proef van 2 weken en 6 vragen. Workflow van 7 hulpen (onderzoek, twee opzetten, synthese, tegenlezer); de 15 punten van de tegenlezer verwerkt",
     "2026-11-29T17:18:00+01:00 Brainstorm account 4 met Andries: 15 opzetten (workflow, 9 hulpen) en 3 sterkste voorgelegd; Andries koos iets anders: een Instagram-profiel met digitale artworks uit eigen code, verzonnen kunstenaar, als portfolio; het profiel bestaat al. opdracht-account-4-drie-themas.md vervallen",
@@ -47,7 +48,7 @@
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
   "bezig": null,
-  "volgende": "Account 4 wacht op \"start\" van Andries (uitwerking klaar: opdracht-account-4-artworks.md; daarna stijlproeven door het nieuwe crewlid, bio OK, koppeling, eerste post ma 14 dec). Ma 30 nov weekoverzicht (voorraad per kanaal, doel 1.000 abonnees, stemtegoed met account 3 elke dag, tijd van Andries); do 3 dec eerste meetblok",
+  "volgende": "Account 4 loopt (gestart): het nieuwe crewlid door Eva (ma 30 nov – wo 2 dec), stijl OK en bio OK za 5 – zo 6 dec, koppeling ma 7 – wo 9 dec, keurlijst vr 11 dec, controle account 3 za 12 dec, eerste post ma 14 dec. Ma 30 nov weekoverzicht (voorraad per kanaal, doel 1.000 abonnees, stemtegoed met account 3 elke dag, tijd van Andries); do 3 dec eerste meetblok",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -375,6 +376,14 @@
     {
       "tijd": "2026-11-29T18:48:00+01:00",
       "wat": "Andries (vragenknoppen, zo 29 nov ±17:35–18:48), account 4: reeksen \"passend biji yg digital\" · \"yg digital doet veel meer als aleen websites voor ondernemers.\" · vakken \"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social\" · band \"Bio én elk bijschrift (Recommended)\" · klank \"Eigen tonen (Recommended)\" · start \"Ma 14 dec (Recommended)\" · kunstenaar \"Open schuilnaam (Recommended)\" · maker \"Nieuw crewlid (Recommended)\" · naamcheck \"Nee, niet nodig\""
+    },
+    {
+      "tijd": "2026-11-29T19:44:00+01:00",
+      "wat": "Andries (knop in de sessie van Jesse, zo 29 nov ±19:35), op \"Zeg je start voor account 4?\": \"Start\""
+    },
+    {
+      "tijd": "2026-11-29T19:44:00+01:00",
+      "wat": "Reeksnamen account 4 op internet nagekeken (alleen de gewone woorden, niet de naam van het profiel): botsingen voor Coral, Trace en Weave (o.a. \"Coral Moss\" van Marcin Ignac, \"TRACE\" van Samuel Yan, \"Truchet Weave\" van The Art of Code); Rule geen botsing. Andries (vragenknoppen ±19:44): \"Naar het vak (Recommended)\""
     }
   ],
   "voorEva": [
@@ -537,6 +546,11 @@
       "id": "jesse-36",
       "aan": "Eva",
       "wat": "Account 4 wordt een Instagram-profiel met digitale artworks uit eigen code (besluiten van Andries zo 29 nov, letterlijk in docs/manager/opdracht-account-4.md en opdracht-account-4-artworks.md). Nog NIET uitvoeren: alles wacht op zijn letterlijke \"start\". Voor jou, zodra hij start zegt: (1) een nieuw crewlid als maker opzetten (\"Nieuw crewlid (Recommended)\"; eigen repo, regels, de map in het paneel); (2) de koppeling van het bestaande profiel met de stappen uit LEESMIJ.md \"Meer accounts\" (Andries zelf); (3) in de automaat een volledige regel account-4 (codes /^4[CTRW]d{2}$/), hoogstens 5 inhaaluren, en toets-automaat.cjs vóór main; (4) nakijken of de sleutel cijfers per post mag lezen. Uitzondering op de muziekregel, alleen voor account 4: eigen tonen uit code (\"Eigen tonen (Recommended)\"). Eerste post ma 14 dec 19:00 (\"Ma 14 dec (Recommended)\"). Ritme 4 per week (ma, wo, vr, zo 19:00), hoogstens 1 per dag. De naam en de handle staan alleen in de sessie."
+    },
+    {
+      "id": "jesse-37",
+      "aan": "Eva",
+      "wat": "START account 4: Andries, zo 29 nov 2026 ±19:35, in mijn sessie: \"Start\". Vervangt de wacht in jesse-36; alles uit jesse-36 geldt nu. Reeksen hernoemd naar het vak (\"Naar het vak (Recommended)\"): Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B); codes in de automaat dus /^4[WAGB]\\d{2}$/ (niet 4[CTRW]). Planning (opdracht-account-4-artworks.md, punt 0): ma 30 nov – wo 2 dec het nieuwe crewlid opzetten (naam: Andries kiest; de opdracht is dat stuk); tot vr 4 dec vier generatoren en proefwerken; za 5 – zo 6 dec stijl OK per reeks en bio OK; ma 7 – wo 9 dec koppeling en de tak van de automaat (5 inhaaluren, toets-automaat.cjs, ja voor main); uiterlijk vr 11 dec de keurlijst van week 1; za 12 dec controle account 3; ma 14 dec 19:00 de eerste post. Eigen tonen uit code zijn toegestaan voor account 4. Naam en handle van het profiel alleen in de sessie."
     }
   ],
   "ontvangen": [

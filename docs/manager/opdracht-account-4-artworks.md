@@ -1,6 +1,6 @@
 # Account 4 — digitale artworks op Instagram
 
-> **STATUS: TER BESLISSING, NIET UITVOEREN.** Er wordt niets gemaakt, geplaatst of gekoppeld tot Andries letterlijk "start" zegt.
+> **STATUS: GESTART.** Andries, zo 29 nov 2026 ±19:35, in de sessie van Jesse: *"Start"*. Eerste post ma 14 dec 19:00. Alles gaat volgens de planning in punt 0. Elke keuring blijft per code (stijl OK per reeks, bio OK, pakket OK per code).
 
 **Jesse, manager YG-Social · zo 29 nov 2026.** Dit is een openbare repo. Daarom staan hier geen naam van de kunstenaar, geen handle en geen bedragen. Ik schrijf "de kunstenaar" en "account 4".
 
@@ -13,7 +13,10 @@
 > - Maker: *"Nieuw crewlid (Recommended)"*
 > - Naam en handle op internet nazoeken: *"Nee, niet nodig"*
 >
-> Dit stuk is daarop aangepast. Een antwoord is nog geen start: alles wacht op "start".
+> - Reeksnamen (na een botsing van drie namen met bestaand werk): *"Naar het vak (Recommended)"* (±19:44) → Web Study, App Study, Agent Study, Brand Study
+> - De start: *"Start"* (±19:35)
+>
+> Dit stuk is daarop aangepast.
 
 **Besluit van Andries** (zo 29 nov 2026 ±17:18, brainstorm in de sessie van Jesse; letterlijk in `opdracht-account-4.md`):
 - account 4 komt alleen op Instagram;
@@ -22,13 +25,28 @@
 - het doel is een portfolio;
 - het profiel bestaat al.
 
-Dit stuk komt uit een workflow van 7 hulpen (onderzoek, twee opzetten, synthese en een tegenlezer, alleen lezen). Het neemt het beste uit twee opzetten: "drie vakken" (Field, Tile, Mark) en "groei eerst" (de groeireeks, Pendulum, Weave). De tegenlezer vond 15 punten; die heb ik verwerkt (o.a. de startdatum, de band met YG Digital, de klank, de naam van de groeireeks). Bij elke keuze staat kort waarom. De bronnen staan onderaan als [1], [2] enzovoort. Een aanname of schatting staat er altijd bij als aanname of schatting.
+Dit stuk komt uit een workflow van 7 hulpen (onderzoek, twee opzetten, synthese en een tegenlezer, alleen lezen). Het neemt het beste uit twee opzetten: "drie vakken" (Field, Tile, Mark) en "groei eerst" (de groeireeks, Pendulum, Brand Study). De tegenlezer vond 15 punten; die heb ik verwerkt (o.a. de startdatum, de band met YG Digital, de klank, de naam van de groeireeks). Bij elke keuze staat kort waarom. De bronnen staan onderaan als [1], [2] enzovoort. Een aanname of schatting staat er altijd bij als aanname of schatting.
 
 ---
 
+## 0. Planning na de start (tot de eerste post op ma 14 dec)
+
+| Wanneer | Wat | Wie |
+|---|---|---|
+| ma 30 nov – wo 2 dec | Het nieuwe crewlid opzetten: eigen repo, regels, kaart (dit stuk is de opdracht), de map in het paneel. De naam van het crewlid kiest Andries | Eva, met Andries |
+| tot vr 4 dec | De vier generatoren bouwen. Per reeks 3 proefwerken (3 zaadjes) en een rasterproef. Vergelijken met "Stijlen die we vermijden". De eerste proefrender meet stappen en rekentijd | Het nieuwe crewlid |
+| za 5 – zo 6 dec | "stijl OK Web Study", "stijl OK App Study", "stijl OK Agent Study", "stijl OK Brand Study" en "bio OK account 4 IG" (±25 min) | Andries keurt |
+| ma 7 – wo 9 dec | Koppelen: professioneel account, de rol van tester, sleutel, de twee geheimen in GitHub, de naam in de lijst met verboden woorden (±22 min). Daarna bio en profielfoto in één keer op de telefoon | Andries, met de stappen van Eva |
+| ma 7 – wo 9 dec | De tak van de automaat: een volledige regel account-4 (codes `/^4[WAGB]\d{2}$/`), hoogstens 5 inhaaluren, `toets-automaat.cjs`. Eva kijkt na, Andries geeft zijn ja voor `main` | Manon of Eva |
+| do 10 – vr 11 dec | De pakketten van week 1 (4W01, 4A01, 4G01, 4B01) ter keuring; de keurlijst ligt er uiterlijk vr 11 dec | Het nieuwe crewlid; Andries keurt (±12 min) |
+| za 12 dec | Controle: twee weken zonder melding op het nieuwe Instagram-account van account 3. Is er wel een melding, dan wordt er niets ingepland en beslist Andries | Jesse, Andries |
+| ma 14 dec 19:00 | De eerste post: Web Study 001 | De automaat |
+
+Loopt een stap uit, dan schuift de eerste post mee naar de eerstvolgende maandag. Er gaat nooit iets online zonder pakket OK per code.
+
 ## 1. In het kort
 
-1. Account 4 toont kunst uit eigen code, in vier vaste reeksen, één per vak van YG Digital: **Coral** (websites en webshops), **Trace** (software en apps), **Rule** (AI en automatisering) en **Weave** (huisstijl en social).
+1. Account 4 toont kunst uit eigen code, in vier vaste reeksen, één per vak van YG Digital: **Web Study** (websites en webshops), **App Study** (software en apps), **Agent Study** (AI en automatisering) en **Brand Study** (huisstijl en social).
 2. In elke post zie je het werk ontstaan: een Reel van ±15 s met eigen tonen uit code (beslist), zonder stem of tekst in beeld.
 3. We beginnen met alleen Reels, want die kan de automaat nu al plaatsen. Carrousels komen erbij zodra de automaat ze aankan.
 4. We bouwen rustig op: 4 posts per week (ma, wo, vr, zo om 19:00; één per reeks), hoogstens 1 per dag, alleen via de automaat en nooit in Chrome.
@@ -39,10 +57,10 @@ Dit stuk komt uit een workflow van 7 hulpen (onderzoek, twee opzetten, synthese 
 
 ## 2. De 4 reeksen
 
-| | **Coral** (groei) | **Trace** (sporen) | **Rule** (regel) | **Weave** (tegels) |
+| | **Web Study** (groei) | **App Study** (sporen) | **Agent Study** (regel) | **Brand Study** (tegels) |
 |---|---|---|---|---|
 | Vak van YG Digital | Websites en webshops | Software en apps | AI en automatisering | Huisstijl en social |
-| Code | 4C01, 4C02 … | 4T01, 4T02 … | 4R01, 4R02 … | 4W01, 4W02 … |
+| Code | 4W01, 4W02 … | 4A01, 4A02 … | 4G01, 4G02 … | 4B01, 4B02 … |
 | Wat je ziet | Een patroon dat uit een paar stippen uitgroeit tot koraal of doolhof | Lijnen die als sporen op een printplaat van punt naar punt lopen, zonder elkaar te raken | Een raster van cellen dat één "mier" met één regel beschildert: eerst chaos, dan ineens orde | Tegels met kwartcirkels die samen lange slingerpaden vormen |
 | Techniek | Reactie-diffusie (Gray-Scott), in pixels | Routering op een raster met bochten van 45°, vector (SVG) | Turmieten (de mier van Langton en varianten), cellen | Truchet-tegels, vector (SVG) |
 | Ontstaan in de Reel | Het patroon vertakt en vult het vlak | De sporen groeien tegelijk vanuit hun beginpunt; daarna loopt een signaal langs de langste verbinding | De mier loopt; na duizenden stappen ontstaat uit de chaos een vaste vorm | Een golf draait de tegels op hun plek. Daarna loopt een licht langs het langste pad |
@@ -53,17 +71,17 @@ Dit stuk komt uit een workflow van 7 hulpen (onderzoek, twee opzetten, synthese 
 
 **Waarom deze vier:**
 - **Eén reeks per vak.** Andries koos vier vakken van YG Digital (*"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"*). Elke reeks laat er één zien, als kunst en niet als aanbod.
-- **Pendulum valt af.** Die reeks (een lijn van een pen aan twee slingers) past bij geen van de vier vakken als eigen reeks. De lijn kan later terugkomen als beeldmerk binnen Weave.
-- **Rule in de kleuren van YG Digital.** Antraciet, ivoor en goud knipogen naar de huisstijl, zonder logo, letters of medaillon. Zo lijkt account 4 niet op het account van YG Digital HQ.
+- **Pendulum valt af.** Die reeks (een lijn van een pen aan twee slingers) past bij geen van de vier vakken als eigen reeks. De lijn kan later terugkomen als beeldmerk binnen Brand Study.
+- **Agent Study in de kleuren van YG Digital.** Antraciet, ivoor en goud knipogen naar de huisstijl, zonder logo, letters of medaillon. Zo lijkt account 4 niet op het account van YG Digital HQ.
 - **De technieken uit "groei eerst".** Reactie-diffusie, de harmonograaf en truchet-tegels zijn van niemand.
-- **De naam Coral.** In "groei eerst" heette deze reeks Bloom. Dat is al de naam van een bekend generatief werk van Brian Eno en Peter Chilvers (een app uit 2008 waarin beelden groeien onder losse tonen), en dat lijkt te veel op deze reeks. Ook Coral, Trace, Rule en Weave zijn nog niet nagekeken op botsingen; dat doe ik vóór de bio ter keuring gaat.
+- **De namen.** Eerst heetten de reeksen Bloom, Coral, Trace en Weave. Bij het nakijken (zo 29 nov) botsten die met bestaande kunst uit code: Bloom (app van Brian Eno en Peter Chilvers, 2008), "Coral Moss" van Marcin Ignac (ook reactie-diffusie) en de Coral-reeks van Refik Anadol, "TRACE" van Samuel Yan (fxhash, 2023, lijnen en bogen) en "Truchet Weave" van The Art of Code (fxhash, 2022, dezelfde tegels). Voor "Rule" vond ik niets. Andries koos daarna namen naar het vak: *"Naar het vak (Recommended)"*. Een "study" per vak is als reeks eigen, en zegt meteen wat het werk laat zien.
 - **Field valt af.** Field is de reeks met stromingslijnen uit "drie vakken". Die ligt het dichtst bij bekende reeksen van levende kunstenaars, zoals Fidenza. Dat geeft meer stijlrisico en meer keurwerk.
 - **Uit "drie vakken" de vakplaat.** Die laat zien waar het werk voor dient, zonder reclame.
 - **Ook uit "drie vakken" de paletten.** Die wijken bewust af van kanaal 1 en van YG Digital HQ. Warm wit vermijden we: dat ligt te dicht bij het crème papier van kanaal 1.
 - **Codes met een 4 ervoor.** Dan zie je meteen dat een werk van account 4 is. Een code met alleen een W kun je verwarren met kanaal 2 (W08).
 - **Het patroon van sterke accounts.** Die werken met een vast ritme, klein werk en laten het proces zien [29]. Hun beeld nemen we niet over, alleen de opbouw.
 
-### Voorbeeld Coral 001 · code 4C01 · zaadje 48213
+### Voorbeeld Web Study 001 · code 4W01 · zaadje 48213
 
 - **Beeld:** zeven kleine stippen in een tros, net boven het midden. Daaruit groeit een koraalpatroon dat het werkvlak vult.
 - **Instelling:** f 0,055 en k 0,062. Dat is het gebied van koraal en doolhof [26]. Dit is een aanname: de eerste proefrender moet het bevestigen. Het stippengebied gebruiken we nooit.
@@ -75,14 +93,14 @@ Dit stuk komt uit een workflow van 7 hulpen (onderzoek, twee opzetten, synthese 
 - **Rekentijd:** ±3 à 6 min per Reel (schatting, zie punt 9; de proefrender meet het).
 - **Bijschrift:**
 ```
-Coral 001
+Web Study 001
 Peach coral spreading over deep plum.
 Two virtual chemicals, one rule.
 Seed 48213 · A YG Digital project
 #generativeart #creativecoding #reactiondiffusion #codeart
 ```
 
-### Voorbeeld Trace 001 · code 4T01 · zaadje 20917
+### Voorbeeld App Study 001 · code 4A01 · zaadje 20917
 
 - **Beeld:** een raster van 54 x 72 vakjes van 20 px. Vanuit ±40 beginpunten (kleine ronde eilandjes) lopen sporen met alleen rechte stukken en bochten van 45°. Een spoor stopt bij een ander eilandje of als het geen ruimte meer heeft. Sporen raken elkaar nooit; dat houdt een bezettingsraster bij.
 - **Lijnen:** 6 px dik met ronde hoeken, eilandjes van 14 px met een gat. Alles is vector, dus scherp op elk formaat.
@@ -94,14 +112,14 @@ Seed 48213 · A YG Digital project
 - **Rekentijd:** naar verwachting minder dan 1 min (aanname; vector, de maker meet het in de proef).
 - **Bijschrift:**
 ```
-Trace 001
+App Study 001
 Sage-green traces on deep pine, one copper signal.
 40 points, 45-degree turns, no crossings.
 Seed 20917 · A YG Digital project
 #generativeart #creativecoding #codeart #generative
 ```
 
-### Voorbeeld Weave 001 · code 4W01 · zaadje 77104
+### Voorbeeld Brand Study 001 · code 4B01 · zaadje 77104
 
 - **Beeld:** 12 x 16 tegels van 90 px (192 tegels). Samen vullen ze precies het werkvlak.
   - Elke tegel heeft twee kwartcirkels, en de stand van elke tegel komt uit het zaadje.
@@ -114,7 +132,7 @@ Seed 20917 · A YG Digital project
   - Eerst klappen alle tegels terug naar één stand. Dat geeft een regelmatig golfpatroon.
   - Dan loopt een golf vanuit het midden naar buiten, en elke tegel draait 90 graden naar zijn plek.
   - Tot slot loopt een licht langs het langste pad en kleurt het oker.
-- **Later (voorstel, vanaf Weave 004):** tegels die splitsen op meerdere schalen, met een eigen set tegels. We gebruiken niet de "winged tiles" van Carlson.
+- **Later (voorstel, vanaf Brand Study 004):** tegels die splitsen op meerdere schalen, met een eigen set tegels. We gebruiken niet de "winged tiles" van Carlson.
 - **Klank:** bij elke tegel die draait een zachte tokkel.
   - De toonhoogte komt uit de kolom, in een vijftonige toonladder.
   - Of de toon links of rechts klinkt, hangt af van de plek van de tegel.
@@ -123,14 +141,14 @@ Seed 20917 · A YG Digital project
 - **Rekentijd:** naar verwachting minder dan 1 min (aanname).
 - **Bijschrift:**
 ```
-Weave 001
+Brand Study 001
 Pale arcs on ink blue, one long ochre loop.
 192 tiles, two arcs each.
 Seed 77104 · A YG Digital project
 #generativeart #creativecoding #truchet #codeart
 ```
 
-### Voorbeeld Rule 001 · code 4R01 · regel RL
+### Voorbeeld Agent Study 001 · code 4G01 · regel RL
 
 - **Beeld:** een raster van 180 x 240 cellen van 6 px. Eén mier begint in het midden. De regel: op een lichte cel draait ze rechtsaf, op een donkere linksaf; ze keert de kleur van de cel om en stapt door. Dat is de mier van Langton (1986).
 - **Wat er gebeurt:** ±10.000 stappen lang lijkt het chaos. Daarna bouwt de mier ineens een rechte "snelweg" die zich eindeloos herhaalt. Eén regel, en het systeem vindt zelf orde: dat is het verhaal van automatisering.
@@ -141,7 +159,7 @@ Seed 77104 · A YG Digital project
 - **Rekentijd:** naar verwachting enkele seconden tot ±1 min (aanname; cellen zijn goedkoop te rekenen).
 - **Bijschrift:**
 ```
-Rule 001 · RL
+Agent Study 001 · RL
 Gold and ivory cells on charcoal; chaos, then a straight road.
 One ant, one rule: right on light, left on dark.
 A YG Digital project
@@ -154,21 +172,21 @@ In Nederland is een stijl niet beschermd, een concreet werk wel [21]. Onze regel
 
 | Bekend werk | Kenmerk | Raakt | Onze regel |
 |---|---|---|---|
-| Fidenza (Tyler Hobbs) | Dikke gebogen banden langs een stromingsveld, die elkaar niet raken | Trace | Eén dunne lijn, geen banden |
-| Ringers (Dmitri Cherniak) | Een touw om pinnen | Trace | Geen pinnen of touwvormen |
-| Chromie Squiggle (Erick Calderon) | Eén dikke kronkel met regenboogverloop | Trace | Dunne lijn, eigen palet, geen regenboog |
-| Substrate (Jared Tarbell) | Lijnen die doorgroeien en haaks aftakken | Weave, Coral | Bogen en koraal, geen haakse scheuren |
-| Inconvergent (Anders Hoff) | Dichte zwart-witte lijnwebben uit groei | Coral, Trace | Altijd kleur, nooit alleen zwart-wit |
-| Refik Anadol | Vloeiende, kleurige wolken van deeltjes | Coral | Geen deeltjeswolken |
-| Bridget Riley | Zwart-witte golvende strepen die lijken te trillen | Trace, Weave | Geen evenwijdige trillende strepen |
-| Platenhoes met pulsardata | Gestapelde witte bergkamlijnen op zwart | Trace | Geen gestapelde lijnen |
-| Stippenraster (Hirst; Kusama) | Gelijke stippen in een regelmatig raster | Coral | Koraal of doolhof, nooit losse stippen in een raster |
+| Fidenza (Tyler Hobbs) | Dikke gebogen banden langs een stromingsveld, die elkaar niet raken | App Study | Eén dunne lijn, geen banden |
+| Ringers (Dmitri Cherniak) | Een touw om pinnen | App Study | Geen pinnen of touwvormen |
+| Chromie Squiggle (Erick Calderon) | Eén dikke kronkel met regenboogverloop | App Study | Dunne lijn, eigen palet, geen regenboog |
+| Substrate (Jared Tarbell) | Lijnen die doorgroeien en haaks aftakken | Brand Study, Web Study | Bogen en koraal, geen haakse scheuren |
+| Inconvergent (Anders Hoff) | Dichte zwart-witte lijnwebben uit groei | Web Study, App Study | Altijd kleur, nooit alleen zwart-wit |
+| Refik Anadol | Vloeiende, kleurige wolken van deeltjes | Web Study | Geen deeltjeswolken |
+| Bridget Riley | Zwart-witte golvende strepen die lijken te trillen | App Study, Brand Study | Geen evenwijdige trillende strepen |
+| Platenhoes met pulsardata | Gestapelde witte bergkamlijnen op zwart | App Study | Geen gestapelde lijnen |
+| Stippenraster (Hirst; Kusama) | Gelijke stippen in een regelmatig raster | Web Study | Koraal of doolhof, nooit losse stippen in een raster |
 
 - Riley heeft in 2026 nog tentoonstellingen [24].
 - Kusama is op 14 aug 2026 overleden [23]. Haar stippen vermijden we toch.
 - Of de anderen nog leven, is niet per persoon nagekeken.
 - De bron voor de platenhoes en het stippenraster is niet nagekeken (aanname).
-- De namen Coral, Trace, Rule en Weave zijn ook nog niet nagekeken op botsingen. Dat doe ik vóór de bio ter keuring gaat (alleen de reeksnamen; de naam van het profiel kijk ik niet na, zei Andries).
+- De reeksnamen zijn op zo 29 nov nagekeken (zie punt 2). De naam van het profiel is niet nagekeken (Andries: *"Nee, niet nodig"*).
 
 ---
 
@@ -181,12 +199,12 @@ Het maken kan met wat er al is: Node, @resvg/resvg-js, sharp en ffmpeg. Het patr
 | Stap | Wat | Waarmee |
 |---|---|---|
 | 1. Zaadje | Elk werk start met een zaadje en vaste parameters. Hetzelfde zaadje geeft precies hetzelfde werk | Node |
-| 2. Rekenen | Coral rekent in pixels (Float32Array), Rule in cellen. Trace en Weave zijn vector (SVG) | Node, resvg |
+| 2. Rekenen | Web Study rekent in pixels (Float32Array), Agent Study in cellen. App Study en Brand Study zijn vector (SVG) | Node, resvg |
 | 3. Beelden | Per beeld tekent de maker alleen wat nieuw is, in een vaste buffer. Een volle SVG per beeld wordt steeds trager. Meer kernen kan via worker_threads, want resvg tekent synchroon | resvg |
 | 4. Video | De ruwe beelden gaan via stdin naar ffmpeg, zoals in short.cjs (r. 609–626). Er komen geen losse PNG's op schijf | ffmpeg: libx264, preset slow, crf 18, maxrate 6M met bufsize 12M (zonder bufsize negeert libx264 de maxrate), yuv420p, +faststart, 30 fps |
 | 5. Klank | Eigen klank, zie 3.3 | ffmpeg en Node |
 | 6. Omslag | Het laatste beeld, als JPEG van 1080x1920 | sharp |
-| 7. Still | Trace en Weave: getekend op 2x (2160x2700) en verkleind naar JPEG sRGB 1080x1350. Coral: uit dezelfde berekening als de Reel (een ander rooster geeft een ander patroon). Voor het archief en later voor de carrousel | sharp |
+| 7. Still | App Study en Brand Study: getekend op 2x (2160x2700) en verkleind naar JPEG sRGB 1080x1350. Web Study: uit dezelfde berekening als de Reel (een ander rooster geeft een ander patroon). Voor het archief en later voor de carrousel | sharp |
 | 8. Werkkaart | `werk.json`: zaadje, parameters, commit, palet en stijlregel ("lijkt niet op …") | — |
 
 **Valkuilen van resvg** (uit eerder werk, `short/beweging.cjs` en `docs/stand/manon.json`):
@@ -241,7 +259,7 @@ Waarom Reels: een Reel haalt 36 % meer bereik dan een carrousel [2]. Een account
 
 ### 4.1 Raster
 
-- **Vaste volgorde:** Coral, Trace, Rule, Weave, en dan weer Coral.
+- **Vaste volgorde:** Web Study, App Study, Agent Study, Brand Study, en dan weer Web Study.
   - Met vier reeksen en drie kolommen loopt elke reeks schuin door het raster; één kolom per reeks kan dus niet.
   - Elke reeks heeft wel een eigen grondkleur (pruim, dennengroen, antraciet, inktblauw), zodat je de vier vakken in één blik ziet.
 - **Valt een werk uit,** dan wacht de volgende in de volgorde. We slaan nooit een reeks over.
@@ -250,11 +268,11 @@ Waarom Reels: een Reel haalt 36 % meer bereik dan een carrousel [2]. Een account
 
 ### 4.2 Profielfoto en bio
 
-- **Profielfoto:** een uitsnede van Weave 001. Geen gezicht, geen persoon.
+- **Profielfoto:** een uitsnede van Brand Study 001. Geen gezicht, geen persoon.
 - **Bio (voorstel, Engels, ±125 van de 150 tekens met de regelovergangen):**
 ```
 Art made with code. Watch each piece unfold.
-Four series: Coral · Trace · Rule · Weave
+Four studies: Web · App · Agent · Brand
 A generative art project by YG Digital
 ```
 (De maker telt de lengte na; hoogstens 150 tekens.)
@@ -340,7 +358,7 @@ A generative art project by YG Digital
 | De vakplaat in de carrousel (fase 2) | Bewijs zonder reclame: werkt op elk scherm, blijft scherp, herhaalt zonder naad |
 | Alleen eigen, nieuw werk, nooit iets opnieuw geplaatst | Sinds 30 apr 2026 beveelt Instagram accounts met vooral niet-origineel werk niet meer aan [9] |
 | Een archief buiten Instagram: elk werk met `werk.json` in git, plus een still op 2x | Accounts kunnen zomaar verdwijnen, zoals in de golf van juni 2025 [15] |
-| Werken exact opnieuw maken, ook groter. Trace en Weave zijn vector | Klaar voor later gebruik. Bij Coral geeft een ander formaat een verwant patroon, dus de still op 2x bewaren we |
+| Werken exact opnieuw maken, ook groter. App Study en Brand Study zijn vector | Klaar voor later gebruik. Bij Web Study geeft een ander formaat een verwant patroon, dus de still op 2x bewaren we |
 | Elke maand één contactblad met alle werken, per reeks | Zo kan Andries de etalage ook buiten Instagram laten zien |
 | Later een eigen portfoliopagina | Een aparte wat-vraag, met een go voor de deploy en geen kosten zonder OK |
 
@@ -382,7 +400,7 @@ A generative art project by YG Digital
 
 | Fase | Wanneer | Wat | Per week |
 |---|---|---|---|
-| 1 | Week 1–2 (de proef, punt 10) | Alleen Reels: ma Coral, wo Trace, vr Rule, zo Weave, om 19:00 | 4 |
+| 1 | Week 1–2 (de proef, punt 10) | Alleen Reels: ma Web Study, wo App Study, vr Agent Study, zo Brand Study, om 19:00 | 4 |
 | 1b | Vanaf week 3, als de proef slaagt | Nog steeds Reels. De volgorde loopt door, de dag per reeks schuift dan op | Hoogstens 5 (ma–vr) |
 | 2 | Zodra de automaat carrousels kan | Elke week 1 Reel (om de beurt per reeks), de rest carrousels van 5 platen | 3 tot 5 |
 
@@ -406,14 +424,14 @@ Week 1 begint op ma 14 dec (*"Ma 14 dec (Recommended)"*), als alles dan gekeurd 
 
 | Week | Dag | Code | Werk | Vorm |
 |---|---|---|---|---|
-| 1 | ma 14 dec 19:00 | 4C01 | Coral 001 | Reel |
-| 1 | wo 16 dec 19:00 | 4T01 | Trace 001 | Reel |
-| 1 | vr 18 dec 19:00 | 4R01 | Rule 001 | Reel |
-| 1 | zo 20 dec 19:00 | 4W01 | Weave 001 | Reel |
-| 2 | ma 21 dec 19:00 | 4C02 | Coral 002 | Reel |
-| 2 | wo 23 dec 19:00 | 4T02 | Trace 002 | Reel |
-| 2 | vr 25 dec 19:00 | 4R02 | Rule 002 | Reel |
-| 2 | zo 27 dec 19:00 | 4W02 | Weave 002 | Reel |
+| 1 | ma 14 dec 19:00 | 4W01 | Web Study 001 | Reel |
+| 1 | wo 16 dec 19:00 | 4A01 | App Study 001 | Reel |
+| 1 | vr 18 dec 19:00 | 4G01 | Agent Study 001 | Reel |
+| 1 | zo 20 dec 19:00 | 4B01 | Brand Study 001 | Reel |
+| 2 | ma 21 dec 19:00 | 4W02 | Web Study 002 | Reel |
+| 2 | wo 23 dec 19:00 | 4A02 | App Study 002 | Reel |
+| 2 | vr 25 dec 19:00 | 4G02 | Agent Study 002 | Reel |
+| 2 | zo 27 dec 19:00 | 4B02 | Brand Study 002 | Reel |
 
 **In deze twee weken niet:** verhalen, hooglichten, vastzetten, een link, volgen, liken of reageren. Ook geen wijziging van naam of handle, en niets in bulk.
 
@@ -430,7 +448,7 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 | 4 | Na "bio OK account 4 IG": bio en profielfoto in één keer invullen, op de telefoon | ±3 min |
 
 **Wat Manon of Eva doet, op een tak.** Eva kijkt de tak na, daarna geeft Andries zijn ja voor `main`.
-- **Voor fase 1:** een volledige regel `account-4` in `src/accounts.cjs`: naam, label, kort, geheim, geheimId, codes `/^4[CTRW]\d{2}$/`, voorbeeld, keuringen, maker en taal Engels. Ontbreekt een veld (bijvoorbeeld maker), dan geeft `accounts.cjs` bij het laden een fout en staat de automaat voor álle accounts stil. Daarom eerst `node gereedschap/toets-automaat.cjs`, dan pas het ja voor `main`.
+- **Voor fase 1:** een volledige regel `account-4` in `src/accounts.cjs`: naam, label, kort, geheim, geheimId, codes `/^4[WAGB]\d{2}$/`, voorbeeld, keuringen, maker en taal Engels. Ontbreekt een veld (bijvoorbeeld maker), dan geeft `accounts.cjs` bij het laden een fout en staat de automaat voor álle accounts stil. Daarom eerst `node gereedschap/toets-automaat.cjs`, dan pas het ja voor `main`.
 - **Ook voor fase 1:** items van account 4 krijgen hoogstens 5 inhaaluren (nu 18, `inplannen.cjs` r. 528). Een post van 19:00 gaat dan uiterlijk om 24:00 uit of wordt overgeslagen, en schuift nooit naar de volgende dag (besluit F).
 - **De maker:** een nieuw crewlid (*"Nieuw crewlid (Recommended)"*). Eva zet dat eerst op (eigen repo, regels, de map in het paneel); dat zit in de tijd tot de eerste post.
 - **Voor fase 2:**
@@ -446,14 +464,14 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 
 | Keuring | Wanneer | Wat het dekt | Tijd (schatting) |
 |---|---|---|---|
-| "stijl OK Coral", "stijl OK Trace", "stijl OK Rule", "stijl OK Weave" | Eén keer, vóór de eerste post | Palet, regel en aanpak van de hele reeks. Per reeks 3 werken met 3 zaadjes, een rasterproef en de vergelijking met de lijst uit punt 2 | ±5 min per reeks |
+| "stijl OK Web Study", "stijl OK App Study", "stijl OK Agent Study", "stijl OK Brand Study" | Eén keer, vóór de eerste post | Palet, regel en aanpak van de hele reeks. Per reeks 3 werken met 3 zaadjes, een rasterproef en de vergelijking met de lijst uit punt 2 | ±5 min per reeks |
 | "bio OK account 4 IG" | Eén keer | Bio en profielfoto | ±2 min |
-| "pakket OK 4C01" (per code) | Elke week, in één keurlijst | Video, omslag en bijschrift. In fase 2 ook de platen en de alt-tekst | ±3 min per pakket |
+| "pakket OK 4W01" (per code) | Elke week, in één keurlijst | Video, omslag en bijschrift. In fase 2 ook de platen en de alt-tekst | ±3 min per pakket |
 
-- **Eén woord per code.** Mijn voorstel: "pakket OK" dekt ook het bijschrift. Wil Andries het bijschrift apart keuren met "bijschrift OK 4C01", dan kan dat. Dat kost wel een tweede blik.
-- **Eén versie per code.** Het zaadje kiest de maker zelf (een hoe-keuze; de stijl ligt al vast met "stijl OK <reeks>"). Andries ziet per code één versie en zegt "pakket OK 4C01" of "niet OK". Een keuze tussen varianten past niet in het keurmodel (C15) en zou een tweede keurronde kosten.
+- **Eén woord per code.** Mijn voorstel: "pakket OK" dekt ook het bijschrift. Wil Andries het bijschrift apart keuren met "bijschrift OK 4W01", dan kan dat. Dat kost wel een tweede blik.
+- **Eén versie per code.** Het zaadje kiest de maker zelf (een hoe-keuze; de stijl ligt al vast met "stijl OK <reeks>"). Andries ziet per code één versie en zegt "pakket OK 4W01" of "niet OK". Een keuze tussen varianten past niet in het keurmodel (C15) en zou een tweede keurronde kosten.
 - **Op tijd.** De keurlijst voor week n+1 ligt er uiterlijk op vrijdag van week n.
-- **Elk pakket bevat:** `video.mp4`, `omslag.jpg`, `bijschrift.txt`, `werk.json` en `pakket.json` (de kaart voor het paneel), plus een rasterproef. `raster-preview.cjs` werkt alleen voor het profiel van YG Digital HQ (vaste kop en tegels); de maker maakt een eigen script dat de omslagen in 3:4 knipt (y 240–1680) en in de volgorde Coral, Trace, Rule, Weave zet.
+- **Elk pakket bevat:** `video.mp4`, `omslag.jpg`, `bijschrift.txt`, `werk.json` en `pakket.json` (de kaart voor het paneel), plus een rasterproef. `raster-preview.cjs` werkt alleen voor het profiel van YG Digital HQ (vaste kop en tegels); de maker maakt een eigen script dat de omslagen in 3:4 knipt (y 240–1680) en in de volgorde Web Study, App Study, Agent Study, Brand Study zet.
 
 | Tijd van Andries | Hoeveel (schatting) |
 |---|---|
@@ -483,12 +501,12 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 | Reel van 15 s met 6.000 deeltjes, 1080x1920, rekenen en coderen | 35 s, 3,3 MB | Gemeten |
 | Reactie-diffusie per stap, op 540x675 | 4,3 ms | Gemeten |
 | Reactie-diffusie per stap, op 1080x1350 | 14,5 ms | Gemeten |
-| Coral-Reel (±23.000 stappen op halve maat, plus coderen) | ±3 à 6 min | Schatting; de proefrender meet het |
-| Coral-still | Uit dezelfde berekening als de Reel | — |
+| Web Study-Reel (±23.000 stappen op halve maat, plus coderen) | ±3 à 6 min | Schatting; de proefrender meet het |
+| Web Study-still | Uit dezelfde berekening als de Reel | — |
 | Klank van 15 s, met galm, loudnorm en AAC | 0,9 s | Gemeten |
 | Slechtste geval bestand: 15 s volle ruis | 15,7 MB bij 8 Mbit/s | Gemeten; dat blijft onder de 25 MB. Met maxrate 6M en bufsize 12M is er extra marge |
-| resvg per beeld (Trace, Weave) | Naar verwachting seconden | Aanname, nog niet gemeten. Dit is de eerste proef van de maker |
-| Rule (cellen) per Reel | Naar verwachting seconden tot ±1 min | Aanname |
+| resvg per beeld (App Study, Brand Study) | Naar verwachting seconden | Aanname, nog niet gemeten. Dit is de eerste proef van de maker |
+| Agent Study (cellen) per Reel | Naar verwachting seconden tot ±1 min | Aanname |
 | Totaal per week bij 4 Reels | Naar verwachting minder dan 40 min pc-tijd | Schatting |
 
 ---
@@ -562,7 +580,7 @@ Andries doet dit zelf, met de stappen van Eva (`LEESMIJ.md`, "Meer accounts"). N
 
 | Vraag | Antwoord Andries (letterlijk) | Gevolg |
 |---|---|---|
-| 1. Reeksen | *"passend biji yg digital"*; *"yg digital doet veel meer als aleen websites voor ondernemers."*; vakken: *"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"* | Vier reeksen, één per vak: Coral, Trace, Rule, Weave |
+| 1. Reeksen | *"passend biji yg digital"*; *"yg digital doet veel meer als aleen websites voor ondernemers."*; vakken: *"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"* | Vier reeksen, één per vak: Web Study, App Study, Agent Study, Brand Study |
 | 2. Band met YG Digital | *"Bio én elk bijschrift (Recommended)"* | Bio én een vaste regel in elk bijschrift |
 | 3. Klank | *"Eigen tonen (Recommended)"* | Eigen tonen uit code; uitzondering op de muziekregel, alleen account 4 |
 | 4. Eerste post | *"Ma 14 dec (Recommended)"* | Ma 14 dec, na twee weken zonder melding op account 3 |

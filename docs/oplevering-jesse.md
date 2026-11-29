@@ -1,5 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
+KLAAR: account 4 gestart ("Start"); reeksen naar het vak (Web Study, App Study, Agent Study, Brand Study); planning tot de eerste post op ma 14 dec; jesse-37 · zo 29 nov 19:44
 KLAAR: account 4 beslist en uitgewerkt: vier reeksen (Coral, Trace, Rule, Weave), eerste post ma 14 dec, nieuw crewlid; docs/manager/opdracht-account-4-artworks.md; jesse-36; wacht op "start" · zo 29 nov 18:48
 KLAAR: uitwerking account 4 als Instagram-profiel met digitale artworks ter beslissing: docs/manager/opdracht-account-4-artworks.md (Coral, Pendulum, Weave; 6 vragen; niet uitvoeren tot "start") · zo 29 nov 18:11
 KLAAR: besluitvragen A–F van de meeting beantwoord en vastgelegd in docs/manager/meeting-2026-11-29.md; keurlijst en account 4 bijgewerkt; jesse-32 t/m jesse-35; nieuwe vragen: YL en F, lat account 3 · zo 29 nov 16:28
@@ -172,6 +173,7 @@ Akkoord op het ritme zoals hierboven, met de keurzitting op **vrijdagavond**. De
 
 ## Besluiten met Andries
 
+- zo 29 nov 2026 ±19:35 (sessie Jesse): *"Start"* (start account 4) · ±19:44 reeksnamen *"Naar het vak (Recommended)"* → opdracht-account-4-artworks.md, opdracht-account-4.md, jesse-37.
 - zo 29 nov 2026 ±17:35–18:48 (sessie Jesse, vragenknoppen), account 4: reeksen *"passend biji yg digital"* · *"yg digital doet veel meer als aleen websites voor ondernemers."* · vakken *"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social"* · band *"Bio én elk bijschrift (Recommended)"* · klank *"Eigen tonen (Recommended)"* · start *"Ma 14 dec (Recommended)"* · kunstenaar *"Open schuilnaam (Recommended)"* · maker *"Nieuw crewlid (Recommended)"* · naamcheck *"Nee, niet nodig"* → opdracht-account-4-artworks.md, jesse-36.
 - zo 29 nov 2026 ±17:18 (sessie Jesse, brainstorm account 4, vragenknoppen): *"het 4e kanaal word aleen op instrgram, en dit word ditgital artworks, de naam van het profiel heeft  [weggelaten], we gaan dus digitale art work maken"* · stem en zwaarst wegend: "iets anders" · wie *"Een verzonnen kunstenaar"* · soort *"Gemaakt met code (Recommended)"* · doel *"Portfolio"* · bestaat *"Ja, het bestaat al"* → opdracht-account-4.md; opdracht-account-4-drie-themas.md vervallen.
 - zo 29 nov 2026 ±16:12–16:16 (sessie Jesse, vragenknoppen), meeting YG-Social: A *"Vast blok ma en do (Recommended)"* · B *"Strikte scheiding (Recommended)"* · C *"Doel blijft zoals het is"* · F *"Vaste regel (Recommended)"* · D *"OK voor de proef (Recommended)"* · E *"Eerst 1 per dag"* · wat doen we met 12:00 op Instagram van kanaal 1 t/m za 5 dec: *"Inhaal mag nog t/m 5 dec"* → meeting-2026-11-29.md (F geldt meteen; alleen die inhaal mag nog), jesse-32 t/m jesse-35.
