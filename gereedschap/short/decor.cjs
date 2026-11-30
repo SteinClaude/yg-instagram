@@ -488,9 +488,30 @@ function markt() {
   return s;
 }
 
-const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt };
+// ------------------------------------------------------------------ nacht: heuvels onder een sterrenhemel (YS57, de maan)
+// Geen maan in het decor zelf: die tekent de short. Het midden blijft open hemel.
+function nacht() {
+  let s = `<defs><linearGradient id="nachtlucht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141B36"/><stop offset="0.7" stop-color="#2E3B6B"/><stop offset="1" stop-color="#4A5A8C"/></linearGradient></defs>`;
+  s += `<rect x="-60" y="-60" width="1200" height="1540" fill="url(#nachtlucht)"/>`;
+  for (let i = 0; i < 80; i++) { const x = (i * 397 + i * i * 13) % 1180 - 50, y = (i * 563 + i * i * 29) % 1150 - 40, r = 2 + (i % 4);
+    s += i % 9 === 0 ? `<path d="M ${x} ${y - 9} Q ${x + 1} ${y - 1} ${x + 9} ${y} Q ${x + 1} ${y + 1} ${x} ${y + 9} Q ${x - 1} ${y + 1} ${x - 9} ${y} Q ${x - 1} ${y - 1} ${x} ${y - 9} Z" fill="#FFF3C4"/>` : `<circle cx="${x}" cy="${y}" r="${r * 0.7}" fill="#FFFFFF" opacity="${(0.5 + (i % 3) * 0.2).toFixed(2)}"/>`; }
+  // heuvels in de verte, met huisjes en lichtjes
+  s += `<path d="M -60 1230 Q 120 1150 300 1210 Q 480 1130 700 1200 Q 900 1140 1140 1190 L 1140 1480 L -60 1480 Z" fill="#26325A" ${o(5)}/>`;
+  const huisje = (x, y) => `<rect x="${x - 26}" y="${y - 40}" width="52" height="40" fill="#1C2440" ${o(4)}/><path d="M ${x - 32} ${y - 38} L ${x} ${y - 64} L ${x + 32} ${y - 38} Z" fill="#1C2440" ${o(4)}/><rect x="${x - 8}" y="${y - 30}" width="16" height="16" fill="#FFD45C"/>`;
+  s += huisje(120, 1196) + huisje(200, 1206) + huisje(880, 1170);
+  s += `<path d="M -60 1330 Q 260 1270 560 1320 Q 860 1270 1140 1310 L 1140 1480 L -60 1480 Z" fill="#1E2A4A" ${o(5)}/>`;
+  // boom rechts
+  s += `<rect x="1000" y="1150" width="26" height="190" fill="#1A1E2E" ${o(4)}/>` + `<circle cx="1013" cy="1120" r="80" fill="#1F3A35" ${o(5)}/><circle cx="960" cy="1160" r="56" fill="#1F3A35" ${o(5)}/><circle cx="1066" cy="1166" r="56" fill="#1F3A35" ${o(5)}/>`;
+  // voorgrond: donker gras
+  s += `<rect x="-60" y="1470" width="1200" height="520" fill="#22382F"/>`;
+  for (let i = 0; i < 30; i++) { const x = (i * 199) % 1180 - 50, y = 1500 + (i * 89) % 460; s += `<path d="M ${x} ${y} l 6 -18 l 6 18 M ${x + 14} ${y} l 5 -14 l 5 14" fill="none" stroke="#2F4C3E" stroke-width="5" stroke-linecap="round"/>`; }
+  s += `<path d="M -60 1470 L 1140 1470" ${o()}/>`;
+  return s;
+}
+
+const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht };
 // kleur voor tekst en tekeningen op het vlak
-const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A' };
+const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6' };
 const svg = naam => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}</svg>`; };
 

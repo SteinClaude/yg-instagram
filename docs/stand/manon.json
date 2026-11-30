@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T22:48:00+01:00",
+  "tijd": "2026-11-30T22:53:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-11-30T22:53:00+01:00 YS57 (maanillusie): nieuw decor nacht in gereedschap/short/decor.cjs (alleen toegevoegd), script teksten/shorts/YS57.cjs met tekeningen in de stijl van het duo (maan die achter de heuvels opkomt, hersentje met loep, twee foto's met maatstreep, platgedrukte maan, platte koepel, rails-illusie, vingerproef), stem 517 tekens, 39,5 s. Bronnen NASA (2023/2025), Scientific American (2024), National Geographic (2016). Volledige render loopt.",
     "2026-11-30T22:14:00+01:00 YS56 op Instagram ingepland via de automaat (wo 9 dec 20:00, commit 570b49a, na --proef en de lijst met verboden woorden).",
     "2026-11-30T21:59:00+01:00 Pakket YS56 (\"Why is a baker's dozen 13?\", 36,6 s, wo 9 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag op 3600 ms met de bakker in de schandpaal, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
     "2026-11-30T11:45:00+01:00 Proefversie YS56 (\"Why is a baker's dozen 13?\", 36,6 s, -14,2 LUFS): haak A (bakker in de schandpaal), decors markt en bakkerij, weegschaal, tarwezak, tellen tot 13, mand met winst, schild als slot. Generator verbeterd: de zweep- en op-overgang heeft een vast filtergebied, waardoor resvg niet meer vastloopt op knipmaskers buiten beeld (f148827).",
@@ -888,7 +889,7 @@
     {
       "id": "V-manon-decor-boerderij",
       "aan": "eva",
-      "wat": "Nieuwe decors \"boerderij\" (YS54), \"winter\" (YS55), \"bakkerij\" en \"markt\" (YS56) toegevoegd aan gereedschap/short/decor.cjs (alleen toegevoegd, andere decors ongewijzigd), op vraag van Andries: het beeld gaat naar een plek die bij het onderwerp past."
+      "wat": "Nieuwe decors \"boerderij\" (YS54), \"winter\" (YS55), \"bakkerij\" en \"markt\" (YS56) en \"nacht\" (YS57) toegevoegd aan gereedschap/short/decor.cjs (alleen toegevoegd, andere decors ongewijzigd), op vraag van Andries: het beeld gaat naar een plek die bij het onderwerp past. Ook gereedschap/short/beweging.cjs: vast filtergebied voor de zweep (f148827), tegen het vastlopen van resvg."
     },
     {
       "id": "V-manon-accounts-yc",
