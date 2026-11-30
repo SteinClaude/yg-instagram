@@ -119,12 +119,15 @@ module.exports = function ({ FONT, maat, esc, K, W, H, woorden, breek }) {
     // Kanaal 2: een foto met sterke zoom (± 2,5×, ver buiten beeld) in een zweep of op crasht ook (YH02): gebruik
     // bij zulke scènes flits, masker of zoom.
     if ((soort === 'zweep' || soort === 'op') && s < 0.02) return e < 0.5 ? vorige : huidige;
+    // Het filtergebied ligt vast op het hele beeld plus een rand (userSpaceOnUse). Een gebied in procenten van de inhoud
+    // liet resvg vastlopen als die inhoud bijna buiten beeld stond en knipmaskers bevatte (YS55 beeld 864, YS56 beeld 667).
+    const gebied = `filterUnits="userSpaceOnUse" x="-200" y="-200" width="${W + 400}" height="${H + 400}"`;
     if (soort === 'zweep') {
-      return `<defs><filter id="${id}" x="-10%" y="0" width="120%" height="100%"><feGaussianBlur stdDeviation="${(70 * s).toFixed(1)} 0"/></filter></defs>` +
+      return `<defs><filter id="${id}" ${gebied}><feGaussianBlur stdDeviation="${(70 * s).toFixed(1)} 0"/></filter></defs>` +
         `<g filter="url(#${id})"><g transform="translate(${(-W * e).toFixed(1)} 0)">${vorige}</g><g transform="translate(${(W * (1 - e)).toFixed(1)} 0)">${huidige}</g></g>`;
     }
     if (soort === 'op') {
-      return `<defs><filter id="${id}" x="0" y="-10%" width="100%" height="120%"><feGaussianBlur stdDeviation="0 ${(70 * s).toFixed(1)}"/></filter></defs>` +
+      return `<defs><filter id="${id}" ${gebied}><feGaussianBlur stdDeviation="0 ${(70 * s).toFixed(1)}"/></filter></defs>` +
         `<g filter="url(#${id})"><g transform="translate(0 ${(-H * e).toFixed(1)})">${vorige}</g><g transform="translate(0 ${(H * (1 - e)).toFixed(1)})">${huidige}</g></g>`;
     }
     if (soort === 'masker') {
