@@ -1559,6 +1559,23 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-09-k1-ys56",
+      "datum": "2026-12-09",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-1",
+      "beeld": [
+        "kanaal-1/YS56.mp4"
+      ],
+      "omslag": "kanaal-1/YS56.jpg",
+      "omslagMs": 3600,
+      "titel": "Kanaal 1 YS56: Why is a baker's dozen 13?",
+      "tekst": "Why is a baker's dozen 13?\n\nIn medieval England, the law fixed the price of a loaf. When wheat got more expensive, the loaf just got lighter. A baker whose bread was too light paid a fine, and repeat offenders could end up in the pillory.\n\nBut no two loaves weigh exactly the same. So bakers probably added a thirteenth loaf to every dozen, just to be safe. And people who resold the bread made their profit on that extra loaf.\n\nNobody knows for sure, but it's a pretty good guess. The phrase first shows up in print in 1596.\n\nSources: The Statutes of the Realm (Assize of Bread, via Fordham University); Wordorigins (2020).\n\nNew every day.\n\n#bakersdozen #history #bread #everydaythings #todayilearned",
+      "inhaaluren": 18,
+      "eenmalig": true
+    },
+    {
       "id": "2026-12-10-k3-g13",
       "datum": "2026-12-10",
       "tijd": "18:00",
