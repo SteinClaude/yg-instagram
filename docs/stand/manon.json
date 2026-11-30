@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T22:27:00+01:00",
+  "tijd": "2026-11-30T22:48:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -196,7 +196,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "YS57 (maanillusie, do 10 dec): nieuw decor nacht, tekeningen (maan, liniaal, foto's, platte koepel, rails-illusie, vingerproef), script en proefversie.",
   "volgende": "Di 1 dec 17:00–17:45 in YouTube Studio (kanaal 1 eerst nakijken): YS54 (zo 6 dec), YS55 (ma 7 dec), YC03 (di 8 dec) en YS56 (wo 9 dec), elk 20:00. Het tijdvak van ma 30 nov is gemist (ik werkte aan YC03 en YS56). Daarna video 5 (YS57, maanillusie, do 10 dec) met Andries doorlopen. YK02 logo: keuze later.",
   "kanNietVerder": null,
   "vragen": [
@@ -204,6 +204,8 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-30T22:48:00+01:00 Andries in de sessie, op \"Video 5 (do 10 dec, duo): Why does the moon look bigger near the horizon? Welke haak opent de short?\" (keuzes: A verrassend feit; B de vraag; C de vingerproef): \"B, de vraag\" → Vraagteken: \"Why is the moon so huge tonight?\" Peertje: \"It isn't. Your brain is tricking you!\"",
+    "2026-11-30T22:48:00+01:00 Andries in de sessie, op \"Plan YS57 (duo, ±38 s, nieuw decor: nacht met heuvels en sterren) … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
     "2026-11-30T22:12:00+01:00 Andries in de sessie, op \"Pakket YS56 … Keur je het?\" (keuzes: Beide OK YS56; Aanpassen): \"Beide OK YS56\" → pakket OK en bijschrift OK YS56 (keuring.json, via sessie).",
     "2026-11-30T21:58:00+01:00 Andries in de sessie, op \"Proefversie YS56 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen; eerste keer per ongeluk afgebroken, daarna \"stel vragen opnuew\"): \"Goed, maak af (Recommended)\" → pakket YS56 afmaken ter keuring.",
     "2026-11-30T11:18:00+01:00 Andries in de sessie, op \"Video 4 (wo 9 dec, duo): Why is a baker's dozen 13? Welke haak opent de short?\" (keuzes: A de schandpaal; B de vraag; C de bakker telt): \"A, de schandpaal (Recommended)\"",
