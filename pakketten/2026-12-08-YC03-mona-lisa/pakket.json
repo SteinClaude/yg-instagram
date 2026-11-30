@@ -1,0 +1,25 @@
+{
+  "code": "YC03",
+  "titel": "Why is the Mona Lisa so famous?",
+  "soort": "short",
+  "video": "pakketten/2026-12-08-YC03-mona-lisa/video.mp4",
+  "vraagt": {
+    "pakket": "2026-11-30T09:30:00+01:00",
+    "bijschrift": "2026-11-30T09:30:00+01:00"
+  },
+  "opmerking": "Derde zaak van de rechercheurs (reeks YC), 35,7 s, na twee proefversies met Andries (zo 29 en ma 30 nov). Haak A: \"In 1911, a man walked out of the Louvre with the Mona Lisa under his smock.\" Slot: \"By then, she was the most famous painting in the world. Case closed.\" Clips uit Flow in getekende stijl (eerste ronde 96 punten, menigte en Florence opnieuw 48 punten), de vaste clip van het bureau, en de Mona Lisa als foto (publiek domein, Wikimedia Commons). Ondertitels per 2–3 woorden. Stem Lily (539 tekens). Bronnen: PBS, HISTORY, The New York Times (2019). Stijl OK YC is er al (\"Beide OK + stijl OK\", za 28 nov ±21:57); pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor di 8 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "klaar",
+      "wanneer": "2026-12-08T20:00:00+01:00",
+      "noot": "Wacht op pakket OK YC03. Daarna inplannen in Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "klaar",
+      "wanneer": "2026-12-08T20:00:00+01:00",
+      "noot": "Wacht op pakket OK en bijschrift OK YC03. Daarna via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
+    }
+  ]
+}
