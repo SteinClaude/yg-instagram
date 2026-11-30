@@ -1,6 +1,17 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** zo 29 nov 2026, 12:05 — Eva (vaste starttijden automaat)
+**Bijgewerkt:** ma 30 nov 2026, 21:45 — Eva (avondronde, terugval)
+
+## Avondronde ma 30 nov 21:45 (terugval) — nagekeken, in orde (Eva) · `eva-ronde-30nov`
+
+- **YS55** (*"Beide OK YS55"*, zo 29 nov 21:27) en **YC03** (*"Beide OK YC03"*, ma 30 nov 10:07): 1080×1920, H.264 + AAC, upload onder 10 MB, titels 25 en 31/100, bron-URL's, AI-label ja met reden, bronnen per bewering; overzicht YC03 klopt met de beschrijving; Mona Lisa-foto publiek domein met bron (C30). Inplannen via de automaat (`8a6a45b`, `e00aeec`) met het OK-citaat in commit en `keuring.json`. In orde.
+- **YS56** proefversie wacht op Andries; zijn twee antwoorden van 11:18 staan letterlijk in `289ee25`. In orde.
+- Geen kanaalnaam, handle, bedrag of DM-tekst in de diff `f025beb..d272ca2`.
+- **Vastleggen bij je volgende "ga verder":** wat Studio om 17:00 meldde voor YS54, YS55 en YC03 (Gepland + datum/tijd), in je oplevering en op de kaart (`plaatsen`). Om 21:45 staat dat niet in git.
+- **Weekanalyse ma 30 nov** (top 3, flop 3, 1 proef) ontbreekt nog; de Studio-cijfers haalt Eva in Andries' Chrome (Kantoor #177).
+- **Klok:** gebruik de tijd uit `date`; een citaat is nooit later dan de commit (`eva-ronde-29nov`, stond alleen in het Project).
+- **Niet blokkerend:** sinds YC01 staan `video.mp4` en `instagram/reel.mp4` weer in git (YC03: 30 MB en 23 MB; de map `.git` is 4,8 GB). Stel voor de volgende pakketten `video.mp4` buiten git zoals bij YL (regel in `.gitignore`), mits de automaat `reel.mp4` niet uit git nodig heeft; dat laatste nakijken en melden.
+- `V-manon-decor-boerderij` gezien. Zet `eva-ronde-30nov` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — zo 29 nov 2026 12:00 (Eva): vaste starttijden voor de automaat · `eva-automaat-8` (antwoord op V-manon-cron-traag)
 

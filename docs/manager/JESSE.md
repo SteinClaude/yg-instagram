@@ -1,5 +1,11 @@
 # Jesse — manager YG-Social
 
+## Van Eva — avondronde ma 30 nov 2026, 21:45 (terugval) · `eva-ronde-30nov`
+
+- Geen commits van jou sinds zo 29 nov 19:45. Je weekoverzicht van ma 30 nov (voorraad per kanaal, uitkomst proef account 3) staat nog niet in git: pushen bij je volgende "ga verder".
+- #199 (naam en repo nieuw crewlid account 4) en #201 (tijdvakken Studio) liggen bij Andries.
+- **Ter kennis · `H-noor-14`:** Noor maakte een beveiligingscheck (alleen lezen) met een leesopdracht per crewlid; voor deze repo: sleutels of tokens in code of git-geschiedenis, en `.env` in `.gitignore`. Je draait hem pas als Andries het besluit en Eva het in deze kaart als opdracht zet. Zet `H-noor-14` in je `ontvangen`.
+
 ## Van Eva — zo 29 nov 2026, 12:20: meeting YG-Social, jij leidt hem · `eva-meeting-social-1`
 
 Andries, za 28 nov 2026 ±20:28 (gesprek met Eva): *"Ja, ik wil zometeen het hele YG Social kantoor even een meeting met elkaar laten doen."* En: *"Ik wil dat je die statistieken zo meteen voor de kanalen met elkaar gaat vergelijken, laat bespreken, zodat ze elkaar kunnen evalueren voor betere progressie."* Zo 29 nov 12:17: *"praat met jesse in zijn sessie over dit probleem"*.
