@@ -279,6 +279,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- ma 30 nov 2026 ±22:12, in de sessie, op "Pakket YS56 … Keur je het?": "Beide OK YS56" → pakket OK en bijschrift OK YS56.
 - ma 30 nov 2026 ±21:58, in de sessie, op "Proefversie YS56 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YS56 afmaken ter keuring.
 - ma 30 nov 2026 ±11:18, in de sessie, op het plan voor video 4 (YS56, baker's dozen): "Goed, maak proefversie (Recommended)".
 - ma 30 nov 2026 ±11:18, in de sessie, op "Welke haak opent de short?" (YS56): "A, de schandpaal (Recommended)".
