@@ -30,7 +30,7 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 | zo 6 dec | — | YS54 · Why does Swiss cheese have holes? | Instagram ingepland; YouTube in het volgende Studio-tijdvak (*"Beide OK YS54"*, zo 29 nov ±17:46). |
 | ma 7 dec | — | YS55 · Why do we get goosebumps? | Instagram ingepland; YouTube in het volgende Studio-tijdvak (*"Beide OK YS55"*, zo 29 nov ±21:27). |
 | di 8 dec | — | YC03 · Why is the Mona Lisa so famous? (rechercheurs) | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YC03"*, ma 30 nov ±10:07). |
-| wo 9 dec | — | YS56 · Why is a baker's dozen 13? | Pakket klaar (ma 30 nov), wacht op *"Beide OK YS56"*. |
+| wo 9 dec | — | YS56 · Why is a baker's dozen 13? | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YS56"*, ma 30 nov ±22:12). |
 | do 10 dec | — | YS57 · maanillusie | In de maak. |
 | vr 11 dec | — | YC04 · toren van Pisa (rechercheurs) | In de maak. |
 | za 12 dec | — | YS58 · zebrastrepen | In de maak. |

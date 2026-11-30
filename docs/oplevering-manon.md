@@ -1,3 +1,4 @@
+KLAAR: YS56 op Instagram ingepland (wo 9 dec 20:00, automaat, 570b49a); YouTube volgt in het Studio-tijdvak van di 1 dec · ma 30 nov 22:14
 KLAAR: pakket YS56 (baker's dozen, 36,6 s) ter keuring, voor wo 9 dec 20:00 · ma 30 nov 21:59
 KLAAR: proefversie YS56 (baker's dozen, 36,6 s) ter beoordeling; generator: vast filtergebied voor de zweep (f148827) · ma 30 nov 11:45
 KLAAR: YC03 op Instagram ingepland (di 8 dec 20:00, automaat, e00aeec); YouTube volgt in het Studio-tijdvak · ma 30 nov 10:09

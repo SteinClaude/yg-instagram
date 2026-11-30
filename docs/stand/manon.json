@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T22:12:00+01:00",
+  "tijd": "2026-11-30T22:15:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-30T22:14:00+01:00 YS56 op Instagram ingepland via de automaat (wo 9 dec 20:00, commit 570b49a, na --proef en de lijst met verboden woorden).",
     "2026-11-30T21:59:00+01:00 Pakket YS56 (\"Why is a baker's dozen 13?\", 36,6 s, wo 9 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag op 3600 ms met de bakker in de schandpaal, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
     "2026-11-30T11:45:00+01:00 Proefversie YS56 (\"Why is a baker's dozen 13?\", 36,6 s, -14,2 LUFS): haak A (bakker in de schandpaal), decors markt en bakkerij, weegschaal, tarwezak, tellen tot 13, mand met winst, schild als slot. Generator verbeterd: de zweep- en op-overgang heeft een vast filtergebied, waardoor resvg niet meer vastloopt op knipmaskers buiten beeld (f148827).",
     "2026-11-30T11:25:00+01:00 YS56 (baker's dozen): nieuwe decors bakkerij en markt in gereedschap/short/decor.cjs (alleen toegevoegd), script teksten/shorts/YS56.cjs met tekeningen in de stijl van het duo (bakker in de schandpaal, weegschaal, tarwezak met prijspijl, broden tellen tot 13, mand, munt, schild), stem 535 tekens, 36,6 s. Bronnen Fordham University (de broodwet) en Wordorigins (2020) in docs/bronnen-voorraad.md. Volledige render loopt.",
@@ -196,7 +197,7 @@
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
   "bezig": null,
-  "volgende": "Keuring YS56 (\"Beide OK YS56\"), dan Instagram via de automaat. Het Studio-tijdvak van vandaag (17:00–17:45) is voorbijgegaan terwijl ik aan YS56 werkte: YS54, YS55, YC03 (en YS56 na OK) morgen di 1 dec 17:00–17:45 in YouTube Studio, elk op hun datum 20:00 (YS54 is zo 6 dec, dus ruim op tijd). Daarna YS57 (maanillusie, do 10 dec) met Andries doorlopen.",
+  "volgende": "Di 1 dec 17:00–17:45 in YouTube Studio (kanaal 1 eerst nakijken): YS54 (zo 6 dec), YS55 (ma 7 dec), YC03 (di 8 dec) en YS56 (wo 9 dec), elk 20:00. Het tijdvak van ma 30 nov is gemist (ik werkte aan YC03 en YS56). Daarna video 5 (YS57, maanillusie, do 10 dec) met Andries doorlopen. YK02 logo: keuze later.",
   "kanNietVerder": null,
   "vragen": [
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
