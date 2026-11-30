@@ -277,6 +277,8 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- ma 30 nov 2026 ±11:18, in de sessie, op het plan voor video 4 (YS56, baker's dozen): "Goed, maak proefversie (Recommended)".
+- ma 30 nov 2026 ±11:18, in de sessie, op "Welke haak opent de short?" (YS56): "A, de schandpaal (Recommended)".
 - ma 30 nov 2026 ±10:07, in de sessie, op "Pakket YC03 … Keur je het?": "Beide OK YC03" → pakket OK en bijschrift OK YC03.
 - ma 30 nov 2026 ±09:28, in de sessie (eigen bericht, na proefversie 2 van YC03): "deze style van animatie ook goed voor de toekosmtige videos" → vaste stijl voor de Flow-clips van de rechercheurs (getekend prentenboek, ondertitels per 2–3 woorden), zie docs/waaromdorp/flow-stijl-getekend.md.
 - ma 30 nov 2026 ±09:27, in de sessie, op "Proefversie 2 van YC03 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YC03 afmaken ter keuring.

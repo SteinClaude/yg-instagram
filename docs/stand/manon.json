@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T10:10:00+01:00",
+  "tijd": "2026-11-30T11:18:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-11-30T10:09:00+01:00 YC03 op Instagram ingepland via de automaat (di 8 dec 20:00, commit e00aeec, na --proef en de lijst met verboden woorden). YouTube volgt in het Studio-tijdvak van vandaag, samen met YS54 en YS55.",
     "2026-11-30T09:30:00+01:00 Pakket YC03 (\"Why is the Mona Lisa so famous?\", 35,7 s, di 8 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md en stem.txt, video-upload.mp4 (9,0 MB), instagram/ (reel, omslag met CASE #003 en de titel uit de schone clip, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
@@ -192,7 +192,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "YS56 (baker's dozen, wo 9 dec): nieuwe decors bakkerij en marktplein met schandpaal, tekeningen (weegschaal, tarweprijs, broden tellen), script en proefversie.",
   "volgende": "Vandaag 17:00–17:45 in YouTube Studio (kanaal 1 eerst nakijken): YS54 (zo 6 dec), YS55 (ma 7 dec) en YC03 (di 8 dec), elk 20:00. Daarna video 4 (YS56, baker's dozen, wo 9 dec) met Andries doorlopen: plan en haak eerst. YK02 logo: keuze later.",
   "kanNietVerder": null,
   "vragen": [
@@ -200,6 +200,8 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-30T11:18:00+01:00 Andries in de sessie, op \"Video 4 (wo 9 dec, duo): Why is a baker's dozen 13? Welke haak opent de short?\" (keuzes: A de schandpaal; B de vraag; C de bakker telt): \"A, de schandpaal (Recommended)\"",
+    "2026-11-30T11:18:00+01:00 Andries in de sessie, op \"Plan YS56 (duo, ±38 s) … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
     "2026-11-30T10:07:00+01:00 Andries in de sessie, op \"Pakket YC03 … Keur je het?\" (keuzes: Beide OK YC03; Aanpassen): \"Beide OK YC03\" → pakket OK en bijschrift OK YC03 (keuring.json, via sessie).",
     "2026-11-30T09:28:00+01:00 Andries in de sessie (eigen bericht, na proefversie 2 van YC03): \"deze style van animatie ook goed voor de toekosmtige videos\" → vaste stijl voor de Flow-clips van de rechercheurs: getekend prentenboek (geen fotorealisme), ondertitels per 2–3 woorden; vastgelegd in docs/waaromdorp/flow-stijl-getekend.md.",
     "2026-11-30T09:27:00+01:00 Andries in de sessie, op \"Proefversie 2 van YC03 (Mona Lisa, 35,7 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YC03 afmaken ter keuring.",
