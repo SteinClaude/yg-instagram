@@ -1,3 +1,4 @@
+KLAAR: proefversie YS57 (maanillusie, 39,5 s) ter beoordeling · ma 30 nov 23:27
 KAN NIET VERDER (Studio, opgelost di 1 dec 17:00): het Studio-tijdvak van ma 30 nov 17:00–17:45 gemist; YS54, YS55, YC03 en YS56 nog niet in YouTube Studio · nodig: niets, ik doe het di 1 dec 17:00–17:45 · ma 30 nov 22:27
 KLAAR: YS56 op Instagram ingepland (wo 9 dec 20:00, automaat, 570b49a); YouTube volgt in het Studio-tijdvak van di 1 dec · ma 30 nov 22:14
 KLAAR: pakket YS56 (baker's dozen, 36,6 s) ter keuring, voor wo 9 dec 20:00 · ma 30 nov 21:59

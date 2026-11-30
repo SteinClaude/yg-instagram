@@ -161,7 +161,7 @@ const rails = h => { const m = zicht(h, h.op('same', 3.6), 0.2);
   s += sch(540, 730, pop(h, h.op('moons', 2.6), 0.3), maan(540, 730, 62, 1, 0, 0.5)) + sch(540, 1000, pop(h, h.op('moons', 2.6) + 0.15, 0.3), maan(540, 1000, 62, 1, 0, 0.5));
   return s + maatstreep(540, 650, 124, +m) + maatstreep(540, 1088, 124, +m) + tag(820, 870, 'SAME SIZE!', ROOD, m, 32); };
 // 9 · de vingerproef: op armlengte bedekt je vingertop de maan, laag en hoog
-const vinger = h => { const omhoog = h.zacht(klem((h.t - h.op('high', 3.2)) / 0.7)), my = 1010 - 300 * omhoog;
+const vinger = h => { const omhoog = h.zacht(klem((h.t - h.op('low', 2.8) - 0.15) / 0.6)), my = 1010 - 300 * omhoog;
   return maan(420, my, 30, 1 - omhoog, 0, 1) + heuvelsVoor(200, 700) + hand(420, my + 4)
     + tag(720, 680, "ARM'S LENGTH", I, zicht(h, h.op('arm', 0.9)), 28) + tag(720, 760, omhoog > 0.5 ? 'HIGH: FITS!' : 'LOW: FITS!', GROEN, zicht(h, h.op('covers', 1.9)), 28); };
 // 10 · slot: zelfde maan, het brein zoomt in
