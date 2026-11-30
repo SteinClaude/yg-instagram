@@ -427,9 +427,70 @@ function winter() {
   return s;
 }
 
-const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter };
+// ------------------------------------------------------------------ bakkerij: middeleeuwse bakkerij met oven, broodplanken en meelzakken (YS56)
+// Zelfde idee als boerderij en winter: geen bord, open muur in het midden voor de tekeningen van de short.
+function bakkerij() {
+  let s = `<rect x="-60" y="-60" width="1200" height="1540" fill="#EAD5AC"/>`;
+  for (let i = 0; i < 30; i++) { const x = (i * 173) % 1180 - 50, y = (i * 271) % 1300; s += `<ellipse cx="${x}" cy="${y}" rx="${26 + (i % 4) * 10}" ry="${10 + (i % 3) * 4}" fill="#DFC796" opacity="0.6"/>`; }
+  // vakwerk: balken langs de randen en bovenaan, het midden blijft vrij
+  s += `<rect x="-60" y="460" width="1200" height="34" fill="#6E4627" ${o(6)}/>`;
+  s += [-20, 1100].map(x => `<rect x="${x - 20}" y="-60" width="40" height="1540" fill="#6E4627" ${o(6)}/>`).join('');
+  s += `<path d="M -20 494 L 200 280 M 1100 494 L 880 280" stroke="#6E4627" stroke-width="34" stroke-linecap="square"/><path d="M -20 494 L 200 280 M 1100 494 L 880 280" stroke="${I}" stroke-width="6" stroke-opacity="0.5"/>`;
+  s += `<rect x="-60" y="240" width="1200" height="40" fill="#6E4627" ${o(6)}/>`;
+  // hangende bundels droge kruiden en een rij pannen aan de bovenste balk
+  s += [300, 420, 660, 780].map((x, i) => `<path d="M ${x} 280 L ${x} 340" ${o(4)}/>` + (i % 2 ? `<circle cx="${x}" cy="372" r="34" fill="#9A9A9A" ${o(5)}/><circle cx="${x}" cy="372" r="22" fill="#B9B9B9"/><path d="M ${x} 338 L ${x} 346" ${o(5)}/>` : `<path d="M ${x - 24} 340 L ${x + 24} 340 L ${x + 10} 410 L ${x - 10} 410 Z" fill="#7FA35A" ${o(5)}/>`)).join('');
+  // broodoven links: bakstenen koepel met gloeiende opening
+  s += `<path d="M -60 1470 L -60 980 Q 120 820 300 980 L 300 1470 Z" fill="#B8573A" ${o()}/>`;
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 6; c++) { const y = 1000 + r * 52, x = -50 + c * 62 + (r % 2) * 31; if (y > 1440) continue; s += `<rect x="${x}" y="${y}" width="54" height="22" rx="4" fill="#A34A30" opacity="0.7"/>`; }
+  s += `<path d="M 40 1470 L 40 1250 Q 120 1170 200 1250 L 200 1470 Z" fill="#2A160E" ${o(6)}/><path d="M 60 1470 Q 80 1360 120 1400 Q 150 1330 180 1470 Z" fill="#F29A3E"/><path d="M 90 1470 Q 110 1410 130 1430 Q 145 1400 160 1470 Z" fill="#FFD45C"/>`;
+  s += `<path d="M 230 1470 L 360 1060" stroke="${I}" stroke-width="22" stroke-linecap="round"/><path d="M 230 1470 L 360 1060" stroke="#B07A45" stroke-width="12" stroke-linecap="round"/><ellipse cx="370" cy="1020" rx="40" ry="56" fill="#C99A62" ${o(6)} transform="rotate(18 370 1020)"/>`;
+  // broodplanken rechts
+  const brood = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="46" ry="28" fill="#C98A3E" ${o(5)}/><path d="M -24 -10 Q -14 -20 -4 -10 M 0 -12 Q 10 -22 20 -12" fill="none" stroke="#8A5A24" stroke-width="5" stroke-linecap="round"/><path d="M -30 -14 Q -20 -24 -6 -24" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-opacity="0.5"/></g>`;
+  for (const y of [900, 1080, 1260]) { s += `<rect x="830" y="${y}" width="320" height="22" fill="#8A5A34" ${o(5)}/>`; for (let i = 0; i < 3; i++) s += brood(880 + i * 96, y - 26, 0.9); }
+  s += `<rect x="840" y="900" width="18" height="380" fill="#6E4627" ${o(4)}/>`;
+  // meelzakken
+  s += [[930, 1400], [1040, 1410]].map(([x, y]) => `<path d="M ${x - 60} ${y + 70} Q ${x - 70} ${y - 30} ${x - 30} ${y - 60} L ${x + 30} ${y - 60} Q ${x + 70} ${y - 30} ${x + 60} ${y + 70} Z" fill="#EFE6D2" ${o(6)}/><path d="M ${x - 30} ${y - 60} Q ${x} ${y - 80} ${x + 30} ${y - 60}" fill="none" ${o(6)}/>`).join('');
+  // vloer: grote stenen tegels
+  s += `<rect x="-60" y="1470" width="1200" height="520" fill="#C9B79A"/>`;
+  for (let r = 0; r < 5; r++) { const y = 1470 + r * r * 16 + r * 50; s += `<path d="M -60 ${y} L 1140 ${y}" stroke="#A8957A" stroke-width="5"/>`; }
+  for (let i = -6; i <= 6; i++) s += `<path d="M ${540 + i * 110} 1470 L ${540 + i * 300} 1990" stroke="#A8957A" stroke-width="5"/>`;
+  s += `<path d="M -60 1470 L 1140 1470" ${o()}/>`;
+  // meelstof in de lucht
+  for (let i = 0; i < 26; i++) { const x = (i * 149) % 1180 - 50, y = 560 + (i * 113) % 880; s += `<circle cx="${x}" cy="${y}" r="${3 + (i % 3)}" fill="#FFFFFF" opacity="0.7"/>`; }
+  return s;
+}
+
+// ------------------------------------------------------------------ markt: middeleeuws marktplein met vakwerkhuizen en kramen (YS56)
+function markt() {
+  let s = `<rect x="-60" y="-60" width="1200" height="1540" fill="#BFE0EF"/>`;
+  s += [[220, 520, 1], [880, 470, 0.8]].map(([x, y, k]) => `<g fill="#FFFFFF" opacity="0.9"><ellipse cx="${x}" cy="${y}" rx="${90 * k}" ry="${28 * k}"/><ellipse cx="${x - 36 * k}" cy="${y - 20 * k}" rx="${44 * k}" ry="${26 * k}"/><ellipse cx="${x + 30 * k}" cy="${y - 24 * k}" rx="${52 * k}" ry="${30 * k}"/></g>`).join('');
+  // plein in de verte (de huizen staan erop)
+  s += `<rect x="-60" y="1230" width="1200" height="250" fill="#D8CFC0"/><path d="M -60 1230 L 1140 1230" ${o(5)}/>`;
+  for (let i = 0; i < 18; i++) s += `<ellipse cx="${(i * 131) % 1180 - 50}" cy="${1260 + (i * 47) % 190}" rx="22" ry="7" fill="#B9AF9F" opacity="0.6"/>`;
+  // vakwerkhuizen links en rechts
+  const huis = (x, w, h, c, dak) => { const top = 1300 - h; let t = `<rect x="${x}" y="${top}" width="${w}" height="${h}" fill="${c}" ${o(6)}/>`;
+    t += `<path d="M ${x - 14} ${top + 4} L ${x + w / 2} ${top - 120} L ${x + w + 14} ${top + 4} Z" fill="${dak}" ${o(6)}/>`;
+    t += [x + 10, x + w - 10].map(xx => `<path d="M ${xx} ${top} L ${xx} 1300" stroke="#5A3519" stroke-width="12"/>`).join('') + `<path d="M ${x} ${top + h / 2} L ${x + w} ${top + h / 2}" stroke="#5A3519" stroke-width="12"/>`;
+    t += `<path d="M ${x + 10} ${top} L ${x + w - 10} ${top + h / 2} M ${x + w - 10} ${top} L ${x + 10} ${top + h / 2}" stroke="#5A3519" stroke-width="8"/>`;
+    for (let yy = top + h / 2 + 30; yy < 1240; yy += 100) t += `<rect x="${x + w / 2 - 26}" y="${yy}" width="52" height="64" rx="4" fill="#FFF3C4" ${o(4)}/><path d="M ${x + w / 2} ${yy} L ${x + w / 2} ${yy + 64}" stroke="${I}" stroke-width="3"/>`;
+    return t; };
+  s += huis(-60, 210, 600, '#F1E4C6', '#A9311E') + huis(150, 170, 480, '#E8D3A6', '#6E4627') + huis(760, 170, 500, '#EDDDB8', '#2F5E86') + huis(930, 210, 620, '#F1E4C6', '#A9311E');
+  // marktkramen met gestreepte luifels
+  const kraam = (x, k1, k2) => { let t = `<rect x="${x - 6}" y="1180" width="12" height="290" fill="#6E4627" ${o(4)}/><rect x="${x + 194}" y="1180" width="12" height="290" fill="#6E4627" ${o(4)}/>`;
+    for (let i = 0; i < 5; i++) t += `<path d="M ${x - 20 + i * 48} 1180 L ${x + 28 + i * 48} 1180 L ${x + 28 + i * 48} 1240 Q ${x + 4 + i * 48} 1262 ${x - 20 + i * 48} 1240 Z" fill="${i % 2 ? k1 : k2}" ${o(4)}/>`;
+    t += `<rect x="${x - 10}" y="1370" width="220" height="30" fill="#8A5A34" ${o(5)}/>`;
+    return t; };
+  s += kraam(30, '#D9432B', '#FBF6EA') + kraam(850, '#2F7D5B', '#FBF6EA');
+  s += [[60, 1350, '#E8962E'], [110, 1352, '#D9432B'], [160, 1350, '#F2C230'], [880, 1352, '#7FA35A'], [930, 1350, '#C98A3E'], [980, 1352, '#7FA35A']].map(([x, y, c]) => `<circle cx="${x}" cy="${y}" r="20" fill="${c}" ${o(4)}/>`).join('');
+  // waterput in de verte
+  s += `<rect x="490" y="1180" width="100" height="80" fill="#9A9A9A" ${o(5)}/><path d="M 480 1180 L 600 1180 L 540 1110 Z" fill="#6E4627" ${o(5)}/><path d="M 500 1180 L 500 1140 M 580 1180 L 580 1140" ${o(5)}/>`;
+  s += steen(1470, '#C9BFAF', '#8C8273');
+  return s;
+}
+
+const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt };
 // kleur voor tekst en tekeningen op het vlak
-const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A' };
+const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A' };
 const svg = naam => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}</svg>`; };
 

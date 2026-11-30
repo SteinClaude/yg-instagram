@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T11:18:00+01:00",
+  "tijd": "2026-11-30T11:25:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-11-30T11:25:00+01:00 YS56 (baker's dozen): nieuwe decors bakkerij en markt in gereedschap/short/decor.cjs (alleen toegevoegd), script teksten/shorts/YS56.cjs met tekeningen in de stijl van het duo (bakker in de schandpaal, weegschaal, tarwezak met prijspijl, broden tellen tot 13, mand, munt, schild), stem 535 tekens, 36,6 s. Bronnen Fordham University (de broodwet) en Wordorigins (2020) in docs/bronnen-voorraad.md. Volledige render loopt.",
     "2026-11-30T10:09:00+01:00 YC03 op Instagram ingepland via de automaat (di 8 dec 20:00, commit e00aeec, na --proef en de lijst met verboden woorden). YouTube volgt in het Studio-tijdvak van vandaag, samen met YS54 en YS55.",
     "2026-11-30T09:30:00+01:00 Pakket YC03 (\"Why is the Mona Lisa so famous?\", 35,7 s, di 8 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md en stem.txt, video-upload.mp4 (9,0 MB), instagram/ (reel, omslag met CASE #003 en de titel uit de schone clip, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
     "2026-11-30T09:19:00+01:00 Proefversie 2 van YC03 (35,7 s, -14,8 LUFS): de menigte en Florence opnieuw in Flow in getekende stijl (2 × 24 = 48 punten, elk met \"Goedkeuren\"), ondertitels in groepjes van 2–3 woorden (elk zinsdeel gelijk verdeeld). Werkman, lege muur, bureau, stem en schilderij ongewijzigd.",
@@ -870,7 +871,7 @@
     {
       "id": "V-manon-decor-boerderij",
       "aan": "eva",
-      "wat": "Nieuwe decors \"boerderij\" (YS54) en \"winter\" (YS55) toegevoegd aan gereedschap/short/decor.cjs (alleen toegevoegd, andere decors ongewijzigd), op vraag van Andries: het beeld gaat naar een plek die bij het onderwerp past."
+      "wat": "Nieuwe decors \"boerderij\" (YS54), \"winter\" (YS55), \"bakkerij\" en \"markt\" (YS56) toegevoegd aan gereedschap/short/decor.cjs (alleen toegevoegd, andere decors ongewijzigd), op vraag van Andries: het beeld gaat naar een plek die bij het onderwerp past."
     },
     {
       "id": "V-manon-accounts-yc",
