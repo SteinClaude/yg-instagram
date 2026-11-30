@@ -274,6 +274,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- ma 30 nov 2026 ±08:49, in de sessie, op "Wat moet er anders aan de proefversie van YC03 (Mona Lisa)?": "Stijl van de clips,Tempo of tekst in beeld".
 - ma 30 nov 2026 ±08:47, in de sessie, op "Proefversie YC03 … Is deze versie goed?": "Aanpassen" → ik vraag wat er anders moet.
 - zo 29 nov 2026 ±21:36, in de sessie, op het plan voor video 3 (YC03, Mona Lisa): "Goed, maak proefversie (Recommended)".
 - zo 29 nov 2026 ±21:36, in de sessie, op "Welke haak opent de short?" (YC03): "A, de diefstal (Recommended)".
