@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T11:25:00+01:00",
+  "tijd": "2026-11-30T11:45:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-30T11:45:00+01:00 Proefversie YS56 (\"Why is a baker's dozen 13?\", 36,6 s, -14,2 LUFS): haak A (bakker in de schandpaal), decors markt en bakkerij, weegschaal, tarwezak, tellen tot 13, mand met winst, schild als slot. Generator verbeterd: de zweep- en op-overgang heeft een vast filtergebied, waardoor resvg niet meer vastloopt op knipmaskers buiten beeld (f148827).",
     "2026-11-30T11:25:00+01:00 YS56 (baker's dozen): nieuwe decors bakkerij en markt in gereedschap/short/decor.cjs (alleen toegevoegd), script teksten/shorts/YS56.cjs met tekeningen in de stijl van het duo (bakker in de schandpaal, weegschaal, tarwezak met prijspijl, broden tellen tot 13, mand, munt, schild), stem 535 tekens, 36,6 s. Bronnen Fordham University (de broodwet) en Wordorigins (2020) in docs/bronnen-voorraad.md. Volledige render loopt.",
     "2026-11-30T10:09:00+01:00 YC03 op Instagram ingepland via de automaat (di 8 dec 20:00, commit e00aeec, na --proef en de lijst met verboden woorden). YouTube volgt in het Studio-tijdvak van vandaag, samen met YS54 en YS55.",
     "2026-11-30T09:30:00+01:00 Pakket YC03 (\"Why is the Mona Lisa so famous?\", 35,7 s, di 8 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md en stem.txt, video-upload.mp4 (9,0 MB), instagram/ (reel, omslag met CASE #003 en de titel uit de schone clip, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
@@ -193,10 +194,20 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS56 (baker's dozen, wo 9 dec): nieuwe decors bakkerij en marktplein met schandpaal, tekeningen (weegschaal, tarweprijs, broden tellen), script en proefversie.",
-  "volgende": "Vandaag 17:00–17:45 in YouTube Studio (kanaal 1 eerst nakijken): YS54 (zo 6 dec), YS55 (ma 7 dec) en YC03 (di 8 dec), elk 20:00. Daarna video 4 (YS56, baker's dozen, wo 9 dec) met Andries doorlopen: plan en haak eerst. YK02 logo: keuze later.",
+  "bezig": null,
+  "volgende": "YS56: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YS56\" vragen. Vandaag 17:00–17:45 YouTube Studio: YS54, YS55, YC03 (en YS56 na OK). Daarna YS57 (maanillusie, do 10 dec) met Andries doorlopen.",
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Is de proefversie van YS56 (baker's dozen) goed?",
+      "aan": "andries",
+      "keuzes": [
+        "Goed, maak af",
+        "Aanpassen"
+      ],
+      "advies": "Goed, maak af",
+      "blokkeert": true
+    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],

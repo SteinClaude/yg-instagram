@@ -1,3 +1,4 @@
+KLAAR: proefversie YS56 (baker's dozen, 36,6 s) ter beoordeling; generator: vast filtergebied voor de zweep (f148827) · ma 30 nov 11:45
 KLAAR: YC03 op Instagram ingepland (di 8 dec 20:00, automaat, e00aeec); YouTube volgt in het Studio-tijdvak · ma 30 nov 10:09
 KLAAR: pakket YC03 (Mona Lisa, 35,7 s) ter keuring, voor di 8 dec 20:00 · ma 30 nov 09:30
 KLAAR: proefversie 2 YC03 (Mona Lisa, 35,7 s: menigte en Florence getekend, 48 punten; ondertitels per 2–3 woorden) ter beoordeling · ma 30 nov 09:19

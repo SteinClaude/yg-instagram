@@ -1,0 +1,10 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] In medieval England, a baker could end up in the pillory for a loaf that was too light!
+2. [vraag, Laura] Wait, is that why a baker's dozen is thirteen?
+3. [antwoord, Liam] Back then, the law fixed the price of a loaf. When wheat got pricier, the loaf just got lighter.
+4. [antwoord, Liam] Too light? The baker paid a fine. Kept doing it? The pillory!
+5. [vraag, Laura] But no two loaves weigh exactly the same!
+6. [antwoord, Liam] Exactly. So bakers probably added a thirteenth loaf to every dozen, just to be safe.
+7. [antwoord, Liam] And people who resold the bread made their profit on that extra loaf.
+8. [antwoord, Liam] So a baker's dozen? Probably the baker's insurance!
