@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T10:07:00+01:00",
+  "tijd": "2026-11-30T10:10:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-11-30T10:09:00+01:00 YC03 op Instagram ingepland via de automaat (di 8 dec 20:00, commit e00aeec, na --proef en de lijst met verboden woorden). YouTube volgt in het Studio-tijdvak van vandaag, samen met YS54 en YS55.",
     "2026-11-30T09:30:00+01:00 Pakket YC03 (\"Why is the Mona Lisa so famous?\", 35,7 s, di 8 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md en stem.txt, video-upload.mp4 (9,0 MB), instagram/ (reel, omslag met CASE #003 en de titel uit de schone clip, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
     "2026-11-30T09:19:00+01:00 Proefversie 2 van YC03 (35,7 s, -14,8 LUFS): de menigte en Florence opnieuw in Flow in getekende stijl (2 × 24 = 48 punten, elk met \"Goedkeuren\"), ondertitels in groepjes van 2–3 woorden (elk zinsdeel gelijk verdeeld). Werkman, lege muur, bureau, stem en schilderij ongewijzigd.",
     "2026-11-29T21:48:00+01:00 Proefversie YC03 (\"Why is the Mona Lisa so famous?\", rechercheurs, 35,7 s, -14,9 LUFS): stem Lily (539 tekens), vier nieuwe clips in Google Flow (werkman met het schilderij onder zijn kiel, lege muur met bewaker, menigte bij de lege plek, Florence 1913; elk met \"Goedkeuren\", samen 96 punten), de vaste bureauclip, en de Mona Lisa als foto uit Wikimedia Commons (publiek domein). Bronnen PBS, HISTORY, NYT 2019 in bron/bronnen.md. Clips en stem buiten git in tools/ai-proef/flow/yc03/.",
@@ -192,7 +193,7 @@
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
   "bezig": null,
-  "volgende": "Keuring YC03 (\"Beide OK YC03\"), dan Instagram via de automaat en YouTube in Studio. YS54, YS55 (en YC03 na OK) in YouTube Studio in het tijdvak 17:00–17:45 vandaag. Daarna YS56 (baker's dozen) met Andries doorlopen.",
+  "volgende": "Vandaag 17:00–17:45 in YouTube Studio (kanaal 1 eerst nakijken): YS54 (zo 6 dec), YS55 (ma 7 dec) en YC03 (di 8 dec), elk 20:00. Daarna video 4 (YS56, baker's dozen, wo 9 dec) met Andries doorlopen: plan en haak eerst. YK02 logo: keuze later.",
   "kanNietVerder": null,
   "vragen": [
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
