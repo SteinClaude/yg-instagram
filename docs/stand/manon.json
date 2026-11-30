@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-11-30T09:27:00+01:00",
+  "tijd": "2026-11-30T09:30:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -198,6 +198,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-11-30T09:28:00+01:00 Andries in de sessie (eigen bericht, na proefversie 2 van YC03): \"deze style van animatie ook goed voor de toekosmtige videos\" → vaste stijl voor de Flow-clips van de rechercheurs: getekend prentenboek (geen fotorealisme), ondertitels per 2–3 woorden; vastgelegd in docs/waaromdorp/flow-stijl-getekend.md.",
     "2026-11-30T09:27:00+01:00 Andries in de sessie, op \"Proefversie 2 van YC03 (Mona Lisa, 35,7 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YC03 afmaken ter keuring.",
     "2026-11-30T09:15:00+01:00 Google Flow (Chrome van Andries): twee videogeneraties voor YC03 (menigte en Florence, getekende stijl), elk met \"Goedkeuren\" (24 punten per clip, samen 48), gedownload in 1080p naar tools/ai-proef/flow/yc03/ (buiten git).",
     "2026-11-30T08:52:00+01:00 Andries in de sessie, op \"YC03: … de vier clips opnieuw in Flow. Dat kost weer 4 × 24 = 96 punten van je abonnement. Mag dat?\" (keuzes: Ja, 96 punten; Alleen de echtste, 48; Nee, houd deze): \"Alleen de echtste, 48\" → alleen de menigte en Florence opnieuw in getekende stijl (2 × 24 = 48 punten).",
