@@ -41,7 +41,7 @@ https://nzherald.co.nz/world/how-the-1911-theft-of-the-mona-lisa-made-it-the-wor
 - Picasso en Apollinaire, het motief van de dief, de straf.
 
 ## Beeld en stem
-- Beeld: getekende AI-clips uit Google Flow (Omni 1.2 Flash): de werkman en de lege muur uit de eerste ronde (zo 29 nov, 4 clips, 96 punten), de menigte en Florence opnieuw in getekende stijl (ma 30 nov, 2 clips, 48 punten, na "Alleen de echtste, 48"), plus de vaste clip van het bureau. De dief alleen van achteren; geen herkenbare echte personen; de schilderijen in de clips zijn vage, verzonnen landschappen.
+- Beeld: getekende AI-clips uit Google Flow (Omni 1.2 Flash): de werkman en de lege muur uit de eerste ronde (zo 29 nov, 4 clips, 96 punten), de menigte en Florence opnieuw in getekende stijl (ma 30 nov, 2 clips, 48 punten, na "Alleen de echtste, 48"), plus de vaste clip van het bureau. De dief alleen van achteren; geen herkenbare echte personen; de schilderijen aan de muren in de clips zijn verzonnen (vage landschappen en portretten), geen bestaande kunstwerken.
 - Het schilderij: Leonardo da Vinci, Mona Lisa (1503–1519), foto van het C2RMF, publiek domein, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg
 - Stem: ElevenLabs, Lily, 539 tekens (zie stem.txt).
 - Geluid: eigen effecten (whoosh, klap) en het geluid uit de clips; geen muziek.

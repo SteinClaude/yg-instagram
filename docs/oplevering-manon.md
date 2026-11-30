@@ -275,6 +275,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- ma 30 nov 2026 ±09:27, in de sessie, op "Proefversie 2 van YC03 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YC03 afmaken ter keuring.
 - ma 30 nov 2026 ±08:52, in de sessie, op "YC03: … de vier clips opnieuw in Flow. Dat kost weer 4 × 24 = 96 punten van je abonnement. Mag dat?": "Alleen de echtste, 48" → menigte en Florence opnieuw (48 punten).
 - ma 30 nov 2026 ±08:52, in de sessie, op "YC03: wat moet er anders aan het tempo of de tekst in beeld?": "2-3 woorden tegelijk".
 - ma 30 nov 2026 ±08:49, in de sessie, op "Wat moet er anders aan de proefversie van YC03 (Mona Lisa)?": "Stijl van de clips,Tempo of tekst in beeld".
