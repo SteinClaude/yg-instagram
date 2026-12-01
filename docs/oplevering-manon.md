@@ -293,6 +293,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 ±21:19, in de sessie: "Gewisseld, ga door". In mijn Studio-tabblad stond nog het andere kanaal (21:19 en 21:20); ik heb niet gewisseld en het hem gemeld.
 - di 1 dec 2026 21:17, in de sessie, op "Studio staat op een ander kanaal … Hoe gaan we verder?": "Ik wissel naar kanaal 1". Ik wacht op zijn melding en kijk het kanaal dan zelf na.
 - di 1 dec 2026 20:30, in de sessie (eigen bericht, op mijn antwoord dat YouTube nog niet in Studio staat): "laten we de planing afmaken dan kunnen we dit ook op russt zetten even". Uitvoering: YouTube Studio nu, buiten het tijdvak 17:00–17:45, voor YS54 t/m YC04; daarna YS58.
 - di 1 dec 2026 20:25, in de sessie, op "Keur je pakket en bijschrift van YC04?": "Beide OK YC04". Pakket OK en bijschrift OK YC04; Instagram via de automaat, YouTube wo 2 dec in het Studio-tijdvak.
