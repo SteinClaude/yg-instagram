@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T18:54:00+01:00",
+  "tijd": "2026-12-01T19:10:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-01T19:10:00+01:00 Pakket YC04 (toren van Pisa, 38,8 s) af en ter keuring, voor vr 11 dec 2026 20:00: video.mp4, video-upload.mp4 (8,9 MB), studio.txt, overzicht.jpg, bron/ (bronnen.md, stem.txt), instagram/ (reel.mp4, omslag uit een schone clip met CASE #004 en de titel, bijschrift.txt), tiktok-snapchat/, pakket.json met vraagt pakket en bijschrift.",
     "2026-12-01T18:54:00+01:00 Proefversie 6 van YC04 (38,8 s) na \"de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal\": de clips met de bouwers en de ingenieurs langer in beeld en rond normale snelheid (1,0–1,07×; de ingenieurs 0,9×); de rechercheurs kort ertussen (0,9–1,4 s per keer). Haak, camerabeweging en slot bij de toren blijven.",
     "2026-12-01T18:51:00+01:00 Proefversie 5 van YC04 (38,8 s): haak met de bouwers in actie en een snelle knip naar de rechercheurs; clips rond 1,25× met de stilste stukken eruit; bij elk beeld een langzame camerabeweging (inzoomen of omhoog schuiven); meer korte beelden per scène (ring in de modder, bouwers boven op de toren, de verlaten toren in de wei); slot bij de toren van nu met de stempel over de toren, zonder bureau.",
     "2026-12-01T18:42:00+01:00 Proefversie 4 van YC04 (38,8 s) na \"de achtergrond beweegt nu niet mee de 2 recheceurs en de bouwrers moeten bewegen\": elke clip rond normale snelheid (1,0–1,14×; was 0,55–0,85×), zodat de rechercheurs, bouwers en ingenieurs zichtbaar bewegen. Scènes die langer zijn dan hun stuk clip krijgen meer beelden achter elkaar (bouwers op de steigers, de rechercheurs in de wei). Slot: terug naar het beeld van de haak en naar het bureau met het schaalmodel.",
@@ -206,8 +207,8 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YC04: proefversie 6 (verhaalclips met bouwers en ingenieurs langer in beeld) ligt bij Andries: goed of aanpassen.",
-  "volgende": "YC04: bij goed het pakket afmaken en \"Beide OK YC04\" vragen. Wo 2 dec 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 (en YC04 na OK), op dezelfde datum en tijd als Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec.",
+  "bezig": "YC04: pakket ter keuring; ik vraag \"Beide OK YC04\".",
+  "volgende": "Na \"Beide OK YC04\": Instagram via de automaat (vr 11 dec 20:00, eerst --proef). Wo 2 dec 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 en YC04, op dezelfde datum en tijd als Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec.",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -225,6 +226,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T19:07:00+01:00 Andries in de sessie, op \"Is proefversie 6 van YC04 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Goed, maak af\".",
     "2026-12-01T18:52:00+01:00 Andries in de sessie, na proefversie 5 van YC04 (hij typte zelf): \"de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal\" → proefversie 6.",
     "2026-12-01T18:42:00+01:00 Andries in de sessie, op \"Is proefversie 4 van YC04 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Aanpassen\".",
     "2026-12-01T18:47:00+01:00 Andries in de sessie, op \"Wat moet er anders aan YC04 proefversie 4?\" (meer keuzes mogelijk): \"Nog te weinig beweging,Slot of haak\".",

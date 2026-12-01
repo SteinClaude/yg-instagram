@@ -1,0 +1,47 @@
+STUDIO.TXT — YC04 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YC04" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 24 fps, H.264, 38,8 s, vierde zaak van de rechercheurs. Beeld: AI-gegenereerde getekende animatie (Google Flow, Omni 1.2 Flash), verzonnen personages, bouwers en ingenieurs, niemand herkenbaar. Stem: ElevenLabs, Lily (Engels). Eigen geluidseffecten (whoosh, klap) en het geluid uit de clips; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB); deze upload je via Chrome
+
+== Details ==
+Titel (40/100 tekens):
+Why does the Leaning Tower of Pisa lean?
+
+Beschrijving:
+This tower started leaning before it was even finished. Work began in Pisa in 1173, on a foundation only about three meters deep, in soft ground of clay, fine sand and shells. Five years in, when the builders reached the second floor, it began to tilt. Wars paused the work for decades, and when building went on, the upper floors were made shorter on one side to make up for the lean, so the tower is even a little curved. By 1990 it was at risk of falling and was closed. Engineers carefully removed small amounts of soil under the high side, and by 2001 it had straightened by 38 centimeters. Engineers now expect it to stand for at least 200 more years. Still leaning.
+
+What the sources say:
+- "Work started in 1173. Five years later it started tilting." The cause: "shallow foundations of 3 m and unstable subsoil." (Institution of Civil Engineers)
+- "By the time the builders finished the second of eight stories in 1178, the tower's foundation had begun to settle unevenly." The ground is clay, fine sand and shells from the rivers Arno and Serchio. (Discover Magazine, 2021)
+- The work was often stopped, sometimes for decades, because Pisa was at war; the builders "built upper floors with one side shorter than the other to compensate". (Institution of Civil Engineers)
+- Closed in 1990; soil was removed under the north (high) side. "Work completed in 2001 saw the tower straightened by 38 cm." "Engineers believe the tower's future is now secure for at least 200 years." (Institution of Civil Engineers)
+
+Sources:
+Institution of Civil Engineers, "Stabilising the Leaning Tower of Pisa" (via Designing Buildings Wiki): https://www.designingbuildings.co.uk/wiki/Stabilising_the_Leaning_Tower_of_Pisa
+Donna Sarkar, "The Leaning Tower of Pisa Wasn't Supposed to Lean", Discover Magazine (2021): https://discovermagazine.com/planet-earth/the-leaning-tower-of-pisa-wasnt-supposed-to-lean
+Opera della Primaziale Pisana, "Tower": https://www.opapisa.it/en/square-of-miracles/tower/
+
+#Shorts #pisa #leaningtowerofpisa #history
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de bouwers op de steigers van de scheve toren, eerste scène). De omslag voor Instagram staat in instagram/omslag.jpg.
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stem is een realistische AI-stem (ElevenLabs) en het beeld is met AI gemaakt (getekende stijl, verzonnen personages, geen echte personen nagebootst).
+Tags:
+leaning tower of pisa, why does the tower of pisa lean, tower of pisa, pisa, 1173, foundation, soft ground, engineering, history, everyday things, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand.
+
+== Zichtbaarheid ==
+Plannen: vrijdag 11 december 2026, 20:00 (Amsterdam) (rechercheurs 2 per week om 20:00)
