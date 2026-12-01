@@ -18,4 +18,4 @@ Daarna de scène, en altijd: echte personen alleen klein of van achteren (nieman
 ## Werkwijze in Flow (ongewijzigd)
 - Eén clip per vraag; bij de vraag over punten alleen **"Goedkeuren"** (nooit "Altijd goedkeuren"); 24 punten per clip.
 - Downloaden in 1080p (gratis opschalen, één tegelijk), buiten git in `tools/ai-proef/flow/ycNN/`.
-- De vaste clip van het bureau (CASE #NNN) blijft dezelfde.
+- **De bureau-intro is per zaak uniek** (Andries di 1 dec 2026 ±15:28: *"intro met de 2personen aan de tafel wil ik elke x unieik hebben"*): de rechercheur en de collega aan hun bureau, getekend, met iets van de zaak erin (een voorwerp, foto of schaalmodel). De oude, bijna echte bureauclip niet meer gebruiken. Reken per video dus 1 clip extra (24 punten).
