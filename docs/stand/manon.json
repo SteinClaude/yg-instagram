@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T20:33:00+01:00",
+  "tijd": "2026-12-01T21:18:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -227,7 +227,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
-    "2026-12-01T20:33:00+01:00 Andries in de sessie, op \"In YouTube Studio staat nu een ander kanaal open dan kanaal 1 … Hoe gaan we verder?\" (keuzes: Ik wissel naar kanaal 1; Morgen 17:00): \"Ik wissel naar kanaal 1\". Om 20:33 stond Studio nog op het andere kanaal; ik wacht tot hij het meldt.",
+    "2026-12-01T21:17:00+01:00 Andries in de sessie, op \"In YouTube Studio staat nu een ander kanaal open dan kanaal 1 … Hoe gaan we verder?\" (keuzes: Ik wissel naar kanaal 1; Morgen 17:00): \"Ik wissel naar kanaal 1\". Om 21:17 stond Studio nog op het andere kanaal; ik wacht tot hij het meldt.",
     "2026-12-01T20:31:00+01:00 YouTube Studio geopend in de Chrome van Andries (Claude in Chrome): het actieve kanaal was niet kanaal 1 maar een ander kanaal van YG-Social (na 17:45 is Studio voor Finn). Niet gewisseld, niets gewijzigd; Andries gevraagd of hij zelf naar kanaal 1 wisselt of dat ik wacht tot wo 2 dec 17:00.",
     "2026-12-01T20:30:00+01:00 Andries in de sessie (eigen bericht, na mijn uitleg dat YouTube nog niet in Studio staat en YS58 nog gemaakt moet worden): \"laten we de planing afmaken dan kunnen we dit ook op russt zetten even\" → YouTube Studio nu, buiten het tijdvak 17:00–17:45 (zoals za 28 nov): YS54, YS55, YC03, YS56, YS57 en YC04, elk om 20:00 op hun dag; kanaal 1 eerst nakijken, nooit zelf van kanaal wisselen.",
     "2026-12-01T20:25:00+01:00 Andries in de sessie, op \"Keur je pakket en bijschrift van YC04?\" (knoppen: Beide OK YC04; Aanpassen): \"Beide OK YC04\" → pakket OK en bijschrift OK YC04 (keuring.json, via sessie).",
