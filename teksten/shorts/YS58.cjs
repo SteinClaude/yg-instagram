@@ -199,8 +199,8 @@ const gelijk = h => { const m = zicht(h, h.op('often', 2.0), 0.2);
   return dier(PX, PY, s2, { soort: 'paard', zwaai: h.t }) + dier(QX, PY, s2, { zwaai: h.t + 0.3 })
     + rond(h, PX + 20, PY - 220, 170, 60, 0.1, 0.6) + rond(h, PX + 20, PY - 240, 150, 80, 0.6, 0.55)
     + rond(h, QX + 20, PY - 220, 170, 60, 0.35, 0.6) + rond(h, QX + 20, PY - 240, 150, 80, 0.85, 0.55)
-    + tag(PX + 20, 660, 'HORSE', I, zicht(h, 0.1), 30) + tag(QX + 20, 660, 'ZEBRA', I, zicht(h, 0.3), 30)
-    + tag(540, 760, 'JUST AS MANY FLIES', ROOD, m, 30); };
+    + tag(PX + 20, 700, 'HORSE', I, zicht(h, 0.1), 30) + tag(QX + 20, 700, 'ZEBRA', I, zicht(h, 0.3), 30)
+    + tag(540, 785, 'JUST AS MANY FLIES', ROOD, m, 30); };
 // 9 · bij het paard remt de vlieg en landt; bij de zebra remt hij niet, botst en vliegt weg
 const landen = h => { const t1 = h.op('slow', 1.0), tb = h.op('bumped', 2.6), tf = h.op('fewer', 3.8);
   const u = h.zacht(klem((h.t - 0.2) / 1.6)), landP = [PX - 10, PY - 182];
@@ -214,16 +214,16 @@ const landen = h => { const t1 = h.op('slow', 1.0), tb = h.op('bumped', 2.6), tf
   return dier(PX, PY, s2, { soort: 'paard', zwaai: h.t }) + dier(QX, PY, s2, { zwaai: h.t + 0.3 })
     + vlieg(hx, hy, 0.7, u > 0.95 ? 0 : 14, u > 0.97 ? 0 : h.t) + vlieg(zx, zy, 0.7, zh, h.t)
     + bonk(bz[0] + 6, bz[1] + 4, klem((h.t - tb) / 0.5), 40)
-    + tag(PX + 20, 660, 'LANDS', GROEN, zicht(h, 1.6, 0.2), 30) + tag(QX + 20, 660, 'BONK!', ROOD, zicht(h, tb, 0.1), 34)
-    + tag(540, 760, 'FEWER LANDINGS', ROOD, zicht(h, tf, 0.2), 30); };
+    + tag(PX + 20, 700, 'LANDS', GROEN, zicht(h, 1.6, 0.2), 30) + tag(QX + 20, 700, 'BONK!', ROOD, zicht(h, tb, 0.1), 34)
+    + tag(540, 785, 'FEWER LANDINGS', ROOD, zicht(h, tf, 0.2), 30); };
 // 10 · paard met gestreepte deken en een gestreepte koe: veel minder vliegen, bij de koe de helft
 const proeven = h => { const tc = h.op('cows', 2.0), th = h.op('half', 3.2);
   const bots = (cx, cy, fase) => { const p = ((h.t * 0.9 + fase) % 1), b = p < 0.5 ? p * 2 : 2 - p * 2;
     return vlieg(cx - 150 + 130 * b, cy - 120 + 60 * b, 0.55, 20, h.t + fase) + bonk(cx - 16, cy - 58, (p - 0.45) / 0.15, 26); };
   return dier(PX, PY, s2, { soort: 'paard', deken: true, zwaai: h.t }) + sch(QX, PY - 150, pop(h, tc - 0.2, 0.35), dier(QX, PY, s2, { soort: 'koe', zwaai: h.t + 0.3 }))
     + bots(PX + 10, PY - 130, 0) + bots(PX + 50, PY - 150, 0.5) + (h.t > tc ? bots(QX + 10, PY - 130, 0.25) : '')
-    + tag(PX + 20, 660, 'STRIPED COAT', I, zicht(h, 0.1), 28) + tag(QX + 20, 660, 'STRIPED COW', I, zicht(h, tc, 0.2), 28)
-    + tag(540, 770, 'HALF THE FLIES', ROOD, zicht(h, th, 0.15), 34); };
+    + tag(PX + 20, 700, 'STRIPED COAT', I, zicht(h, 0.1), 28) + tag(QX + 20, 700, 'STRIPED COW', I, zicht(h, tc, 0.2), 28)
+    + tag(540, 785, 'HALF THE FLIES', ROOD, zicht(h, th, 0.15), 34); };
 // 11 · slot: de zebra, en vlieg na vlieg botst
 const slot = h => { const tl = h.op('lions', 0.8);
   const een = (fase, hoogte) => { const p = ((h.t * 0.75 + fase) % 1), raak = 0.6;

@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why do zebras have stripes?
+2. [antwoord, Liam] To make flies crash!
+3. [vraag, Laura] Not to hide from lions?
+4. [antwoord, Liam] Scientists tested five ideas.
+5. [antwoord, Liam] Only flies fit: where flies bite most, zebras have the most stripes.
+6. [antwoord, Liam] Their hair is so short, a fly's mouthparts reach right through.
+7. [vraag, Laura] So how do stripes stop them?
+8. [antwoord, Liam] On a farm in England, flies flew at zebras as often as at horses.
+9. [antwoord, Liam] But near stripes they didn't slow down. They bumped in, and fewer landed!
+10. [antwoord, Liam] Horses in striped coats got far fewer. Striped cows? About half!
+11. [antwoord, Liam] Not for lions. Stripes make flies crash!

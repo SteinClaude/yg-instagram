@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T22:07:00+01:00",
+  "tijd": "2026-12-01T22:20:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-12-01T22:20:00+01:00 Proefversie YS58 (Why do zebras have stripes?, 39,4 s, haak A): 11 scènes, decor savanne en boerderij; zebra, vliegen, paard met gestreepte deken, gestreepte koe, vijf idee-kaartjes en een loep op het korte haar in de stijl van het duo; labels in de boerderijscènes onder het watermerk gezet.",
     "2026-12-01T22:07:00+01:00 YS58 (Why do zebras have stripes?) in de maak: script teksten/shorts/YS58.cjs (11 scènes, 39,4 s, haak A), nieuw decor savanne in gereedschap/short/decor.cjs, camerastoot mag nu op een woord vallen (gereedschap/short.cjs), bronnen in docs/bronnen-voorraad.md; volledige render loopt.",
     "2026-12-01T21:48:00+01:00 Studio nagekeken: YS54 t/m YC04 staan op \"Gepland\", zonder beperkingen (de controles bij YS55, YS57 en YC04 zijn af).",
     "2026-12-01T21:36:00+01:00 YouTube Studio: YS54 t/m YC04 ingepland (zo 6 t/m vr 11 dec, 20:00), gelijk met Instagram; kaarten (plaatsen youtube: ingepland) en schema bijgewerkt. Commits 9c96dc0, 68be488, 7489ede, 70af890, bd3a8e9 en deze.",
@@ -211,8 +212,8 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS58 (Why do zebras have stripes?): proefversie maken, met haak A, decor savanne en bronnen UC Davis (2014), PLOS ONE (2019, Somerset) en PLOS ONE (2019, Japan).",
-  "volgende": "Vóór zo 6 dec in Studio nakijken of de controle op de communityrichtlijnen bij YS55, YS57 en YC04 klaar is zonder problemen. YS58 (zebrastrepen, za 12 dec): bronnen, plan en haak met Andries. Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec. Weekanalyse ma 7 dec (cijfers via Eva).",
+  "bezig": "YS58: proefversie ligt bij Andries (goed of aanpassen).",
+  "volgende": "YS58: bij goed het pakket afmaken (studio.txt, upload, Reel, omslag, bijschriften, pakket.json) en \"Beide OK YS58\" vragen; daarna Instagram via de automaat en YouTube in Studio (za 12 dec 20:00). Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec. Weekanalyse ma 7 dec (cijfers via Eva).",
   "kanNietVerder": null,
   "vragen": [
     {
