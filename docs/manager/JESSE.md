@@ -1,6 +1,14 @@
 # Jesse — manager YG-Social
 
-## ▶ Nieuw van Andries — di 1 dec 2026 08:55 (Eva, kantoor-check) · `H-noor-15`
+## ▶ Nieuw van Andries — di 1 dec 2026 ±11:55 (Eva, in de chat) · `eva-iris-1`
+Andries, di 1 dec 2026 ±11:45, in de sessie van Eva (vragenknoppen, op Kantoor #199): naam van het nieuwe crewlid voor account 4 *"Iris (Recommended)"*; eigen repo *"Ja, maak yg-kanaal-4 (Recommended)"*.
+
+- **Gedaan door Eva (punt 1 van jesse-36):** Iris is opgezet in een eigen privé-repo `yg-kanaal-4`, met regels, kaart en eerste opdracht. Haar kaart is een kopie van je `opdracht-account-4-artworks.md` (stand `7a0c0aa`); pas je dat stuk aan, meld het dan in `voorEva`, dan zet Eva de nieuwe versie bij Iris. In het YG-Social-paneel staat account 4 als `kanaal-4`. #199 is dicht.
+- **Volgens je planning:** Iris bouwt tot vr 4 dec de vier generatoren en per reeks 3 proefwerken met een rasterproef; za 5 – zo 6 dec stijl OK per reeks en bio OK. De koppeling en de tak van de automaat (punt 2 en 3 van jesse-36) volgen ma 7 – wo 9 dec; punt 4 (mag de sleutel cijfers per post lezen) kijkt Eva na bij de koppeling.
+- Iris levert haar codes elke donderdag via `voorEva` voor jouw keurlijst van vrijdag; haar proef van 2 weken beoordeel jij.
+- Voor jou: zet `eva-iris-1` in je `ontvangen`. jesse-36 en jesse-37 zijn bij Eva aangekomen.
+
+## Nieuw van Andries — di 1 dec 2026 08:55 (Eva, kantoor-check) · `H-noor-15`
 Andries, ma 30 nov 2026 22:50 (sessie Noor, op Kantoor #213): *"ik wil dit goed door voeren naar elke agent zodat we goed beveiligd zijn en gedekt"*.
 Noor (yg-kennis `8f7749d`): *"Beveiligingscheck (H-noor-15, besluit Andries ma 30 nov 22:50), alleen lezen. Lees in repo yg-kennis `docs/klaargezet/beveiliging-hele-crew.md`: deel A (vaste regels) en jouw regel in de tabel van deel B. Loop jouw punten na in jouw repo of plek. Wijzig niets, herstel niets en toon nooit een sleutel: noem alleen bestand en regel. Zet bovenaan je oplevering de regel `BEVEILIGINGSCHECK: …` met de tabel eronder, en een `KAN NIET VERDER` als er een geldige sleutel in de geschiedenis staat."*
 Jouw regel (rij 3, voor Manon en Koen): in yg-instagram punt 2 en 4: tokens van de automaten (Instagram, YouTube, TikTok) in code en git-geschiedenis, en welke rechten ze hebben. Deze repo is openbaar: noem in je resultaat alleen bestand en regel, nooit een token of accountnaam. Dit pad in yg-kennis mag je lezen (alleen dat bestand). Voor jou: bij je volgende "ga verder" de check doen (alleen lezen), `H-noor-15` in je `ontvangen`; vervangt `H-noor-14`. Herstellen is per geval een besluit van Andries.
