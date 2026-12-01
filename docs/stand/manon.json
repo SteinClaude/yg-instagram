@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T12:37:00+01:00",
+  "tijd": "2026-12-01T15:27:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-12-01T12:37:00+01:00 Proefversie YC04 (\"Why does the Leaning Tower of Pisa lean?\", rechercheurs, 38,8 s): stem Lily (561 tekens), drie getekende clips in Flow (bouw met fundering in de modder, stilgelegde toren en verder bouwen, ingenieurs die grond weghalen; elk met \"Goedkeuren\", samen 72 punten) en de vaste bureauclip; ondertitels per 2–3 woorden (te brede groepjes nog eens gesplitst). De vierde clip (toeristen) niet gemaakt: Flow meldde dat het tegoed bijna op is; niets bijgekocht.",
     "2026-12-01T11:42:00+01:00 YS57 op Instagram ingepland via de automaat (do 10 dec 20:00, commit 3688219, na --proef en de lijst met verboden woorden).",
@@ -205,20 +205,11 @@
   "volgende": "YC04: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YC04\" vragen. Vandaag 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 (en YC04 na OK), gelijk met Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed is bijna op: nieuwe YC-clips pas na de maandelijkse reset of na een besluit van Andries.",
   "kanNietVerder": null,
   "vragen": [
-    {
-      "vraag": "Is de proefversie van YC04 (toren van Pisa) goed?",
-      "aan": "andries",
-      "keuzes": [
-        "Goed, maak af",
-        "Aanpassen"
-      ],
-      "advies": "Goed, maak af",
-      "blokkeert": true
-    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T15:27:00+01:00 Andries in de sessie, op \"Proefversie YC04 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er anders moet.",
     "2026-12-01T12:37:00+01:00 Google Flow (Chrome van Andries): drie videogeneraties voor YC04, elk met \"Goedkeuren\" (24 punten per clip, samen 72), gedownload in 1080p naar tools/ai-proef/flow/yc04/. Flow toonde \"Je hebt bijna geen Google Flow-tegoed meer\" met een knop om bij te kopen; daar niets mee gedaan. De vierde clip niet aangevraagd.",
     "2026-12-01T12:29:00+01:00 Andries in de sessie, op \"Video 6 (vr 11 dec, rechercheurs): Why does the Leaning Tower of Pisa lean? Welke haak opent de short?\" (keuzes: A al scheef in aanbouw; B grond weghalen; C krom én scheef): \"A, al scheef in aanbouw (Recommended)\"",
     "2026-12-01T12:29:00+01:00 Andries in de sessie, op \"Plan YC04 (rechercheurs, stem Lily, ±35 s, clips in de getekende Flow-stijl) … Mag dit, inclusief de 96 punten?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
