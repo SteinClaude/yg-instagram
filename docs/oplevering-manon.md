@@ -1,3 +1,4 @@
+KLAAR: proefversie 6 YC04 (bouwers en ingenieurs langer in beeld, rechercheurs kort) ter beoordeling · di 1 dec 18:54
 KLAAR: proefversie 5 YC04 (haak met bouwers in actie, meer beweging, slot bij de toren) ter beoordeling · di 1 dec 18:51
 KLAAR: proefversie 4 YC04 (alle clips rond normale snelheid: rechercheurs en bouwers bewegen) ter beoordeling · di 1 dec 18:42
 KLAAR: proefversie 3 YC04 (rechercheurs op de plek van het verhaal, 2 nieuwe clips, 48 punten) ter beoordeling; Flow-tegoed op tot 24 dec · di 1 dec 15:56
@@ -289,6 +290,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 18:52, in de sessie, na proefversie 5 van YC04: "de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal". Uitvoering: proefversie 6, verhaalclips langer en rond normale snelheid, rechercheurs kort ertussen.
 - di 1 dec 2026 ±18:48, in de sessie, op drie vragen over YC04: haak: "Bouwers in actie (Recommended)"; slot: "Eindig bij de toren"; beweging: "Ja, beide (Recommended)". Uitvoering: proefversie 5.
 - di 1 dec 2026 ±18:47, in de sessie, op "Wat moet er anders aan YC04 proefversie 4?": "Nog te weinig beweging,Slot of haak".
 - di 1 dec 2026 ±18:42, in de sessie, op "Is proefversie 4 van YC04 goed?": "Aanpassen".
