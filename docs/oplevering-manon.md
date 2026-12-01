@@ -294,6 +294,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 22:22, in de sessie, op "Is de proefversie van YS58 goed?": "Goed, maak af". Uitvoering: pakket YS58 afmaken en "Beide OK YS58" vragen.
 - di 1 dec 2026 21:59, in de sessie, op het plan en de haak van YS58: "A, vliegen crashen (Recommended)". Op de vraag over het Flow-tegoed (YC voor de week van 13 dec): geen keuze ("[No preference]"); blijft open.
 - di 1 dec 2026 21:21, in de sessie, op "Wissel je in het Studio-tabblad naar kanaal 1?": "Gewisseld in tabblad". Kanaal 1 nagekeken; daarna YS54 t/m YC04 ingepland.
 - di 1 dec 2026 ±21:19, in de sessie: "Gewisseld, ga door". In mijn Studio-tabblad stond nog het andere kanaal (21:19 en 21:20); ik heb niet gewisseld en het hem gemeld.

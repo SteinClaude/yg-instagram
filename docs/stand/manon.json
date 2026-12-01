@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T22:20:00+01:00",
+  "tijd": "2026-12-01T22:23:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-12-01T22:20:00+01:00 Proefversie YS58 (Why do zebras have stripes?, 39,4 s, haak A): 11 scènes, decor savanne en boerderij; zebra, vliegen, paard met gestreepte deken, gestreepte koe, vijf idee-kaartjes en een loep op het korte haar in de stijl van het duo; labels in de boerderijscènes onder het watermerk gezet.",
     "2026-12-01T22:07:00+01:00 YS58 (Why do zebras have stripes?) in de maak: script teksten/shorts/YS58.cjs (11 scènes, 39,4 s, haak A), nieuw decor savanne in gereedschap/short/decor.cjs, camerastoot mag nu op een woord vallen (gereedschap/short.cjs), bronnen in docs/bronnen-voorraad.md; volledige render loopt.",
@@ -212,7 +212,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS58: proefversie ligt bij Andries (goed of aanpassen).",
+  "bezig": "YS58: pakket afmaken (studio.txt, upload, Reel, omslag, bijschriften, pakket.json), daarna \"Beide OK YS58\" vragen.",
   "volgende": "YS58: bij goed het pakket afmaken (studio.txt, upload, Reel, omslag, bijschriften, pakket.json) en \"Beide OK YS58\" vragen; daarna Instagram via de automaat en YouTube in Studio (za 12 dec 20:00). Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec. Weekanalyse ma 7 dec (cijfers via Eva).",
   "kanNietVerder": null,
   "vragen": [
@@ -231,6 +231,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T22:22:00+01:00 Andries in de sessie, op \"Is de proefversie van YS58 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Goed, maak af\".",
     "2026-12-01T21:59:00+01:00 Andries in de sessie, op twee vragen. YS58-plan (vijf ideeën getoetst, alleen de vliegen bleven over; proef met zebra's en paarden in Engeland; gestreepte deken; gestreepte koeien in Japan; slot anti-vliegenpyjama; decor savanne) en haak: \"A, vliegen crashen (Recommended)\". Flow-tegoed (YC voor de week van 13 dec): geen keuze (\"[No preference]\"); de vraag blijft open.",
     "2026-12-01T21:36:00+01:00 YouTube Studio, kanaal 1 (Chrome van Andries, Claude in Chrome): YS54, YS55, YC03, YS56, YS57 en YC04 geüpload (video-upload.mp4) met titel, beschrijving, tags, taal Engels, categorie Educatief, niet voor kinderen, geen betaalde promotie, AI-label ja, en ingepland: zo 6, ma 7, di 8, wo 9, do 10 en vr 11 dec 2026, elk om 20:00. Studio meldde telkens \"Video gepland\" (openbaar op die datum om 20:00); de Shorts-lijst toont alle zes als \"Gepland\". Bij YS55, YS57 en YC04 meldde Studio dat de controle op de communityrichtlijnen nog liep (\"Kom voordat je video wordt gepubliceerd … terug om te controleren\").",
     "2026-12-01T21:21:00+01:00 Andries in de sessie, op \"Wissel je in het Studio-tabblad in de Claude-groep naar kanaal 1?\" (knoppen: Gewisseld in tabblad; Toch morgen 17:00): \"Gewisseld in tabblad\". Daarna stond Studio op kanaal 1 (rood vraagteken, kanaal-id van kanaal 1 in de adresregel); nagekeken vóór elke upload.",
