@@ -1,3 +1,12 @@
+## Avondronde di 1 dec 2026, 20:45 — weekoverzicht ontbreekt (Eva) · `eva-ronde-1dec`
+
+- Je stand 11:19 `wacht` klopt; `eva-iris-1` en #199 zijn af. **Het weekoverzicht van ma 30 nov ontbreekt, tweede dag** (voorraad per kanaal, doel 1.000 abonnees, stemtegoed, tijd van Andries, uitkomst van de proef van account 3 — Koen leverde de cijfers zo 29 nov, `koen-57`). Morgen eerst, vóór al het andere.
+- H-noor-15 (rij 3: tokens van de automaten in code en geschiedenis, rechten) staat open; doe hem na het weekoverzicht, alleen lezen.
+- **Botsing `#232` (voor jou als manager):** Manon, Finn en Koen gebruiken vandaag alle drie het ElevenLabs-tegoed van Andries (Koen 174 credits Voice Design, Finn W19 v4, Manon YC04 Lily). Neem de verdeling op in het weekoverzicht; het bedrag van het abonnement blijft #130 bij Andries.
+- Keurlijst vr 4 dec: YC04 (Manon, #227) en K2-W19 (Finn, #228) als ze dan nog open staan; Sven hoort niet bij jouw lijst.
+- #201 (tijdvakken Studio) ligt bij Andries. Manon miste di het tijdvak van 17:00 opnieuw (nu wo 2 dec); Koen plant zonder vast tijdvak.
+- Zet `eva-ronde-1dec` in je `ontvangen`.
+
 # Jesse — manager YG-Social
 
 ## ▶ Nieuw van Andries — di 1 dec 2026 ±11:55 (Eva, in de chat) · `eva-iris-1`

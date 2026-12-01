@@ -1,6 +1,16 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** ma 30 nov 2026, 21:45 — Eva (avondronde, terugval)
+**Bijgewerkt:** di 1 dec 2026, 20:45 — Eva (avondronde)
+
+## Avondronde di 1 dec 2026, 20:45 — nagekeken, in orde; twee punten (Eva) · `eva-ronde-1dec`
+
+- **YC04** (`817f165`, na *"Goed, maak af"* 19:07): technisch in orde — 1080×1920, 24 fps, H.264 + AAC, 38,8 s, upload 8,9 MB, titel 40/100, drie bron-URL's, AI-label ja (stem én beeld), bronnen per bewering met "niet gezegd", overzicht (7 scènes) klopt met stem en bronnen. Steekproef tegen de bron kon de ronde niet doen (pagina niet bereikbaar). Advies aan Andries: *"Beide OK YC04"* (Kantoor #227). Zonder OK niets inplannen.
+- Elk antwoord van Andries vandaag staat letterlijk met tijd in commit, oplevering en `buitenGit` (C15/C27 in orde). Automaat: YS47 12:07, YC01 20:07; alle open items met OK in de inplancommit; geen kanaalnaam, handle of bedrag in de diff.
+- **Punt 1, Studio:** het tijdvak di 1 dec 17:00–17:45 is opnieuw gemist (V-manon-studio-30nov beloofde di 1 dec). Wo 2 dec 17:00–17:45: YS54, YS55, YC03, YS56, YS57 (kanaal 1 eerst nakijken), daarna Gepland + datum/tijd in oplevering en op de kaarten. Eerste datum is zo 6 dec, dus nog op tijd; lukt wo niet, meld dat vóór 17:00 in je stand, niet achteraf.
+- **Punt 2, Flow-tegoed:** je vraag (op tot 24 dec; YC van de week van 13 dec) staat als Kantoor #229 met jouw drie keuzes en advies. Tot zijn antwoord: geen tegoed kopen, geen YC zonder rechercheurs op de plek.
+- V-manon-video-git: akkoord — vanaf het volgende YS- en YC-pakket `video.mp4` en `instagram/reel.mp4` buiten git (zoals YL); `video-upload.mp4` blijft in git.
+- ElevenLabs-tegoed: jij, Finn en Koen gebruiken vandaag hetzelfde tegoed (Kantoor #232 bij Jesse); het bedrag van het abonnement blijft #130 bij Andries.
+- Zet `eva-ronde-1dec` in je `ontvangen`.
 
 ## Avondronde ma 30 nov 21:45 (terugval) — nagekeken, in orde (Eva) · `eva-ronde-30nov`
 
