@@ -3,23 +3,19 @@
   "titel": "Why do zebras have stripes?",
   "soort": "short",
   "video": "pakketten/2026-12-12-YS58-zebrastrepen/video.mp4",
-  "vraagt": {
-    "pakket": "2026-12-01T22:24:00+01:00",
-    "bijschrift": "2026-12-01T22:24:00+01:00"
-  },
   "opmerking": "Duo-short in stijl 3 met watermerk, 39,4 s, na één proefversie met Andries (di 1 dec). Haak A: \"Why do zebras have stripes?\" / \"To make flies crash!\" Slot: \"Not for lions. Stripes make flies crash!\" Nieuw decor savanne; de proef in Engeland op de boerderij; zebra, vliegen, paard met gestreepte deken, gestreepte koe, idee-kaartjes en loep in de stijl van het duo. Bronnen: UC Davis over Caro e.a., Nature Communications (2014); Caro e.a., PLOS ONE (2019) en UC Davis daarover; Kojima e.a., PLOS ONE (2019). Stemmen 500 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor za 12 dec 2026, 20:00, op YouTube en Instagram.",
   "plaatsen": [
     {
       "platform": "youtube",
       "stand": "klaar",
       "wanneer": "2026-12-12T20:00:00+01:00",
-      "noot": "Wacht op pakket OK YS58. Daarna inplannen in Studio (kanaal 1 eerst nakijken), op dezelfde dag als Instagram."
+      "noot": "Pakket OK en bijschrift OK (\"Beide OK YS58\", di 1 dec 22:25). Inplannen in Studio (kanaal 1 eerst nakijken)."
     },
     {
       "platform": "instagram",
       "stand": "klaar",
       "wanneer": "2026-12-12T20:00:00+01:00",
-      "noot": "Wacht op pakket OK en bijschrift OK YS58. Daarna via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
+      "noot": "Pakket OK en bijschrift OK (\"Beide OK YS58\", di 1 dec 22:25). Via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
     }
   ]
 }
