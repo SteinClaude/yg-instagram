@@ -7,15 +7,15 @@
   "plaatsen": [
     {
       "platform": "youtube",
-      "stand": "klaar",
+      "stand": "ingepland",
       "wanneer": "2026-12-12T20:00:00+01:00",
-      "noot": "Pakket OK en bijschrift OK (\"Beide OK YS58\", di 1 dec 22:25). Inplannen in Studio (kanaal 1 eerst nakijken)."
+      "noot": "In YouTube Studio ingepland op kanaal 1 (di 1 dec 2026 22:29); Studio meldde \"Video gepland\" en openbaar op deze datum en tijd. Buiten het tijdvak, onder het besluit van Andries di 1 dec 20:30 (\"laten we de planing afmaken\")."
     },
     {
       "platform": "instagram",
-      "stand": "klaar",
+      "stand": "ingepland",
       "wanneer": "2026-12-12T20:00:00+01:00",
-      "noot": "Pakket OK en bijschrift OK (\"Beide OK YS58\", di 1 dec 22:25). Via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
+      "noot": "Via de automaat (inplannen.cjs, commit 8e103e0), di 1 dec 2026 ±22:26, na --proef en de lijst met verboden woorden."
     }
   ]
 }
