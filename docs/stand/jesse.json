@@ -1,10 +1,10 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-11-29T19:44:00+01:00",
+  "tijd": "2026-12-01T11:19:00+01:00",
   "sessie": {
     "plek": "pc",
-    "sinds": "2026-11-29T01:00:00+01:00"
+    "sinds": "2026-12-01T11:19:00+01:00"
   },
   "status": "wacht",
   "af": [
@@ -48,7 +48,7 @@
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
   "bezig": null,
-  "volgende": "Account 4 loopt (gestart): het nieuwe crewlid door Eva (ma 30 nov – wo 2 dec), stijl OK en bio OK za 5 – zo 6 dec, koppeling ma 7 – wo 9 dec, keurlijst vr 11 dec, controle account 3 za 12 dec, eerste post ma 14 dec. Ma 30 nov weekoverzicht (voorraad per kanaal, doel 1.000 abonnees, stemtegoed met account 3 elke dag, tijd van Andries); do 3 dec eerste meetblok",
+  "volgende": "Kanaal 4: naam en repo van het nieuwe crewlid (Kantoor #199, bij Andries) zodat Eva het kan opzetten (planning: uiterlijk wo 2 dec; stijlproeven tot vr 4 dec; eerste post ma 14 dec). Weekoverzicht ma 30 nov (achterstallig): voorraad per kanaal, doel 1.000 abonnees, stemtegoed met account 3 elke dag, tijd van Andries. Beveiligingscheck H-noor-15 (alleen lezen). Do 3 dec eerste meetblok",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -384,6 +384,10 @@
     {
       "tijd": "2026-11-29T19:44:00+01:00",
       "wat": "Reeksnamen account 4 op internet nagekeken (alleen de gewone woorden, niet de naam van het profiel): botsingen voor Coral, Trace en Weave (o.a. \"Coral Moss\" van Marcin Ignac, \"TRACE\" van Samuel Yan, \"Truchet Weave\" van The Art of Code); Rule geen botsing. Andries (vragenknoppen ±19:44): \"Naar het vak (Recommended)\""
+    },
+    {
+      "tijd": "2026-12-01T11:19:00+01:00",
+      "wat": "Andries vroeg in de sessie de stand van kanaal 4 (\"oke wat hebben we nu voor kanaal 4\"); stand gegeven: uitwerking en planning klaar, nieuw crewlid wacht op Kantoor #199 (naam en repo, bij Andries); nog niets gemaakt of gekoppeld"
     }
   ],
   "voorEva": [
@@ -579,7 +583,10 @@
     "V-manon-nieuw-account",
     "eva-ronde-20nov",
     "V-manon-ypp-2027",
-    "eva-meeting-social-1"
+    "eva-meeting-social-1",
+    "eva-ronde-30nov",
+    "H-noor-14",
+    "H-noor-15"
   ],
   "raakt": [
     ".claude/crew.json (stop-hook, gedeeld met Manon)"
