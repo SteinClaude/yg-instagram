@@ -31,7 +31,7 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 | ma 7 dec | — | YS55 · Why do we get goosebumps? | Instagram ingepland; YouTube in het volgende Studio-tijdvak (*"Beide OK YS55"*, zo 29 nov ±21:27). |
 | di 8 dec | — | YC03 · Why is the Mona Lisa so famous? (rechercheurs) | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YC03"*, ma 30 nov ±10:07). |
 | wo 9 dec | — | YS56 · Why is a baker's dozen 13? | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YS56"*, ma 30 nov ±22:12). |
-| do 10 dec | — | YS57 · Why does the moon look bigger near the horizon? | Pakket klaar (di 1 dec), wacht op *"Beide OK YS57"*. |
+| do 10 dec | — | YS57 · Why does the moon look bigger near the horizon? | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YS57"*, di 1 dec ±11:42). |
 | vr 11 dec | — | YC04 · toren van Pisa (rechercheurs) | In de maak. |
 | za 12 dec | — | YS58 · zebrastrepen | In de maak. |
 

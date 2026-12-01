@@ -13,13 +13,13 @@
       "platform": "youtube",
       "stand": "klaar",
       "wanneer": "2026-12-10T20:00:00+01:00",
-      "noot": "Wacht op pakket OK YS57. Daarna inplannen in Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken)."
+      "noot": "Pakket OK en bijschrift OK (\"Beide OK YS57\", di 1 dec 11:42). Inplannen in Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken)."
     },
     {
       "platform": "instagram",
-      "stand": "klaar",
+      "stand": "ingepland",
       "wanneer": "2026-12-10T20:00:00+01:00",
-      "noot": "Wacht op pakket OK en bijschrift OK YS57. Daarna via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
+      "noot": "Via de automaat (inplannen.cjs, commit 3688219), di 1 dec 2026 ±11:42, na --proef en de lijst met verboden woorden."
     }
   ]
 }

@@ -1,3 +1,4 @@
+KLAAR: YS57 op Instagram ingepland (do 10 dec 20:00, automaat, 3688219); YouTube volgt vandaag in het Studio-tijdvak · di 1 dec 11:42
 KLAAR: pakket YS57 (maanillusie, 39,5 s) ter keuring, voor do 10 dec 20:00 · di 1 dec 09:53
 KLAAR: proefversie YS57 (maanillusie, 39,5 s) ter beoordeling · ma 30 nov 23:27
 KAN NIET VERDER (Studio, opgelost di 1 dec 17:00): het Studio-tijdvak van ma 30 nov 17:00–17:45 gemist; YS54, YS55, YC03 en YS56 nog niet in YouTube Studio · nodig: niets, ik doe het di 1 dec 17:00–17:45 · ma 30 nov 22:27
