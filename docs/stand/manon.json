@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T15:43:00+01:00",
+  "tijd": "2026-12-01T15:56:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-12-01T15:56:00+01:00 Proefversie 3 van YC04 (38,8 s): twee nieuwe getekende clips in Flow met de rechercheurs op de plek van het verhaal (A: op de bouwplaats in de jaren 1170, zij prikt in de modder bij de fundering, daarna rijst de onaffe scheve toren op; B: door de wei naar de stilgelegde scheve toren, de bouwers komen terug), elk met \"Goedkeuren\", samen 48 punten. Haak, fundering, tweede verdieping en oorlogen tonen nu de rechercheurs; de jaren 1990 houden de ingenieursclip (de derde clip kon niet: tegoed op). Haak stopt voor een vlaggetje bovenop de toren in beeld komt. Plaatslabel PISA · 1170s ook bij de fundering.",
     "2026-12-01T15:34:00+01:00 Proefversie 2 van YC04 (38,8 s): nieuwe, unieke bureau-intro in Flow (getekend: de rechercheur en de collega aan hun bureau, zij kantelt een schaalmodel van de scheve toren; met de laatste 24 punten van het budget), in plaats van de oude bijna-echte bureauclip. Verder ongewijzigd.",
     "2026-12-01T12:37:00+01:00 Proefversie YC04 (\"Why does the Leaning Tower of Pisa lean?\", rechercheurs, 38,8 s): stem Lily (561 tekens), drie getekende clips in Flow (bouw met fundering in de modder, stilgelegde toren en verder bouwen, ingenieurs die grond weghalen; elk met \"Goedkeuren\", samen 72 punten) en de vaste bureauclip; ondertitels per 2–3 woorden (te brede groepjes nog eens gesplitst). De vierde clip (toeristen) niet gemaakt: Flow meldde dat het tegoed bijna op is; niets bijgekocht.",
     "2026-12-01T11:42:00+01:00 YS57 op Instagram ingepland via de automaat (do 10 dec 20:00, commit 3688219, na --proef en de lijst met verboden woorden).",
@@ -202,14 +203,26 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YC04: drie verhaalclips opnieuw in Flow met de rechercheurs op de plek van het verhaal (72 punten, als het tegoed het toelaat).",
-  "volgende": "YC04: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YC04\" vragen. Vandaag 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 (en YC04 na OK), gelijk met Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed is bijna op: nieuwe YC-clips pas na de maandelijkse reset of na een besluit van Andries.",
+  "bezig": "YC04: proefversie 3 (rechercheurs op de plek van het verhaal in de haak, de fundering, de tweede verdieping en de stilgelegde toren) ligt bij Andries: goed of aanpassen.",
+  "volgende": "YC04: bij goed het pakket afmaken en \"Beide OK YC04\" vragen. Vandaag 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 (en YC04 na OK), gelijk met Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed is op tot 24 dec 2026: de YC-video van de week van 13 dec vraagt een besluit van Andries.",
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Het Flow-tegoed is op tot 24 dec 2026. De YC-video van de week van 13 dec heeft 4 à 5 nieuwe clips nodig. Hoe?",
+      "aan": "andries",
+      "keuzes": [
+        "YC overslaan tot 24 dec, die dag een extra duo-short (YS)",
+        "Andries koopt zelf tegoed bij",
+        "YC maken met oude clips zonder rechercheurs"
+      ],
+      "advies": "YC overslaan tot 24 dec, die dag een extra duo-short: geen kosten en de regel blijft heel (rechercheurs op de plek).",
+      "blokkeert": false
+    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T15:56:00+01:00 Google Flow (Chrome van Andries, project van de rechercheurs): clip A en B voor YC04 gemaakt met \"Goedkeuren\" (2 × 24 = 48 punten) en in 1080p gedownload naar tools/ai-proef/flow/yc04/ (buiten git). Clip C (rechercheurs bij de ingenieurs, 1990) geweigerd door Flow: tegoed 0, vernieuwt op 24 dec 2026 10:35 UTC. Niet gekozen voor bijkopen of upgraden.",
     "2026-12-01T15:43:00+01:00 Andries in de sessie, op \"YC04: … 3 nieuwe clips in Flow: 3 × 24 = 72 punten … Hoe wil je het?\" (keuzes: Ja, 72 punten proberen; Wachten op nieuw tegoed; Ik koop zelf tegoed bij): \"Ja, 72 punten proberen (Recommended)\"",
     "2026-12-01T15:36:00+01:00 Andries in de sessie, op \"Proefversie 2 van YC04 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen; hij typte zelf): \"ik wil de rechceurs meer in de passende animatie hebben elke keer waneer het verhaal verteld word moeten ze op de plek van het verhaal ook zijn\" → vaste regel voor alle YC-video's: de rechercheurs staan in elke verhaalscène op de plek van het verhaal. Voor YC04 moeten de drie verhaalclips opnieuw (72 punten); dat leg ik hem eerst voor (budget op, Flow-tegoed bijna op).",
     "2026-12-01T15:34:00+01:00 Google Flow (Chrome van Andries): één videogeneratie voor de YC04-intro met \"Goedkeuren\" (24 punten; daarmee is het goedgekeurde budget van 96 op). Referenties: de getekende dorpswinkel (stijl), de rechercheur en de collega. Gedownload in 1080p naar tools/ai-proef/flow/yc04/intro-1080p.mp4.",

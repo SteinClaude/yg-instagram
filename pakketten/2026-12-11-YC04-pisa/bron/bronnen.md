@@ -42,6 +42,13 @@ https://www.opapisa.it/en/square-of-miracles/tower/
 - Het startjaar 1174 (Vasari, aangehaald door de Opera).
 
 ## Beeld en stem
-- Beeld: vier getekende AI-clips uit Google Flow (Omni 1.2 Flash, getekende prentenboekstijl, 4 × 24 = 96 punten): de bouw met de fundering in de modder, de stilgelegde toren en het verder bouwen, de ingenieurs, en een eigen bureau-intro van de rechercheurs met een schaalmodel van de toren (unieke intro per zaak, Andries di 1 dec 2026). Verzonnen personages, bouwers en ingenieurs, niemand herkenbaar. De clip met toeristen is niet gemaakt (Flow-tegoed bijna op).
+- Beeld: getekende AI-clips uit Google Flow (Omni 1.2 Flash, getekende prentenboekstijl, 24 punten per clip). In de video (proefversie 3):
+  - een eigen bureau-intro van de rechercheurs met een schaalmodel van de toren (unieke intro per zaak, Andries di 1 dec 2026);
+  - clip A: de rechercheurs op de bouwplaats in de jaren 1170 (zij prikt in de modder bij de fundering, hij maakt aantekeningen; daarna rijst de onaffe, scheve toren op): haak, fundering en tweede verdieping;
+  - clip B: de rechercheurs lopen door de wei naar de stilgelegde scheve toren; de bouwers komen terug: oorlogen en verder bouwen;
+  - de ingenieurs van de jaren 1990 (zonder rechercheurs): 1990 en het slot.
+  - Clip A en B zijn gemaakt na het besluit dat de rechercheurs op de plek van het verhaal staan (Andries di 1 dec 2026). Een derde clip met de rechercheurs bij de ingenieurs kon niet: Flow-tegoed op tot 24 dec 2026.
+  - Gebruikt: 4 clips eerder (96 punten) + clip A en B (48 punten) = 144 punten. Twee eerdere clips (bouw, stilgelegde toren) staan niet meer in de video.
+  - Verzonnen personages, bouwers en ingenieurs, niemand herkenbaar. Geen leesbare tekst of logo's.
 - Stem: ElevenLabs, Lily, 561 tekens (zie stem.txt).
 - Geluid: eigen effecten (whoosh, klap) en het geluid uit de clips; geen muziek.
