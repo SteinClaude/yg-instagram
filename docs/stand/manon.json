@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T21:36:00+01:00",
+  "tijd": "2026-12-01T21:59:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "klaar",
+  "status": "werkt",
   "af": [
+    "2026-12-01T21:48:00+01:00 Studio nagekeken: YS54 t/m YC04 staan op \"Gepland\", zonder beperkingen (de controles bij YS55, YS57 en YC04 zijn af).",
     "2026-12-01T21:36:00+01:00 YouTube Studio: YS54 t/m YC04 ingepland (zo 6 t/m vr 11 dec, 20:00), gelijk met Instagram; kaarten (plaatsen youtube: ingepland) en schema bijgewerkt. Commits 9c96dc0, 68be488, 7489ede, 70af890, bd3a8e9 en deze.",
     "2026-12-01T20:27:00+01:00 YC04 op Instagram ingepland via de automaat: vr 11 dec 2026 20:00 (item 2026-12-11-k1-yc04, commit 9c64260), na --proef; verboden woorden nagekeken. YouTube volgt wo 2 dec in het Studio-tijdvak.",
     "2026-12-01T19:10:00+01:00 Pakket YC04 (toren van Pisa, 38,8 s) af en ter keuring, voor vr 11 dec 2026 20:00: video.mp4, video-upload.mp4 (8,9 MB), studio.txt, overzicht.jpg, bron/ (bronnen.md, stem.txt), instagram/ (reel.mp4, omslag uit een schone clip met CASE #004 en de titel, bijschrift.txt), tiktok-snapchat/, pakket.json met vraagt pakket en bijschrift.",
@@ -209,7 +210,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "YS58 (Why do zebras have stripes?): proefversie maken, met haak A, decor savanne en bronnen UC Davis (2014), PLOS ONE (2019, Somerset) en PLOS ONE (2019, Japan).",
   "volgende": "Vóór zo 6 dec in Studio nakijken of de controle op de communityrichtlijnen bij YS55, YS57 en YC04 klaar is zonder problemen. YS58 (zebrastrepen, za 12 dec): bronnen, plan en haak met Andries. Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec. Weekanalyse ma 7 dec (cijfers via Eva).",
   "kanNietVerder": null,
   "vragen": [
@@ -228,6 +229,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T21:59:00+01:00 Andries in de sessie, op twee vragen. YS58-plan (vijf ideeën getoetst, alleen de vliegen bleven over; proef met zebra's en paarden in Engeland; gestreepte deken; gestreepte koeien in Japan; slot anti-vliegenpyjama; decor savanne) en haak: \"A, vliegen crashen (Recommended)\". Flow-tegoed (YC voor de week van 13 dec): geen keuze (\"[No preference]\"); de vraag blijft open.",
     "2026-12-01T21:36:00+01:00 YouTube Studio, kanaal 1 (Chrome van Andries, Claude in Chrome): YS54, YS55, YC03, YS56, YS57 en YC04 geüpload (video-upload.mp4) met titel, beschrijving, tags, taal Engels, categorie Educatief, niet voor kinderen, geen betaalde promotie, AI-label ja, en ingepland: zo 6, ma 7, di 8, wo 9, do 10 en vr 11 dec 2026, elk om 20:00. Studio meldde telkens \"Video gepland\" (openbaar op die datum om 20:00); de Shorts-lijst toont alle zes als \"Gepland\". Bij YS55, YS57 en YC04 meldde Studio dat de controle op de communityrichtlijnen nog liep (\"Kom voordat je video wordt gepubliceerd … terug om te controleren\").",
     "2026-12-01T21:21:00+01:00 Andries in de sessie, op \"Wissel je in het Studio-tabblad in de Claude-groep naar kanaal 1?\" (knoppen: Gewisseld in tabblad; Toch morgen 17:00): \"Gewisseld in tabblad\". Daarna stond Studio op kanaal 1 (rood vraagteken, kanaal-id van kanaal 1 in de adresregel); nagekeken vóór elke upload.",
     "2026-12-01T21:19:00+01:00 Andries in de sessie: \"Gewisseld, ga door\". Om 21:19 en 21:20 (na herladen) stond Studio in mijn tabblad nog steeds op het andere kanaal; niet zelf gewisseld, niets gewijzigd. Andries gevraagd het in dat tabblad te wisselen.",
