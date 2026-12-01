@@ -3,23 +3,19 @@
   "titel": "Why does the Leaning Tower of Pisa lean?",
   "soort": "short",
   "video": "pakketten/2026-12-11-YC04-pisa/video.mp4",
-  "vraagt": {
-    "pakket": "2026-12-01T19:10:00+01:00",
-    "bijschrift": "2026-12-01T19:10:00+01:00"
-  },
   "opmerking": "Vierde zaak van de rechercheurs (reeks YC), 38,8 s, na zes proefversies met Andries (di 1 dec). Haak A: \"This tower started leaning before it was even finished.\" Slot: \"Now it should stand for at least 200 more years. Still leaning. Case closed.\" Getekende clips uit Flow (144 punten): een eigen bureau-intro, de rechercheurs op de bouwplaats en in de wei, bouwers en ingenieurs; de verhaalclips lang en rond normale snelheid, de rechercheurs kort ertussen, langzame camerabeweging bij elk beeld. Ondertitels per 2–3 woorden. Stem Lily (561 tekens). Bronnen: Institution of Civil Engineers, Discover Magazine (2021), Opera della Primaziale Pisana. Stijl OK YC is er al; pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor vr 11 dec 2026, 20:00, op YouTube en Instagram.",
   "plaatsen": [
     {
       "platform": "youtube",
       "stand": "klaar",
       "wanneer": "2026-12-11T20:00:00+01:00",
-      "noot": "Wacht op pakket OK YC04. Daarna inplannen in Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken)."
+      "noot": "Pakket OK en bijschrift OK (\"Beide OK YC04\", di 1 dec 20:25). Inplannen in Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken)."
     },
     {
       "platform": "instagram",
       "stand": "klaar",
       "wanneer": "2026-12-11T20:00:00+01:00",
-      "noot": "Wacht op pakket OK en bijschrift OK YC04. Daarna via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
+      "noot": "Pakket OK en bijschrift OK (\"Beide OK YC04\", di 1 dec 20:25). Via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
     }
   ]
 }

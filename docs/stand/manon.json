@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T19:10:00+01:00",
+  "tijd": "2026-12-01T20:26:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-12-01T19:10:00+01:00 Pakket YC04 (toren van Pisa, 38,8 s) af en ter keuring, voor vr 11 dec 2026 20:00: video.mp4, video-upload.mp4 (8,9 MB), studio.txt, overzicht.jpg, bron/ (bronnen.md, stem.txt), instagram/ (reel.mp4, omslag uit een schone clip met CASE #004 en de titel, bijschrift.txt), tiktok-snapchat/, pakket.json met vraagt pakket en bijschrift.",
     "2026-12-01T18:54:00+01:00 Proefversie 6 van YC04 (38,8 s) na \"de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal\": de clips met de bouwers en de ingenieurs langer in beeld en rond normale snelheid (1,0–1,07×; de ingenieurs 0,9×); de rechercheurs kort ertussen (0,9–1,4 s per keer). Haak, camerabeweging en slot bij de toren blijven.",
@@ -207,7 +207,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YC04: pakket ter keuring; ik vraag \"Beide OK YC04\".",
+  "bezig": "YC04: Instagram inplannen via de automaat (vr 11 dec 20:00), eerst --proef.",
   "volgende": "Na \"Beide OK YC04\": Instagram via de automaat (vr 11 dec 20:00, eerst --proef). Wo 2 dec 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 en YC04, op dezelfde datum en tijd als Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec.",
   "kanNietVerder": null,
   "vragen": [
@@ -226,6 +226,7 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T20:25:00+01:00 Andries in de sessie, op \"Keur je pakket en bijschrift van YC04?\" (knoppen: Beide OK YC04; Aanpassen): \"Beide OK YC04\" → pakket OK en bijschrift OK YC04 (keuring.json, via sessie).",
     "2026-12-01T19:07:00+01:00 Andries in de sessie, op \"Is proefversie 6 van YC04 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Goed, maak af\".",
     "2026-12-01T18:52:00+01:00 Andries in de sessie, na proefversie 5 van YC04 (hij typte zelf): \"de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal\" → proefversie 6.",
     "2026-12-01T18:42:00+01:00 Andries in de sessie, op \"Is proefversie 4 van YC04 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Aanpassen\".",

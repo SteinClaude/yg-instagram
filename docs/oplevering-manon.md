@@ -291,6 +291,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 20:25, in de sessie, op "Keur je pakket en bijschrift van YC04?": "Beide OK YC04". Pakket OK en bijschrift OK YC04; Instagram via de automaat, YouTube wo 2 dec in het Studio-tijdvak.
 - di 1 dec 2026 19:07, in de sessie, op "Is proefversie 6 van YC04 goed?": "Goed, maak af". Uitvoering: pakket YC04 afgemaakt, "Beide OK YC04" gevraagd.
 - di 1 dec 2026 18:52, in de sessie, na proefversie 5 van YC04: "de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal". Uitvoering: proefversie 6, verhaalclips langer en rond normale snelheid, rechercheurs kort ertussen.
 - di 1 dec 2026 ±18:48, in de sessie, op drie vragen over YC04: haak: "Bouwers in actie (Recommended)"; slot: "Eindig bij de toren"; beweging: "Ja, beide (Recommended)". Uitvoering: proefversie 5.

@@ -1,0 +1,23 @@
+{
+  "code": "YC04",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "Beide OK YC04",
+      "tijd": "2026-12-01T20:25:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-01T19:10:00+01:00"
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "Beide OK YC04",
+      "tijd": "2026-12-01T20:25:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-01T19:10:00+01:00"
+    }
+  ]
+}
