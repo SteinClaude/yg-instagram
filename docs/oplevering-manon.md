@@ -1,3 +1,4 @@
+KAN NIET VERDER: YouTube Studio staat op een ander kanaal dan kanaal 1 (di 1 dec 20:33); ik wissel nooit zelf · nodig: Andries wisselt naar kanaal 1, of ik plan in wo 2 dec 17:00–17:45
 KLAAR: YC04 op Instagram ingepland (vr 11 dec 20:00, automaat, 9c64260); YouTube volgt wo 2 dec in het Studio-tijdvak · di 1 dec 20:27
 KLAAR: pakket YC04 (toren van Pisa, 38,8 s) ter keuring, voor vr 11 dec 20:00 · di 1 dec 19:10
 KLAAR: proefversie 6 YC04 (bouwers en ingenieurs langer in beeld, rechercheurs kort) ter beoordeling · di 1 dec 18:54
