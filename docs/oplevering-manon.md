@@ -1,3 +1,4 @@
+KLAAR: proefversie 2 YC04 (toren van Pisa, unieke getekende bureau-intro) ter beoordeling · di 1 dec 15:34
 KLAAR: proefversie YC04 (toren van Pisa, 38,8 s) ter beoordeling; 3 clips in Flow (72 punten), Flow-tegoed bijna op · di 1 dec 12:37
 KLAAR: YS57 op Instagram ingepland (do 10 dec 20:00, automaat, 3688219); YouTube volgt vandaag in het Studio-tijdvak · di 1 dec 11:42
 KLAAR: pakket YS57 (maanillusie, 39,5 s) ter keuring, voor do 10 dec 20:00 · di 1 dec 09:53

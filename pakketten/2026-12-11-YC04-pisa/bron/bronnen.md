@@ -42,6 +42,6 @@ https://www.opapisa.it/en/square-of-miracles/tower/
 - Het startjaar 1174 (Vasari, aangehaald door de Opera).
 
 ## Beeld en stem
-- Beeld: drie getekende AI-clips uit Google Flow (Omni 1.2 Flash, getekende prentenboekstijl, 3 × 24 = 72 punten; de vierde clip is niet gemaakt omdat het tegoed bijna op was) en de vaste clip van het bureau. Verzonnen bouwers en ingenieurs, niemand herkenbaar.
+- Beeld: vier getekende AI-clips uit Google Flow (Omni 1.2 Flash, getekende prentenboekstijl, 4 × 24 = 96 punten): de bouw met de fundering in de modder, de stilgelegde toren en het verder bouwen, de ingenieurs, en een eigen bureau-intro van de rechercheurs met een schaalmodel van de toren (unieke intro per zaak, Andries di 1 dec 2026). Verzonnen personages, bouwers en ingenieurs, niemand herkenbaar. De clip met toeristen is niet gemaakt (Flow-tegoed bijna op).
 - Stem: ElevenLabs, Lily, 561 tekens (zie stem.txt).
 - Geluid: eigen effecten (whoosh, klap) en het geluid uit de clips; geen muziek.

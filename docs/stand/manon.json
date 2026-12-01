@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T15:28:00+01:00",
+  "tijd": "2026-12-01T15:34:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-12-01T15:34:00+01:00 Proefversie 2 van YC04 (38,8 s): nieuwe, unieke bureau-intro in Flow (getekend: de rechercheur en de collega aan hun bureau, zij kantelt een schaalmodel van de scheve toren; met de laatste 24 punten van het budget), in plaats van de oude bijna-echte bureauclip. Verder ongewijzigd.",
     "2026-12-01T12:37:00+01:00 Proefversie YC04 (\"Why does the Leaning Tower of Pisa lean?\", rechercheurs, 38,8 s): stem Lily (561 tekens), drie getekende clips in Flow (bouw met fundering in de modder, stilgelegde toren en verder bouwen, ingenieurs die grond weghalen; elk met \"Goedkeuren\", samen 72 punten) en de vaste bureauclip; ondertitels per 2–3 woorden (te brede groepjes nog eens gesplitst). De vierde clip (toeristen) niet gemaakt: Flow meldde dat het tegoed bijna op is; niets bijgekocht.",
     "2026-12-01T11:42:00+01:00 YS57 op Instagram ingepland via de automaat (do 10 dec 20:00, commit 3688219, na --proef en de lijst met verboden woorden).",
     "2026-12-01T09:53:00+01:00 Pakket YS57 (\"Why does the moon look bigger near the horizon?\", 39,5 s, do 10 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag op 2450 ms met de reuzenmaan, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
@@ -201,14 +202,25 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YC04: nieuwe, unieke bureau-intro in Flow (getekend, schaalmodel van de scheve toren op het bureau), dan opnieuw monteren.",
+  "bezig": null,
   "volgende": "YC04: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YC04\" vragen. Vandaag 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 (en YC04 na OK), gelijk met Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed is bijna op: nieuwe YC-clips pas na de maandelijkse reset of na een besluit van Andries.",
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Is proefversie 2 van YC04 (toren van Pisa, met nieuwe intro) goed?",
+      "aan": "andries",
+      "keuzes": [
+        "Goed, maak af",
+        "Aanpassen"
+      ],
+      "advies": "Goed, maak af",
+      "blokkeert": true
+    },
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T15:34:00+01:00 Google Flow (Chrome van Andries): één videogeneratie voor de YC04-intro met \"Goedkeuren\" (24 punten; daarmee is het goedgekeurde budget van 96 op). Referenties: de getekende dorpswinkel (stijl), de rechercheur en de collega. Gedownload in 1080p naar tools/ai-proef/flow/yc04/intro-1080p.mp4.",
     "2026-12-01T15:28:00+01:00 Andries in de sessie (eigen bericht, bij \"Aanpassen\" op YC04): \"intro met de 2personen aan de tafel wil ik elke x unieik hebben\" → de bureau-intro van de rechercheurs (CASE #NNN) per zaak opnieuw maken in Flow, getekend, met iets van de zaak erin; voor YC04 met de laatste 24 punten van het goedgekeurde budget.",
     "2026-12-01T15:27:00+01:00 Andries in de sessie, op \"Proefversie YC04 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er anders moet.",
     "2026-12-01T12:37:00+01:00 Google Flow (Chrome van Andries): drie videogeneraties voor YC04, elk met \"Goedkeuren\" (24 punten per clip, samen 72), gedownload in 1080p naar tools/ai-proef/flow/yc04/. Flow toonde \"Je hebt bijna geen Google Flow-tegoed meer\" met een knop om bij te kopen; daar niets mee gedaan. De vierde clip niet aangevraagd.",
