@@ -1474,6 +1474,23 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-07-k3-g13",
+      "datum": "2026-12-07",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/G13.mp4"
+      ],
+      "omslag": "account-3/G13.jpg",
+      "omslagMs": 800,
+      "titel": "Account 3 G13: GTA 6 logic: it never rains",
+      "tekst": "GTA 6 logic: it never rains\n\nGTA 6 logic: it never rains in Leonida, so why bring an umbrella to Florida? What Rockstar's first update fixed, why you can still miss a storm in the game, and how many thunderstorm days real Florida gets. Sources: Rockstar Support (Nov 23, 2026), Kotaku (Nov 24, 2026) and NOAA.\n\nNot affiliated with Rockstar Games or Take-Two Interactive. All visuals are original animation. Voices: AI-generated.\n\n#gta6 #gtavi #grandtheftauto #gta6weather #florida",
+      "inhaaluren": 18,
+      "eenmalig": true
+    },
+    {
       "id": "2026-12-07-k2-k2-w18",
       "datum": "2026-12-07",
       "tijd": "20:00",
