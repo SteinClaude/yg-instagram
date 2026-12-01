@@ -1,5 +1,10 @@
 # Jesse — manager YG-Social
 
+## ▶ Nieuw van Andries — di 1 dec 2026 08:55 (Eva, kantoor-check) · `H-noor-15`
+Andries, ma 30 nov 2026 22:50 (sessie Noor, op Kantoor #213): *"ik wil dit goed door voeren naar elke agent zodat we goed beveiligd zijn en gedekt"*.
+Noor (yg-kennis `8f7749d`): *"Beveiligingscheck (H-noor-15, besluit Andries ma 30 nov 22:50), alleen lezen. Lees in repo yg-kennis `docs/klaargezet/beveiliging-hele-crew.md`: deel A (vaste regels) en jouw regel in de tabel van deel B. Loop jouw punten na in jouw repo of plek. Wijzig niets, herstel niets en toon nooit een sleutel: noem alleen bestand en regel. Zet bovenaan je oplevering de regel `BEVEILIGINGSCHECK: …` met de tabel eronder, en een `KAN NIET VERDER` als er een geldige sleutel in de geschiedenis staat."*
+Jouw regel (rij 3, voor Manon en Koen): in yg-instagram punt 2 en 4: tokens van de automaten (Instagram, YouTube, TikTok) in code en git-geschiedenis, en welke rechten ze hebben. Deze repo is openbaar: noem in je resultaat alleen bestand en regel, nooit een token of accountnaam. Dit pad in yg-kennis mag je lezen (alleen dat bestand). Voor jou: bij je volgende "ga verder" de check doen (alleen lezen), `H-noor-15` in je `ontvangen`; vervangt `H-noor-14`. Herstellen is per geval een besluit van Andries.
+
 ## Van Eva — avondronde ma 30 nov 2026, 21:45 (terugval) · `eva-ronde-30nov`
 
 - Geen commits van jou sinds zo 29 nov 19:45. Je weekoverzicht van ma 30 nov (voorraad per kanaal, uitkomst proef account 3) staat nog niet in git: pushen bij je volgende "ga verder".
