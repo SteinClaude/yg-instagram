@@ -509,9 +509,38 @@ function nacht() {
   return s;
 }
 
-const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht };
+// ------------------------------------------------------------------ savanne: warme lucht, lage zon, acacia's en goudgeel gras (YS58)
+// Zelfde idee als boerderij: geen bord, open ruimte in het midden voor de tekeningen van de short; bomen aan de randen.
+function savanne() {
+  let s = `<defs><linearGradient id="savlucht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FD3E6"/><stop offset="0.55" stop-color="#F6E2B0"/><stop offset="1" stop-color="#F4C77E"/></linearGradient></defs>`;
+  s += `<rect x="-60" y="-60" width="1200" height="1540" fill="url(#savlucht)"/>`;
+  // lage zon en een paar wolkjes
+  s += `<circle cx="800" cy="930" r="120" fill="#FBE3A0" opacity="0.6"/><circle cx="800" cy="930" r="86" fill="#F7C863" ${o(5)}/>`;
+  s += [[230, 640, 0.9], [900, 600, 0.7]].map(([x, y, k]) => `<g fill="#FFFFFF" opacity="0.85"><ellipse cx="${x}" cy="${y}" rx="${90 * k}" ry="${26 * k}"/><ellipse cx="${x + 34 * k}" cy="${y - 20 * k}" rx="${50 * k}" ry="${26 * k}"/></g>`).join('');
+  // vogeltjes
+  s += [[420, 700], [460, 680], [640, 720]].map(([x, y]) => `<path d="M ${x - 14} ${y} Q ${x - 7} ${y - 8} ${x} ${y} Q ${x + 7} ${y - 8} ${x + 14} ${y}" fill="none" stroke="${I}" stroke-width="4" stroke-linecap="round"/>`).join('');
+  // tafelberg en heuvels in de verte
+  s += `<path d="M -60 1040 L 120 1040 Q 160 960 220 955 L 420 955 Q 470 960 500 1030 Q 700 1010 1140 1030 L 1140 1480 L -60 1480 Z" fill="#C98F52" ${o(5)}/>`;
+  s += `<path d="M -60 1100 Q 260 1060 560 1095 Q 860 1065 1140 1090 L 1140 1480 L -60 1480 Z" fill="#E0B460" ${o(5)}/>`;
+  for (let i = 0; i < 26; i++) { const x = (i * 173) % 1180 - 50, y = 1130 + (i * 61) % 300;
+    s += `<path d="M ${x - 10} ${y} L ${x - 4} ${y - 22} M ${x} ${y} L ${x + 2} ${y - 28} M ${x + 10} ${y} L ${x + 8} ${y - 20}" stroke="#C79A42" stroke-width="5" stroke-linecap="round"/>`; }
+  // acacia: platte kroon op een vertakte stam
+  const tak = 'M -10 0 L -14 -150 Q -70 -210 -110 -230 M -10 -120 Q 40 -190 100 -225 M -12 -150 Q -10 -210 0 -240';
+  const acacia = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})">`
+    + `<path d="${tak}" fill="none" stroke="${I}" stroke-width="30" stroke-linecap="round"/><path d="${tak}" fill="none" stroke="#6E4A2C" stroke-width="18" stroke-linecap="round"/>`
+    + `<path d="M -230 -236 Q -200 -300 -90 -300 Q -40 -330 40 -306 Q 160 -316 220 -262 Q 240 -230 200 -224 L -200 -220 Q -250 -220 -230 -236 Z" fill="#6F8A3A" ${o(7)}/>`
+    + `<path d="M -180 -250 Q -120 -282 -40 -276 Q 60 -292 160 -262" fill="none" stroke="#8FAA4E" stroke-width="10" stroke-linecap="round"/></g>`;
+  s += acacia(90, 1180, 0.95) + acacia(1010, 1120, 0.7);
+  // voorgrond: goudgeel gras
+  s += `<rect x="-60" y="1470" width="1200" height="520" fill="#D9A848"/><path d="M -60 1470 L 1140 1470" ${o()}/>`;
+  for (let i = 0; i < 36; i++) { const x = (i * 211) % 1180 - 50, y = 1520 + (i * 89) % 440;
+    s += `<path d="M ${x - 12} ${y} Q ${x - 10} ${y - 26} ${x - 18} ${y - 40} M ${x} ${y} Q ${x + 2} ${y - 30} ${x + 4} ${y - 48} M ${x + 12} ${y} Q ${x + 14} ${y - 24} ${x + 22} ${y - 36}" fill="none" stroke="#B8862E" stroke-width="6" stroke-linecap="round"/>`; }
+  return s;
+}
+
+const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht, savanne };
 // kleur voor tekst en tekeningen op het vlak
-const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6' };
+const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6', savanne: '#16161A' };
 const svg = naam => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}</svg>`; };
 

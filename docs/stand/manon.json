@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T21:59:00+01:00",
+  "tijd": "2026-12-01T22:07:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-12-01T22:07:00+01:00 YS58 (Why do zebras have stripes?) in de maak: script teksten/shorts/YS58.cjs (11 scènes, 39,4 s, haak A), nieuw decor savanne in gereedschap/short/decor.cjs, camerastoot mag nu op een woord vallen (gereedschap/short.cjs), bronnen in docs/bronnen-voorraad.md; volledige render loopt.",
     "2026-12-01T21:48:00+01:00 Studio nagekeken: YS54 t/m YC04 staan op \"Gepland\", zonder beperkingen (de controles bij YS55, YS57 en YC04 zijn af).",
     "2026-12-01T21:36:00+01:00 YouTube Studio: YS54 t/m YC04 ingepland (zo 6 t/m vr 11 dec, 20:00), gelijk met Instagram; kaarten (plaatsen youtube: ingepland) en schema bijgewerkt. Commits 9c96dc0, 68be488, 7489ede, 70af890, bd3a8e9 en deze.",
     "2026-12-01T20:27:00+01:00 YC04 op Instagram ingepland via de automaat: vr 11 dec 2026 20:00 (item 2026-12-11-k1-yc04, commit 9c64260), na --proef; verboden woorden nagekeken. YouTube volgt wo 2 dec in het Studio-tijdvak.",

@@ -523,6 +523,8 @@ function voorbereidStem(script, map) {
       // stijl 3: `bronStart: 'woord'` en geluid `['woord', naam, volume]` vallen op het moment dat dat woord gezegd wordt
       if (typeof s.bronStart === 'string') s.bronStart = woordTijd(s, s.bronStart) ?? 0.6;
       for (const g of s.geluid || []) if (typeof g[0] === 'string') g[0] = woordTijd(s, g[0]) ?? 0.3;
+      // camerastoot mag ook op een woord vallen (YS58): `stoot: ['crash']`
+      if (s.camera && s.camera.stoot) s.camera.stoot = s.camera.stoot.map(x => typeof x === 'string' ? (woordTijd(s, x) ?? 0.3) : x);
       const smp = elSmp || new Float32Array(pcm.buffer, pcm.byteOffset, pcm.length / 4), start = s.stemStart ?? 0.12, lengte = smp.length / GELUID.RATE;
       if ((script.stijl || 1) >= 3) {   // mond van de figuur: de sterkte van de stem per beeld (0..1)
         const per = Math.round(GELUID.RATE / FPS), niveaus = [];
