@@ -42,14 +42,14 @@ https://www.opapisa.it/en/square-of-miracles/tower/
 - Het startjaar 1174 (Vasari, aangehaald door de Opera).
 
 ## Beeld en stem
-- Beeld: getekende AI-clips uit Google Flow (Omni 1.2 Flash, getekende prentenboekstijl, 24 punten per clip). In de video (proefversie 4, alle clips rond normale snelheid zodat de rechercheurs en de bouwers bewegen; Andries di 1 dec 2026 18:35):
-  - haak: clip A, de rechercheurs op de bouwplaats in de jaren 1170, de camera gaat omhoog langs de onaffe scheve toren (iets ingezoomd, zodat een vlaggetje bovenop wegvalt);
+- Beeld: getekende AI-clips uit Google Flow (Omni 1.2 Flash, getekende prentenboekstijl, 24 punten per clip). In de video (proefversie 5): clips rond 1,25× met de stilste stukken eruit, bij elk beeld een langzame camerabeweging (Andries di 1 dec 2026 18:35 en ±18:47–18:48):
+  - haak: de bouwers in actie op de steigers van de scheve toren, dan een snelle knip naar de rechercheurs die omhoog kijken (iets ingezoomd, zodat een vlaggetje bovenop wegvalt);
   - een eigen bureau-intro van de rechercheurs met een schaalmodel van de toren (unieke intro per zaak);
-  - fundering: clip A, zij prikt in de modder bij de fundering, hij maakt aantekeningen;
-  - tweede verdieping: bouwers op de steigers (eerdere bouwclip), dan clip B: de rechercheurs lopen door de wei naar de scheve toren;
-  - oorlogen en verder bouwen: clip B (de stilgelegde toren), bouwers aan het werk (eerdere clip), clip B (de bouwers komen terug, de rechercheurs wijzen omhoog);
-  - 1990: de ingenieurs aan het werk (zonder rechercheurs; een clip met de rechercheurs kon niet, Flow-tegoed op tot 24 dec 2026);
-  - slot: terug naar het beeld van de haak en naar het bureau met het schaalmodel (zaak gesloten).
+  - fundering: de ring in de modder, dan de rechercheurs: zij prikt in de modder, hij maakt aantekeningen;
+  - tweede verdieping: bouwers boven op de scheve toren, dan de rechercheurs die door de wei naar de toren lopen;
+  - oorlogen en verder bouwen: de verlaten toren in de wei, de rechercheurs komen aan, bouwers aan het werk, de rechercheurs wijzen omhoog;
+  - 1990: de ingenieurs aan het werk (zonder rechercheurs; een clip met de rechercheurs kon niet, Flow-tegoed op tot 24 dec 2026), dan de toren met een camerabeweging omhoog (stilstaand beeld uit dezelfde clip);
+  - slot: de camera gaat omhoog langs de toren van nu en blijft bij de toren, met de stempel CASE CLOSED.
   - Gebruikt: 4 clips eerder (96 punten) + clip A en B (48 punten) = 144 punten.
   - Verzonnen personages, bouwers en ingenieurs, niemand herkenbaar. Geen leesbare tekst of logo's.
 - Stem: ElevenLabs, Lily, 561 tekens (zie stem.txt).

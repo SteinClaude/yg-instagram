@@ -1,3 +1,4 @@
+KLAAR: proefversie 5 YC04 (haak met bouwers in actie, meer beweging, slot bij de toren) ter beoordeling · di 1 dec 18:51
 KLAAR: proefversie 4 YC04 (alle clips rond normale snelheid: rechercheurs en bouwers bewegen) ter beoordeling · di 1 dec 18:42
 KLAAR: proefversie 3 YC04 (rechercheurs op de plek van het verhaal, 2 nieuwe clips, 48 punten) ter beoordeling; Flow-tegoed op tot 24 dec · di 1 dec 15:56
 KLAAR: proefversie 2 YC04 (toren van Pisa, unieke getekende bureau-intro) ter beoordeling · di 1 dec 15:34
@@ -288,6 +289,9 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 ±18:48, in de sessie, op drie vragen over YC04: haak: "Bouwers in actie (Recommended)"; slot: "Eindig bij de toren"; beweging: "Ja, beide (Recommended)". Uitvoering: proefversie 5.
+- di 1 dec 2026 ±18:47, in de sessie, op "Wat moet er anders aan YC04 proefversie 4?": "Nog te weinig beweging,Slot of haak".
+- di 1 dec 2026 ±18:42, in de sessie, op "Is proefversie 4 van YC04 goed?": "Aanpassen".
 - di 1 dec 2026 18:35, in de sessie, op "YC04 proefversie 3 … Is deze versie goed?": "de achtergrond beweegt nu niet mee de 2 recheceurs en de bouwrers moeten bewegen". Uitvoering: proefversie 4, alle clips rond normale snelheid en meer beelden per scène.
 - di 1 dec 2026 ±15:43, in de sessie, op "YC04: … 3 nieuwe clips in Flow: 3 × 24 = 72 punten … Hoe wil je het?": "Ja, 72 punten proberen (Recommended)".
 - di 1 dec 2026 ±15:36, in de sessie, op "Proefversie 2 van YC04 … Is deze versie goed?": "ik wil de rechceurs meer in de passende animatie hebben elke keer waneer het verhaal verteld word moeten ze op de plek van het verhaal ook zijn" → vaste regel: rechercheurs in elke verhaalscène op de plek van het verhaal.
