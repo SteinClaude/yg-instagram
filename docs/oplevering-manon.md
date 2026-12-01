@@ -282,6 +282,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 ±09:52, in de sessie, op "Proefversie YS57 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YS57 afmaken ter keuring.
 - ma 30 nov 2026 ±22:48, in de sessie, op het plan voor video 5 (YS57, maanillusie): "Goed, maak proefversie (Recommended)".
 - ma 30 nov 2026 ±22:48, in de sessie, op "Welke haak opent de short?" (YS57): "B, de vraag".
 - ma 30 nov 2026 ±22:12, in de sessie, op "Pakket YS56 … Keur je het?": "Beide OK YS56" → pakket OK en bijschrift OK YS56.
