@@ -27,12 +27,12 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 | do 3 dec | YS37 · Why the Olympic rings have exactly those colours | YS52 · Why is the Statue of Liberty green? | Ingepland op beide. |
 | vr 4 dec | YS38 · Sliced bread was invented by a jeweller | YC02 · Why do lighthouses have stripes? (rechercheurs) | Ingepland op beide (*"Beide OK"*, za 28 nov ±22:53). |
 | za 5 dec | YS39 · Why is the power button a 1 and a 0? | YS53 · Why are carrots orange? | Ingepland op beide (*"Beide OK"*, za 28 nov ±22:53). |
-| zo 6 dec | — | YS54 · Why does Swiss cheese have holes? | Instagram ingepland; YouTube in het volgende Studio-tijdvak (*"Beide OK YS54"*, zo 29 nov ±17:46). |
-| ma 7 dec | — | YS55 · Why do we get goosebumps? | Instagram ingepland; YouTube in het volgende Studio-tijdvak (*"Beide OK YS55"*, zo 29 nov ±21:27). |
-| di 8 dec | — | YC03 · Why is the Mona Lisa so famous? (rechercheurs) | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YC03"*, ma 30 nov ±10:07). |
-| wo 9 dec | — | YS56 · Why is a baker's dozen 13? | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YS56"*, ma 30 nov ±22:12). |
-| do 10 dec | — | YS57 · Why does the moon look bigger near the horizon? | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YS57"*, di 1 dec ±11:42). |
-| vr 11 dec | — | YC04 · toren van Pisa (rechercheurs) | Instagram ingepland (vr 11 dec 20:00, automaat, 9c64260); YouTube in het Studio-tijdvak van wo 2 dec. |
+| zo 6 dec | — | YS54 · Why does Swiss cheese have holes? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YS54"*, zo 29 nov ±17:46). |
+| ma 7 dec | — | YS55 · Why do we get goosebumps? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YS55"*, zo 29 nov ±21:27). |
+| di 8 dec | — | YC03 · Why is the Mona Lisa so famous? (rechercheurs) | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YC03"*, ma 30 nov ±10:07). |
+| wo 9 dec | — | YS56 · Why is a baker's dozen 13? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YS56"*, ma 30 nov ±22:12). |
+| do 10 dec | — | YS57 · Why does the moon look bigger near the horizon? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YS57"*, di 1 dec ±11:42). |
+| vr 11 dec | — | YC04 · Why does the Leaning Tower of Pisa lean? (rechercheurs) | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:36; Instagram automaat 9c64260; "Beide OK YC04", di 1 dec 20:25). |
 | za 12 dec | — | YS58 · zebrastrepen | In de maak. |
 
 ## Let op

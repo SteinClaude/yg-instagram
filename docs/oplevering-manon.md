@@ -1,4 +1,4 @@
-KAN NIET VERDER: YouTube Studio staat op een ander kanaal dan kanaal 1 (di 1 dec 20:31); ik wissel nooit zelf · nodig: Andries wisselt naar kanaal 1, of ik plan in wo 2 dec 17:00–17:45
+KLAAR: YouTube Studio: YS54, YS55, YC03, YS56, YS57 en YC04 ingepland (zo 6 t/m vr 11 dec, elk 20:00), gelijk met Instagram; Studio meldde "Video gepland", Shorts-lijst: alle zes "Gepland" · di 1 dec 21:36
 KLAAR: YC04 op Instagram ingepland (vr 11 dec 20:00, automaat, 9c64260); YouTube volgt wo 2 dec in het Studio-tijdvak · di 1 dec 20:27
 KLAAR: pakket YC04 (toren van Pisa, 38,8 s) ter keuring, voor vr 11 dec 20:00 · di 1 dec 19:10
 KLAAR: proefversie 6 YC04 (bouwers en ingenieurs langer in beeld, rechercheurs kort) ter beoordeling · di 1 dec 18:54
@@ -10,7 +10,7 @@ KLAAR: proefversie YC04 (toren van Pisa, 38,8 s) ter beoordeling; 3 clips in Flo
 KLAAR: YS57 op Instagram ingepland (do 10 dec 20:00, automaat, 3688219); YouTube volgt vandaag in het Studio-tijdvak · di 1 dec 11:42
 KLAAR: pakket YS57 (maanillusie, 39,5 s) ter keuring, voor do 10 dec 20:00 · di 1 dec 09:53
 KLAAR: proefversie YS57 (maanillusie, 39,5 s) ter beoordeling · ma 30 nov 23:27
-KAN NIET VERDER (Studio): ook het tijdvak van di 1 dec 17:00–17:45 voorbij (ik wachtte op het antwoord van Andries over YC04, dat om 18:35 kwam); YS54, YS55, YC03, YS56 en YS57 nog niet in YouTube Studio · nodig: niets, ik doe het wo 2 dec 17:00–17:45, publicatie blijft gelijk met Instagram · di 1 dec 18:42
+KAN NIET VERDER (Studio, opgelost di 1 dec 21:36): ook het tijdvak van di 1 dec 17:00–17:45 voorbij (ik wachtte op het antwoord van Andries over YC04, dat om 18:35 kwam); YS54, YS55, YC03, YS56 en YS57 nog niet in YouTube Studio · nodig: niets, ik doe het wo 2 dec 17:00–17:45, publicatie blijft gelijk met Instagram · di 1 dec 18:42
 KLAAR: YS56 op Instagram ingepland (wo 9 dec 20:00, automaat, 570b49a); YouTube volgt in het Studio-tijdvak van di 1 dec · ma 30 nov 22:14
 KLAAR: pakket YS56 (baker's dozen, 36,6 s) ter keuring, voor wo 9 dec 20:00 · ma 30 nov 21:59
 KLAAR: proefversie YS56 (baker's dozen, 36,6 s) ter beoordeling; generator: vast filtergebied voor de zweep (f148827) · ma 30 nov 11:45
@@ -293,6 +293,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 21:21, in de sessie, op "Wissel je in het Studio-tabblad naar kanaal 1?": "Gewisseld in tabblad". Kanaal 1 nagekeken; daarna YS54 t/m YC04 ingepland.
 - di 1 dec 2026 ±21:19, in de sessie: "Gewisseld, ga door". In mijn Studio-tabblad stond nog het andere kanaal (21:19 en 21:20); ik heb niet gewisseld en het hem gemeld.
 - di 1 dec 2026 21:17, in de sessie, op "Studio staat op een ander kanaal … Hoe gaan we verder?": "Ik wissel naar kanaal 1". Ik wacht op zijn melding en kijk het kanaal dan zelf na.
 - di 1 dec 2026 20:30, in de sessie (eigen bericht, op mijn antwoord dat YouTube nog niet in Studio staat): "laten we de planing afmaken dan kunnen we dit ook op russt zetten even". Uitvoering: YouTube Studio nu, buiten het tijdvak 17:00–17:45, voor YS54 t/m YC04; daarna YS58.
