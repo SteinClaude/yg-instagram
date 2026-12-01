@@ -284,6 +284,8 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 ±12:29, in de sessie, op het plan voor video 6 (YC04, toren van Pisa, met 4 clips in Flow = 96 punten): "Goed, maak proefversie (Recommended)".
+- di 1 dec 2026 ±12:29, in de sessie, op "Welke haak opent de short?" (YC04): "A, al scheef in aanbouw (Recommended)".
 - di 1 dec 2026 ±11:45, in de sessie (eigen bericht): "youtube en isntagram moeten wel gelijk lopen met uploaden," → zelfde datum en tijd op beide (20:00); YouTube voor zo 6 t/m do 10 dec gaat vandaag 17:00 in Studio; voortaan beide op dezelfde dag inplannen.
 - di 1 dec 2026 ±11:42, in de sessie, op "Pakket YS57 … Keur je het?": "Beide OK YS57" → pakket OK en bijschrift OK YS57.
 - di 1 dec 2026 ±09:52, in de sessie, op "Proefversie YS57 … Is deze versie goed?": "Goed, maak af (Recommended)" → pakket YS57 afmaken ter keuring.

@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T11:45:00+01:00",
+  "tijd": "2026-12-01T12:29:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -200,7 +200,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "YC04 (toren van Pisa, vr 11 dec): stem Lily, 4 clips in Flow in de getekende stijl (96 punten), montage en proefversie.",
   "volgende": "Vandaag 17:00–17:45 in YouTube Studio (kanaal 1 eerst nakijken): YS54 (zo 6 dec), YS55 (ma 7 dec), YC03 (di 8 dec), YS56 (wo 9 dec), YS57 (do 10 dec), elk 20:00. Daarna video 6 (YC04, toren van Pisa, vr 11 dec, rechercheurs, getekende Flow-stijl) met Andries doorlopen; dan YS58 (zebrastrepen, za 12 dec). YK02 logo: keuze later.",
   "kanNietVerder": null,
   "vragen": [
@@ -208,6 +208,8 @@
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
   "buitenGit": [
+    "2026-12-01T12:29:00+01:00 Andries in de sessie, op \"Video 6 (vr 11 dec, rechercheurs): Why does the Leaning Tower of Pisa lean? Welke haak opent de short?\" (keuzes: A al scheef in aanbouw; B grond weghalen; C krom én scheef): \"A, al scheef in aanbouw (Recommended)\"",
+    "2026-12-01T12:29:00+01:00 Andries in de sessie, op \"Plan YC04 (rechercheurs, stem Lily, ±35 s, clips in de getekende Flow-stijl) … Mag dit, inclusief de 96 punten?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
     "2026-12-01T11:45:00+01:00 Andries in de sessie (eigen bericht): \"youtube en isntagram moeten wel gelijk lopen met uploaden,\" → elke video staat op YouTube en Instagram op dezelfde datum en tijd (20:00; de automaat start Instagram om 20:05). Instagram staat voor zo 6 t/m do 10 dec; YouTube volgt vandaag 17:00–17:45 op dezelfde momenten. Vanaf nu plan ik beide op dezelfde dag in.",
     "2026-12-01T11:42:00+01:00 Andries in de sessie, op \"Pakket YS57 … Keur je het?\" (keuzes: Beide OK YS57; Aanpassen): \"Beide OK YS57\" → pakket OK en bijschrift OK YS57 (keuring.json, via sessie).",
     "2026-12-01T09:52:00+01:00 Andries in de sessie, op \"Proefversie YS57 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YS57 afmaken ter keuring.",
