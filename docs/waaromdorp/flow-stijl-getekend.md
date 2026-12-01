@@ -19,3 +19,9 @@ Daarna de scène, en altijd: echte personen alleen klein of van achteren (nieman
 - Eén clip per vraag; bij de vraag over punten alleen **"Goedkeuren"** (nooit "Altijd goedkeuren"); 24 punten per clip.
 - Downloaden in 1080p (gratis opschalen, één tegelijk), buiten git in `tools/ai-proef/flow/ycNN/`.
 - **De bureau-intro is per zaak uniek** (Andries di 1 dec 2026 ±15:28: *"intro met de 2personen aan de tafel wil ik elke x unieik hebben"*): de rechercheur en de collega aan hun bureau, getekend, met iets van de zaak erin (een voorwerp, foto of schaalmodel). De oude, bijna echte bureauclip niet meer gebruiken. Reken per video dus 1 clip extra (24 punten).
+
+## De rechercheurs zijn erbij
+**Besluit Andries, di 1 dec 2026 ±15:36** (op proefversie 2 van YC04): *"ik wil de rechceurs meer in de passende animatie hebben elke keer waneer het verhaal verteld word moeten ze op de plek van het verhaal ook zijn"*.
+- In elke verhaalclip staan de rechercheur en de collega zelf op de plek en in de tijd van het verhaal (ze kijken toe, wijzen, maken aantekeningen, praten met de mensen daar), zoals bij YC01 en YC02.
+- Voeg daarom bij elke verhaalclip de referenties van beide rechercheurs toe (via de + in het gesprek: "Man holding sources folder" en "Woman in trench coat"), plus de getekende dorpswinkel voor de stijl.
+- Reken per video: 1 unieke intro + 3 à 4 verhaalclips met de rechercheurs = 4 à 5 clips (96–120 punten).

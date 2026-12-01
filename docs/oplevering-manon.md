@@ -286,6 +286,7 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 
 ## Besluiten met Andries
 
+- di 1 dec 2026 ±15:36, in de sessie, op "Proefversie 2 van YC04 … Is deze versie goed?": "ik wil de rechceurs meer in de passende animatie hebben elke keer waneer het verhaal verteld word moeten ze op de plek van het verhaal ook zijn" → vaste regel: rechercheurs in elke verhaalscène op de plek van het verhaal.
 - di 1 dec 2026 ±15:28, in de sessie (eigen bericht, bij "Aanpassen" op YC04): "intro met de 2personen aan de tafel wil ik elke x unieik hebben" → elke zaak een eigen bureau-intro in Flow (getekend).
 - di 1 dec 2026 ±15:27, in de sessie, op "Proefversie YC04 … Is deze versie goed?": "Aanpassen" → ik vraag wat er anders moet.
 - di 1 dec 2026 ±12:29, in de sessie, op het plan voor video 6 (YC04, toren van Pisa, met 4 clips in Flow = 96 punten): "Goed, maak proefversie (Recommended)".
