@@ -1,3 +1,4 @@
+KLAAR: pakket YS58 (zebrastrepen, 39,4 s) ter keuring, voor za 12 dec 20:00 · di 1 dec 22:24
 KLAAR: proefversie YS58 (zebrastrepen, 39,4 s, haak A) ter beoordeling; nieuw decor savanne · di 1 dec 22:20
 KLAAR: YouTube Studio: YS54, YS55, YC03, YS56, YS57 en YC04 ingepland (zo 6 t/m vr 11 dec, elk 20:00), gelijk met Instagram; Studio meldde "Video gepland", Shorts-lijst: alle zes "Gepland" · di 1 dec 21:36
 KLAAR: YC04 op Instagram ingepland (vr 11 dec 20:00, automaat, 9c64260); YouTube volgt wo 2 dec in het Studio-tijdvak · di 1 dec 20:27

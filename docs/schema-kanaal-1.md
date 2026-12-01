@@ -33,7 +33,7 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 | wo 9 dec | — | YS56 · Why is a baker's dozen 13? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YS56"*, ma 30 nov ±22:12). |
 | do 10 dec | — | YS57 · Why does the moon look bigger near the horizon? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YS57"*, di 1 dec ±11:42). |
 | vr 11 dec | — | YC04 · Why does the Leaning Tower of Pisa lean? (rechercheurs) | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:36; Instagram automaat 9c64260; "Beide OK YC04", di 1 dec 20:25). |
-| za 12 dec | — | YS58 · Why do zebras have stripes? | Proefversie (haak A, "Beide OK" nog niet gevraagd). |
+| za 12 dec | — | YS58 · Why do zebras have stripes? | Pakket ter keuring ("Beide OK YS58" gevraagd di 1 dec 22:24). |
 
 ## Let op
 
