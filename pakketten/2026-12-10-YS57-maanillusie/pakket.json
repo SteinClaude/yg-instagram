@@ -1,0 +1,25 @@
+{
+  "code": "YS57",
+  "titel": "Why does the moon look bigger near the horizon?",
+  "soort": "short",
+  "video": "pakketten/2026-12-10-YS57-maanillusie/video.mp4",
+  "vraagt": {
+    "pakket": "2026-12-01T09:53:00+01:00",
+    "bijschrift": "2026-12-01T09:53:00+01:00"
+  },
+  "opmerking": "Duo-short in stijl 3 met watermerk, 39,5 s, na één proefversie met Andries (ma 30 nov / di 1 dec). Haak B: \"Why is the moon so huge tonight?\" / \"It isn't. Your brain is tricking you!\" Slot: \"Same moon. Your brain just zooms in!\" Nieuw decor nacht; tekeningen in de stijl van het duo. Bronnen: NASA (2023, bijgewerkt 2025), Scientific American (2024), National Geographic (2016); de oorzaak is niet helemaal zeker, daarom \"scientists think\". Stemmen 517 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor do 10 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "klaar",
+      "wanneer": "2026-12-10T20:00:00+01:00",
+      "noot": "Wacht op pakket OK YS57. Daarna inplannen in Studio in het tijdvak 17:00–17:45 (kanaal 1 eerst nakijken)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "klaar",
+      "wanneer": "2026-12-10T20:00:00+01:00",
+      "noot": "Wacht op pakket OK en bijschrift OK YS57. Daarna via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+STUDIO.TXT — YS57 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS57" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 39,5 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, 1792kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (47/100 tekens):
+Why does the moon look bigger near the horizon?
+
+Beschrijving:
+The giant moon on the horizon is the same moon you see high in the sky: photos show it is the same width. The air does not magnify it; it even squashes it a little. Scientists think the trick is in your brain: it sees the sky as a flattened bowl, so the horizon seems farther away, and something that seems far but looks just as wide must be huge. Try it: at arm's length, your fingertip covers the moon, low or high.
+
+What the sources say:
+- "Photographs prove that the Moon is the same width near the horizon as when it's high in the sky" (NASA)
+- The atmosphere does not magnify the moon; near the horizon it makes it look slightly squashed. (NASA; Scientific American)
+- NASA astronauts in orbit also see the moon illusion, with no foreground objects. (NASA)
+- A leading explanation: the Ponzo illusion and a sky that looks like a "flat-bottomed bowl" (Scientific American). NASA: "we still don't have a rock-solid scientific explanation for it."
+- Test: hold up a finger at arm's length; "your fingernail and the Moon are about the same size." (NASA)
+
+Sources:
+Preston Dyches, "The Moon Illusion: Why Does the Moon Look So Big Sometimes?", NASA Science (January 24, 2023; updated February 13, 2025): https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/
+Phil Plait, "Why Does the Moon Look Bigger Near the Horizon?", Scientific American (October 18, 2024): https://www.scientificamerican.com/article/why-does-the-moon-look-bigger-near-the-horizon/
+Nadia Drake, "Why the Moon Looks Bigger Near the Horizon", National Geographic (December 13, 2016): https://www.nationalgeographic.com/science/article/moon-illusion-explained-horizon-size-supermoon-space-science
+
+#Shorts #moon #moonillusion #science
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+moon illusion, why does the moon look bigger, moon on the horizon, big moon, ponzo illusion, optical illusion, brain, astronomy, everyday science, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: donderdag 10 december 2026, 20:00 (Amsterdam)

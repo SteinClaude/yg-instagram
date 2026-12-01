@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T09:52:00+01:00",
+  "tijd": "2026-12-01T09:53:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-12-01T09:53:00+01:00 Pakket YS57 (\"Why does the moon look bigger near the horizon?\", 39,5 s, do 10 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag op 2450 ms met de reuzenmaan, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
     "2026-11-30T23:27:00+01:00 Proefversie YS57 (\"Why does the moon look bigger near the horizon?\", 39,5 s, -14,3 LUFS): haak B (\"Why is the moon so huge tonight?\" / \"It isn't. Your brain is tricking you!\"), decor nacht, maan achter de heuvels, hersentje met loep, foto's met maatstreep, platgedrukte maan, platte koepel, rails-illusie, vingerproef (laag en hoog). Bronnen NASA, Scientific American, National Geographic.",
     "2026-11-30T22:53:00+01:00 YS57 (maanillusie): nieuw decor nacht in gereedschap/short/decor.cjs (alleen toegevoegd), script teksten/shorts/YS57.cjs met tekeningen in de stijl van het duo (maan die achter de heuvels opkomt, hersentje met loep, twee foto's met maatstreep, platgedrukte maan, platte koepel, rails-illusie, vingerproef), stem 517 tekens, 39,5 s. Bronnen NASA (2023/2025), Scientific American (2024), National Geographic (2016). Volledige render loopt.",
     "2026-11-30T22:14:00+01:00 YS56 op Instagram ingepland via de automaat (wo 9 dec 20:00, commit 570b49a, na --proef en de lijst met verboden woorden).",
@@ -198,10 +199,11 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Pakket YS57 afmaken (studio.txt, upload, Instagram-versie, bijschrift, TikTok/Snapchat, kaart).",
-  "volgende": "YS57: proefversie aan Andries (goed of aanpassen); bij goed pakket afmaken en \"Beide OK YS57\" vragen. Di 1 dec 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56 (en YS57 na OK). Daarna YC04 (Pisa, vr 11 dec) met Andries doorlopen.",
+  "bezig": null,
+  "volgende": "Keuring YS57 (\"Beide OK YS57\"), dan Instagram via de automaat. Vandaag 17:00–17:45 YouTube Studio (kanaal 1 eerst nakijken): YS54, YS55, YC03, YS56 (en YS57 na OK). Daarna YC04 (Pisa, vr 11 dec) met Andries doorlopen.",
   "kanNietVerder": null,
   "vragen": [
+    "Keuring YS57: \"Beide OK YS57\" (pakket OK en bijschrift OK) · aanname: Andries keurt in de sessie of het paneel · blokkeert: ja (inplannen)",
     "Bio v2 TikTok en Snapchat (met tijden, docs/bio.md) en vastzetten op Instagram (voorstel: stopbord, ampersand, YL01) · aanname: vanavond met Andries · blokkeert: nee",
     "ElevenLabs: wat is het bedrag van het abonnement, met zijn OK (voor het potje)? · blokkeert: nee"
   ],
