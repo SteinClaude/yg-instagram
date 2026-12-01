@@ -32,7 +32,7 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 | di 8 dec | — | YC03 · Why is the Mona Lisa so famous? (rechercheurs) | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YC03"*, ma 30 nov ±10:07). |
 | wo 9 dec | — | YS56 · Why is a baker's dozen 13? | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YS56"*, ma 30 nov ±22:12). |
 | do 10 dec | — | YS57 · Why does the moon look bigger near the horizon? | Instagram ingepland; YouTube in het Studio-tijdvak (*"Beide OK YS57"*, di 1 dec ±11:42). |
-| vr 11 dec | — | YC04 · toren van Pisa (rechercheurs) | Pakket ter keuring ("Beide OK YC04" gevraagd di 1 dec 19:10). |
+| vr 11 dec | — | YC04 · toren van Pisa (rechercheurs) | Instagram ingepland (vr 11 dec 20:00, automaat, 9c64260); YouTube in het Studio-tijdvak van wo 2 dec. |
 | za 12 dec | — | YS58 · zebrastrepen | In de maak. |
 
 ## Let op

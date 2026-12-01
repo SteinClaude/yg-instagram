@@ -1,3 +1,4 @@
+KLAAR: YC04 op Instagram ingepland (vr 11 dec 20:00, automaat, 9c64260); YouTube volgt wo 2 dec in het Studio-tijdvak · di 1 dec 20:27
 KLAAR: pakket YC04 (toren van Pisa, 38,8 s) ter keuring, voor vr 11 dec 20:00 · di 1 dec 19:10
 KLAAR: proefversie 6 YC04 (bouwers en ingenieurs langer in beeld, rechercheurs kort) ter beoordeling · di 1 dec 18:54
 KLAAR: proefversie 5 YC04 (haak met bouwers in actie, meer beweging, slot bij de toren) ter beoordeling · di 1 dec 18:51

@@ -13,9 +13,9 @@
     },
     {
       "platform": "instagram",
-      "stand": "klaar",
+      "stand": "ingepland",
       "wanneer": "2026-12-11T20:00:00+01:00",
-      "noot": "Pakket OK en bijschrift OK (\"Beide OK YC04\", di 1 dec 20:25). Via de automaat (inplannen.cjs --account kanaal-1, eerst --proef)."
+      "noot": "Via de automaat (inplannen.cjs, commit 9c64260), di 1 dec 2026 ±20:26, na --proef en de lijst met verboden woorden."
     }
   ]
 }

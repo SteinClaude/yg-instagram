@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-01T20:26:00+01:00",
+  "tijd": "2026-12-01T20:27:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-11-28T19:43:00+01:00"
   },
-  "status": "werkt",
+  "status": "klaar",
   "af": [
+    "2026-12-01T20:27:00+01:00 YC04 op Instagram ingepland via de automaat: vr 11 dec 2026 20:00 (item 2026-12-11-k1-yc04, commit 9c64260), na --proef; verboden woorden nagekeken. YouTube volgt wo 2 dec in het Studio-tijdvak.",
     "2026-12-01T19:10:00+01:00 Pakket YC04 (toren van Pisa, 38,8 s) af en ter keuring, voor vr 11 dec 2026 20:00: video.mp4, video-upload.mp4 (8,9 MB), studio.txt, overzicht.jpg, bron/ (bronnen.md, stem.txt), instagram/ (reel.mp4, omslag uit een schone clip met CASE #004 en de titel, bijschrift.txt), tiktok-snapchat/, pakket.json met vraagt pakket en bijschrift.",
     "2026-12-01T18:54:00+01:00 Proefversie 6 van YC04 (38,8 s) na \"de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal\": de clips met de bouwers en de ingenieurs langer in beeld en rond normale snelheid (1,0–1,07×; de ingenieurs 0,9×); de rechercheurs kort ertussen (0,9–1,4 s per keer). Haak, camerabeweging en slot bij de toren blijven.",
     "2026-12-01T18:51:00+01:00 Proefversie 5 van YC04 (38,8 s): haak met de bouwers in actie en een snelle knip naar de rechercheurs; clips rond 1,25× met de stilste stukken eruit; bij elk beeld een langzame camerabeweging (inzoomen of omhoog schuiven); meer korte beelden per scène (ring in de modder, bouwers boven op de toren, de verlaten toren in de wei); slot bij de toren van nu met de stempel over de toren, zonder bureau.",
@@ -207,8 +208,8 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YC04: Instagram inplannen via de automaat (vr 11 dec 20:00), eerst --proef.",
-  "volgende": "Na \"Beide OK YC04\": Instagram via de automaat (vr 11 dec 20:00, eerst --proef). Wo 2 dec 17:00–17:45 YouTube Studio: YS54, YS55, YC03, YS56, YS57 en YC04, op dezelfde datum en tijd als Instagram. Daarna YS58 (zebrastrepen, za 12 dec). Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec.",
+  "bezig": null,
+  "volgende": "Wo 2 dec 17:00–17:45 YouTube Studio (kanaal 1 eerst nakijken): YS54 zo 6 dec, YS55 ma 7 dec, YC03 di 8 dec, YS56 wo 9 dec, YS57 do 10 dec en YC04 vr 11 dec, elk om 20:00, gelijk met Instagram. Daarna YS58 (zebrastrepen, za 12 dec): bronnen, plan en haak met Andries. Flow-tegoed op tot 24 dec: besluit van Andries nodig voor de YC van de week van 13 dec.",
   "kanNietVerder": null,
   "vragen": [
     {
