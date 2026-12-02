@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-12-01T11:19:00+01:00",
+  "tijd": "2026-12-02T15:46:00+01:00",
   "sessie": {
     "plek": "pc",
-    "sinds": "2026-12-01T11:19:00+01:00"
+    "sinds": "2026-12-02T15:46:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
+    "2026-12-02T15:46:00+01:00 Opruimronde (C37, eva-c37-2): 16 open punten nagelopen: 2 nu (weekoverzicht, beveiligingscheck), 10 later, 4 vervalt; in docs/oplevering-jesse.md",
     "2026-11-29T19:44:00+01:00 Account 4 GESTART (Andries ±19:35: \"Start\"). Reeksnamen nagekeken: Bloom, Coral, Trace en Weave botsten met bestaand werk; nieuw naar het vak: Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B). Planning tot de eerste post op ma 14 dec in opdracht-account-4-artworks.md (punt 0); jesse-37",
     "2026-11-29T18:48:00+01:00 Antwoorden van Andries op de 6 vragen van account 4 vastgelegd en de uitwerking aangepast: vier reeksen, één per vak van YG Digital (Coral: websites en webshops; Trace: software en apps; Rule: AI en automatisering; Weave: huisstijl en social), 4 per week om 19:00, eerste post ma 14 dec, eigen tonen, open schuilnaam, nieuw crewlid; jesse-36",
     "2026-11-29T18:11:00+01:00 Uitwerking account 4 (Instagram, digitale artworks uit eigen code, portfolio) ter beslissing: docs/manager/opdracht-account-4-artworks.md, met drie reeksen (Coral, Pendulum, Weave), plaatsen via de automaat, keuren, proef van 2 weken en 6 vragen. Workflow van 7 hulpen (onderzoek, twee opzetten, synthese, tegenlezer); de 15 punten van de tegenlezer verwerkt",
@@ -47,8 +48,8 @@
     "2026-11-13T12:20:00+01:00 Eerste keurlijst van de week: docs/keurlijst-week.md",
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
-  "bezig": null,
-  "volgende": "Kanaal 4: naam en repo van het nieuwe crewlid (Kantoor #199, bij Andries) zodat Eva het kan opzetten (planning: uiterlijk wo 2 dec; stijlproeven tot vr 4 dec; eerste post ma 14 dec). Weekoverzicht ma 30 nov (achterstallig): voorraad per kanaal, doel 1.000 abonnees, stemtegoed met account 3 elke dag, tijd van Andries. Beveiligingscheck H-noor-15 (alleen lezen). Do 3 dec eerste meetblok",
+  "bezig": "Weekoverzicht ma 30 nov (te laat): voorraad per kanaal, doel 1.000 abonnees, stemtegoed (#232), tijd van Andries, uitkomst proef account 3",
+  "volgende": "Na het weekoverzicht: beveiligingscheck H-noor-15 (alleen lezen). Daarna later: meetblok do 3 dec, keurlijst vr 4 dec, kanaal 4 met Iris (stijl OK za 5 – zo 6 dec, eerste post ma 14 dec), bedrag stemabonnement in de sessie, maandoverzicht november ma 7 dec. Opruimronde: docs/oplevering-jesse.md",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -59,16 +60,6 @@
         "Zo laten"
       ],
       "advies": "De drie tijdvakken: Koen plant nu elke dag in Studio en heeft nog geen vast tijdvak",
-      "blokkeert": false
-    },
-    {
-      "vraag": "Kanaal 2 en account 3 krijgen de automaat voor Instagram. Hoort het bijschrift daar bij het pakket?",
-      "aan": "andries",
-      "keuzes": [
-        "Ja, één pakket OK dekt ook het bijschrift",
-        "Nee, apart bijschrift OK per code"
-      ],
-      "advies": "Ja (voorstel Eva): geen extra keuring",
       "blokkeert": false
     },
     {
@@ -388,6 +379,10 @@
     {
       "tijd": "2026-12-01T11:19:00+01:00",
       "wat": "Andries vroeg in de sessie de stand van kanaal 4 (\"oke wat hebben we nu voor kanaal 4\"); stand gegeven: uitwerking en planning klaar, nieuw crewlid wacht op Kantoor #199 (naam en repo, bij Andries); nog niets gemaakt of gekoppeld"
+    },
+    {
+      "tijd": "2026-12-02T15:46:00+01:00",
+      "wat": "Opruimronde C37: vraag over het bijschrift bij het pakket (kanaal 2 en account 3) uit mijn vragen gehaald: al geregeld in de automaat (keuringen \"pakket\"). Open vraag over de repo van Finn, V-manon-nieuw-account en H-noor-14 als vervallen gemeld"
     }
   ],
   "voorEva": [
@@ -586,7 +581,12 @@
     "eva-meeting-social-1",
     "eva-ronde-30nov",
     "H-noor-14",
-    "H-noor-15"
+    "H-noor-15",
+    "eva-iris-1",
+    "eva-ronde-1dec",
+    "eva-c35",
+    "eva-c37",
+    "eva-c37-2"
   ],
   "raakt": [
     ".claude/crew.json (stop-hook, gedeeld met Manon)"

@@ -1,5 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
+OPGERUIMD: 2 nu · 10 later · 4 vervalt · COMMIT
 KLAAR: account 4 gestart ("Start"); reeksen naar het vak (Web Study, App Study, Agent Study, Brand Study); planning tot de eerste post op ma 14 dec; jesse-37 · zo 29 nov 19:44
 KLAAR: account 4 beslist en uitgewerkt: vier reeksen (Coral, Trace, Rule, Weave), eerste post ma 14 dec, nieuw crewlid; docs/manager/opdracht-account-4-artworks.md; jesse-36; wacht op "start" · zo 29 nov 18:48
 KLAAR: uitwerking account 4 als Instagram-profiel met digitale artworks ter beslissing: docs/manager/opdracht-account-4-artworks.md (Coral, Pendulum, Weave; 6 vragen; niet uitvoeren tot "start") · zo 29 nov 18:11
@@ -170,6 +171,32 @@ Tot er cijfers zijn, is de eerste week (YS01–YS07, 7–13 nov) de **nulmeting*
 ### Mijn advies
 
 Akkoord op het ritme zoals hierboven, met de keurzitting op **vrijdagavond**. De **bijschriften YS11–YS32** zou ik niet tot vrijdag laten liggen: Instagram loopt na ma 16 nov leeg. Advies: die keurt Andries deze week nog bij Manon.
+
+## Opruimronde wo 2 dec 2026
+
+Volgens C37 (Andries, wo 2 dec 2026 09:38) en `eva-c37-2`. Per open punt: **wat** · **nu / later (week) / vervalt** · **waarom** · **hoe** · **wacht op**.
+
+**Nu (2)**
+1. **Weekoverzicht ma 30 nov** (voorraad per kanaal, doel 1.000 abonnees, stemtegoed met de botsing #232, tijd van Andries, uitkomst van de proef van account 3) · **nu** · belangrijk: Andries en Eva wachten erop, het is twee dagen te laat (`eva-voorraad-7`, `eva-ronde-1dec`) · cijfers uit git en CREW-STATUS, vandaag pushen · wacht op niemand
+2. **Beveiligingscheck `H-noor-15`** (alleen lezen: tokens van de automaten in code en git-geschiedenis van yg-instagram, en hun rechten) · **nu** · besluit van Andries (ma 30 nov 22:50), veiligheid · het plan van Noor lezen (alleen dat ene bestand), code en geschiedenis doorzoeken, tabel bovenaan deze oplevering, niets wijzigen · wacht op niemand
+
+**Later (10)**
+3. **Eerste meetblok met Studio** (besluit A) · **later, week 49 (do 3 dec)** · de cijfers van de makers verwerken · wacht op Andries en de makers
+4. **Keurlijst vr 4 dec** · **later, week 49 (vr 4 dec)** · YC04 en K2-W19 als ze dan nog open staan · wacht op Manon en Finn
+5. **Kanaal 4 begeleiden (Iris)** · **later, week 49–51** · stijl OK en bio OK za 5 – zo 6 dec, koppeling ma 7 – wo 9 dec, keurlijst vr 11 dec, controle account 3 za 12 dec, eerste post ma 14 dec, daarna de proef van 2 weken beoordelen · wacht op Iris en Andries
+6. **Bedrag van het stemabonnement voor het potje** (#130) · **later, week 49** · "Al gedaan" via het Ploegoverzicht is geen OK per bedrag · in de sessie vragen (geld gaat nooit via de plaat; het bedrag komt niet in de repo) · wacht op Andries
+7. **Maandoverzicht november** (gedeelde zaken van YG-Social) · **later, week 50 (ma 7 dec)** · samen met het weekoverzicht · wacht op niemand
+8. **Vraag: vaste tijdvakken in Studio** (#201) · **later, week 49** · Manon miste het tijdvak twee keer, Koen plant zonder tijdvak · staat op de plaat · wacht op Andries
+9. **Vraag: TikTok en Snapchat tot de koppeling** · **later, week 51** · er is nog niets geplaatst; eerst Instagram op orde · staat op de plaat · wacht op Andries
+10. **Vraag: telt de YL van 16:00 mee voor F** · **later, week 50** · er staat geen YL ingepland, dus het haast niet · staat op de plaat · wacht op Andries
+11. **Vraag: welke lat geldt voor account 3** · **later, week 49** · nu de proef van account 3 is afgelopen; komt terug in het weekoverzicht · staat op de plaat · wacht op Andries
+12. **Kaarten van Noor, batch 4** (Belltake-stijl, voorbeeld-shorts) · **later, week 50** · idee voor de makers, geen nieuw werk zonder pakket OK · de kern via `voorEva` aan Eva vragen · wacht op Eva
+
+**Vervalt (4)**
+13. **Vraag: hoort het bijschrift bij het pakket voor kanaal 2 en account 3** · **vervalt** · al geregeld: de automaat plant beide in op pakket OK alleen (`src/accounts.cjs`, keuringen "pakket"), op `main` na het ja van Andries · het was mijn eigen vraag · wacht op niemand
+14. **Open vraag: mag de manager de repo van Finn lezen** (9 nov) · **vervalt** · het werkt via `voorEva` en CREW-STATUS, er is geen behoefte · mijn eigen vraag · wacht op niemand
+15. **`V-manon-nieuw-account`** (de rechercheurs naar een nieuw account) · **vervalt** · Andries besliste zelf anders, wo 25 nov ±17:12: *"peertje en vraag tegen, en de recheurs gaan samen op de zelfde kanalen komen zo blijft het variabel en niet eentonig,"* · wacht op niemand
+16. **`H-noor-14`** · **vervalt** · vervangen door `H-noor-15` (zie de kaart) · wacht op niemand
 
 ## Besluiten met Andries
 
