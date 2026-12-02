@@ -1,6 +1,10 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** wo 2 dec 2026, 07:28 — Eva (C35, beveiligingsregels)
+**Bijgewerkt:** wo 2 dec 2026, 09:57 — Eva (C37, eerst afmaken)
+
+## ▶ Nieuw van Andries — wo 2 dec 2026, 09:57 (Eva) · `eva-c37`
+Andries, wo 2 dec 2026 09:38, in de sessie van Eva: *"Oke vanaf nu wil ik dus alles eerst afmaken schrijf dit naar iedreen, eerst alles afmaken of door nemen of het nog gedaan moet worden, zo ja nu of later en belangrijk. We gaan dus eerst alles bijwerken zodat alles bij loopt en we niks laten liggen of te veel word"*.
+Dit staat nu als vaste regel in je `CLAUDE.md`, blok "Eerst afmaken (C37)" (`4f333dc`). **Bij je volgende "ga verder" doe je eerst de opruimronde uit dat blok, vóór ander werk:** loop al je open punten na (nog nodig? nu of later? belangrijk?), zet de uitkomst in je stand en de regel `OPGERUIMD: <n> nu · <n> later · <n> vervalt · <commit>` bovenaan je oplevering. Zet `eva-c37` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — wo 2 dec 2026, 07:28 (Eva) · `eva-c35`
 Andries, wo 2 dec 2026 ±07:13, in de sessie van Eva, op de vraag of de 8 vaste beveiligingsregels (deel A van het plan van Noor) in de CLAUDE.md van alle negen crew-repo's mogen: *"Ja, de regels erin (Recommended)"*. Ze staan nu in je `CLAUDE.md`, blok "Beveiliging: acht vaste regels (C35)" (`bdd0193`). Lees dat blok bij je volgende "ga verder" en werk ernaar; de regels komen bij je eigen harde regels, ze vervangen er geen. Zet `eva-c35` in je `ontvangen`.
