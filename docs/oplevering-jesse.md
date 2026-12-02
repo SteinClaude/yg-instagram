@@ -1,5 +1,25 @@
 # Oplevering Jesse — manager YG-Social
 
+BEVEILIGINGSCHECK: 0 hoog · 4 midden · 4 laag · COMMIT
+
+| Punt | Speelt hier? | Gevonden (bestand en regel, nooit de sleutel zelf) | Ernst | Voorstel |
+|---|---|---|---|---|
+| 2 · sleutels in de geschiedenis | ja | Geen. Volledige kopie van GitHub gescand (wo 2 dec): 1042 commits sinds 12 sep 2026, alle 10 takken, 2997 tekstbestanden (elke versie) en alle commitberichten, op tokens van Instagram/Meta, Google/YouTube, TikTok, GitHub, ElevenLabs, OpenAI/Anthropic, AWS en private keys: 0 treffers. 333 grote mediabestanden (boven 2 MB) niet gescand | geen | — |
+| 2 · sleutels in de huidige bestanden | ja | Geen, in alle 2099 getrackte bestanden en de bestanden op schijf. `sleutel.json` bevat per account alleen een afdruk (12 tekens van een SHA-256) en een datum (`sleutel.json:2-14`, `src/plaatsen.cjs:527`). De workflows halen de vier Instagram-sleutels uit GitHub-geheimen (`.github/workflows/plaatsen.yml:72-79`). De nep-sleutels in `gereedschap/toets-automaat.cjs` zijn verzonnen | geen | — |
+| 4 · sleutels in pagina's voor de browser | ja | Geen, in alle 25 html-pagina's (o.a. `index.html`, `highlights.html`, `omslagen.html`). `index.html` haalt alleen eigen json-bestanden op (`index.html:290-304`) | geen | — |
+| 2 · `.gitignore` | ja | Mist `.env`, `.env.*`, `*.pem`, `*.key` en patronen voor inloggegevens (`.gitignore:1-39`), terwijl C35 regel 2 dat vraagt. Er is een route waarlangs een los bestand in git kan komen: `LEESMIJ.md:391` (`git add -A`) en de stop-hook die niet-getrackte bestanden laat committen (`.claude/hooks/stand.cjs:110-116`) | midden | Aanvullen met `.env`, `.env.*`, `*.pem`, `*.key`, `*.p12`, `credentials*.json`, `client_secret*.json`, `token*.json`, `*.secret` en `.claude/settings.local.json` |
+| rechten · scopes van de Instagram-sleutels | ja | Niet vastgelegd. De code doet alleen lezen en plaatsen (`src/instagram.cjs:13-20`: alleen GET en POST; aanroepen op :35, :46, :58, :188, :193, :198). De sleutels komen uit "Generate token" in de Meta-app (`LEESMIJ.md:56-73`) en hebben waarschijnlijk meer rechten, zoals reacties, berichten en cijfers (schatting) | midden | Andries zet in de Meta-app alleen de rechten voor basis en plaatsen aan (namen volgens Meta: instagram_business_basic en instagram_business_content_publish; schatting, staat niet in de repo) en kijkt in zijn eigen browser met de Access Token Debugger welke rechten erop staan |
+| rechten · wie bij de geheimen kan | ja | Wie naar `main` pusht, kan de workflow of `src/` wijzigen en zo alle vier sleutels laten gebruiken. Crew-sessies deden dat ook (`66fc821`, `1ce974d`, `5876bd8`). Geen CODEOWNERS; of `main` beschermd is, staat niet in de repo. Elke run zet alle vier sleutels in één stap, met een schrijvend GitHub-token (`plaatsen.yml:35-37`, `:66-83`). Goed: geen pull_request-trigger, dus buitenstaanders krijgen geen geheimen | midden | Andries kijkt in GitHub of `main` beschermd is; wijzigingen in `.github/workflows/` en `src/` alleen met zijn goedkeuring; rechten per stap in de workflow |
+| 2 · sleutel op de opdrachtregel | ja | `gereedschap/controleer.cjs:11` en `gereedschap/vernieuw-token.cjs:11` krijgen de sleutel als argument; `vernieuw-token.cjs:21` drukt de nieuwe sleutel af. Zo komt hij in de terminalgeschiedenis, of in een sessieverslag als een crewlid het draait. `index.html:553` zegt "vernieuwen doe je samen met Claude", terwijl `docs/sleutel-vernieuwen.md:7-8` zegt: alleen Andries, niet in een chat | midden | Sleutel verborgen invoeren zoals `gereedschap/sleutel-zetten.cjs:17-38` al doet, en de nieuwe sleutel niet afdrukken maar via stdin in GitHub zetten. Tot dan draait alleen Andries deze twee hulpjes, buiten een chat. De tekst van het dashboard gelijktrekken |
+| rechten · looptijd en intrekken | ja | Alle vier afdrukken staan op 28 nov, dus de sleutels verlopen rond 27 jan 2027 (schatting; melding 12 dagen vooraf). Vernieuwen trekt de oude sleutel niet in (`docs/sleutel-vernieuwen.md`). De sleutel van het bedrijfsaccount (geheim weg sinds 29 nov) werkt waarschijnlijk nog tot eind januari (schatting) | laag | Een ongebruikte sleutel intrekken (app weghalen onder "Apps en websites" of de tester-rol intrekken). Bij een vermoeden van een lek: intrekken, niet alleen vernieuwen |
+| rechten · verouderde uitleg "alle geheimen door" | ja | `src/accounts.cjs:7-8` en `:85-98` beschrijven nog de route IG_GEHEIMEN (alle geheimen in één keer), die in `5876bd8` uit de workflow is gehaald; `leesGeheimen()` leest hem nog | laag | Uitleg gelijktrekken en de route weghalen, zodat niemand hem terugzet |
+| rechten · ElevenLabs-sleutel | ja | Staat als Windows-variabele op de pc, niet in git (`gereedschap/short/elevenlabs.cjs:32`). Elke crew-sessie op de pc kan hem lezen; drie makers delen één sleutel en één tegoed | laag | Andries kijkt bij ElevenLabs na dat de sleutel alleen de nodige rechten en een tegoedgrens heeft. Eventueel per maker een eigen sleutel met een eigen grens (helpt ook bij het tellen van het tegoed) |
+| rechten · workflow-onderdelen | ja | `wijzigen.yml:40` draait `npm install` in een job met een schrijvend GitHub-token (`wijzigen.yml:8-10`, `:31`); de actions staan op een tag (@v4), niet op een vaste versie (`plaatsen.yml:54`, `:59`) | laag | Actions vastzetten op een commit; `persist-credentials: false` bij checkout |
+| YouTube- en TikTok-sleutels | nee | Geen in code, workflows of geschiedenis. YouTube gaat met de hand via Studio; TikTok is niet gekoppeld | geen | Komt er een koppeling: alleen de upload-rechten, per kanaal een eigen geheim |
+
+Niet gedaan, met de reden: de 14-puntenlijst van Noor (`docs/notities/beveiligingscheck-14-punten.md` in yg-kennis) kon ik niet lezen: het systeem weigerde die actie. Ik werkte met de omschrijving in het plan van Noor (rij 3: "punt 2 en 4: tokens van de automaten in code en geschiedenis; welke rechten ze hebben"). De logboeken van GitHub Actions en de Issues op GitHub zijn niet bekeken, en de grote mediabestanden niet. Niets gewijzigd of hersteld: herstellen is per geval een besluit van Andries (vraag in mijn stand).
+
+KLAAR: weekoverzicht ma 30 nov (te laat, wo 2 dec): voorraad per kanaal (kanaal 2 haalt 7 dagen niet), doel 1.000 abonnees loopt ver achter, proef account 3 niet geslaagd, stemtegoed past, tijd van Andries ±4,5–7 u per week · zo 29 nov t/m wo 2 dec · 17:11
 OPGERUIMD: 2 nu · 10 later · 4 vervalt · 11b0dde
 KLAAR: account 4 gestart ("Start"); reeksen naar het vak (Web Study, App Study, Agent Study, Brand Study); planning tot de eerste post op ma 14 dec; jesse-37 · zo 29 nov 19:44
 KLAAR: account 4 beslist en uitgewerkt: vier reeksen (Coral, Trace, Rule, Weave), eerste post ma 14 dec, nieuw crewlid; docs/manager/opdracht-account-4-artworks.md; jesse-36; wacht op "start" · zo 29 nov 18:48
@@ -171,6 +191,64 @@ Tot er cijfers zijn, is de eerste week (YS01–YS07, 7–13 nov) de **nulmeting*
 ### Mijn advies
 
 Akkoord op het ritme zoals hierboven, met de keurzitting op **vrijdagavond**. De **bijschriften YS11–YS32** zou ik niet tot vrijdag laten liggen: Instagram loopt na ma 16 nov leeg. Advies: die keurt Andries deze week nog bij Manon.
+
+## Weekoverzicht ma 30 nov 2026 (geschreven wo 2 dec, twee dagen te laat)
+
+Bronnen: git (planning.json, gedaan.json, pakketkaarten, commits), `docs/CREW-STATUS.md` en `docs/manager/meeting-2026-11-29.md`. YouTube Studio en de repo's van Finn en Koen zijn niet bekeken. Verzameld door drie hulpen (alleen lezen).
+
+### Voorraad per kanaal (`eva-voorraad-7`: minstens 7 dagen van het eigen ritme)
+
+| Kanaal | Ritme | Ingepland t/m | Dagen vanaf wo 2 dec | 7 dagen? | Gaten |
+|---|---|---|---|---|---|
+| 1 · Manon | 1 short per dag, 20:00, YouTube en Instagram gelijk (op Instagram t/m za 5 dec ook de inhaal om 12:00) | za 12 dec (YouTube en Instagram) | 10 | **ja** | Vanaf zo 13 dec staat er niets |
+| 2 · Finn | 1 per dag, 20:00 (laatst bekend) | Instagram vr 11 dec, aaneengesloten t/m za 5 dec; YouTube niet in deze repo (waarschijnlijk gelijk) | 3 | **nee** | zo 6, di 8 en do 10 dec, en vanaf za 12 dec |
+| 3 · Koen | 1 per dag, 18:00 (besluit E) | Instagram wo 16 dec, aaneengesloten t/m vr 11 dec; YouTube niet in deze repo (waarschijnlijk gelijk) | 9 | **ja** | za 12, zo 13 en di 15 dec, en vanaf do 17 dec |
+| 4 · Iris | 4 per week, 19:00, alleen Instagram, vanaf ma 14 dec | — | — | n.v.t. | Start ma 14 dec, volgens plan |
+
+- **Melding "7 dagen gehaald":** alleen Manon meldde het (wo 25 nov), en die melding was dezelfde avond al achterhaald. Van Finn en Koen staat er niets in deze repo.
+- **Let op:** de posts van account 3 van 18:00 kwamen op ma 30 nov en di 1 dec pas ±20:08 online (`gedaan.json:501`, `:529`). De vaste starttijden van de automaat (12:05, 16:05, 20:05) hebben geen ronde rond 18:00.
+
+### Cijfers en doelen
+
+| Kanaal | Abonnees (zo 29 nov, openbare pagina) | Nodig voor 1.000 vóór 31 mrt 2027 | Tempo tot nu (schatting) |
+|---|---|---|---|
+| 1 | 7 | ±250 per maand | ±10 per maand |
+| 2 | 33 | ±240 per maand | ±50 per maand |
+| 3 | 1 | ±250 per maand | ±2 per maand |
+
+- **Het doel loopt ver achter** (besluit C van zo 29 nov: het doel blijft). Geen kanaal haalt een vijfde van het nodige tempo. Het eerste meetblok met Studio (do 3 dec) moet laten zien waar kijkers afhaken; dan stel ik ma 7 dec een tussenlat per maand voor.
+- **Partnerprogramma per 1 feb 2027:** 1.000 abonnees plus 20 mln Shorts-weergaven in 90 dagen of 8.000 kijkuren in 365 dagen.
+- **Instagram van kanaal 1 gelijk met YouTube:** loopt sinds zo 29 nov (elke dag dezelfde short om 20:00).
+- **Van Instagram** staan er geen volgersaantallen in git.
+
+### Proef van account 3 (zo 15 t/m zo 29 nov): niet geslaagd
+
+- **Lat vooraf:** mediaan "bleef kijken" minstens 60 %, minstens 1 short met 5.000 weergaven, samen 100 volgers.
+- **Gehaald:** hoogste short 182 weergaven, 1 abonnee. "Bleef kijken" is nooit gemeten (geen Studio). Dus hoogstens 1 van 3.
+- **Wat er al besloten is:** Andries koos op zo 29 nov voor account 3 meteen elke dag een short, zonder stopregel (besluit E), en alles over GTA (besluit B). Welke lat nu geldt, staat open (vraag op de plaat).
+
+### Stemtegoed (ElevenLabs) en de botsing #232
+
+- **Saldo nu: onbekend.** Niemand las de teller af na wo 25 nov. Op di 1 dec gebruikten Manon, Finn en Koen alle drie het tegoed (Koen ook 174 credits voor Voice Design). Er is geen verdeling vastgelegd.
+- **Schatting per maand bij de ritmes van nu:** kanaal 1 ±20.000–22.000, kanaal 2 ±20.000–30.000, account 3 ±38.000–40.000, kanaal 4 0. Samen ±78.000–92.000, met 20 % marge voor proefversies ±94.000–110.000. Dat past in de ±121.000 van het Creator-plan (getal van de openbare prijspagina, niet van ons account).
+- **Voorstel:** een verdeling vanaf de nieuwe periode (di 22 dec): kanaal 1 25.000, kanaal 2 25.000, account 3 40.000, reserve 31.000, met per maker een telling per code. Vóór 22 dec de teller aflezen. Dat is een wat-vraag op de plaat. Meer tegoed kopen blijft een geldbesluit in de sessie (#130).
+
+### Tijd van Andries
+
+- **Geteld in git, wo 25 nov – wo 2 dec:** kanaal 1 ±57 antwoorden (11 keuringen voor 13 pakketten, 19 proefversies, 6 keer "Goed, maak af", 7 haakkeuzes, 13 aanwijzingen); kanaal 2 9 pakket OK's; account 3 2 keurantwoorden voor 7 pakketten. Wat in de repo's van Finn en Koen gebeurt, is niet te zien.
+- **Schatting: ±4,5–7 uur per week** (kanaal 1 ±2–3,5 u, kanaal 2 ±0,75–1,25 u, account 3 ±1–1,25 u, meetblok ±25 min, Studio-wissels ±15–30 min, kanaal 4 ±15 min). Dat is 5 tot 7 keer de ±1 uur van de kaart van account 3. Het meeste zit in de proefversies van kanaal 1 (YC04 alleen al 6 rondes).
+- **Voorstel:** hoogstens 2 proefversies per short; daarna beslist de maker. Dat is een wat-vraag op de plaat.
+
+### Wat we leerden en de proef van volgende week
+
+- **Geleerd:** kijken lukt, volgen niet; een reeks in één keer openbaar werkt niet (nu regel F); hetzelfde filmpje scoort per platform heel anders (W08).
+- **Proef die loopt:** de rechercheurs tegen het duo op kanaal 1 (29 nov – 5 dec), gemeten na 48 uur in het meetblok, uitkomst ma 7 dec. Daarnaast de proef van Finn (W16–W18). Geen nieuwe proef erbij, zodat deze twee schoon blijven.
+
+### Voor de makers (via Eva)
+
+- **Finn:** de gaten van kanaal 2 vullen (zo 6, di 8 en do 10 dec), hoogstens 1 per dag (jesse-38).
+- **Koen:** gaten op za 12, zo 13 en di 15 dec; posts van 18:00 komen ±2 uur te laat (jesse-39).
+- **Manon:** week zo 13 – za 19 dec plannen; het Flow-tegoed voor de YC is op tot 24 dec (jesse-40).
 
 ## Opruimronde wo 2 dec 2026
 

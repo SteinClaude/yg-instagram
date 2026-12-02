@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-12-02T15:46:00+01:00",
+  "tijd": "2026-12-02T17:11:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-12-02T15:46:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-12-02T17:11:00+01:00 Weekoverzicht ma 30 nov (te laat) in docs/oplevering-jesse.md: voorraad per kanaal, cijfers en doel, proef account 3 (niet geslaagd), stemtegoed (#232), tijd van Andries. Beveiligingscheck H-noor-15: 0 hoog, 4 midden, 4 laag (volledige geschiedenis van GitHub gescand: 0 sleutels). Drie hulpen per deel en een tegenlezer (alleen lezen)",
     "2026-12-02T15:46:00+01:00 Opruimronde (C37, eva-c37-2): 16 open punten nagelopen: 2 nu (weekoverzicht, beveiligingscheck), 10 later, 4 vervalt; in docs/oplevering-jesse.md",
     "2026-11-29T19:44:00+01:00 Account 4 GESTART (Andries ±19:35: \"Start\"). Reeksnamen nagekeken: Bloom, Coral, Trace en Weave botsten met bestaand werk; nieuw naar het vak: Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B). Planning tot de eerste post op ma 14 dec in opdracht-account-4-artworks.md (punt 0); jesse-37",
     "2026-11-29T18:48:00+01:00 Antwoorden van Andries op de 6 vragen van account 4 vastgelegd en de uitwerking aangepast: vier reeksen, één per vak van YG Digital (Coral: websites en webshops; Trace: software en apps; Rule: AI en automatisering; Weave: huisstijl en social), 4 per week om 19:00, eerste post ma 14 dec, eigen tonen, open schuilnaam, nieuw crewlid; jesse-36",
@@ -48,8 +49,8 @@
     "2026-11-13T12:20:00+01:00 Eerste keurlijst van de week: docs/keurlijst-week.md",
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
-  "bezig": "Weekoverzicht ma 30 nov (te laat): voorraad per kanaal, doel 1.000 abonnees, stemtegoed (#232), tijd van Andries, uitkomst proef account 3",
-  "volgende": "Na het weekoverzicht: beveiligingscheck H-noor-15 (alleen lezen). Daarna later: meetblok do 3 dec, keurlijst vr 4 dec, kanaal 4 met Iris (stijl OK za 5 – zo 6 dec, eerste post ma 14 dec), bedrag stemabonnement in de sessie, maandoverzicht november ma 7 dec. Opruimronde: docs/oplevering-jesse.md",
+  "bezig": null,
+  "volgende": "Later (opruimronde): do 3 dec meetblok verwerken; vr 4 dec keurlijst; kanaal 4 met Iris (stijl OK za 5 – zo 6 dec, koppeling ma 7 – wo 9 dec, eerste post ma 14 dec); bedrag stemabonnement in de sessie; ma 7 dec weekoverzicht met tussenlat en maandoverzicht november",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -92,6 +93,39 @@
         "Geen lat; beoordelen op ma 4 jan"
       ],
       "advies": "De lat van Koen, gemeten in het meetblok, met een eerste oordeel op ma 7 dec: die is in Studio te meten en zegt per short iets",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Beveiliging yg-instagram: geen sleutel gevonden, wel 4 punten \"midden\" (.gitignore aanvullen, alleen de nodige rechten op de Instagram-sleutels, wijzigingen aan de workflow alleen met jouw goedkeuring, sleutels nooit meer als argument of op het scherm). Mogen die worden opgelost?",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, alle vier volgens de voorstellen",
+        "Per punt beslissen",
+        "Later"
+      ],
+      "advies": "Ja, alle vier: .gitignore en de hulpjes doet Manon of Eva, de rechten en de bescherming van main kijk jij zelf na (±15 min)",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Stemtegoed (ElevenLabs): verdeling per maand vanaf de nieuwe periode op di 22 dec: kanaal 1 25.000, kanaal 2 25.000, account 3 40.000 en 31.000 reserve, met per maker een telling per code? (Meer tegoed kopen blijft een geldvraag in de sessie.)",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, deze verdeling",
+        "Andere verdeling",
+        "Geen vaste verdeling"
+      ],
+      "advies": "Ja: drie makers gebruiken nu hetzelfde tegoed zonder overzicht (#232); vóór 22 dec de teller aflezen",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Je besteedt ±4,5–7 uur per week aan keuren en kiezen voor YG-Social, vooral aan proefversies van kanaal 1 (YC04 had er 6). Hoogstens 2 proefversies per short, daarna beslist de maker?",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, hoogstens 2 proefversies",
+        "Zo laten",
+        "Eén vast keurmoment per dag"
+      ],
+      "advies": "Hoogstens 2 proefversies: het pakket OK per code blijft altijd bij jou",
       "blokkeert": false
     }
   ],
@@ -383,6 +417,10 @@
     {
       "tijd": "2026-12-02T15:46:00+01:00",
       "wat": "Opruimronde C37: vraag over het bijschrift bij het pakket (kanaal 2 en account 3) uit mijn vragen gehaald: al geregeld in de automaat (keuringen \"pakket\"). Open vraag over de repo van Finn, V-manon-nieuw-account en H-noor-14 als vervallen gemeld"
+    },
+    {
+      "tijd": "2026-12-02T17:11:00+01:00",
+      "wat": "Beveiligingscheck: volledige kopie van de eigen repo (git clone --mirror, grote bestanden overgeslagen) in de scratchpad gemaakt en gescand: 1042 commits, 10 takken, 2997 tekstbestanden en alle commitberichten, 0 treffers. Het plan van Noor (alleen docs/klaargezet/beveiliging-hele-crew.md) gelezen via een kale kopie van yg-kennis in de scratchpad. Lezen van docs/notities/beveiligingscheck-14-punten.md werd door het systeem geweigerd"
     }
   ],
   "voorEva": [
@@ -550,6 +588,26 @@
       "id": "jesse-37",
       "aan": "Eva",
       "wat": "START account 4: Andries, zo 29 nov 2026 ±19:35, in mijn sessie: \"Start\". Vervangt de wacht in jesse-36; alles uit jesse-36 geldt nu. Reeksen hernoemd naar het vak (\"Naar het vak (Recommended)\"): Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B); codes in de automaat dus /^4[WAGB]\\d{2}$/ (niet 4[CTRW]). Planning (opdracht-account-4-artworks.md, punt 0): ma 30 nov – wo 2 dec het nieuwe crewlid opzetten (naam: Andries kiest; de opdracht is dat stuk); tot vr 4 dec vier generatoren en proefwerken; za 5 – zo 6 dec stijl OK per reeks en bio OK; ma 7 – wo 9 dec koppeling en de tak van de automaat (5 inhaaluren, toets-automaat.cjs, ja voor main); uiterlijk vr 11 dec de keurlijst van week 1; za 12 dec controle account 3; ma 14 dec 19:00 de eerste post. Eigen tonen uit code zijn toegestaan voor account 4. Naam en handle van het profiel alleen in de sessie."
+    },
+    {
+      "id": "jesse-38",
+      "aan": "Eva (Finn)",
+      "wat": "Voorraad kanaal 2 (weekoverzicht ma 30 nov): op Instagram aaneengesloten t/m za 5 dec, daarna gaten op zo 6, di 8 en do 10 dec en niets vanaf za 12 dec; 7 dagen (eva-voorraad-7) dus niet gehaald. Graag de gaten vullen, hoogstens 1 per dag per platform (besluit F), en melden als de 7 dagen er staan. YouTube van kanaal 2 kan ik niet zien: klopt het dat die gelijk loopt met Instagram?"
+    },
+    {
+      "id": "jesse-39",
+      "aan": "Eva (Koen)",
+      "wat": "Voorraad account 3 (weekoverzicht ma 30 nov): op Instagram aaneengesloten t/m vr 11 dec (7 dagen gehaald), daarna gaten op za 12, zo 13 en di 15 dec en niets vanaf do 17 dec. Let op: de posts van 18:00 kwamen op ma 30 nov en di 1 dec pas ±20:08 online (gedaan.json:501, :529); de vaste starttijden van de automaat (12:05, 16:05, 20:05) hebben geen ronde rond 18:00. Voor Eva: 18:00 als tijd laten, of account 3 naar een vaste starttijd?"
+    },
+    {
+      "id": "jesse-40",
+      "aan": "Eva (Manon)",
+      "wat": "Voorraad kanaal 1 (weekoverzicht ma 30 nov): YouTube en Instagram t/m za 12 dec ingepland (10 dagen, gehaald). Vanaf zo 13 dec staat er niets; de week zo 13 – za 19 dec plannen met Andries. De YC hangt af van het Flow-tegoed (op tot 24 dec)."
+    },
+    {
+      "id": "jesse-41",
+      "aan": "Eva",
+      "wat": "Beveiligingscheck H-noor-15 voor yg-instagram (alleen lezen): BEVEILIGINGSCHECK 0 hoog · 4 midden · 4 laag, tabel bovenaan docs/oplevering-jesse.md. De volledige geschiedenis van GitHub (1042 commits, 10 takken) bevat geen sleutel. Midden: .gitignore mist de C35-patronen; rechten van de Instagram-sleutels niet vastgelegd (waarschijnlijk meer dan nodig); wie naar main pusht kan bij alle vier sleutels; de sleutel gaat als argument mee in controleer.cjs en vernieuw-token.cjs (en index.html:553 zegt \"samen met Claude\"). Herstellen is per geval een besluit van Andries; de vraag staat in mijn stand. Niet gelezen: de 14-puntenlijst van Noor (het systeem weigerde de actie)."
     }
   ],
   "ontvangen": [
