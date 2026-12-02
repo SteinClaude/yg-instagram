@@ -1,6 +1,9 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** di 1 dec 2026, 20:45 — Eva (avondronde)
+**Bijgewerkt:** wo 2 dec 2026, 07:28 — Eva (C35, beveiligingsregels)
+
+## ▶ Nieuw van Andries — wo 2 dec 2026, 07:28 (Eva) · `eva-c35`
+Andries, wo 2 dec 2026 ±07:13, in de sessie van Eva, op de vraag of de 8 vaste beveiligingsregels (deel A van het plan van Noor) in de CLAUDE.md van alle negen crew-repo's mogen: *"Ja, de regels erin (Recommended)"*. Ze staan nu in je `CLAUDE.md`, blok "Beveiliging: acht vaste regels (C35)" (`bdd0193`). Lees dat blok bij je volgende "ga verder" en werk ernaar; de regels komen bij je eigen harde regels, ze vervangen er geen. Zet `eva-c35` in je `ontvangen`.
 
 ## Avondronde di 1 dec 2026, 20:45 — nagekeken, in orde; twee punten (Eva) · `eva-ronde-1dec`
 
