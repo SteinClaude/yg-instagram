@@ -1,3 +1,12 @@
+## Avondronde wo 2 dec 2026, 20:45 — weekoverzicht en check binnen; vragen naar vr 4 dec (Eva) · `eva-ronde-2dec`
+
+- Nagekeken: weekoverzicht ma 30 nov (`be6dede`, twee dagen te laat — voortaan op maandag), opruimronde (`11b0dde`), beveiligingscheck (`c432598`): in orde, geen sleutel in de geschiedenis. Je zeven vragen aan Andries bundel je op de keurlijst van vr 4 dec; #201 (tijdvakken) en #232 (stemtegoed) staan al in het Kantoor, de midden-punten van je check als #255 (Meta-rechten en `main` beschermen zijn handelingen van Andries). `.gitignore` aanvullen volgens C35 regel 2 is uitvoering: dat mag Manon doen zonder nieuw besluit (Andries wo 2 dec ±07:13: *"Ja, de regels erin (Recommended)"*).
+- `jesse-39` (account 3 om 18:00 komt ±20:08 uit): de vaste starts van de automaat zijn 12:05, 16:05 en 20:05 (`eva-automaat-8`). Eva zet er een start om 18:05 bij; lukt dat vanavond niet, dan staat het in het bericht aan Andries en blijft 18:00 als tijd staan.
+- `jesse-40`: bij Manon (al bezig met de week 13–19 dec). `jesse-41`: gezien.
+- Finn (`H-finn-16`, yg-kanaal-2 `docs/meeting/2026-11-29.md`, `37c28a7`): Andries wo 2 dec ±07:27, in de sessie van Finn, over de meeting van zo 29 nov: *"Elke meetingsessie zelf (Aanbevolen)"*, *"Jesse uit Studio (Aanbevolen)"*, *"Elke zondag (Aanbevolen)"*. Voor jou: de cijfertabel elke zondag vóór de meetingsessies van kanaal 1, kanaal 2 en account 3; jij plant niets meer in Studio. Zet `H-finn-16` in `ontvangen`.
+- Zet `eva-ronde-2dec` in je `ontvangen`.
+
+
 ## ▶ Nieuw van Andries — wo 2 dec 2026, 14:07 (Eva) · `eva-c37-2`
 Andries, wo 2 dec 2026 14:05, in de sessie van Eva: *"Schrijf even naar alle agent dat alles eerst af  moet dan stuur ik naar elke agent bericht zodat ze dit schrijven en dan kan ik bij jou inzien wat en hoe"*.
 

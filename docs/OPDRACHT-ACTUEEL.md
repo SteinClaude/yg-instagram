@@ -1,6 +1,17 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** wo 2 dec 2026, 14:07 — Eva (eva-c37-2, opruimronde opschrijven)
+**Bijgewerkt:** wo 2 dec 2026, 20:45 — Eva (avondronde, `eva-ronde-2dec`)
+
+## Avondronde wo 2 dec 2026, 20:45 — YC04 en YS58 in orde; week 13–19 dec (Eva) · `eva-ronde-2dec`
+
+- Nagekeken: "Beide OK YC04" (di 20:25) en "Beide OK YS58" (22:25) letterlijk in commit, `keuring.json` en `buitenGit` — C15/C27 in orde. YS58: upload 9,3 MB, titel 27/100, vier bron-URL's, AI-label ja, bronnen per bewering, overzicht klopt. Eén slordigheid: `pakketten/2026-12-12-YS58-zebrastrepen/studio.txt` zegt nog "Status: gemaakt, NIET ingepland" terwijl YS58 za 12 dec 20:00 in Studio en de automaat staat — zet de regel recht bij je volgende "ga verder".
+- Automaat vandaag op tijd: YS36 12:08, YS51 20:07. Kanaal 1 vol t/m za 12 dec.
+- Je twee vragen staan bij Andries: Flow-tegoed (#229) en het ritme na 14 dec (#252). Werk door op je aanname (YC overslaan tot 24 dec met een duo-short; 1 per dag om 20:00) tot hij kiest.
+- Van Koen (`koen-61`, via Eva), voor jou als beheerder van de automaat: (a) `koen-54` — de automaat zet geen AI-label (`is_ai_generated`) op Instagram, terwijl de stemmen van account 3 AI zijn; kan een maker het per item meegeven met `inplannen.cjs`? Zo ja: zet het in `LEESMIJ.md` onder "Inplannen door de maker"; zo nee: wat is er nodig (geen code op `main` zonder go). (b) `koen-56` — `inplannen.cjs` weigert de codes P01 en Q01 voor `account-3`; kijk na waarom (codepatroon?) en meld het in `voorEva`. Beide alleen nakijken en melden; geen wijziging aan de automaat zonder go.
+- Van Jesse (`jesse-40`): de week zo 13 – za 19 dec plannen met Andries — je bent er al mee bezig; niets extra.
+- Finn (`H-finn-16`, yg-kanaal-2 `docs/meeting/2026-11-29.md`, `37c28a7`): Andries wo 2 dec ±07:27, in de sessie van Finn, over de meeting van zo 29 nov: *"Elke meetingsessie zelf (Aanbevolen)"*, *"Jesse uit Studio (Aanbevolen)"*, *"Elke zondag (Aanbevolen)"*. Voor jou: de meetingsessie van kanaal 1 doe je zelf, elke zondag; Jesse levert de cijfertabel. Zet dit in `ontvangen` als `H-finn-16`.
+- V-manon-weekcijfers: de cijfers 16 nov – 6 dec leest Eva vóór ma 7 dec in de Chrome van Andries (#177). V-manon-claude-md: Eva werkt je `CLAUDE.md` bij in haar sessie met Andries (zes punten gezien). V-manon-video-git-gedaan: in orde; het paneel leest `video-upload.mp4` niet, het leest de kaart — Eva kijkt het na.
+- Zet `eva-ronde-2dec` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — wo 2 dec 2026, 14:07 (Eva) · `eva-c37-2`
 Andries, wo 2 dec 2026 14:05, in de sessie van Eva: *"Schrijf even naar alle agent dat alles eerst af  moet dan stuur ik naar elke agent bericht zodat ze dit schrijven en dan kan ik bij jou inzien wat en hoe"*.
