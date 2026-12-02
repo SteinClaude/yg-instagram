@@ -40,6 +40,22 @@ Andries, ma 30 nov 2026 22:50, in de sessie van Noor: *"ik wil dit goed door voe
 
 De eenmalige check (deel B) staat in je opdracht, als hij voor jou geldt.
 
+## Eerst afmaken (C37, wo 2 dec 2026)
+
+Andries, wo 2 dec 2026 09:38, in de sessie van Eva: *"Oke vanaf nu wil ik dus alles eerst afmaken schrijf dit naar iedreen, eerst alles afmaken of door nemen of het nog gedaan moet worden, zo ja nu of later en belangrijk. We gaan dus eerst alles bijwerken zodat alles bij loopt en we niks laten liggen of te veel word"*
+
+1. **Eerst afmaken, dan pas iets nieuws.** Begin niet aan nieuw werk zolang er open werk van jou ligt, tenzij Andries het zelf vraagt. Een nieuw idee zet je onder "Geparkeerd".
+2. **Loop bij je eerstvolgende "ga verder" al je open punten na:** je opdracht, je oplevering, je stand en wat op Andries wacht. Beslis per punt:
+   - Is het nog nodig?
+   - Zo ja: nu of later, en is het belangrijk?
+
+   Wat er daarna met het punt gebeurt:
+   - **Vervalt:** sluit het af, met de reden. Kwam het punt van Andries, dan beslist hij of het vervalt: leg het hem voor.
+   - **Later:** geef het een week.
+   - **Nu:** maak het af, het belangrijkste eerst.
+3. **Zet de uitkomst in je stand** (`bezig`, `volgende`, `vragen`). Zet bovenaan je oplevering de regel `OPGERUIMD: <n> nu · <n> later · <n> vervalt · <commit>`. Eva neemt het over in de planning van het Overzicht.
+4. **Laat niets stil liggen.** Wat op Andries wacht, vraag je zoals altijd: met de vragenknoppen of via de plaat. Wat niet meer nodig is, meld je als vervallen.
+
 ## Melden aan Eva — bij elke "ga verder" (Andries 2 nov 2026 20:46 en 21:03: "geen enkele agent doet iets wat een andere agent niet kan bekijken of weten")
 
 1. **Start:** `git pull`; lees `docs/CREW-STATUS.md` (wat de rest van de crew doet), je opdracht en je eigen `docs/stand/<jij>.json`. Zegt die `"status": "werkt"` met een `sessie.sinds` van minder dan 2 uur geleden en ben jij dat niet: er werkt mogelijk al een andere sessie als jou — alleen lezen en Andries vragen welke doorgaat.
