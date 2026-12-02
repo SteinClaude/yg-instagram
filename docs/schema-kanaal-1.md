@@ -1,6 +1,6 @@
 # Schema kanaal 1 (YouTube en Instagram)
 
-Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
+Bijgewerkt: wo 2 dec 2026, 15:49 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
 
 ## Wat er is afgesproken
 
@@ -37,6 +37,6 @@ Bijgewerkt: zo 29 nov 2026, 01:15 (Manon). Wat er staat, is ingepland. Wat nog w
 
 ## Let op
 
-- **De automaat plaatst soms uren te laat.** GitHub start hem veel minder vaak dan de afgesproken tien minuten. Op za 28 nov liep er tussen 17:48 en de ronde die Manon om ±21:45 met de hand startte geen enkele ronde.
-  - Een Reel van 20:00 kan daardoor pas later online komen.
-  - Gemeld aan Eva: `V-manon-automaat-laat`.
+- **De automaat start sinds zo 29 nov op vaste tijden: 12:05, 16:05 en 20:05** (een geplande taak van Eva; de klok van GitHub blijft als reserve). Een Reel van 20:00 gaat dus binnen een paar minuten uit (`eva-automaat-8`, Andries zo 29 nov 12:00).
+  - Daarvoor startte GitHub hem soms uren te laat (za 28 nov: YS48 pas om 21:46; `V-manon-automaat-laat`). Dat is hiermee opgelost.
+- **De rechercheurs (YC) wachten op Flow-tegoed.** Het tegoed is op tot 24 dec. Voor di 15, vr 18 en di 22 dec is een besluit van Andries nodig (vraag in `docs/stand/manon.json`).

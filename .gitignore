@@ -37,3 +37,15 @@ pakketten/*-YL*/video.mp4
 /gedaan.json.tmp
 /status.json.tmp
 /sleutel.json.tmp
+# Video en Reel van nieuwe YS- en YC-pakketten niet in git (akkoord Eva, avondronde di 1 dec 2026, V-manon-video-git); de pc houdt ze.
+# In git blijven: video-upload.mp4 (voor Studio), studio.txt, overzicht, bron/, instagram/omslag en bijschrift. De automaat leest de Reel uit beeld/kanaal-1/.
+# Wat er al in git stond (t/m YC04) blijft staan.
+pakketten/*-YS*/video.mp4
+pakketten/*-YC*/video.mp4
+pakketten/*-YS*/instagram/reel.mp4
+pakketten/*-YC*/instagram/reel.mp4
+# Beveiliging C35, regel 2 (wo 2 dec 2026): geheimen nooit in git
+.env
+.env.*
+*.pem
+*.key

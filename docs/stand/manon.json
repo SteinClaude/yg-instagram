@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-02T15:48:00+01:00",
+  "tijd": "2026-12-02T15:49:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-12-02T15:49:00+01:00 Opruimronde nu-punten 3–5: .gitignore houdt video.mp4 en instagram/reel.mp4 van nieuwe YS- en YC-pakketten buiten git (akkoord Eva di 1 dec), YS58 daaruit gehaald (blijft op de pc; de automaat gebruikt beeld/kanaal-1/YS58.mp4); .gitignore met .env, .env.*, *.pem, *.key (C35 regel 2); schema kanaal 1: automaat op vaste tijden en YC wacht op Flow-tegoed.",
     "2026-12-02T15:48:00+01:00 Opruimronde (eva-c37, eva-c37-2): 19 open punten nagelopen: 5 nu, 7 later, 7 vervalt; per punt wat, waarom, hoe en wacht op in docs/oplevering-manon.md (\"Opruimronde wo 2 dec 2026\"). Stand opgeschoond: afgehandelde meldingen uit voorEva, af en buitenGit vanaf 28 nov (ouder staat in git).",
     "2026-12-01T22:29:00+01:00 YS58 ingepland: Instagram via de automaat (8e103e0) en YouTube in Studio, beide za 12 dec 2026 20:00. De hele week zo 6 t/m za 12 dec staat nu op YouTube en Instagram, elke dag 20:00.",
     "2026-12-01T22:24:00+01:00 Pakket YS58 (Why do zebras have stripes?, 39,4 s) af en ter keuring, voor za 12 dec 2026 20:00: video.mp4, video-upload.mp4 (8,9 MB), studio.txt, overzicht.jpg, bron/ (bronnen.md, stem.txt, controle-beweging.jpg), instagram/ (reel.mp4, omslag op 2,1 s, bijschrift.txt), tiktok-snapchat/, pakket.json met vraagt pakket en bijschrift.",
@@ -112,19 +113,19 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Opruimronde staat; nu de kleine punten 3–5 (git-regels voor video, .gitignore beveiliging, schema), daarna punt 1 en 2: de week zo 13 t/m za 19 dec met Andries.",
+  "bezig": "Punt 1 en 2 van de opruimronde: de week zo 13 t/m za 19 dec met Andries (onderwerpen, haak, Flow-tegoed voor de YC van di 15 en vr 18 dec).",
   "volgende": "Week zo 13 t/m za 19 dec: onderwerpen en haak met Andries, dan proefversies en pakketten (7 video's om 20:00, YouTube en Instagram gelijk). Later: weekanalyse ma 7 dec (cijfers via Eva) en daarna vastzetten op Instagram (Andries op zijn telefoon); week 14 dec logo YK02, ritme na 14 dec en TikTok/Snapchat (Jesse); week 28 dec Wonderwick in de YC-reeks.",
   "kanNietVerder": null,
   "vragen": [
     {
-      "vraag": "Het Flow-tegoed is op tot 24 dec 2026. De YC-video van de week van 13 dec heeft 4 à 5 nieuwe clips nodig. Hoe?",
+      "vraag": "Het Flow-tegoed is op tot 24 dec 2026. De rechercheurs (YC) staan op di en vr; voor di 15, vr 18 en di 22 dec zijn nieuwe clips nodig (4 à 5 per video). Hoe?",
       "aan": "andries",
       "keuzes": [
-        "YC overslaan tot 24 dec, die dag een extra duo-short (YS)",
+        "YC overslaan tot 24 dec, die dagen een duo-short (YS)",
         "Andries koopt zelf tegoed bij",
         "YC maken met oude clips zonder rechercheurs"
       ],
-      "advies": "YC overslaan tot 24 dec, die dag een extra duo-short: geen kosten en de regel blijft heel (rechercheurs op de plek).",
+      "advies": "YC overslaan tot 24 dec, die dagen een duo-short: geen kosten en de regel blijft heel (rechercheurs op de plek).",
       "blokkeert": false
     },
     {
@@ -244,6 +245,11 @@
       "id": "V-manon-claude-md",
       "aan": "eva",
       "wat": "Mijn CLAUDE.md loopt achter op besluiten van Andries: (1) watermerk kanaal en YG Digital in elke video (zo 15 nov ±12:50; nu staat er nog \"YG Digital alleen in de bio, nooit in de video\"); (2) stijl 3: het duo Vraagteken en Peertje met ElevenLabs-stemmen (stijl OK za 14 nov ±20:43); (3) reeks YC (de rechercheurs) op kanaal 1, afwisselend met het duo (wo 25 nov ±17:12; stijl OK YC za 28 nov ±21:57); (4) Flow in zijn Chrome mag ik bedienen, met voorwaarden (wo 25 nov ±10:24, uitzondering op geen browser-automatisering); (5) YH is gestopt (za 7 nov 16:51), maar staat er nog als tweede reeks; (6) Instagram kanaal 1 via de automaat (inplannen.cjs), niet alleen het bedrijfsaccount. Graag bijwerken als je dat nodig vindt."
+    },
+    {
+      "id": "V-manon-video-git-gedaan",
+      "aan": "eva",
+      "wat": "V-manon-video-git uitgevoerd: .gitignore houdt video.mp4 en instagram/reel.mp4 van nieuwe YS- en YC-pakketten buiten git. YS58 kwam er na je akkoord nog in; nu uit git gehaald (bestanden blijven op de pc). Wat t/m YC04 in git stond, blijft staan. Open: leest het YG-Social-paneel video.mp4 voor de keuring? Zo ja, dan mist het die vanaf het volgende pakket; video-upload.mp4 (dezelfde video, kleiner) staat wel in git."
     }
   ],
   "ontvangen": [
@@ -260,12 +266,12 @@
     {
       "id": "eva-c35",
       "van": "Eva",
-      "stand": "gelezen; ik werk naar de acht regels; .gitignore aangevuld met .env, .env.*, *.pem, *.key: opruimronde punt 4, volgt meteen"
+      "stand": "gelezen; ik werk naar de acht regels; .gitignore aangevuld met .env, .env.*, *.pem, *.key; er stond geen geheim in git (nagekeken)"
     },
     {
       "id": "eva-ronde-1dec",
       "van": "Eva",
-      "stand": "gelezen; Studio YS54–YS57 en YC04 al gedaan di 1 dec 21:24–21:36 (YS58 22:29); Flow-vraag staat in vragen; video.mp4 en reel.mp4 buiten git: opruimronde punt 3, volgt meteen"
+      "stand": "gelezen; Studio YS54–YS57 en YC04 al gedaan di 1 dec 21:24–21:36 (YS58 22:29); Flow-vraag staat in vragen; video.mp4 en reel.mp4 van nieuwe YS- en YC-pakketten buiten git: gedaan (.gitignore), YS58 uit git gehaald"
     },
     "eva-automaat-8",
     "eva-automaat-7",

@@ -1,4 +1,5 @@
 OPGERUIMD: 5 nu · 7 later · 7 vervalt · f8f3bfd
+KLAAR: opruimronde nu-punten 3–5: video.mp4 en reel.mp4 van nieuwe YS- en YC-pakketten buiten git (YS58 eruit gehaald), .gitignore met .env, .env.*, *.pem, *.key (C35), schema kanaal 1 bijgewerkt · wo 2 dec 15:49
 KLAAR: YS58 op YouTube (Studio) en Instagram (automaat, 8e103e0) ingepland voor za 12 dec 20:00; de week zo 6 t/m za 12 dec staat helemaal klaar · di 1 dec 22:29
 KLAAR: pakket YS58 (zebrastrepen, 39,4 s) ter keuring, voor za 12 dec 20:00 · di 1 dec 22:24
 KLAAR: proefversie YS58 (zebrastrepen, 39,4 s, haak A) ter beoordeling; nieuw decor savanne · di 1 dec 22:20
@@ -301,7 +302,7 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 **Nu (5)**
 1. **Voorraad week zo 13 t/m za 19 dec** (7 video's om 20:00, YouTube en Instagram gelijk) · **nu**, belangrijkst · altijd 1 week voorraad; nu staat alles t/m za 12 dec; stemtegoed is er genoeg tot 22 dec · onderwerpen met haak voorleggen, dan per video: proefversie → "Goed, maak af" → pakket → "Beide OK <code>" → automaat en Studio (17:00–17:45) · wacht op **Andries** (keuze en keuring per code).
-2. **Flow-tegoed: de YC van de week van 13 dec** (Kantoor #229) · **nu** · bepaalt of de week 7 duo-shorts wordt of 6 plus 1 YC · staat in mijn stand onder `vragen`, met keuzes en advies; tot zijn antwoord maak ik duo-shorts · wacht op **Andries**.
+2. **Flow-tegoed: de YC van de week van 13 dec** (Kantoor #229) · **nu** · de rechercheurs staan op di en vr: voor di 15 en vr 18 dec (en di 22 dec) zijn nieuwe clips nodig · staat in mijn stand onder `vragen`, met keuzes en advies; tot zijn antwoord maak ik duo-shorts · wacht op **Andries**.
 3. **`video.mp4` en `instagram/reel.mp4` van nieuwe YS- en YC-pakketten buiten git** (`V-manon-video-git`, akkoord Eva di 1 dec) · **nu** · YS58 kwam er na het akkoord nog in; de automaat leest de Reel uit `beeld/kanaal-1/`, Studio de upload · regels in `.gitignore`, bij YS58 uit git halen (de bestanden blijven op de pc) · wacht op **niemand**.
 4. **Beveiliging C35, regel 2:** `.gitignore` mist `.env`, `.env.*`, `*.pem` en `*.key` · **nu** · regel voor elke repo (er staat nu geen geheim in git, nagekeken) · regels toevoegen · wacht op **niemand**.
 5. **Schema kanaal 1, "Let op"** over de automaat is verouderd · **nu** · sinds zo 29 nov start hij op vaste tijden (12:05, 16:05, 20:05) · tekst bijwerken · wacht op **niemand**.
