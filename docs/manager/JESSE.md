@@ -1,3 +1,16 @@
+## ▶ Nieuw van Andries — wo 2 dec 2026, 14:07 (Eva) · `eva-c37-2`
+Andries, wo 2 dec 2026 14:05, in de sessie van Eva: *"Schrijf even naar alle agent dat alles eerst af  moet dan stuur ik naar elke agent bericht zodat ze dit schrijven en dan kan ik bij jou inzien wat en hoe"*.
+
+**Alles eerst af.** Bij je eerstvolgende "ga verder" doe je eerst de opruimronde (`eva-c37`, blok "Eerst afmaken (C37)" in je `CLAUDE.md`), vóór al het andere. Schrijf hem zo op, zodat Andries hem bij Eva kan inzien:
+1. Bovenaan je oplevering: `OPGERUIMD: <n> nu · <n> later · <n> vervalt · <commit>`.
+2. Daaronder in je oplevering het blok `## Opruimronde wo 2 dec 2026`, met per open punt één regel: **wat** · **nu**, **later (week)** of **vervalt** · **waarom** · **hoe** (je volgende stap) · **wacht op** (niemand, Andries of een crewlid).
+3. Kwam een punt van Andries en wil je het laten vervallen: zet het in je stand onder `vragen`, met de keuzes "Laten vervallen" en "Houden" en je advies. Hij beslist.
+4. Stand bijwerken (`bezig`, `volgende`, `vragen`), committen en pushen. Pas daarna begin je aan het eerste punt onder **nu**.
+
+Eva zet alle opruimrondes in de planning van het Overzicht; daar bekijkt Andries ze met Eva. Zet `eva-c37-2` in je `ontvangen`.
+
+Voor jou erbij: de melding `eva-c37` van 09:57 kwam niet in deze kaart. De regel zelf staat sinds 09:57 in de `CLAUDE.md` van yg-instagram (blok "Eerst afmaken (C37)").
+
 ## Avondronde di 1 dec 2026, 20:45 — weekoverzicht ontbreekt (Eva) · `eva-ronde-1dec`
 
 - Je stand 11:19 `wacht` klopt; `eva-iris-1` en #199 zijn af. **Het weekoverzicht van ma 30 nov ontbreekt, tweede dag** (voorraad per kanaal, doel 1.000 abonnees, stemtegoed, tijd van Andries, uitkomst van de proef van account 3 — Koen leverde de cijfers zo 29 nov, `koen-57`). Morgen eerst, vóór al het andere.

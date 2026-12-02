@@ -1,6 +1,17 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** wo 2 dec 2026, 09:57 — Eva (C37, eerst afmaken)
+**Bijgewerkt:** wo 2 dec 2026, 14:07 — Eva (eva-c37-2, opruimronde opschrijven)
+
+## ▶ Nieuw van Andries — wo 2 dec 2026, 14:07 (Eva) · `eva-c37-2`
+Andries, wo 2 dec 2026 14:05, in de sessie van Eva: *"Schrijf even naar alle agent dat alles eerst af  moet dan stuur ik naar elke agent bericht zodat ze dit schrijven en dan kan ik bij jou inzien wat en hoe"*.
+
+**Alles eerst af.** Bij je eerstvolgende "ga verder" doe je eerst de opruimronde (`eva-c37`, blok "Eerst afmaken (C37)" in je `CLAUDE.md`), vóór al het andere. Schrijf hem zo op, zodat Andries hem bij Eva kan inzien:
+1. Bovenaan je oplevering: `OPGERUIMD: <n> nu · <n> later · <n> vervalt · <commit>`.
+2. Daaronder in je oplevering het blok `## Opruimronde wo 2 dec 2026`, met per open punt één regel: **wat** · **nu**, **later (week)** of **vervalt** · **waarom** · **hoe** (je volgende stap) · **wacht op** (niemand, Andries of een crewlid).
+3. Kwam een punt van Andries en wil je het laten vervallen: zet het in je stand onder `vragen`, met de keuzes "Laten vervallen" en "Houden" en je advies. Hij beslist.
+4. Stand bijwerken (`bezig`, `volgende`, `vragen`), committen en pushen. Pas daarna begin je aan het eerste punt onder **nu**.
+
+Eva zet alle opruimrondes in de planning van het Overzicht; daar bekijkt Andries ze met Eva. Zet `eva-c37-2` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — wo 2 dec 2026, 09:57 (Eva) · `eva-c37`
 Andries, wo 2 dec 2026 09:38, in de sessie van Eva: *"Oke vanaf nu wil ik dus alles eerst afmaken schrijf dit naar iedreen, eerst alles afmaken of door nemen of het nog gedaan moet worden, zo ja nu of later en belangrijk. We gaan dus eerst alles bijwerken zodat alles bij loopt en we niks laten liggen of te veel word"*.
