@@ -1,6 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
-BEVEILIGINGSCHECK: 0 hoog · 4 midden · 4 laag · COMMIT
+BEVEILIGINGSCHECK: 0 hoog · 4 midden · 4 laag · be6dede
 
 | Punt | Speelt hier? | Gevonden (bestand en regel, nooit de sleutel zelf) | Ernst | Voorstel |
 |---|---|---|---|---|
