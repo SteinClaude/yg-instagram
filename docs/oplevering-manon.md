@@ -1,3 +1,4 @@
+OPGERUIMD: 5 nu · 7 later · 7 vervalt · (commit volgt)
 KLAAR: YS58 op YouTube (Studio) en Instagram (automaat, 8e103e0) ingepland voor za 12 dec 20:00; de week zo 6 t/m za 12 dec staat helemaal klaar · di 1 dec 22:29
 KLAAR: pakket YS58 (zebrastrepen, 39,4 s) ter keuring, voor za 12 dec 20:00 · di 1 dec 22:24
 KLAAR: proefversie YS58 (zebrastrepen, 39,4 s, haak A) ter beoordeling; nieuw decor savanne · di 1 dec 22:20
@@ -293,6 +294,35 @@ KLAAR: pakket YS02 klaar (niet ingepland) · d6fa5fd
 KLAAR: pakket YS01 klaar (niet ingepland) · adcf422
 
 KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reeksen, pakketformaat short, ritme 7/week, API later) · 634997a
+
+## Opruimronde wo 2 dec 2026
+
+Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **wat** · **nu / later (week) / vervalt** · **waarom** · **hoe** (volgende stap) · **wacht op**.
+
+**Nu (5)**
+1. **Voorraad week zo 13 t/m za 19 dec** (7 video's om 20:00, YouTube en Instagram gelijk) · **nu**, belangrijkst · altijd 1 week voorraad; nu staat alles t/m za 12 dec; stemtegoed is er genoeg tot 22 dec · onderwerpen met haak voorleggen, dan per video: proefversie → "Goed, maak af" → pakket → "Beide OK <code>" → automaat en Studio (17:00–17:45) · wacht op **Andries** (keuze en keuring per code).
+2. **Flow-tegoed: de YC van de week van 13 dec** (Kantoor #229) · **nu** · bepaalt of de week 7 duo-shorts wordt of 6 plus 1 YC · staat in mijn stand onder `vragen`, met keuzes en advies; tot zijn antwoord maak ik duo-shorts · wacht op **Andries**.
+3. **`video.mp4` en `instagram/reel.mp4` van nieuwe YS- en YC-pakketten buiten git** (`V-manon-video-git`, akkoord Eva di 1 dec) · **nu** · YS58 kwam er na het akkoord nog in; de automaat leest de Reel uit `beeld/kanaal-1/`, Studio de upload · regels in `.gitignore`, bij YS58 uit git halen (de bestanden blijven op de pc) · wacht op **niemand**.
+4. **Beveiliging C35, regel 2:** `.gitignore` mist `.env`, `.env.*`, `*.pem` en `*.key` · **nu** · regel voor elke repo (er staat nu geen geheim in git, nagekeken) · regels toevoegen · wacht op **niemand**.
+5. **Schema kanaal 1, "Let op"** over de automaat is verouderd · **nu** · sinds zo 29 nov start hij op vaste tijden (12:05, 16:05, 20:05) · tekst bijwerken · wacht op **niemand**.
+
+**Later (7)**
+6. **Weekanalyse** (top 3, flop 3, 1 proef, groot idee, zelfevaluatie) · **later, week 7 dec** (ma 7 dec), belangrijk: groeipad en gesprek van 7 dec · die van 23 en 30 nov ontbreken; ik neem ze mee in één analyse over 16 nov t/m 6 dec · cijfers per short gevraagd (`V-manon-weekcijfers`) · wacht op **Eva** (cijfers, Kantoor #177).
+7. **Vastzetten op Instagram** (`eva-insta-1`) · **later, week 7 dec** · Instagram in de browser is dicht (`eva-ig-stop-1`) · na de weekanalyse kies ik de 3 beste Reels; Andries zet ze zelf vast op zijn telefoon · wacht op **Andries**.
+8. **Logo YK02** (A, B of C; advies A) · **later, week 14 dec** · Andries: "Nog niet kiezen" · opnieuw voorleggen bij de keurlijst van die week · wacht op **Andries**.
+9. **TikTok en Snapchat** (`jesse-16`, `jesse-18`, `jesse-20`) · **later, week 14 dec** · per pakket staat de versie klaar in `tiktok-snapchat/`, de bio is goedgekeurd; plaatsen kan pas met een automaat · bij Jesse navragen hoe ver die is · wacht op **Jesse** en **Andries**.
+10. **Ritme na 14 dec** (Andries ma 16 nov: 12:00 short, 16:00 video YL, 20:00 short; "Tot 14 dec rustiger") · **later, week 14 dec** · nu 1 per dag om 20:00; dit punt kwam van Andries · vraag in mijn stand: "Laten vervallen" of "Houden" (advies: laten vervallen, 1 per dag om 20:00 blijft) · wacht op **Andries**.
+11. **Wonderwick en het museum in de YC-reeks** (`docs/waaromdorp/plan-totaal.md`, open keuzes 2 en 3) · **later, week 28 dec** · nieuwe clips kunnen pas weer vanaf 24 dec (Flow-tegoed) · dan voorleggen · wacht op **Andries**.
+12. **Mijn CLAUDE.md loopt achter** (watermerk, stijl 3 met ElevenLabs, reeks YC, Flow, YH gestopt, Instagram kanaal 1 via de automaat) · **later, week 7 dec** · de regels lopen achter op besluiten van Andries · één melding `V-manon-claude-md` · wacht op **Eva**.
+
+**Vervalt (7)**
+13. **Studio-tijdvak wo 2 dec 17:00** (avondronde Eva) · **vervalt** · al gedaan di 1 dec 21:24–22:29, met Andries erbij (hij zette Studio zelf op kanaal 1) · — · —.
+14. **Tak `manon/cron-1200-1600`** · **vervalt** · vervangen door de vaste starttijden (Andries zo 29 nov 12:00: "ja op de vaste start tijden van de automaat.") · tak blijft staan als archief, niets naar `main` · — · —.
+15. **Mijn vraag naar het bedrag van ElevenLabs** · **vervalt** bij mij · ligt bij Andries (#130) en Jesse (#232, potje) · — · —.
+16. **Betaalde AI-proef (Gemini, Kling) en 3D in Blender** · **vervalt** · afgerond: Andries koos Flow, getekend (wo 25 nov ±15:06: "D, getekend"); bijkopen valt onder punt 2 · — · —.
+17. **Bio v2 TikTok en Snapchat "met tijden"** · **vervalt** · mijn eigen voorstel; de tijden kloppen niet meer (alleen 20:00); de goedgekeurde bio blijft · — · —.
+18. **Oude vragen over het bedrijfsaccount op Instagram** (26–29 okt, onder "Vragen" hieronder) · **vervalt** · het account is niet meer van mij (besluit Andries 9 nov) · — · —.
+19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
 
@@ -630,6 +660,8 @@ KLAAR: K04 en T02 ingepland (K04 Salon Lindaveer ma 9 nov 19:00 · T02 wo 11 nov
 | vr 30 okt, avond/nacht (pc) | Opdracht Eva 22:40 (Andries 22:07: "maak een goede workflow voor de agent en zorg dat ze veel vooruit kunnen werken"). Batch 3 gemaakt, elk pakket gepusht met KLAAR-regel en regel in `docs/keurlijst.md`: **W04** acht sferen (echte opnames uit de live studio, branche winkel, gezichtsloos), **G02** dezelfde persoon, **K06** Barbier Moldaan (fictief, naam gezocht), **T04** om elf uur open, **G03** één werkdag (aanhalingsteken i.p.v. klok, want T04 ervoor heeft de klok), **K07** Garage Wendhoek (fictief, naam gezocht; foto Pexels 8986138 zonder personen of kenteken), **T05** reviews op Google (bron Google-bedrijfsprofiel Help), **A37** als sjabloon met [GEKOZENE], handle en optioneel beeld. Alle beloftes in G02/G03 nagekeken op yg-digital.nl (over-yg-digital, contact). Nieuw gereedschap: `gereedschap/champagne.cjs` (opmaak K-pakketten), `gereedschap/nacht-pakket.cjs` (afwerking Nacht), `gereedschap/raster-rij.cjs` (raster van de hele rij). Studio-opname K07: de rondleiding liep door na het stilstaan; nu met één scrollbeweging stilgezet en soepel scrollen/vastklikken uit. `docs/sleutel-vernieuwen.md` (#32). Niets ingepland. gebruik bij afsluiten: n.v.t. | Pakket OK per code; A37-naam na zo 1 nov; Z01 ma 2 nov controleren. | T04/G03 naast elkaar donker; A37-datum; studiotekst € 45 (zie Vragen bovenaan). |
 
 ## Vragen (vraag · mijn aanname · wat ik ondertussen doe · blokkeert ja/nee)
+
+**Opruimronde wo 2 dec 2026:** alle vragen hieronder (26–29 okt, over het bedrijfsaccount op Instagram) vervallen; dat account is niet meer van mij (besluit Andries 9 nov). Wat nu open staat, staat in `docs/stand/manon.json` onder `vragen`.
 
 - **29 okt — Vr 30 okt leeg laten?** Door om en om schuift T01 van vr 30 okt naar wo 11 nov; morgen gaat er dan niets uit. · *Aanname:* een lege vrijdag is beter dan twee donkere tegels naast elkaar (stijlgids §3); de weggeefactie staat bovenaan tot en met 31 okt. · *Ondertussen:* niets ingepland op vr 30 okt. · *Blokkeert:* nee.
 
