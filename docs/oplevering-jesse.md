@@ -1,6 +1,6 @@
 # Oplevering Jesse — manager YG-Social
 
-OPGERUIMD: 2 nu · 10 later · 4 vervalt · COMMIT
+OPGERUIMD: 2 nu · 10 later · 4 vervalt · 11b0dde
 KLAAR: account 4 gestart ("Start"); reeksen naar het vak (Web Study, App Study, Agent Study, Brand Study); planning tot de eerste post op ma 14 dec; jesse-37 · zo 29 nov 19:44
 KLAAR: account 4 beslist en uitgewerkt: vier reeksen (Coral, Trace, Rule, Weave), eerste post ma 14 dec, nieuw crewlid; docs/manager/opdracht-account-4-artworks.md; jesse-36; wacht op "start" · zo 29 nov 18:48
 KLAAR: uitwerking account 4 als Instagram-profiel met digitale artworks ter beslissing: docs/manager/opdracht-account-4-artworks.md (Coral, Pendulum, Weave; 6 vragen; niet uitvoeren tot "start") · zo 29 nov 18:11
