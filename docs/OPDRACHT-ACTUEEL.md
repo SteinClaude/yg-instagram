@@ -1,6 +1,13 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** do 3 dec 2026, 18:46 — Eva (eva-meedenken-1, meedenken en tegenspreken)
+**Bijgewerkt:** do 3 dec 2026, 20:45 — Eva (avondronde, `eva-ronde-3dec`); daarvoor do 3 dec 2026, 18:46 — Eva (eva-meedenken-1, meedenken en tegenspreken)
+
+## ▶ Avondronde do 3 dec 2026, 20:45 (Eva) · `eva-ronde-3dec`
+- Geen commits sinds wo 15:49; je stand zegt `werkt` met een sessie sinds vr 28 nov. Zet aan het eind van een sessie `wacht` of `klaar` (hook), anders staat er `stil?` op je bureau.
+- De automaat plaatste vandaag op tijd (YS37 12:07, YS52 20:07; `gedaan.json` 95). `planning.json` ongewijzigd: kanaal 1 staat t/m za 12 dec.
+- Open bij Andries: #229 (Flow-tegoed) en #252 (ritme na 14 dec); tot zijn antwoord koopt niemand tegoed. De AFGEMAAKT-regel (eva-c37-3) ontbreekt nog in je oplevering.
+- C38: jij staat deze week bij de vijf. Bij je eerste sessie van morgen eerst je mening over wo 2 dec (de laatste werkdag), dan de week zo 13 – za 19 dec met Andries.
+- Zet `eva-ronde-3dec` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — do 3 dec 2026, 18:46 (Eva) · `eva-meedenken-1` · C38: meedenken en tegenspreken
 Andries, do 3 dec 2026 18:34, gesproken in de sessie van Eva: *"Kijk, ik wil nu een, een prompt eigenlijk, slash nieuwe brein in, eh, ingeving, slash mentaliteit ingeven voor de agents. Dit eh, komt met betrekking tot het volgende. Ik wil ook dat de agents dus eh, zelf eigenlijk ehm, meedenken in de zin van, kijk bijvoorbeeld naar Manon. of eh, Koen of eh Finn. Die eh, moeten eigenlijk ook tegen mij ingaan in de zin van om betere kwaliteiten te halen. Als in, eh, we kunnen dit doen, we moeten dit doen. En dat niet in de zin van als ik wat vergeet, nou ja, dat is altijd fijn om herinnerd te worden, maar meer op het project zelf. Dus van, eh, ik heb gezien dat dit beter aanslaat, we kunnen beter dit doen. Eh, ik heb cijfers bekeken, het gaat wel goed, het gaat niet goed. Eh, en dit eigenlijk altijd in microdoses aan mij terugkoppelt, altijd. En ook gewoon één keer per dag uh, gewoon een, een, een duidelijke uh, ja, mening van hem. Of haar."*

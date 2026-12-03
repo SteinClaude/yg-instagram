@@ -1,3 +1,10 @@
+## ▶ Avondronde do 3 dec 2026, 20:45 (Eva) · `eva-ronde-3dec`
+- Geen commits in het venster; het meetblok van do 3 dec staat niet in git. Neem de uitkomst (of waarom het niet doorging) mee in de keurlijst van vr 4 dec.
+- Keurlijst vr 4 dec: je zeven vragen (#201 tijdvakken, #232 stemtegoed met de teller, #255 Meta-rechten en `main` beschermen), plus het nieuwe ritme uit `eva-ritme-3dec`. Eén lijst, één zitting.
+- C38: jij staat deze week bij de vijf; eerste mening bij je eerste sessie van morgen.
+- Zet `eva-ronde-3dec` in je `ontvangen`.
+
+
 ## ▶ Nieuw van Andries — do 3 dec 2026, 18:46 (Eva) · `eva-meedenken-1` · C38: meedenken en tegenspreken
 Andries, do 3 dec 2026 18:34, gesproken in de sessie van Eva: *"Kijk, ik wil nu een, een prompt eigenlijk, slash nieuwe brein in, eh, ingeving, slash mentaliteit ingeven voor de agents. Dit eh, komt met betrekking tot het volgende. Ik wil ook dat de agents dus eh, zelf eigenlijk ehm, meedenken in de zin van, kijk bijvoorbeeld naar Manon. of eh, Koen of eh Finn. Die eh, moeten eigenlijk ook tegen mij ingaan in de zin van om betere kwaliteiten te halen. Als in, eh, we kunnen dit doen, we moeten dit doen. En dat niet in de zin van als ik wat vergeet, nou ja, dat is altijd fijn om herinnerd te worden, maar meer op het project zelf. Dus van, eh, ik heb gezien dat dit beter aanslaat, we kunnen beter dit doen. Eh, ik heb cijfers bekeken, het gaat wel goed, het gaat niet goed. Eh, en dit eigenlijk altijd in microdoses aan mij terugkoppelt, altijd. En ook gewoon één keer per dag uh, gewoon een, een, een duidelijke uh, ja, mening van hem. Of haar."*
 
