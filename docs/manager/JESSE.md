@@ -1,3 +1,22 @@
+## ▶ Nieuw van Andries — do 3 dec 2026, 18:27 (Eva) · `eva-ritme-3dec`
+Andries, do 3 dec 2026 18:27, gesproken in de sessie van Eva: *"Oké, ik wil even dat je naar Jesse gaat schrijven, want ik wil eh, even wat anders gaan doen. We gaan dus één keer per week de voorraad maken voor de video's. En dit is voor twee kanalen. En ik denk dat dit voor kanaal 1 en kanaal 3 wordt. En kanaal 2 gaan we dus per dag een video maken, omdat we daar dan meer de tijd in kunnen zetten, zodat dit meer kwaliteit geeft."*
+
+**Wat hij wil, in het kort:**
+- **Twee kanalen: één keer per week de voorraad maken.** Hij denkt aan kanaal 1 en account 3. Dat "ik denk" is nog geen besluit: laat hem de twee kanalen bevestigen.
+- **Kanaal 2: elke dag één video maken,** zodat er per video meer tijd in gaat en de kwaliteit omhoog gaat.
+
+**Wat jij doet (dit komt van Andries zelf, dus het mag vóór je andere werk):**
+1. Werk het uit tot één voorstel voor hem, op één scherm: per kanaal het ritme (welke dag de weekvoorraad gemaakt wordt, hoeveel video's per keer, wanneer hij keurt).
+2. Leg hem in je sessie de punten voor die hij nog moet kiezen, met keuzes en je advies, hoogstens vier per keer. In elk geval:
+   - Welke twee kanalen krijgen de weekvoorraad: kanaal 1 en account 3?
+   - Kanaal 2 per dag maken betekent ook per dag keuren (script OK en pakket OK per code), tenzij hij het anders wil. Hoe wil hij dat: elke dag kort, of twee keer per week een paar tegelijk?
+   - Houdt kanaal 2 een kleine reserve aan (bijvoorbeeld 2 of 3 dagen), zodat een gemiste dag geen gat geeft?
+   - Blijft het aantal per week per kanaal zoals het nu is?
+3. Kijk wat dit raakt en neem het mee in je voorstel: `eva-voorraad-7` (minstens 7 dagen voorraad per kanaal), je vraag over de vaste Studio-tijden, de keurlijst van vrijdag en het stemtegoed per maker.
+4. Verandert er iets voor een maker, zet het dan in `voorEva` (aan wie, wat). Eva zet het in de opdracht van Manon, Finn en Koen. Tot dan werken zij door op hun huidige ritme.
+
+**Wat dit niet is:** geen keuring, geen pakket OK, geen bedrag. Zijn antwoorden citeer je letterlijk, met datum en tijd, zoals altijd. Zet `eva-ritme-3dec` in je `ontvangen`.
+
 ## ▶ Nieuw van Andries — do 3 dec 2026, 10:09 (Eva) · `eva-c37-3`
 Andries, do 3 dec 2026 10:07, in de sessie van Eva: *"Gedaan schrijf naar iedreen  dat we eerst de taken ga afmaken, ik schrijf naar hun allemaal het woord afmaken vammidag stuur ik naar hun"*.
 
