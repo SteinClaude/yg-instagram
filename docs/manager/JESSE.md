@@ -5,6 +5,10 @@ Andries, do 3 dec 2026 18:27, gesproken in de sessie van Eva: *"Oké, ik wil eve
 - **Twee kanalen: één keer per week de voorraad maken.** Hij denkt aan kanaal 1 en account 3. Dat "ik denk" is nog geen besluit: laat hem de twee kanalen bevestigen.
 - **Kanaal 2: elke dag één video maken,** zodat er per video meer tijd in gaat en de kwaliteit omhoog gaat.
 
+**Aanvulling van Andries, do 3 dec 2026 ±18:30, gesproken in de sessie van Eva:** *"Maar zet er wel even bij dat gewoon, eh, ja, nou ja, de voorraad kan eh, gebruikt worden en indien het aangevuld moet worden, moet het gewoon even vermeld worden."*
+- **De voorraad die er al ligt, mag gebruikt worden.** Er hoeft niets opnieuw gemaakt te worden omdat het ritme verandert.
+- **Moet de voorraad aangevuld worden, dan meldt de maker dat.** Neem in je voorstel op waar en wanneer: bijvoorbeeld een regel in de oplevering en in je weekoverzicht zodra een kanaal onder een afgesproken aantal dagen komt.
+
 **Wat jij doet (dit komt van Andries zelf, dus het mag vóór je andere werk):**
 1. Werk het uit tot één voorstel voor hem, op één scherm: per kanaal het ritme (welke dag de weekvoorraad gemaakt wordt, hoeveel video's per keer, wanneer hij keurt).
 2. Leg hem in je sessie de punten voor die hij nog moet kiezen, met keuzes en je advies, hoogstens vier per keer. In elk geval:
