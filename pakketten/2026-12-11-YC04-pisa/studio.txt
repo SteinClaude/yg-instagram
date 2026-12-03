@@ -1,5 +1,5 @@
 STUDIO.TXT — YC04 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YC04" van Andries.
+Status: pakket OK en bijschrift OK YC04 (Andries in de sessie van Manon, di 1 dec 2026 20:25: "Beide OK YC04"). Ingepland op vr 11 dec 2026 20:00: YouTube Studio (ingepland di 1 dec 2026 21:36, Studio meldde "Video gepland"), Instagram via de automaat.
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 24 fps, H.264, 38,8 s, vierde zaak van de rechercheurs. Beeld: AI-gegenereerde getekende animatie (Google Flow, Omni 1.2 Flash), verzonnen personages, bouwers en ingenieurs, niemand herkenbaar. Stem: ElevenLabs, Lily (Engels). Eigen geluidseffecten (whoosh, klap) en het geluid uit de clips; geen muziek. Ingesproken tekst: bron/stem.txt

@@ -1,6 +1,6 @@
 # Schema kanaal 1 (YouTube en Instagram)
 
-Bijgewerkt: wo 2 dec 2026, 15:49 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
+Bijgewerkt: do 3 dec 2026, 20:28 (Manon). Wat er staat, is ingepland. Wat nog wacht, staat erbij.
 
 ## Wat er is afgesproken
 
@@ -34,9 +34,17 @@ Bijgewerkt: wo 2 dec 2026, 15:49 (Manon). Wat er staat, is ingepland. Wat nog wa
 | do 10 dec | — | YS57 · Why does the moon look bigger near the horizon? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:24–21:36; *"Beide OK YS57"*, di 1 dec ±11:42). |
 | vr 11 dec | — | YC04 · Why does the Leaning Tower of Pisa lean? (rechercheurs) | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±21:36; Instagram automaat 9c64260; "Beide OK YC04", di 1 dec 20:25). |
 | za 12 dec | — | YS58 · Why do zebras have stripes? | YouTube en Instagram ingepland, 20:00 (Studio di 1 dec ±22:29; Instagram automaat 8e103e0; "Beide OK YS58", di 1 dec 22:25). |
+| zo 13 dec | — | Why is Santa red? | In de maak: bronnen, dan proefversie (onderwerpen: "Mix, 3 kerst + 4", Andries do 3 dec ±20:27). |
+| ma 14 dec | — | Why do snowflakes have six arms? | In de maak: bronnen, dan proefversie (onderwerpen: "Mix, 3 kerst + 4", Andries do 3 dec ±20:27). |
+| di 15 dec | — | Why do your fingers wrinkle in water? (duo in plaats van YC) | In de maak: bronnen, dan proefversie (onderwerpen: "Mix, 3 kerst + 4", Andries do 3 dec ±20:27). |
+| wo 16 dec | — | Why does Rudolph have a red nose? | In de maak: bronnen, dan proefversie (onderwerpen: "Mix, 3 kerst + 4", Andries do 3 dec ±20:27). |
+| do 17 dec | — | Why is the sea salty? | In de maak: bronnen, dan proefversie (onderwerpen: "Mix, 3 kerst + 4", Andries do 3 dec ±20:27). |
+| vr 18 dec | — | Why do we write "Xmas"? (duo in plaats van YC) | In de maak: bronnen, dan proefversie (onderwerpen: "Mix, 3 kerst + 4", Andries do 3 dec ±20:27). |
+| za 19 dec | — | Why is the sky blue? | In de maak: bronnen, dan proefversie (onderwerpen: "Mix, 3 kerst + 4", Andries do 3 dec ±20:27). |
 
 ## Let op
 
 - **De automaat start sinds zo 29 nov op vaste tijden: 12:05, 16:05 en 20:05** (een geplande taak van Eva; de klok van GitHub blijft als reserve). Een Reel van 20:00 gaat dus binnen een paar minuten uit (`eva-automaat-8`, Andries zo 29 nov 12:00).
   - Daarvoor startte GitHub hem soms uren te laat (za 28 nov: YS48 pas om 21:46; `V-manon-automaat-laat`). Dat is hiermee opgelost.
-- **De rechercheurs (YC) wachten op Flow-tegoed.** Het tegoed is op tot 24 dec. Voor di 15, vr 18 en di 22 dec is een besluit van Andries nodig (vraag in `docs/stand/manon.json`).
+- **Geen rechercheurs (YC) tot 24 dec.** Het Flow-tegoed is op tot 24 dec; Andries do 3 dec ±20:27: "YC overslaan tot 24 dec (Recommended)". Di 15, vr 18 en di 22 dec komt er een duo-short.
+- **1 video per dag om 20:00 blijft.** Het ritme van drie per dag (ma 16 nov) vervalt; Andries do 3 dec ±20:27: "Laten vervallen (Recommended)".

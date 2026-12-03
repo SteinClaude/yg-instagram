@@ -1,5 +1,5 @@
 STUDIO.TXT — YC03 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YC03" van Andries.
+Status: pakket OK en bijschrift OK YC03 (Andries in de sessie van Manon, ma 30 nov 2026 10:07: "Beide OK YC03"). Ingepland op di 8 dec 2026 20:00: YouTube Studio (ingepland di 1 dec 2026 21:29, Studio meldde "Video gepland"), Instagram via de automaat.
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 24 fps, H.264, 35,7 s, derde zaak van de rechercheurs. Beeld: AI-gegenereerde getekende animatie (Google Flow, Omni 1.2 Flash), verzonnen personages, de dief alleen van achteren; het schilderij zelf als foto (Leonardo da Vinci, Mona Lisa, publiek domein, Wikimedia Commons). Stem: ElevenLabs, Lily (Engels). Eigen geluidseffecten (whoosh, klap); geen muziek. Ingesproken tekst: bron/stem.txt

@@ -327,6 +327,9 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- do 3 dec 2026 ±20:27, in de sessie, na "afmaken", op "Ritme na 14 dec: […] Laten we de drie per dag vervallen?" (keuzes: Laten vervallen; Houden): "Laten vervallen (Recommended)". Het ritme van ma 16 nov (12:00 short, 16:00 video YL, 20:00 short) vervalt; kanaal 1 houdt 1 video per dag om 20:00, gelijk op YouTube en Instagram. Opruimronde punt 10: afgesloten.
+- do 3 dec 2026 ±20:27, in de sessie, op "Het Flow-tegoed is op tot 24 dec. De rechercheurs (YC) staan op di en vr; voor di 15, vr 18 en di 22 dec zijn nieuwe clips nodig […]. Hoe doen we dat?" (keuzes: YC overslaan tot 24 dec; Ik koop zelf tegoed bij; YC met oude clips): "YC overslaan tot 24 dec (Recommended)". Di 15, vr 18 en di 22 dec komt er een duo-short (YS); niets gekocht. Kantoor #229 en opruimronde punt 2: afgesloten.
+- do 3 dec 2026 ±20:27, in de sessie, op "Week zo 13 t/m za 19 dec (7 video's om 20:00, YouTube en Instagram gelijk): welke onderwerpen?" (keuzes: Mix, 3 kerst + 4; Hele week kerst; Geen kerst): "Mix, 3 kerst + 4 (Recommended)". Onderwerpen: zo 13 Santa rood, ma 14 sneeuwvlokken zes armen, di 15 rimpelvingers, wo 16 Rudolph, do 17 zoute zee, vr 18 "Xmas", za 19 blauwe lucht. Per video eerst bronnen, dan proefversie.
 - di 1 dec 2026 22:25, in de sessie, op "Keur je pakket en bijschrift van YS58?": "Beide OK YS58". Pakket OK en bijschrift OK YS58; inplannen op Instagram en YouTube (za 12 dec 20:00).
 - di 1 dec 2026 22:22, in de sessie, op "Is de proefversie van YS58 goed?": "Goed, maak af". Uitvoering: pakket YS58 afmaken en "Beide OK YS58" vragen.
 - di 1 dec 2026 21:59, in de sessie, op het plan en de haak van YS58: "A, vliegen crashen (Recommended)". Op de vraag over het Flow-tegoed (YC voor de week van 13 dec): geen keuze ("[No preference]"); blijft open.

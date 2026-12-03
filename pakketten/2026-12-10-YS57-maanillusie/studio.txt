@@ -1,5 +1,5 @@
 STUDIO.TXT — YS57 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS57" van Andries.
+Status: pakket OK en bijschrift OK YS57 (Andries in de sessie van Manon, di 1 dec 2026 11:42: "Beide OK YS57"). Ingepland op do 10 dec 2026 20:00: YouTube Studio (ingepland di 1 dec 2026 21:33, Studio meldde "Video gepland"), Instagram via de automaat.
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 30 fps, H.264, 39,5 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt

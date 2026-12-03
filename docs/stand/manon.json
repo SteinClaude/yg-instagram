@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-02T15:49:00+01:00",
+  "tijd": "2026-12-03T20:28:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
-    "sinds": "2026-11-28T19:43:00+01:00"
+    "sinds": "2026-12-03T18:33:00+01:00"
   },
   "status": "werkt",
   "af": [
+    "2026-12-03T20:28:00+01:00 Afmaken (eva-c37-3): drie vragen aan Andries gebundeld en beantwoord (±20:27): week 13–19 dec \"Mix, 3 kerst + 4\", Flow \"YC overslaan tot 24 dec\", ritme \"Laten vervallen\". Schema kanaal 1 met de week 13–19 dec. studio.txt van YS54, YS55, YC03, YS56, YS57, YC04 en YS58 rechtgezet (stond nog \"NIET ingepland\"; eva-ronde-2dec).",
     "2026-12-02T15:49:00+01:00 Opruimronde nu-punten 3–5: .gitignore houdt video.mp4 en instagram/reel.mp4 van nieuwe YS- en YC-pakketten buiten git (akkoord Eva di 1 dec), YS58 daaruit gehaald (blijft op de pc; de automaat gebruikt beeld/kanaal-1/YS58.mp4); .gitignore met .env, .env.*, *.pem, *.key (C35 regel 2); schema kanaal 1: automaat op vaste tijden en YC wacht op Flow-tegoed.",
     "2026-12-02T15:48:00+01:00 Opruimronde (eva-c37, eva-c37-2): 19 open punten nagelopen: 5 nu, 7 later, 7 vervalt; per punt wat, waarom, hoe en wacht op in docs/oplevering-manon.md (\"Opruimronde wo 2 dec 2026\"). Stand opgeschoond: afgehandelde meldingen uit voorEva, af en buitenGit vanaf 28 nov (ouder staat in git).",
     "2026-12-01T22:29:00+01:00 YS58 ingepland: Instagram via de automaat (8e103e0) en YouTube in Studio, beide za 12 dec 2026 20:00. De hele week zo 6 t/m za 12 dec staat nu op YouTube en Instagram, elke dag 20:00.",
@@ -113,33 +114,23 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Punt 1 en 2 van de opruimronde: de week zo 13 t/m za 19 dec met Andries (onderwerpen, haak, Flow-tegoed voor de YC van di 15 en vr 18 dec).",
-  "volgende": "Week zo 13 t/m za 19 dec: onderwerpen en haak met Andries, dan proefversies en pakketten (7 video's om 20:00, YouTube en Instagram gelijk). Later: weekanalyse ma 7 dec (cijfers via Eva) en daarna vastzetten op Instagram (Andries op zijn telefoon); week 14 dec logo YK02, ritme na 14 dec en TikTok/Snapchat (Jesse); week 28 dec Wonderwick in de YC-reeks.",
+  "bezig": "Afmaken (eva-c37-3): punten van Koen nakijken (koen-54 AI-label, koen-56 codes account-3), daarna de week 13–19 dec: bronnen en proefversie per video, te beginnen met zo 13 dec (Santa rood).",
+  "volgende": "Week zo 13 t/m za 19 dec: per video bronnen → proefversie → \"Goed, maak af\" → pakket → \"Beide OK <code>\" → automaat en Studio. Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); week 28 dec Wonderwick.",
   "kanNietVerder": null,
-  "vragen": [
+  "vragen": [],
+  "buitenGit": [
     {
-      "vraag": "Het Flow-tegoed is op tot 24 dec 2026. De rechercheurs (YC) staan op di en vr; voor di 15, vr 18 en di 22 dec zijn nieuwe clips nodig (4 à 5 per video). Hoe?",
-      "aan": "andries",
-      "keuzes": [
-        "YC overslaan tot 24 dec, die dagen een duo-short (YS)",
-        "Andries koopt zelf tegoed bij",
-        "YC maken met oude clips zonder rechercheurs"
-      ],
-      "advies": "YC overslaan tot 24 dec, die dagen een duo-short: geen kosten en de regel blijft heel (rechercheurs op de plek).",
-      "blokkeert": false
+      "tijd": "2026-12-03T20:27:00+01:00",
+      "wat": "Andries in de sessie, op drie gebundelde vragen (na \"afmaken\"): week 13–19 dec \"Mix, 3 kerst + 4 (Recommended)\"; Flow-tegoed \"YC overslaan tot 24 dec (Recommended)\"; ritme na 14 dec \"Laten vervallen (Recommended)\".",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
     },
     {
-      "vraag": "Ritme kanaal 1 na 14 dec. Op ma 16 nov koos je drie per dag (12:00 short, 16:00 video van 65–90 s, 20:00 short), tot 14 dec rustiger. Nu gaat er 1 per dag uit om 20:00, gelijk op YouTube en Instagram. Laten we de drie per dag vervallen?",
-      "aan": "andries",
-      "keuzes": [
-        "Laten vervallen",
-        "Houden"
-      ],
-      "advies": "Laten vervallen: 1 per dag om 20:00 blijft. Elke video krijgt nu een proefversie en jouw keuring; drie per dag zijn 21 keuringen per week. Meer pas als de weekanalyse daar reden voor geeft.",
-      "blokkeert": false
-    }
-  ],
-  "buitenGit": [
+      "tijd": "2026-12-03T18:33:00+01:00",
+      "wat": "Andries in de sessie: \"afmaken\" (het woord uit eva-c37-3: open punten onder nu afmaken, niets nieuws).",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
     "2026-12-01T22:29:00+01:00 YouTube Studio, kanaal 1 (nagekeken: rood vraagteken, kanaal-id van kanaal 1): YS58 geüpload (video-upload.mp4) met titel, beschrijving, tags, taal Engels, categorie Educatief, niet voor kinderen, geen betaalde promotie, AI-label ja, en ingepland op za 12 dec 2026 20:00; Studio meldde \"Video gepland\" (openbaar op 12 december 2026 om 20:00). Tabblad daarna gesloten.",
     "2026-12-01T22:25:00+01:00 Andries in de sessie, op \"Keur je pakket en bijschrift van YS58?\" (knoppen: Beide OK YS58; Aanpassen): \"Beide OK YS58\" → pakket OK en bijschrift OK YS58 (keuring.json, via sessie). YouTube Studio nu, buiten het tijdvak, valt onder zijn besluit van 20:30 (\"laten we de planing afmaken\").",
     "2026-12-01T22:22:00+01:00 Andries in de sessie, op \"Is de proefversie van YS58 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Goed, maak af\".",
@@ -232,27 +223,27 @@
   ],
   "voorEva": [
     {
-      "id": "V-manon-opruimronde",
-      "aan": "eva",
-      "wat": "Opruimronde wo 2 dec staat in docs/oplevering-manon.md (\"Opruimronde wo 2 dec 2026\"): 5 nu, 7 later, 7 vervalt. Mijn voorEva is opgeschoond: 33 oude meldingen eruit (door jou gezien of klaar; ze staan in de geschiedenis van git). Open blijven alleen de punten hieronder."
-    },
-    {
-      "id": "V-manon-weekcijfers",
-      "aan": "eva",
-      "wat": "Weekanalyse ma 7 dec (groeipad): graag vóór ma 7 dec de cijfers per short van zo 16 nov t/m zo 6 dec (code, platform, weergaven, bleef kijken, kijkpercentage, nieuwe abonnees), YouTube en Instagram (Kantoor #177). De gemiste analyses van 23 en 30 nov neem ik daarin mee."
-    },
-    {
-      "id": "V-manon-claude-md",
-      "aan": "eva",
-      "wat": "Mijn CLAUDE.md loopt achter op besluiten van Andries: (1) watermerk kanaal en YG Digital in elke video (zo 15 nov ±12:50; nu staat er nog \"YG Digital alleen in de bio, nooit in de video\"); (2) stijl 3: het duo Vraagteken en Peertje met ElevenLabs-stemmen (stijl OK za 14 nov ±20:43); (3) reeks YC (de rechercheurs) op kanaal 1, afwisselend met het duo (wo 25 nov ±17:12; stijl OK YC za 28 nov ±21:57); (4) Flow in zijn Chrome mag ik bedienen, met voorwaarden (wo 25 nov ±10:24, uitzondering op geen browser-automatisering); (5) YH is gestopt (za 7 nov 16:51), maar staat er nog als tweede reeks; (6) Instagram kanaal 1 via de automaat (inplannen.cjs), niet alleen het bedrijfsaccount. Graag bijwerken als je dat nodig vindt."
-    },
-    {
-      "id": "V-manon-video-git-gedaan",
-      "aan": "eva",
-      "wat": "V-manon-video-git uitgevoerd: .gitignore houdt video.mp4 en instagram/reel.mp4 van nieuwe YS- en YC-pakketten buiten git. YS58 kwam er na je akkoord nog in; nu uit git gehaald (bestanden blijven op de pc). Wat t/m YC04 in git stond, blijft staan. Open: leest het YG-Social-paneel video.mp4 voor de keuring? Zo ja, dan mist het die vanaf het volgende pakket; video-upload.mp4 (dezelfde video, kleiner) staat wel in git."
+      "id": "V-manon-besluiten-3dec",
+      "aan": "eva, jesse",
+      "wat": "Andries do 3 dec ±20:27 in mijn sessie: Flow \"YC overslaan tot 24 dec (Recommended)\" (#229 afgesloten; di 15, vr 18 en di 22 dec een duo-short) en ritme na 14 dec \"Laten vervallen (Recommended)\" (#252 afgesloten; kanaal 1 blijft 1 per dag om 20:00). Voor Jesse (jesse-40): week 13–19 dec \"Mix, 3 kerst + 4 (Recommended)\", zie docs/schema-kanaal-1.md."
     }
   ],
   "ontvangen": [
+    {
+      "id": "H-finn-16",
+      "van": "Finn via Eva",
+      "stand": "gelezen: de meetingsessie van kanaal 1 doe ik zelf, elke zondag; Jesse levert de cijfertabel"
+    },
+    {
+      "id": "eva-ronde-2dec",
+      "van": "Eva",
+      "stand": "gelezen; studio.txt YS54–YS58 rechtgezet; Flow en ritme beantwoord door Andries (±20:27); koen-54 en koen-56 nakijken en melden; jesse-40 is de week 13–19 dec"
+    },
+    {
+      "id": "eva-c37-3",
+      "van": "Eva",
+      "stand": "\"afmaken\" ontvangen do 3 dec ±18:33; nu-punten worden afgemaakt, AFGEMAAKT-regel volgt"
+    },
     {
       "id": "eva-c37-2",
       "van": "Eva",
