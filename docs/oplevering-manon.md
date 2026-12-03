@@ -1,3 +1,9 @@
+AFGEMAAKT: 7 af · 0 wacht op Andries · 1 blijft open (punt 1, de week zo 13 t/m za 19 dec: 7 video's, elk met proefversie en keuring; onderwerpen gekozen, eerste video in de maak) · (commit volgt)
+KLAAR: koen-54 (AI-label op Instagram: API kan het sinds 22 jun 2026, is_ai_generated; automaat stuurt het nog niet) en koen-56 (account-3 accepteert alleen G-codes) nagekeken en gemeld in voorEva V-manon-koen-61; niets gewijzigd · (commit volgt)
+KLAAR: studio.txt van YS54, YS55, YC03, YS56, YS57, YC04 en YS58 rechtgezet (stond nog "NIET ingepland"; eva-ronde-2dec) · ffeb89f
+KLAAR: opruimronde punt 10, ritme na 14 dec: Andries "Laten vervallen (Recommended)" (do 3 dec ±20:27); 1 per dag om 20:00 blijft · ffeb89f
+KLAAR: opruimronde punt 2, Flow-tegoed: Andries "YC overslaan tot 24 dec (Recommended)" (do 3 dec ±20:27); di 15, vr 18 en di 22 dec een duo-short · ffeb89f
+KLAAR: week zo 13 t/m za 19 dec, onderwerpen: Andries "Mix, 3 kerst + 4 (Recommended)" (do 3 dec ±20:27); schema kanaal 1 bijgewerkt · ffeb89f
 OPGERUIMD: 5 nu · 7 later · 7 vervalt · f8f3bfd
 KLAAR: opruimronde nu-punten 3–5: video.mp4 en reel.mp4 van nieuwe YS- en YC-pakketten buiten git (YS58 eruit gehaald), .gitignore met .env, .env.*, *.pem, *.key (C35), schema kanaal 1 bijgewerkt · wo 2 dec 15:49
 KLAAR: YS58 op YouTube (Studio) en Instagram (automaat, 8e103e0) ingepland voor za 12 dec 20:00; de week zo 6 t/m za 12 dec staat helemaal klaar · di 1 dec 22:29

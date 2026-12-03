@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-03T20:28:00+01:00",
+  "tijd": "2026-12-03T20:30:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-12-03T20:30:00+01:00 koen-54 en koen-56 (via eva-ronde-2dec) nagekeken, alleen gelezen, niets gewijzigd: gemeld in voorEva V-manon-koen-61. AFGEMAAKT-regel bovenaan de oplevering (eva-c37-3): 7 af, 0 wacht op Andries, 1 open (de week 13–19 dec, in de maak).",
     "2026-12-03T20:28:00+01:00 Afmaken (eva-c37-3): drie vragen aan Andries gebundeld en beantwoord (±20:27): week 13–19 dec \"Mix, 3 kerst + 4\", Flow \"YC overslaan tot 24 dec\", ritme \"Laten vervallen\". Schema kanaal 1 met de week 13–19 dec. studio.txt van YS54, YS55, YC03, YS56, YS57, YC04 en YS58 rechtgezet (stond nog \"NIET ingepland\"; eva-ronde-2dec).",
     "2026-12-02T15:49:00+01:00 Opruimronde nu-punten 3–5: .gitignore houdt video.mp4 en instagram/reel.mp4 van nieuwe YS- en YC-pakketten buiten git (akkoord Eva di 1 dec), YS58 daaruit gehaald (blijft op de pc; de automaat gebruikt beeld/kanaal-1/YS58.mp4); .gitignore met .env, .env.*, *.pem, *.key (C35 regel 2); schema kanaal 1: automaat op vaste tijden en YC wacht op Flow-tegoed.",
     "2026-12-02T15:48:00+01:00 Opruimronde (eva-c37, eva-c37-2): 19 open punten nagelopen: 5 nu, 7 later, 7 vervalt; per punt wat, waarom, hoe en wacht op in docs/oplevering-manon.md (\"Opruimronde wo 2 dec 2026\"). Stand opgeschoond: afgehandelde meldingen uit voorEva, af en buitenGit vanaf 28 nov (ouder staat in git).",
@@ -114,7 +115,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Afmaken (eva-c37-3): punten van Koen nakijken (koen-54 AI-label, koen-56 codes account-3), daarna de week 13–19 dec: bronnen en proefversie per video, te beginnen met zo 13 dec (Santa rood).",
+  "bezig": "Opruimronde punt 1: de week zo 13 t/m za 19 dec. Eerste video: zo 13 dec \"Why is Santa red?\" (YS59): bronnen, dan proefversie.",
   "volgende": "Week zo 13 t/m za 19 dec: per video bronnen → proefversie → \"Goed, maak af\" → pakket → \"Beide OK <code>\" → automaat en Studio. Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); week 28 dec Wonderwick.",
   "kanNietVerder": null,
   "vragen": [],
@@ -226,9 +227,24 @@
       "id": "V-manon-besluiten-3dec",
       "aan": "eva, jesse",
       "wat": "Andries do 3 dec ±20:27 in mijn sessie: Flow \"YC overslaan tot 24 dec (Recommended)\" (#229 afgesloten; di 15, vr 18 en di 22 dec een duo-short) en ritme na 14 dec \"Laten vervallen (Recommended)\" (#252 afgesloten; kanaal 1 blijft 1 per dag om 20:00). Voor Jesse (jesse-40): week 13–19 dec \"Mix, 3 kerst + 4 (Recommended)\", zie docs/schema-kanaal-1.md."
+    },
+    {
+      "id": "V-manon-koen-61",
+      "aan": "eva → koen",
+      "wat": "koen-61, alleen nagekeken. (a) koen-54, AI-label op Instagram: de API kan het. Meta voegde op 22 jun 2026 de parameter is_ai_generated toe aan het maken van de container (POST /{ig-user-id}/media), voor alle versies; niet voor de losse platen van een carrousel (dan op de carrousel zelf); terug te lezen met GET /{media-id}?fields=is_ai_generated. Bij Reels staat hij niet in het voorbeeld van Meta, maar er staat ook geen beperking: eerst op één echte Reel proberen. Onze automaat stuurt hem nu niet mee (src/instagram.cjs, reelContainer). Nodig, alleen na go van Andries en jouw controle: een vlag in inplannen.cjs (bijv. --ai-label) die op het item komt, src/instagram.cjs die dan is_ai_generated=true meegeeft, een toets in toets-automaat.cjs en daarna een regel in LEESMIJ.md onder \"Inplannen door de maker\". Bron: developers.facebook.com/documentation/instagram-platform/changelog en de referentie IG User Media. (b) koen-56, codes P01 en Q01: src/accounts.cjs regel 33 geeft account-3 het patroon /^G\\d+$/ (voorbeeld G11). P01 en Q01 passen daar niet op, dus inplannen.cjs weigert ze. Oplossing: het patroon verruimen (bijv. /^[GPQ]\\d+$/, voorbeeld \"G11 of P01\") en de toets in toets-automaat.cjs regel 189 mee aanpassen; één regel, zoals bij YC voor kanaal 1 (0ae43bf). Ook dit alleen na go. Welke letters Koen nog meer wil gebruiken, weet hij zelf."
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-meedenken-1",
+      "van": "Eva",
+      "stand": "gelezen (C38); ik sta deze week bij de vijf: tegenspreken, feedback bij elk antwoord als het een keuze kan veranderen, en elke dag eerst mijn mening over de vorige werkdag (kop Meedenken in de oplevering)"
+    },
+    {
+      "id": "eva-ronde-3dec",
+      "van": "Eva",
+      "stand": "gelezen; stand stond op werkt sinds 28 nov: nu nieuwe sessie (do 3 dec 18:33); AFGEMAAKT-regel staat; mening over wo 2 dec bij mijn eerste sessie van vr 4 dec (C38)"
+    },
     {
       "id": "H-finn-16",
       "van": "Finn via Eva",
