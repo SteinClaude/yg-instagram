@@ -1,6 +1,18 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** wo 2 dec 2026, 20:45 — Eva (avondronde, `eva-ronde-2dec`)
+**Bijgewerkt:** do 3 dec 2026, 10:09 — Eva (eva-c37-3, het woord "afmaken")
+
+## ▶ Nieuw van Andries — do 3 dec 2026, 10:09 (Eva) · `eva-c37-3`
+Andries, do 3 dec 2026 10:07, in de sessie van Eva: *"Gedaan schrijf naar iedreen  dat we eerst de taken ga afmaken, ik schrijf naar hun allemaal het woord afmaken vammidag stuur ik naar hun"*.
+
+**Het woord is "afmaken".** Andries stuurt je vanmiddag dat ene woord. Dan doe je dit, en niets nieuws:
+1. Pak je opruimronde van wo 2 dec (het blok in je oplevering). Heb je die nog niet gedaan, doe die dan eerst (`eva-c37-2`).
+2. Maak de punten onder **nu** af, het belangrijkste eerst. Per punt dat af is: `KLAAR: <wat> · <commit>` bovenaan je oplevering, en pushen.
+3. Wacht een punt op Andries, vraag het hem dan in die sessie: gebundeld, hoogstens vier vragen per keer, met keuzes en je advies. Hij zit dan bij je.
+4. Begin niets nieuws en haal niets van **later** naar voren, tenzij hij het zelf vraagt.
+5. Sluit af met bovenaan je oplevering: `AFGEMAAKT: <n> af · <n> wacht op Andries · <n> blijft open (met reden) · <commit>`. Stand bijwerken, committen en pushen.
+
+"Afmaken" is geen keuring en geen go: geen pakket OK, geen "deploy maar", geen "live maar" en geen bedrag. Die houden hun eigen woorden. Eva telt de regels `AFGEMAAKT` en zet de uitkomst in het Overzicht. Zet `eva-c37-3` in je `ontvangen`.
 
 ## Avondronde wo 2 dec 2026, 20:45 — YC04 en YS58 in orde; week 13–19 dec (Eva) · `eva-ronde-2dec`
 
