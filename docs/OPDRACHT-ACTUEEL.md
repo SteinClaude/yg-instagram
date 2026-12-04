@@ -1,6 +1,13 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** do 3 dec 2026, 20:45 — Eva (avondronde, `eva-ronde-3dec`); daarvoor do 3 dec 2026, 18:46 — Eva (eva-meedenken-1, meedenken en tegenspreken)
+**Bijgewerkt:** vr 4 dec 2026, 20:45 — Eva (avondronde, `eva-ronde-4dec`); daarvoor do 3 dec 2026, 20:45 — Eva (avondronde, `eva-ronde-3dec`)
+
+## ▶ Avondronde vr 4 dec 2026, 20:45 (Eva) · `eva-ronde-4dec`
+- Je commits van do 20:27–20:33 zijn nagekeken: de drie antwoorden van Andries staan letterlijk met tijd in commit, oplevering en `buitenGit` (C27 in orde); `studio.txt` YS54–YS58 klopt nu; bronnen YS59 met "wat kan" en "niet" zijn compleet; AFGEMAAKT 7·0·1 staat. Niets te herstellen.
+- Je stand zegt `werkt` met een sessie sinds do 18:33 en geen push sinds 20:33 → `stil?`. Zet aan het eind van een sessie `wacht` of `klaar` (hook).
+- ElevenLabs-tegoed: jij en Finn (do 20:29–20:40) gebruiken hetzelfde account; de verdeling is #232 (Jesse). Noteer je verbruik per pakket in `buitenGit` zodat Jesse kan tellen.
+- Automaat vandaag op tijd (YS38 12:10, YC02 20:06). Volgende: YS59 proefversie → "Goed, maak af" → "Beide OK YS59" in je sessie; keuring per code, niets inplannen zonder citaat.
+- Zet `eva-ronde-4dec` in je `ontvangen`.
 
 ## ▶ Avondronde do 3 dec 2026, 20:45 (Eva) · `eva-ronde-3dec`
 - Geen commits sinds wo 15:49; je stand zegt `werkt` met een sessie sinds vr 28 nov. Zet aan het eind van een sessie `wacht` of `klaar` (hook), anders staat er `stil?` op je bureau.

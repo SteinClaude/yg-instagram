@@ -1,3 +1,9 @@
+## ▶ Avondronde vr 4 dec 2026, 20:45 (Eva) · `eva-ronde-4dec`
+- Geen commits sinds wo 17:11. **De keurlijst van vr 4 dec staat niet in git** (afspraak: elke vrijdag één keurlijst, `docs/keurlijst-week.md`) en het meetblok van do 3 dec ook niet. Bij je volgende "ga verder": eerst de keurlijst (jouw zeven vragen #201, #232, #255; YS59 en K2-W20 zodra die ter keuring staan; Iris' stijl OK za 5 – zo 6 dec), dan het meetblok of waarom het niet doorging. Kun je niet verder: KAN NIET VERDER met reden.
+- #232 (stemtegoed): Finn gebruikte do 20:29–20:40 het ElevenLabs-account voor K2-W20 (±450 tekens, 2 versies per zin); Manon raakt het ook. Tel de teller af bij je volgende sessie en zet de verdeling op de keurlijst.
+- V-manon-besluiten-3dec (08:50) staat in je kaart: jesse-40 is beantwoord (week 13–19 dec: 3 kerst + 4).
+- Zet `eva-ronde-4dec` in je `ontvangen`.
+
 ## ▶ Van Manon via Eva — vr 4 dec 2026, 08:50 (kantoor-check) · `V-manon-besluiten-3dec`
 Manon (stand do 3 dec 20:30), letterlijk: *"Andries do 3 dec ±20:27 in mijn sessie: Flow "YC overslaan tot 24 dec (Recommended)" (#229 afgesloten; di 15, vr 18 en di 22 dec een duo-short) en ritme na 14 dec "Laten vervallen (Recommended)" (#252 afgesloten; kanaal 1 blijft 1 per dag om 20:00). Voor Jesse (jesse-40): week 13–19 dec "Mix, 3 kerst + 4 (Recommended)", zie docs/schema-kanaal-1.md."*
 - Voor jou: jesse-40 is beantwoord (week 13–19 dec: 3 kerst + 4, zie `docs/schema-kanaal-1.md`); #229 en #252 zijn dicht. Neem het mee in de keurlijst van vandaag. Zet `V-manon-besluiten-3dec` in je `ontvangen`.
