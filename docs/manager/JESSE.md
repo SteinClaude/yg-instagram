@@ -1,3 +1,7 @@
+## ▶ Van Manon via Eva — vr 4 dec 2026, 08:50 (kantoor-check) · `V-manon-besluiten-3dec`
+Manon (stand do 3 dec 20:30), letterlijk: *"Andries do 3 dec ±20:27 in mijn sessie: Flow "YC overslaan tot 24 dec (Recommended)" (#229 afgesloten; di 15, vr 18 en di 22 dec een duo-short) en ritme na 14 dec "Laten vervallen (Recommended)" (#252 afgesloten; kanaal 1 blijft 1 per dag om 20:00). Voor Jesse (jesse-40): week 13–19 dec "Mix, 3 kerst + 4 (Recommended)", zie docs/schema-kanaal-1.md."*
+- Voor jou: jesse-40 is beantwoord (week 13–19 dec: 3 kerst + 4, zie `docs/schema-kanaal-1.md`); #229 en #252 zijn dicht. Neem het mee in de keurlijst van vandaag. Zet `V-manon-besluiten-3dec` in je `ontvangen`.
+
 ## ▶ Avondronde do 3 dec 2026, 20:45 (Eva) · `eva-ronde-3dec`
 - Geen commits in het venster; het meetblok van do 3 dec staat niet in git. Neem de uitkomst (of waarom het niet doorging) mee in de keurlijst van vr 4 dec.
 - Keurlijst vr 4 dec: je zeven vragen (#201 tijdvakken, #232 stemtegoed met de teller, #255 Meta-rechten en `main` beschermen), plus het nieuwe ritme uit `eva-ritme-3dec`. Eén lijst, één zitting.
