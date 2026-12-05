@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why does Rudolph have a red nose?
+2. [antwoord, Liam] Because a store needed a Christmas giveaway!
+3. [vraag, Laura] A store made Rudolph?
+4. [antwoord, Liam] In 1939, Montgomery Ward in Chicago wanted its own free booklet for kids.
+5. [antwoord, Liam] Copywriter Robert May wrote it. He almost called the reindeer Rollo or Reginald!
+6. [vraag, Laura] But why a red nose?
+7. [antwoord, Liam] May watched fog from his office window. A bright nose could guide the way!
+8. [antwoord, Liam] So in the story, Rudolph's nose guides Santa's sleigh.
+9. [vraag, Laura] Did the store love it?
+10. [antwoord, Liam] Not at first! A red nose made people think of drinking.
+11. [antwoord, Liam] But sketches changed their minds, and they gave away 2.4 million copies!
+12. [antwoord, Liam] In 1949, Gene Autry's recording made him a star. All thanks to fog!
