@@ -1,0 +1,16 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] Coca-Cola didn't make Santa red!
+2. [vraag, Laura] What? Everyone says they did!
+3. [antwoord, Liam] In 1931, Coca-Cola ads showed a warm, jolly Santa in red.
+4. [vraag, Laura] So they did make him red!
+5. [antwoord, Liam] Nope. In the 1830s, a painter already showed Saint Nicholas in red.
+6. [antwoord, Liam] And over 150 years ago, a cartoonist drew Santa in a red suit.
+7. [vraag, Laura] So Santa was always red?
+8. [antwoord, Liam] Not always. For years he came in all kinds of colors and sizes.
+9. [antwoord, Liam] By the late 1920s, artists had settled on red with white fur.
+10. [vraag, Laura] And then came Coca-Cola?
+11. [antwoord, Liam] Yes! Red was already standard, and it matched their ads.
+12. [antwoord, Liam] Even Coca-Cola says it didn't create Santa. It helped shape him.
+13. [vraag, Laura] So who made Santa red?
+14. [antwoord, Liam] Not Coke. Santa was red first!
