@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is the sea salty?
+2. [antwoord, Liam] Because rain breaks down rocks!
+3. [vraag, Laura] Rocks? How?
+4. [antwoord, Liam] Rain is slightly acidic. It wears away rocks and frees tiny bits of salt.
+5. [antwoord, Liam] Rivers carry that salt to the sea: about four billion tons every year!
+6. [vraag, Laura] Then why aren't rivers salty?
+7. [antwoord, Liam] There's only a tiny bit of salt in them, and rain keeps refilling them.
+8. [antwoord, Liam] But when seawater evaporates, the salt stays behind.
+9. [vraag, Laura] Is that the only source?
+10. [antwoord, Liam] No! Vents and volcanoes on the seafloor add salt too.
+11. [antwoord, Liam] By some estimates, the sea's salt would cover all land over 500 feet deep!
+12. [antwoord, Liam] So the sea is salty because rain breaks down rocks!
