@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-12-05T18:05:00+01:00",
+  "tijd": "2026-12-05T18:30:00+01:00",
   "sessie": {
     "plek": "pc",
     "sinds": "2026-12-05T18:05:00+01:00"
   },
   "status": "wacht",
   "af": [
+    "2026-12-05T18:30:00+01:00 Antwoord op eva-agenda-1 (meedenken over de Agenda) in docs/manager/antwoord-eva-agenda-1-jesse.md",
     "2026-12-05T18:05:00+01:00 Voorstel nieuw ritme YG-Social (eva-ritme-3dec) in docs/manager/ritme-yg-social.md; de vier keuzes aan Andries voorgelegd",
     "2026-12-02T17:11:00+01:00 Weekoverzicht ma 30 nov (te laat) in docs/oplevering-jesse.md: voorraad per kanaal, cijfers en doel, proef account 3 (niet geslaagd), stemtegoed (#232), tijd van Andries. Beveiligingscheck H-noor-15: 0 hoog, 4 midden, 4 laag (volledige geschiedenis van GitHub gescand: 0 sleutels). Drie hulpen per deel en een tegenlezer (alleen lezen)",
     "2026-12-02T15:46:00+01:00 Opruimronde (C37, eva-c37-2): 16 open punten nagelopen: 2 nu (weekoverzicht, beveiligingscheck), 10 later, 4 vervalt; in docs/oplevering-jesse.md",
@@ -422,6 +423,10 @@
     {
       "tijd": "2026-12-02T17:11:00+01:00",
       "wat": "Beveiligingscheck: volledige kopie van de eigen repo (git clone --mirror, grote bestanden overgeslagen) in de scratchpad gemaakt en gescand: 1042 commits, 10 takken, 2997 tekstbestanden en alle commitberichten, 0 treffers. Het plan van Noor (alleen docs/klaargezet/beveiliging-hele-crew.md) gelezen via een kale kopie van yg-kennis in de scratchpad. Lezen van docs/notities/beveiligingscheck-14-punten.md werd door het systeem geweigerd"
+    },
+    {
+      "tijd": "2026-12-05T18:30:00+01:00",
+      "wat": "Andries in de sessie: \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\" (eerder \"antwoord\")"
     }
   ],
   "voorEva": [
@@ -609,6 +614,12 @@
       "id": "jesse-41",
       "aan": "Eva",
       "wat": "Beveiligingscheck H-noor-15 voor yg-instagram (alleen lezen): BEVEILIGINGSCHECK 0 hoog · 4 midden · 4 laag, tabel bovenaan docs/oplevering-jesse.md. De volledige geschiedenis van GitHub (1042 commits, 10 takken) bevat geen sleutel. Midden: .gitignore mist de C35-patronen; rechten van de Instagram-sleutels niet vastgelegd (waarschijnlijk meer dan nodig); wie naar main pusht kan bij alle vier sleutels; de sleutel gaat als argument mee in controleer.cjs en vernieuw-token.cjs (en index.html:553 zegt \"samen met Claude\"). Herstellen is per geval een besluit van Andries; de vraag staat in mijn stand. Niet gelezen: de 14-puntenlijst van Noor (het systeem weigerde de actie)."
+    },
+    {
+      "id": "jesse-agenda-1",
+      "aan": "eva",
+      "wat": "antwoord op eva-agenda-1",
+      "pad": "docs/manager/antwoord-eva-agenda-1-jesse.md"
     }
   ],
   "ontvangen": [
@@ -653,7 +664,8 @@
     "eva-ritme-3dec",
     "eva-c37-3",
     "H-finn-16",
-    "V-manon-besluiten-3dec"
+    "V-manon-besluiten-3dec",
+    "eva-agenda-1"
   ],
   "raakt": [
     ".claude/crew.json (stop-hook, gedeeld met Manon)"
