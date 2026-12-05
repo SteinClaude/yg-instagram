@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-05T20:35:00+01:00",
+  "tijd": "2026-12-06T00:15:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-12-05T20:35:00+01:00 YS65 \"Why is the sky blue?\" (za 19 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 41,5 s, decor green, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS65\" gevraagd (5cb105c). Citaten van NASA Space Place, Scientific American (2003), NWS Flagstaff en Science News (2005) nagelezen.",
     "2026-12-05T20:35:00+01:00 YS64 \"Why do we write Xmas?\" (vr 18 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 40,0 s, decor klas met krijttekeningen, pakket en kaart met vraagt; \"Beide OK YS64\" gevraagd (e9ee22c).",
@@ -126,7 +126,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Niets. De hele week zo 13 t/m za 19 dec (YS59 t/m YS65) staat ter keuring: op elke kaart is \"Beide OK\" (pakket OK + bijschrift OK) gevraagd.",
+  "bezig": "Kerstweek zo 20 t/m za 26 dec (besluit Andries zo 6 dec ±00:13: \"Kerstweek 20–26 dec\", \"Alle zeven\"): kerstonderwerpen met bronnen uitzoeken, daarna de lijst aan Andries voorleggen (MANON-3). YS59 t/m YS65 wachten op \"Beide OK\" (MANON-1, uiterlijk vr 11 dec).",
   "volgende": "Na elke \"Beide OK <code>\" van Andries: keuring.json, Instagram via inplannen.cjs (eerst --proef), YouTube Studio 17:00–17:45 (kanaal 1 nakijken). Ma 7 dec: weekanalyse (top 3, flop 3, 1 proef; cijfers via Eva). Later: meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); voorraad week 20–26 dec (onderwerpen voorleggen); week 28 dec Wonderwick.",
   "kanNietVerder": null,
   "vragen": [
@@ -142,6 +142,12 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-06T00:15:00+01:00",
+      "wat": "Andries, zo 6 dec 2026 ±00:13, in de sessie, op MANON-2 (wat bedoel je met kerstthema's maken?): \"Kerstweek 20–26 dec (Recommended)\"; op hoeveel kerstvideo's in die week: \"Alle zeven (Recommended)\".",
+      "waar": "sessie (vragenknoppen)",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-05T20:29:00+01:00",
       "wat": "ElevenLabs voor YS62 (614 tekens), YS63 (560), YS64 (497) en YS65 (556), stemmen Laura en Liam. Citaten van YS65 nogmaals nagelezen op NASA Space Place, Scientific American, NWS Flagstaff en Science News (alleen lezen, via een hulpagent).",
