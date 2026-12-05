@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-05T18:30:00+01:00",
+  "tijd": "2026-12-05T19:08:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
+    "2026-12-05T19:08:00+01:00 Scriptakkoord voor de week 13–19 dec vastgelegd (oplevering, buitenGit, commit).",
     "2026-12-05T18:30:00+01:00 Antwoord op eva-agenda-1 (meedenken over de Agenda) in docs/antwoord-eva-agenda-1-manon.md, na \"antwoord\" van Andries.",
     "2026-12-05T09:58:00+01:00 Meedenken (C38): MENING over do 3 dec en TERUGBLIK week 48 in de oplevering (kop Meedenken).",
     "2026-12-03T20:30:00+01:00 koen-54 en koen-56 (via eva-ronde-2dec) nagekeken, alleen gelezen, niets gewijzigd: gemeld in voorEva V-manon-koen-61. AFGEMAAKT-regel bovenaan de oplevering (eva-c37-3): 7 af, 0 wacht op Andries, 1 open (de week 13–19 dec, in de maak).",
@@ -117,23 +118,17 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": null,
+  "bezig": "Week zo 13 t/m za 19 dec maken (script OK voor de hele week, Andries za 5 dec ±19:08). Eerst YS59 (Why is Santa red?, zo 13 dec).",
   "volgende": "YS59 (Why is Santa red?, zo 13 dec): na \"Goed, maak proefversie\" van Andries de proefversie maken; ondertussen bronnen voor ma 14 dec (sneeuwvlokken) klaarzetten. Daarna de rest van de week 13–19 dec. Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16).",
   "kanNietVerder": null,
-  "vragen": [
-    {
-      "vraag": "Script YS59 \"Why is Santa red?\" (zo 13 dec, ±37 s; bronnen in docs/bronnen-voorraad.md; Coca-Cola als historisch feit, zonder logo in beeld): proefversie maken?",
-      "aan": "andries",
-      "keuzes": [
-        "Goed, maak proefversie",
-        "Aanpassen",
-        "Zonder merknaam"
-      ],
-      "advies": "Goed, maak proefversie: de haak met de merknaam is de mythe zelf en het sterkst; zonder logo, zoals Koh-i-Noor bij YS50.",
-      "blokkeert": true
-    }
-  ],
+  "vragen": [],
   "buitenGit": [
+    {
+      "tijd": "2026-12-05T19:08:00+01:00",
+      "wat": "Andries in de sessie, gesproken via de spraakverbinding (tekst van de spraakherkenning): \"Eh, ik geef op heel de weekvoorraad het scriptakkoord.\" Script OK voor de week zo 13 t/m za 19 dec; pakket OK en bijschrift OK blijven per code.",
+      "waar": "sessie Manon (pc), spraak",
+      "wie": "Andries"
+    },
     {
       "tijd": "2026-12-05T18:30:00+01:00",
       "wat": "Andries in de sessie: \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\".",
