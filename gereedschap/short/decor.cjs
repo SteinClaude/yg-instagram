@@ -569,9 +569,127 @@ function badkamer() {
   return s;
 }
 
-const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht, savanne, badkamer };
+// ------------------------------------------------------------------ kerst: gedeelde onderdelen (kerstweek 20–26 dec; besluit Andries zo 6 dec 2026 ±00:13)
+const KLEUR_BAL = ['#D9432B', '#F2C230', '#4E8FB8', '#F4F1E6', '#7A5CC9'];
+// slinger van dennengroen met besjes en lampjes langs de bovenrand van een bord (x1..x2 op hoogte y)
+const slinger = (x1, x2, y) => { let s = ''; const n = Math.round((x2 - x1) / 70);
+  for (let i = 0; i < n; i++) { const a = x1 + i * (x2 - x1) / n, b = a + (x2 - x1) / n, m = (a + b) / 2;
+    s += `<path d="M ${a} ${y} Q ${m} ${y + 38} ${b} ${y}" fill="none" stroke="${I}" stroke-width="30" stroke-linecap="round"/><path d="M ${a} ${y} Q ${m} ${y + 38} ${b} ${y}" fill="none" stroke="#2F6B4A" stroke-width="20" stroke-linecap="round"/>`;
+    s += `<circle cx="${m}" cy="${y + 19}" r="9" fill="${KLEUR_BAL[i % KLEUR_BAL.length]}" ${o(4)}/>`; }
+  for (let i = 0; i <= n; i++) { const a = x1 + i * (x2 - x1) / n; s += `<circle cx="${a}" cy="${y}" r="15" fill="#D9432B" ${o(4)}/><circle cx="${a - 4}" cy="${y - 4}" r="4" fill="#FFFFFF" opacity="0.7"/>`; }
+  return s; };
+// kerstboom met ballen, lampjes, ster en cadeaus (punt op x, y; k = schaal)
+const kerstboom = (x, y, k, lampjes = true) => { let s = `<g transform="translate(${x} ${y}) scale(${k})">`;
+  s += `<rect x="-26" y="640" width="52" height="70" fill="#6E4627" ${o(6)}/>`;
+  const lagen = [[0, 230, 150], [150, 440, 210], [330, 650, 270]];
+  for (const [top, voet, br] of lagen) s += `<path d="M 0 ${top} L ${br} ${voet} Q 0 ${voet + 34} ${-br} ${voet} Z" fill="#2F6B4A" ${o(7)}/><path d="M ${-br * 0.55} ${voet - 20} Q 0 ${voet + 8} ${br * 0.55} ${voet - 20}" fill="none" stroke="#3F8A5E" stroke-width="12" stroke-linecap="round"/>`;
+  const ballen = [[-50, 190], [60, 200], [-110, 380], [20, 360], [120, 400], [-170, 590], [-60, 560], [70, 600], [180, 590]];
+  ballen.forEach(([bx, by], i) => { s += `<circle cx="${bx}" cy="${by}" r="20" fill="${KLEUR_BAL[i % KLEUR_BAL.length]}" ${o(5)}/><circle cx="${bx - 6}" cy="${by - 6}" r="5" fill="#FFFFFF" opacity="0.7"/>`; });
+  if (lampjes) [[-20, 120], [30, 260], [-80, 290], [90, 300], [-150, 480], [-10, 470], [150, 500], [-220, 630], [230, 640], [0, 640]].forEach(([lx, ly]) => { s += `<circle cx="${lx}" cy="${ly}" r="14" fill="#FFE27A" opacity="0.45"/><circle cx="${lx}" cy="${ly}" r="7" fill="#FFF3C4"/>`; });
+  const ster = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 22 : 54; return `${(Math.cos(a) * r).toFixed(1)} ${(-10 + Math.sin(a) * r).toFixed(1)}`; });
+  s += `<path d="M ${ster.join(' L ')} Z" fill="#F2C230" ${o(6)}/>`;
+  return s + `</g>`; };
+const cadeau = (x, y, w, h, kleur, lint) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${kleur}" ${o(6)}/><path d="M ${x + w / 2} ${y} L ${x + w / 2} ${y + h} M ${x} ${y + h * 0.42} L ${x + w} ${y + h * 0.42}" stroke="${lint}" stroke-width="12"/><path d="M ${x + w / 2} ${y} Q ${x + w / 2 - 34} ${y - 34} ${x + w / 2 - 6} ${y - 4} Q ${x + w / 2 + 34} ${y - 34} ${x + w / 2 + 6} ${y - 4}" fill="${lint}" ${o(4)}/>`;
+const krans = (x, y, r) => { let s = `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${I}" stroke-width="${r * 0.62}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#2F6B4A" stroke-width="${r * 0.46}"/>`;
+  for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; s += `<circle cx="${(x + Math.cos(a) * r).toFixed(1)}" cy="${(y + Math.sin(a) * r).toFixed(1)}" r="${(r * 0.12).toFixed(1)}" fill="#D9432B" ${o(3)}/>`; }
+  return s + `<path d="M ${x - r * 0.4} ${y + r * 1.05} L ${x} ${y + r * 0.8} L ${x + r * 0.4} ${y + r * 1.05} L ${x + r * 0.25} ${y + r * 0.7} L ${x - r * 0.25} ${y + r * 0.7} Z" fill="#D9432B" ${o(4)}/>`; };
+// lampjessnoer tussen twee punten, doorhangend
+const snoer = (x1, y1, x2, y2, zak, n) => { let s = `<path d="M ${x1} ${y1} Q ${(x1 + x2) / 2} ${(y1 + y2) / 2 + zak * 2} ${x2} ${y2}" fill="none" stroke="${I}" stroke-width="4"/>`;
+  for (let i = 1; i < n; i++) { const t = i / n, x = (1 - t) * (1 - t) * x1 + 2 * t * (1 - t) * (x1 + x2) / 2 + t * t * x2, y = (1 - t) * (1 - t) * y1 + 2 * t * (1 - t) * ((y1 + y2) / 2 + zak * 2) + t * t * y2;
+    s += `<circle cx="${x.toFixed(1)}" cy="${(y + 10).toFixed(1)}" r="16" fill="${KLEUR_BAL[i % 3 === 0 ? 2 : i % 3 === 1 ? 0 : 1]}" opacity="0.35"/><ellipse cx="${x.toFixed(1)}" cy="${(y + 10).toFixed(1)}" rx="7" ry="10" fill="${KLEUR_BAL[i % 3 === 0 ? 2 : i % 3 === 1 ? 0 : 1]}" ${o(3)}/>`; }
+  return s; };
+
+// ------------------------------------------------------------------ kerstkamer: woonkamer met kerstboom, open haard met kousen en een schilderij als vlak
+function kerstkamer() {
+  let s = `<rect x="-60" y="-60" width="1200" height="1530" fill="#F1E2C4"/>`;
+  for (let x = -60; x < 1140; x += 80) s += `<rect x="${x}" y="-60" width="34" height="1530" fill="#EAD7B2"/>`;
+  s += `<rect x="-60" y="1180" width="1200" height="290" fill="#A8362A"/><path d="M -60 1180 L 1140 1180" ${o(6)}/><rect x="-60" y="1172" width="1200" height="18" fill="#7E261D" ${o(4)}/>`;
+  for (let x = -20; x < 1140; x += 150) s += `<rect x="${x}" y="1220" width="110" height="210" rx="8" fill="none" stroke="#8C2A20" stroke-width="6"/>`;
+  s += houtVloer('#B97A45', '#9E6535');
+  s += `<ellipse cx="540" cy="1660" rx="500" ry="130" fill="#B83A2E" ${o(6)}/><ellipse cx="540" cy="1660" rx="430" ry="100" fill="none" stroke="#F4EEDF" stroke-width="8" stroke-dasharray="26 22"/>`;
+  // open haard onder het vlak, met vuur en kousen aan de schoorsteenmantel
+  s += `<rect x="330" y="1120" width="420" height="350" fill="#C46A4A" ${o()}/>`;
+  for (let r = 0; r < 7; r++) for (let c = 0; c < 6; c++) s += `<rect x="${336 + c * 70 + (r % 2) * 35}" y="${1128 + r * 48}" width="62" height="40" rx="4" fill="#B65C3E" opacity="0.8"/>`;
+  s += `<path d="M 420 1470 L 420 1330 Q 540 1240 660 1330 L 660 1470 Z" fill="#2B1C17" ${o(6)}/>`;
+  s += `<path d="M 470 1460 Q 450 1400 490 1360 Q 500 1400 515 1390 Q 520 1330 545 1300 Q 560 1360 580 1370 Q 590 1340 600 1330 Q 630 1400 610 1460 Z" fill="#F08A2C" ${o(5)}/><path d="M 505 1460 Q 500 1420 525 1395 Q 540 1420 550 1410 Q 565 1430 575 1460 Z" fill="#F7D046"/>`;
+  s += `<rect x="455" y="1450" width="170" height="20" rx="8" fill="#6E4627" ${o(4)}/>`;
+  s += `<rect x="300" y="1094" width="480" height="34" rx="6" fill="#7E4A2A" ${o(6)}/>`;
+  const kous = (x, kleur) => `<path d="M ${x - 26} 1128 L ${x + 26} 1128 L ${x + 26} 1210 Q ${x + 30} 1246 ${x - 4} 1250 L ${x - 50} 1252 Q ${x - 76} 1250 ${x - 70} 1226 Q ${x - 62} 1206 ${x - 26} 1204 Z" fill="${kleur}" ${o(6)}/><rect x="${x - 32}" y="1124" width="64" height="30" rx="8" fill="#F4F1E6" ${o(5)}/>`;
+  s += kous(405, '#D9432B') + kous(555, '#2F7D5B') + kous(705, '#D9432B');
+  // het vlak: een schilderij in een houten lijst met een slinger erover
+  s += `<rect x="126" y="660" width="844" height="374" rx="16" fill="#000" opacity="0.2"/>`;
+  s += `<rect x="118" y="648" width="844" height="374" rx="16" fill="#8A5A34" ${o()}/><rect x="${VLAK.x}" y="${VLAK.y}" width="${VLAK.w}" height="${VLAK.h}" rx="6" fill="#FBF6EA" ${o(4)}/>`;
+  s += slinger(130, 950, 646);
+  // kerstboom links, met cadeaus
+  s += kerstboom(-5, 770, 0.95);
+  s += cadeau(-40, 1400, 120, 80, '#4E8FB8', '#F2C230') + cadeau(90, 1420, 90, 60, '#F2C230', '#D9432B') + cadeau(150, 1380, 70, 100, '#D9432B', '#F4F1E6');
+  // raam rechts met sneeuw en een krans eronder
+  s += `<rect x="984" y="690" width="170" height="300" fill="#2E3B6B" ${o()}/><path d="M 984 840 L 1154 840 M 1069 690 L 1069 990" ${o(8)}/>`;
+  for (let i = 0; i < 14; i++) s += `<circle cx="${1000 + (i * 47) % 140}" cy="${710 + (i * 83) % 270}" r="${4 + (i % 3) * 2}" fill="#FFFFFF" opacity="0.9"/>`;
+  s += `<path d="M 984 990 L 1154 990" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>`;
+  s += krans(1060, 1100, 46);
+  return s;
+}
+
+// ------------------------------------------------------------------ werkplaats: houten speelgoedwerkplaats met een grote lijst op een bord als vlak
+function werkplaats() {
+  let s = `<rect x="-60" y="-60" width="1200" height="1530" fill="#B9773F"/>`;
+  for (let x = -60; x < 1140; x += 90) s += `<path d="M ${x} -60 L ${x} 1470" stroke="#9C6131" stroke-width="6"/>` + `<circle cx="${x + 20}" cy="${200 + (x * 7) % 900}" r="6" fill="#9C6131"/>`;
+  s += `<rect x="-60" y="520" width="1200" height="44" fill="#7E4A2A" ${o(6)}/><rect x="-60" y="1110" width="1200" height="40" fill="#7E4A2A" ${o(6)}/>`;
+  s += houtVloer('#8C5A33', '#74462A');
+  // het vlak: verlanglijst op een bord, met punaises en lampjes erboven
+  s += `<rect x="126" y="660" width="844" height="374" rx="16" fill="#000" opacity="0.22"/>`;
+  s += `<rect x="118" y="648" width="844" height="374" rx="16" fill="#6E4627" ${o()}/><rect x="${VLAK.x}" y="${VLAK.y}" width="${VLAK.w}" height="${VLAK.h}" rx="6" fill="#FBF3DD" ${o(4)}/>`;
+  s += [[170, 696], [910, 696]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="12" fill="#D9432B" ${o(4)}/>`).join('');
+  s += snoer(100, 640, 980, 640, 14, 12);
+  // planken links met speelgoed
+  s += `<rect x="-60" y="1210" width="190" height="20" fill="#7E4A2A" ${o(5)}/><rect x="-60" y="1340" width="190" height="20" fill="#7E4A2A" ${o(5)}/>`;
+  s += [[-40, 1150, '#D9432B'], [10, 1150, '#4E8FB8'], [60, 1150, '#F2C230']].map(([x, y, c]) => `<rect x="${x}" y="${y}" width="48" height="60" rx="6" fill="${c}" ${o(5)}/>`).join('');
+  s += `<circle cx="20" cy="1300" r="40" fill="#F2C230" ${o(6)}/><path d="M -20 1300 Q 20 1270 60 1300" fill="none" stroke="#D9432B" stroke-width="10"/>`;
+  s += `<rect x="70" y="1278" width="54" height="62" rx="8" fill="#D9432B" ${o(5)}/><path d="M 70 1298 L 124 1298 M 70 1320 L 124 1320" stroke="#F4F1E6" stroke-width="6"/>`;
+  // werkbank rechts met een houten treintje en een hamer
+  s += `<rect x="900" y="1270" width="260" height="34" fill="#6E4627" ${o(6)}/><path d="M 930 1304 L 930 1470 M 1110 1304 L 1110 1470" ${o(14)}/>`;
+  s += `<rect x="940" y="1214" width="70" height="50" rx="6" fill="#D9432B" ${o(5)}/><rect x="990" y="1186" width="24" height="32" fill="#2B2F36" ${o(4)}/><rect x="1016" y="1230" width="64" height="34" rx="6" fill="#4E8FB8" ${o(5)}/>`;
+  s += [956, 994, 1032, 1066].map(x => `<circle cx="${x}" cy="${1266}" r="12" fill="#2B2F36" ${o(4)}/>`).join('');
+  s += `<path d="M 1100 1262 L 1140 1200" ${o(10)}/><rect x="1120" y="1180" width="44" height="26" rx="4" fill="#8A8F99" ${o(5)}/>`;
+  // lantaarn aan de balk rechts
+  s += `<path d="M 1050 564 L 1050 700" ${o(5)}/><rect x="1020" y="700" width="60" height="80" rx="10" fill="#F2D27A" ${o(6)}/><path d="M 1014 700 L 1086 700 L 1050 676 Z" fill="#2B2F36" ${o(4)}/>`;
+  // cadeaus op de voorgrond, links en rechts
+  s += cadeau(-50, 1520, 130, 90, '#2F7D5B', '#D9432B') + cadeau(990, 1530, 120, 80, '#7A5CC9', '#F2C230') + cadeau(60, 1560, 80, 60, '#F2C230', '#4E8FB8');
+  return s;
+}
+
+// ------------------------------------------------------------------ dorp: besneeuwd dorp met een kerstmarktbord als vlak, huisjes met lichtjes en een grote boom
+function dorp() {
+  let s = `<defs><linearGradient id="dorplucht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6F93C2"/><stop offset="0.7" stop-color="#B9CDE6"/><stop offset="1" stop-color="#DCE6F2"/></linearGradient></defs>`;
+  s += `<rect x="-60" y="-60" width="1200" height="1540" fill="url(#dorplucht)"/>`;
+  const huis = (x, y, w, h, kleur) => `<rect x="${x}" y="${y - h}" width="${w}" height="${h}" fill="${kleur}" ${o(6)}/>`
+    + `<path d="M ${x - 18} ${y - h + 4} L ${x + w / 2} ${y - h - w * 0.55} L ${x + w + 18} ${y - h + 4} Z" fill="#6E4A3A" ${o(6)}/><path d="M ${x - 22} ${y - h + 2} L ${x + w / 2} ${y - h - w * 0.55 - 6} L ${x + w + 22} ${y - h + 2} Q ${x + w / 2} ${y - h - w * 0.2} ${x - 22} ${y - h + 2} Z" fill="#FFFFFF" ${o(5)}/>`
+    + `<rect x="${x + w * 0.18}" y="${y - h * 0.72}" width="${w * 0.26}" height="${h * 0.26}" fill="#FFD45C" ${o(4)}/><rect x="${x + w * 0.58}" y="${y - h * 0.72}" width="${w * 0.26}" height="${h * 0.26}" fill="#FFD45C" ${o(4)}/>`
+    + `<rect x="${x + w * 0.38}" y="${y - h * 0.36}" width="${w * 0.24}" height="${h * 0.36}" fill="#7E4A2A" ${o(4)}/>`;
+  s += huis(-40, 1240, 170, 150, '#D9907A') + huis(150, 1220, 150, 140, '#E8C468') + huis(780, 1220, 150, 140, '#9DBF8E') + huis(950, 1240, 170, 150, '#C98A9E');
+  s += krans(225, 1160, 18) + krans(855, 1160, 18);
+  s += snoer(-60, 1030, 300, 1040, 20, 7) + snoer(780, 1040, 1140, 1030, 20, 7);
+  // het vlak: kerstmarktbord tussen twee palen, met sneeuw erop en een slinger
+  s += `<path d="M 130 1000 L 130 1300 M 950 1000 L 950 1300" ${o(22)}/><path d="M 130 1000 L 130 1300 M 950 1000 L 950 1300" stroke="#7E4A2A" stroke-width="12"/>`;
+  s += `<rect x="126" y="660" width="844" height="374" rx="16" fill="#000" opacity="0.2"/>`;
+  s += `<rect x="118" y="648" width="844" height="374" rx="16" fill="#8A5A34" ${o()}/><rect x="${VLAK.x}" y="${VLAK.y}" width="${VLAK.w}" height="${VLAK.h}" rx="6" fill="#FBF6EA" ${o(4)}/>`;
+  s += `<path d="M 110 650 Q 180 610 300 632 Q 420 606 560 630 Q 700 604 820 628 Q 920 610 972 650 Z" fill="#FFFFFF" ${o(5)}/>`;
+  // grote boom achter de rechterpaal, deels in beeld
+  s += kerstboom(1080, 820, 0.85);
+  // voorgrond: sneeuw, met een sneeuwpop links
+  s += `<path d="M -60 1300 Q 300 1260 540 1290 Q 800 1260 1140 1290 L 1140 1480 L -60 1480 Z" fill="#F7FAFC" ${o(5)}/>`;
+  s += `<rect x="-60" y="1470" width="1200" height="520" fill="#F4F7FA"/>`;
+  for (let i = 0; i < 24; i++) { const x = (i * 211) % 1180 - 50, y = 1520 + (i * 97) % 440; s += `<ellipse cx="${x}" cy="${y}" rx="${30 + (i % 3) * 14}" ry="6" fill="#DCE6EE"/>`; }
+  s += `<path d="M -60 1470 L 1140 1470" ${o()}/>`;
+  s += `<circle cx="40" cy="1420" r="62" fill="#FFFFFF" ${o(6)}/><circle cx="40" cy="1326" r="44" fill="#FFFFFF" ${o(6)}/><path d="M 40 1330 L 76 1340 L 40 1346 Z" fill="#E8822E" ${o(3)}/><circle cx="28" cy="1314" r="5" fill="${I}"/><circle cx="52" cy="1314" r="5" fill="${I}"/><path d="M 4 1362 Q 40 1378 76 1362" fill="none" stroke="#D9432B" stroke-width="14" stroke-linecap="round"/>`;
+  for (let i = 0; i < 40; i++) { const x = (i * 157) % 1180 - 50, y = (i * 211) % 1400 - 40; if (y > 620 && y < 1040 && x > 110 && x < 970) continue; s += `<circle cx="${x}" cy="${y}" r="${4 + (i % 3) * 2}" fill="#FFFFFF" opacity="0.9"/>`; }
+  return s;
+}
+
+const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht, savanne, badkamer, kerstkamer, werkplaats, dorp };
 // kleur voor tekst en tekeningen op het vlak
-const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6', savanne: '#16161A', badkamer: '#16161A' };
+const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6', savanne: '#16161A', badkamer: '#16161A', kerstkamer: '#16161A', werkplaats: '#16161A', dorp: '#16161A' };
 const svg = naam => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}</svg>`; };
 
