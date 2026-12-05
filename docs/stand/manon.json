@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-05T09:58:00+01:00",
+  "tijd": "2026-12-05T18:05:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
     "2026-12-05T09:58:00+01:00 Meedenken (C38): MENING over do 3 dec en TERUGBLIK week 48 in de oplevering (kop Meedenken).",
     "2026-12-03T20:30:00+01:00 koen-54 en koen-56 (via eva-ronde-2dec) nagekeken, alleen gelezen, niets gewijzigd: gemeld in voorEva V-manon-koen-61. AFGEMAAKT-regel bovenaan de oplevering (eva-c37-3): 7 af, 0 wacht op Andries, 1 open (de week 13–19 dec, in de maak).",
@@ -116,11 +116,29 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS59 (Why is Santa red?, zo 13 dec): script ter beoordeling aan Andries, dan proefversie.",
-  "volgende": "Week zo 13 t/m za 19 dec: per video bronnen → proefversie → \"Goed, maak af\" → pakket → \"Beide OK <code>\" → automaat en Studio. Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); week 28 dec Wonderwick.",
+  "bezig": null,
+  "volgende": "YS59 (Why is Santa red?, zo 13 dec): na \"Goed, maak proefversie\" van Andries de proefversie maken; ondertussen bronnen voor ma 14 dec (sneeuwvlokken) klaarzetten. Daarna de rest van de week 13–19 dec. Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16).",
   "kanNietVerder": null,
-  "vragen": [],
+  "vragen": [
+    {
+      "vraag": "Script YS59 \"Why is Santa red?\" (zo 13 dec, ±37 s; bronnen in docs/bronnen-voorraad.md; Coca-Cola als historisch feit, zonder logo in beeld): proefversie maken?",
+      "aan": "andries",
+      "keuzes": [
+        "Goed, maak proefversie",
+        "Aanpassen",
+        "Zonder merknaam"
+      ],
+      "advies": "Goed, maak proefversie: de haak met de merknaam is de mythe zelf en het sterkst; zonder logo, zoals Koh-i-Noor bij YS50.",
+      "blokkeert": true
+    }
+  ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-05T10:05:00+01:00",
+      "wat": "Andries in de sessie: \"antwoord\" (in plaats van een keuze in de vraagdialoog over het script van YS59; de vraag staat nu als tekst en in het keuzevak).",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
     {
       "tijd": "2026-12-05T09:58:00+01:00",
       "wat": "Andries in de sessie: \"Probeer het opnieuw\" (de vraag over het script van YS59 was afgebroken toen de sessie stopte).",
