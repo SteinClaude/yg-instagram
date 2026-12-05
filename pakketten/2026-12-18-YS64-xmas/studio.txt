@@ -1,0 +1,50 @@
+STUDIO.TXT — YS64 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS64" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 40,0 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, 1768kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (23/100 tekens):
+Why do we write "Xmas"?
+
+Beschrijving:
+The X in Xmas does not cross Christ out. It is the Greek letter chi, the first letter of Christ's name in Greek, Christos. In English, X and XP have been used as abbreviations for Christ for about a thousand years: an Old English chronicle entry for the year 1021 writes Christmas as "Xpes mæsse", Christ's mass. People also wrote "Xtian" for Christian. The idea that Xmas takes Christ out of Christmas is a misunderstanding.
+
+What the sources say:
+- "The X in Xmas stands for the Greek chi, the first letter of Christ's name when spelled in Greek" (Cambridge Dictionary blog, 2011)
+- "X represents the Greek letter chi, the initial letter in the word Χριστός (Chrīstos)" (Dictionary.com, 2018)
+- "X and XP have been used as abbreviations for "Christ" for about a thousand years" (Cambridge Dictionary blog, 2011)
+- "Christmas" is written as Xpes mæsse (Christ's mass) in an Old English entry for the year 1021. (Grammarphobia)
+- Cambridge lists "Xtian, Christian"; Dictionary.com: "the dignified terms Xpian and Xtian have been used in place of the word Christian"
+- "The abbreviation Xmas is not an attempt to remove the Christ from Christmas." (Wordorigins.org, 2023)
+
+Sources:
+Cambridge Dictionary blog, Hugh Rawson, "Merry Xmas" (December 19, 2011): https://dictionaryblog.cambridge.org/2011/12/19/merry-xmas/
+Grammarphobia, "Who put the 'X' in 'Xmas'?" (2006, updated 2023): https://www.grammarphobia.com/blog/2006/12/xmas.html
+Wordorigins.org, David Wilton, "Christmas / Xmas" (December 18, 2023): https://www.wordorigins.org/big-list-entries/christmas-xmas
+Dictionary.com, on Xmas and the christogram (December 16, 2018): https://www.dictionary.com/articles/xmas-christogram
+
+#Shorts #Xmas #Christmas #words
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+xmas, why do we write xmas, christmas, chi, greek letter, christos, word history, etymology, christmas facts, language, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: vrijdag 18 december 2026, 20:00 (Amsterdam)
