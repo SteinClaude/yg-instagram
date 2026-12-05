@@ -1,3 +1,6 @@
+KLAAR: pakket YS63 (Why is the sea salty?, 43,3 s) ter keuring, voor do 17 dec 20:00; vraag "Beide OK YS63" (pakket OK + bijschrift OK) · 3afeb2b
+KLAAR: pakket YS62 (Why does Rudolph have a red nose?, 45,2 s) ter keuring, voor wo 16 dec 20:00; vraag "Beide OK YS62" (pakket OK + bijschrift OK) · 982dc21
+KLAAR: pakket YS61 (Why do your fingers wrinkle in water?, 45,8 s) ter keuring, voor di 15 dec 20:00; vraag "Beide OK YS61" (pakket OK + bijschrift OK) · fc4073b
 KLAAR: pakket YS60 (Why do snowflakes have six arms?, 43,0 s) ter keuring, voor ma 14 dec 20:00; vraag "Beide OK YS60" (pakket OK + bijschrift OK) · ce2be15
 KLAAR: pakket YS59 (Why is Santa red?, 50,5 s) ter keuring, voor zo 13 dec 20:00; vraag "Beide OK YS59" (pakket OK + bijschrift OK) · b96390d
 AFGEMAAKT: 7 af · 0 wacht op Andries · 1 blijft open (punt 1, de week zo 13 t/m za 19 dec: 7 video's, elk met proefversie en keuring; onderwerpen gekozen, eerste video in de maak) · ef94c7c

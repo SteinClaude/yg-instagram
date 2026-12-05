@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-05T20:07:00+01:00",
+  "tijd": "2026-12-05T20:29:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,9 @@
   },
   "status": "werkt",
   "af": [
+    "2026-12-05T20:29:00+01:00 YS63 \"Why is the sea salty?\" (do 17 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 43,3 s, decor haven, pakket en kaart met vraagt; \"Beide OK YS63\" gevraagd (3afeb2b). Verdamping nu met bron (Frontiers for Young Minds 2023).",
+    "2026-12-05T20:29:00+01:00 YS62 \"Why does Rudolph have a red nose?\" (wo 16 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 45,2 s, decors nacht en bureau, winkel zonder naam of logo in beeld, pakket en kaart met vraagt; \"Beide OK YS62\" gevraagd (982dc21).",
+    "2026-12-05T20:29:00+01:00 YS61 \"Why do your fingers wrinkle in water?\" (di 15 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 45,8 s, nieuw decor badkamer, pakket en kaart met vraagt; \"Beide OK YS61\" gevraagd (fc4073b).",
     "2026-12-05T20:06:00+01:00 YS60 \"Why do snowflakes have six arms?\" (ma 14 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 43,0 s, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS60\" gevraagd (ce2be15). Vastlopen van resvg opgelost (knipmasker buiten beeld tijdens een zweep).",
     "2026-12-05T19:53:00+01:00 YS59 \"Why is Santa red?\" (zo 13 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 50,5 s, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS59\" gevraagd (b96390d).",
     "2026-12-05T19:24:00+01:00 YS59 \"Why is Santa red?\": script in de video gezet (teksten/shorts/YS59.cjs, onder het scriptakkoord van za 5 dec ±19:08), citaten van de drie bronpagina's nagelezen, bijschriften Instagram, TikTok en Snapchat geschreven. Controlebeelden in orde; de video rendert.",
@@ -121,11 +124,17 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS61 (Why do your fingers wrinkle in water?, di 15 dec): video renderen in het nieuwe decor badkamer, daarna pakket en \"Beide OK YS61\" vragen. YS59 en YS60 wachten op \"Beide OK\".",
-  "volgende": "YS62 (Rudolph), YS63 (zee zout), YS64 (Xmas), YS65 (blauwe lucht): bronnen nagelopen op za 5 dec (YS63: dat verdamping het zout achterlaat staat niet op de vier pagina's; eerst een bron daarvoor, anders die zin anders). Na elke \"Beide OK\": keuring.json, Instagram via inplannen.cjs (eerst --proef), YouTube Studio 17:00–17:45 (kanaal 1 nakijken). Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); week 28 dec Wonderwick.",
+  "bezig": "YS64 (Why do we write Xmas?, vr 18 dec) en YS65 (Why is the sky blue?, za 19 dec): scripts af en gecommit, video's renderen; daarna pakket, kaart en \"Beide OK\" vragen. YS59 t/m YS63 wachten op \"Beide OK\".",
+  "volgende": "Na elke \"Beide OK <code>\" van Andries: keuring.json, Instagram via inplannen.cjs (eerst --proef), YouTube Studio 17:00–17:45 (kanaal 1 nakijken). Ma 7 dec: weekanalyse (top 3, flop 3, 1 proef; cijfers via Eva). Later: meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); voorraad week 20–26 dec (onderwerpen voorleggen); week 28 dec Wonderwick.",
   "kanNietVerder": null,
   "vragen": [],
   "buitenGit": [
+    {
+      "tijd": "2026-12-05T20:29:00+01:00",
+      "wat": "ElevenLabs voor YS62 (614 tekens), YS63 (560), YS64 (497) en YS65 (556), stemmen Laura en Liam. Citaten van YS65 nogmaals nagelezen op NASA Space Place, Scientific American, NWS Flagstaff en Science News (alleen lezen, via een hulpagent).",
+      "waar": "ElevenLabs en web (alleen lezen)",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-05T20:07:00+01:00",
       "wat": "ElevenLabs voor YS61: 594 tekens (Laura en Liam). Bronnen van YS61 tot en met YS65 nagelezen (alleen lezen): PLOS ONE 2014 en 2021, Census, Chicago History Museum, NHPR, Library of Congress, NOAA, USGS, Cambridge, Grammarphobia, Wordorigins, Dictionary.com, NASA, Scientific American, Science News, NWS.",
