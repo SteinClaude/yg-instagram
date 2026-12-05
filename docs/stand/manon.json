@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-03T20:30:00+01:00",
+  "tijd": "2026-12-05T09:58:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
-    "sinds": "2026-12-03T18:33:00+01:00"
+    "sinds": "2026-12-05T09:58:00+01:00"
   },
   "status": "werkt",
   "af": [
+    "2026-12-05T09:58:00+01:00 Meedenken (C38): MENING over do 3 dec en TERUGBLIK week 48 in de oplevering (kop Meedenken).",
     "2026-12-03T20:30:00+01:00 koen-54 en koen-56 (via eva-ronde-2dec) nagekeken, alleen gelezen, niets gewijzigd: gemeld in voorEva V-manon-koen-61. AFGEMAAKT-regel bovenaan de oplevering (eva-c37-3): 7 af, 0 wacht op Andries, 1 open (de week 13–19 dec, in de maak).",
     "2026-12-03T20:28:00+01:00 Afmaken (eva-c37-3): drie vragen aan Andries gebundeld en beantwoord (±20:27): week 13–19 dec \"Mix, 3 kerst + 4\", Flow \"YC overslaan tot 24 dec\", ritme \"Laten vervallen\". Schema kanaal 1 met de week 13–19 dec. studio.txt van YS54, YS55, YC03, YS56, YS57, YC04 en YS58 rechtgezet (stond nog \"NIET ingepland\"; eva-ronde-2dec).",
     "2026-12-02T15:49:00+01:00 Opruimronde nu-punten 3–5: .gitignore houdt video.mp4 en instagram/reel.mp4 van nieuwe YS- en YC-pakketten buiten git (akkoord Eva di 1 dec), YS58 daaruit gehaald (blijft op de pc; de automaat gebruikt beeld/kanaal-1/YS58.mp4); .gitignore met .env, .env.*, *.pem, *.key (C35 regel 2); schema kanaal 1: automaat op vaste tijden en YC wacht op Flow-tegoed.",
@@ -115,11 +116,17 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Opruimronde punt 1: de week zo 13 t/m za 19 dec. Eerste video: zo 13 dec \"Why is Santa red?\" (YS59): bronnen, dan proefversie.",
+  "bezig": "YS59 (Why is Santa red?, zo 13 dec): script ter beoordeling aan Andries, dan proefversie.",
   "volgende": "Week zo 13 t/m za 19 dec: per video bronnen → proefversie → \"Goed, maak af\" → pakket → \"Beide OK <code>\" → automaat en Studio. Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); week 28 dec Wonderwick.",
   "kanNietVerder": null,
   "vragen": [],
   "buitenGit": [
+    {
+      "tijd": "2026-12-05T09:58:00+01:00",
+      "wat": "Andries in de sessie: \"Probeer het opnieuw\" (de vraag over het script van YS59 was afgebroken toen de sessie stopte).",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
     {
       "tijd": "2026-12-03T20:27:00+01:00",
       "wat": "Andries in de sessie, op drie gebundelde vragen (na \"afmaken\"): week 13–19 dec \"Mix, 3 kerst + 4 (Recommended)\"; Flow-tegoed \"YC overslaan tot 24 dec (Recommended)\"; ritme na 14 dec \"Laten vervallen (Recommended)\".",
@@ -235,6 +242,11 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-ronde-4dec",
+      "van": "Eva",
+      "stand": "gelezen; ElevenLabs-verbruik per pakket zet ik voortaan in buitenGit; stand aan het eind op wacht of klaar"
+    },
     {
       "id": "eva-meedenken-1",
       "van": "Eva",

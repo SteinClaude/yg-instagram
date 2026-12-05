@@ -302,6 +302,12 @@ KLAAR: pakket YS01 klaar (niet ingepland) · adcf422
 
 KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reeksen, pakketformaat short, ritme 7/week, API later) · 634997a
 
+## Meedenken
+
+MENING do 3 dec 2026: goed: de opruimronde in één avond afgemaakt (7 af, AFGEMAAKT ef94c7c) en drie besluiten van Andries in één gebundelde vraag (Flow, ritme, week 13–19 dec); de bronnen van YS59 staan, zonder de onbewezen claim over de bisschopsmantel · niet goed: geen enkele video gemaakt; mijn vraag bleef ±2 uur open (18:34–20:27) en de vraag over YS59 werd afgebroken, dus op za 5 dec staat er nog niets voor zo 13 dec, terwijl de regel 1 week voorraad vraagt (kanaal 1 ingepland t/m za 12 dec, `planning.json` 5 dec; kijkcijfers heb ik niet, die komen ma 7 dec) · veranderen: altijd twee video's tegelijk in de pijp: terwijl Andries naar de proefversie van de ene kijkt, staan script en bronnen van de volgende al klaar, zodat een open vraag het werk niet stillegt.
+
+TERUGBLIK week 48 (23–29 nov): YC 2 per week (29 nov, advies) · overgenomen · klopte niet helemaal: na vier YC's was het Flow-tegoed op (1 dec); YC03 en YC04 kostten elk 144 punten; dat had ik vooraf moeten doorrekenen. — Voorraad meteen inplannen (28 nov) · overgenomen · klopte: sinds 28 nov elke dag op tijd uit op YouTube en Instagram (`gedaan.json`). — Stem Lily voor de rechercheurs (25 nov) · overgenomen · nog niet te zeggen (cijfers ma 7 dec). — Logo A (29 nov) · nog niet gekozen (later, week 14 dec).
+
 ## Opruimronde wo 2 dec 2026
 
 Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **wat** · **nu / later (week) / vervalt** · **waarom** · **hoe** (volgende stap) · **wacht op**.
