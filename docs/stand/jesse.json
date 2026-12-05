@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-12-02T17:11:00+01:00",
+  "tijd": "2026-12-05T18:05:00+01:00",
   "sessie": {
     "plek": "pc",
-    "sinds": "2026-12-02T15:46:00+01:00"
+    "sinds": "2026-12-05T18:05:00+01:00"
   },
   "status": "wacht",
   "af": [
+    "2026-12-05T18:05:00+01:00 Voorstel nieuw ritme YG-Social (eva-ritme-3dec) in docs/manager/ritme-yg-social.md; de vier keuzes aan Andries voorgelegd",
     "2026-12-02T17:11:00+01:00 Weekoverzicht ma 30 nov (te laat) in docs/oplevering-jesse.md: voorraad per kanaal, cijfers en doel, proef account 3 (niet geslaagd), stemtegoed (#232), tijd van Andries. Beveiligingscheck H-noor-15: 0 hoog, 4 midden, 4 laag (volledige geschiedenis van GitHub gescand: 0 sleutels). Drie hulpen per deel en een tegenlezer (alleen lezen)",
     "2026-12-02T15:46:00+01:00 Opruimronde (C37, eva-c37-2): 16 open punten nagelopen: 2 nu (weekoverzicht, beveiligingscheck), 10 later, 4 vervalt; in docs/oplevering-jesse.md",
     "2026-11-29T19:44:00+01:00 Account 4 GESTART (Andries ±19:35: \"Start\"). Reeksnamen nagekeken: Bloom, Coral, Trace en Weave botsten met bestaand werk; nieuw naar het vak: Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B). Planning tot de eerste post op ma 14 dec in opdracht-account-4-artworks.md (punt 0); jesse-37",
@@ -50,7 +51,7 @@
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
   "bezig": null,
-  "volgende": "Later (opruimronde): do 3 dec meetblok verwerken; vr 4 dec keurlijst; kanaal 4 met Iris (stijl OK za 5 – zo 6 dec, koppeling ma 7 – wo 9 dec, eerste post ma 14 dec); bedrag stemabonnement in de sessie; ma 7 dec weekoverzicht met tussenlat en maandoverzicht november",
+  "volgende": "Antwoorden van Andries op de vier keuzes van het nieuwe ritme vastleggen; daarna de keurlijst (te laat, vr 4 dec) met #201, #232 (teller), #255, YS59, K2-W20 en de stijl OK van Iris; meetblok do 3 dec (of waarom niet); AFGEMAAKT-regel",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -644,7 +645,15 @@
     "eva-ronde-1dec",
     "eva-c35",
     "eva-c37",
-    "eva-c37-2"
+    "eva-c37-2",
+    "eva-ronde-2dec",
+    "eva-ronde-3dec",
+    "eva-ronde-4dec",
+    "eva-meedenken-1",
+    "eva-ritme-3dec",
+    "eva-c37-3",
+    "H-finn-16",
+    "V-manon-besluiten-3dec"
   ],
   "raakt": [
     ".claude/crew.json (stop-hook, gedeeld met Manon)"
