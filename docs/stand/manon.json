@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-05T18:05:00+01:00",
+  "tijd": "2026-12-05T18:30:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-05T18:30:00+01:00 Antwoord op eva-agenda-1 (meedenken over de Agenda) in docs/antwoord-eva-agenda-1-manon.md, na \"antwoord\" van Andries.",
     "2026-12-05T09:58:00+01:00 Meedenken (C38): MENING over do 3 dec en TERUGBLIK week 48 in de oplevering (kop Meedenken).",
     "2026-12-03T20:30:00+01:00 koen-54 en koen-56 (via eva-ronde-2dec) nagekeken, alleen gelezen, niets gewijzigd: gemeld in voorEva V-manon-koen-61. AFGEMAAKT-regel bovenaan de oplevering (eva-c37-3): 7 af, 0 wacht op Andries, 1 open (de week 13–19 dec, in de maak).",
     "2026-12-03T20:28:00+01:00 Afmaken (eva-c37-3): drie vragen aan Andries gebundeld en beantwoord (±20:27): week 13–19 dec \"Mix, 3 kerst + 4\", Flow \"YC overslaan tot 24 dec\", ritme \"Laten vervallen\". Schema kanaal 1 met de week 13–19 dec. studio.txt van YS54, YS55, YC03, YS56, YS57, YC04 en YS58 rechtgezet (stond nog \"NIET ingepland\"; eva-ronde-2dec).",
@@ -134,8 +135,14 @@
   ],
   "buitenGit": [
     {
+      "tijd": "2026-12-05T18:30:00+01:00",
+      "wat": "Andries in de sessie: \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\".",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
+    {
       "tijd": "2026-12-05T18:05:00+01:00",
-      "wat": "Andries in de sessie: \"antwoord\" (in plaats van een keuze in de vraagdialoog over het script van YS59; de vraag staat nu als tekst en in het keuzevak).",
+      "wat": "Andries in de sessie: \"antwoord\" (het afgesproken woord voor eva-agenda-1; ik las het eerst als reactie op de vraag over het script van YS59 en antwoordde pas om 18:30, na zijn \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\").",
       "waar": "sessie Manon (pc)",
       "wie": "Andries"
     },
@@ -257,9 +264,20 @@
       "id": "V-manon-koen-61",
       "aan": "eva → koen",
       "wat": "koen-61, alleen nagekeken. (a) koen-54, AI-label op Instagram: de API kan het. Meta voegde op 22 jun 2026 de parameter is_ai_generated toe aan het maken van de container (POST /{ig-user-id}/media), voor alle versies; niet voor de losse platen van een carrousel (dan op de carrousel zelf); terug te lezen met GET /{media-id}?fields=is_ai_generated. Bij Reels staat hij niet in het voorbeeld van Meta, maar er staat ook geen beperking: eerst op één echte Reel proberen. Onze automaat stuurt hem nu niet mee (src/instagram.cjs, reelContainer). Nodig, alleen na go van Andries en jouw controle: een vlag in inplannen.cjs (bijv. --ai-label) die op het item komt, src/instagram.cjs die dan is_ai_generated=true meegeeft, een toets in toets-automaat.cjs en daarna een regel in LEESMIJ.md onder \"Inplannen door de maker\". Bron: developers.facebook.com/documentation/instagram-platform/changelog en de referentie IG User Media. (b) koen-56, codes P01 en Q01: src/accounts.cjs regel 33 geeft account-3 het patroon /^G\\d+$/ (voorbeeld G11). P01 en Q01 passen daar niet op, dus inplannen.cjs weigert ze. Oplossing: het patroon verruimen (bijv. /^[GPQ]\\d+$/, voorbeeld \"G11 of P01\") en de toets in toets-automaat.cjs regel 189 mee aanpassen; één regel, zoals bij YC voor kanaal 1 (0ae43bf). Ook dit alleen na go. Welke letters Koen nog meer wil gebruiken, weet hij zelf."
+    },
+    {
+      "id": "manon-agenda-1",
+      "aan": "eva",
+      "wat": "antwoord op eva-agenda-1",
+      "pad": "docs/antwoord-eva-agenda-1-manon.md"
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-agenda-1",
+      "van": "Eva",
+      "stand": "beantwoord in docs/antwoord-eva-agenda-1-manon.md (za 5 dec 18:30)"
+    },
     {
       "id": "eva-ronde-4dec",
       "van": "Eva",
