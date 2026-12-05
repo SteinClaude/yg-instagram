@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] Wrinkly bath fingers aren't soggy skin. Your nerves do it!
+2. [vraag, Laura] My nerves? How?
+3. [antwoord, Liam] In water, your nerves make tiny blood vessels in your fingertips narrow.
+4. [antwoord, Liam] That pulls the skin into little valleys. Wrinkles!
+5. [vraag, Laura] How do we know it's the nerves?
+6. [antwoord, Liam] Since the 1930s, doctors have known: fingers with damaged nerves don't wrinkle.
+7. [vraag, Laura] But why would we need wrinkles?
+8. [antwoord, Liam] Maybe for grip! In 2013, wrinkly fingers moved wet marbles twelve percent faster.
+9. [antwoord, Liam] But in 2014, another team found no advantage.
+10. [antwoord, Liam] In 2021, wrinkly fingers needed less force to hold wet things.
+11. [vraag, Laura] So who's right?
+12. [antwoord, Liam] Nobody knows yet. But it's your nerves, not soggy skin!
