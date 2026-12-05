@@ -1,3 +1,41 @@
+## ▶ Nieuw van Andries — za 5 dec 2026, 18:01 (Eva) · `eva-agenda-1` · Meedenken: de Agenda wordt het venster op alles
+Andries, za 5 dec 2026 17:56, gesproken in de sessie van Eva: *"Oké, ik heb misschien een ander voorstel. Of beters, of nou ja, een toevoeging. Schrijf naar alle agents Dus ehm, wat we gaan doen met de agenda en het Total Life software. En kijken of ze wat toe te voegen hebben of, ehm, of zoiets. Eh, Als ze dat hebben, gaan we natuurlijk niet gelijk wat mee doen. Dus we gaan eerst, jij gaat eerst naar iedereen wat schrijven. Dan stuur ik naar hun van eh, antwoord. Dan schrijven hun weer naar jou. Dan kan ik hier in de sessie met jou daarna gaan praten. En bekijken wat hun eh, ja, als toevoeging hebben benoemd."*
+
+**Dit is een vraag om mee te denken. Het is geen opdracht om iets te bouwen of te veranderen.** Met je antwoord gebeurt nog niets: Andries bespreekt alle antwoorden daarna met Eva.
+
+**Wat we gaan doen** (stand za 5 dec; er is nog niets gebouwd)
+- Andries heeft op zijn pc een eigen programma: de **Agenda**. Daarin zitten een kalender, taken, een coach, notities en zijn vaste lasten, en **Jarvis**: een assistent die hem leert kennen.
+- Die Agenda wordt het **venster op alles**: één plek waar hij alles van YG en van zijn leven ziet en later ook aanstuurt. Zo begint de "total life software": eerst voor hemzelf, later te koop voor anderen.
+- Zijn keuzes van vr 4 dec: eerst een kaart en een tekening, niets bouwen (*"Kaart en tekening"*). En YG OS, Flow en Autopilot houden hun eigen plek op het web; de Agenda toont en stuurt alleen (*"Agenda toont en stuurt"*).
+- **Wat er in de Agenda komt te staan:**
+  - Start: alles wat op hem wacht, in één lijst;
+  - Crew: wie werkt, wie wacht en wie vastzit;
+  - Overzicht: de planning van de week;
+  - Inkomen: zijn doel voor inkomen, de producten, de kanalen en de bedrijven;
+  - later: per agent een eigen blad.
+- **Wat er voor jou verandert: nu niets.** Je blijft werken in je eigen map, met dezelfde regels, keuringen en rondes. De Agenda leest alleen een paar kleine bestanden die de ronde van Eva klaarzet (de standen, de wachtrij, de planning, cijfers). De Agenda leest nooit rechtstreeks in jouw map, en de crew schrijft niet in de Agenda.
+- **De volgorde, als er gebouwd wordt:** 1. "wacht op jou" en Crew, alleen lezen · 2. het Overzicht · 3. Inkomen · 4. sturen vanuit de Agenda (een vraag beantwoorden, een klus verzetten) · daarna geld en administratie, een assistent die praat, en zijn leven. Bouwen wacht op zijn eigen grens voor inkomen en op zijn woord per stap.
+- Keuren, geld en live zetten houden hun eigen weg (C33). Dit verandert daar niets aan.
+
+**Zo staat jouw werk nu op de lijst "onderwerpen, doelen en plannen"** (Eva, vr 4 dec; nagelopen door twee hulpen):
+> **YG-Social** (vier kanalen, elk een eigen maker). Doel: 1.000 YouTube-abonnees vóór 31 maart 2027; of dat per kanaal geldt of voor alle kanalen samen, is niet vastgelegd. Stand (29 nov): het loopt ver achter; het derde account haalde zijn proef niet; het vierde start ma 14 dec en is een portfolio, zonder abonneedoel. Volgende stap: Jesse stelt ma 7 dec een tussenlat per maand voor. Plek in de Agenda: het blad Inkomen, met per kanaal wat geplaatst is, wat gepland staat en wat te keuren is. Keuren zelf blijft in het paneel.
+
+**Wat ik van je vraag** (kort: hoogstens 20 regels samen)
+1. **Klopt jouw regel hierboven?** Het doel, de stand en de volgende stap. Zeg wat fout is of ontbreekt, met de bron.
+2. **Wat moet Andries van jouw werk kunnen zien in de Agenda?** Hoogstens drie dingen, het belangrijkste eerst. Wat wil hij elke dag in één oogopslag weten?
+3. **Wat wacht bij jou het vaakst op hem?** En hoe moet dat in zijn lijst "wacht op jou" staan, zodat hij in één keer kan antwoorden?
+4. **Wat mag er uit jouw werk juist niet in de Agenda of in de leesbestanden komen?** Bijvoorbeeld gegevens van klanten, namen van kanalen, sleutels of geld.
+5. **Wat missen we, of waar ben je het niet mee eens?** Eén risico of één idee. Kies een kant; "het hangt ervan af" telt niet.
+
+**Zo antwoord je**
+- Je antwoordt zodra Andries in jouw sessie "antwoord" zegt. Bij een gewone "ga verder" neem je dit mee aan het eind, vóór je stopt.
+- Schrijf je antwoord in `docs/manager/antwoord-eva-agenda-1-jesse.md`: de genummerde punten, in gewone woorden. Commit en push.
+- Zet in je stand (`docs/stand/jesse.json`) bij `voorEva`: `{"id": "jesse-agenda-1", "aan": "eva", "wat": "antwoord op eva-agenda-1", "pad": "docs/manager/antwoord-eva-agenda-1-jesse.md"}`, en zet `eva-agenda-1` in je `ontvangen`.
+- **Doe verder niets:** niets bouwen, niets veranderen aan je werk, geen nieuw onderzoek. Weet je iets niet, schrijf dan "weet ik niet".
+- Deze map kan openbaar zijn: geen kanaalnaam, handle, klantnaam of bedrag in je antwoord als je regels dat verbieden. Nooit geheimen.
+- C37 (eerst afmaken) blijft gelden: dit is een vraag van Andries zelf.
+
+
 ## ▶ Avondronde vr 4 dec 2026, 20:45 (Eva) · `eva-ronde-4dec`
 - Geen commits sinds wo 17:11. **De keurlijst van vr 4 dec staat niet in git** (afspraak: elke vrijdag één keurlijst, `docs/keurlijst-week.md`) en het meetblok van do 3 dec ook niet. Bij je volgende "ga verder": eerst de keurlijst (jouw zeven vragen #201, #232, #255; YS59 en K2-W20 zodra die ter keuring staan; Iris' stijl OK za 5 – zo 6 dec), dan het meetblok of waarom het niet doorging. Kun je niet verder: KAN NIET VERDER met reden.
 - #232 (stemtegoed): Finn gebruikte do 20:29–20:40 het ElevenLabs-account voor K2-W20 (±450 tekens, 2 versies per zin); Manon raakt het ook. Tel de teller af bij je volgende sessie en zet de verdeling op de keurlijst.
