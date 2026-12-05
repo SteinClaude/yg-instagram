@@ -538,9 +538,40 @@ function savanne() {
   return s;
 }
 
-const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht, savanne };
+// ------------------------------------------------------------------ badkamer: tegelwand, spiegel als vlak, bad met schuim (YS61)
+function badkamer() {
+  let s = `<rect x="-60" y="-60" width="1200" height="1530" fill="#DCEFF0"/>`;
+  for (let x = -60; x < 1140; x += 96) s += `<path d="M ${x} -60 L ${x} 1470" stroke="#B9DADD" stroke-width="5"/>`;
+  for (let y = -60; y < 1470; y += 96) s += `<path d="M -60 ${y} L 1140 ${y}" stroke="#B9DADD" stroke-width="5"/>`;
+  s += `<rect x="-60" y="1100" width="1200" height="40" fill="#4E9AA6" ${o(5)}/>`;
+  // tegelvloer
+  s += `<rect x="-60" y="1470" width="1200" height="520" fill="#F4F1E6"/>`;
+  for (let r = 0; r < 6; r++) for (let c = -6; c < 7; c++) if ((r + c) % 2 === 0) {
+    const y1 = 1470 + r * r * 14 + r * 40, y2 = 1470 + (r + 1) * (r + 1) * 14 + (r + 1) * 40, k1 = 1 + r * 0.45, k2 = 1 + (r + 1) * 0.45;
+    s += `<path d="M ${540 + c * 90 * k1} ${y1} L ${540 + (c + 1) * 90 * k1} ${y1} L ${540 + (c + 1) * 90 * k2} ${y2} L ${540 + c * 90 * k2} ${y2} Z" fill="#7FC1CB" opacity="0.8"/>`;
+  }
+  s += `<path d="M -60 1470 L 1140 1470" ${o()}/>`;
+  // spiegel (het vlak) met een lamp erboven
+  s += `<rect x="126" y="660" width="844" height="374" rx="30" fill="#000" opacity="0.18"/>`;
+  s += `<rect x="112" y="642" width="856" height="386" rx="30" fill="#F4F1E6" ${o()}/>`;
+  s += `<rect x="${VLAK.x}" y="${VLAK.y}" width="${VLAK.w}" height="${VLAK.h}" rx="18" fill="#EAF6F8" ${o(4)}/>`;
+  s += `<path d="M 200 700 L 260 640 M 230 760 L 330 660" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.8"/>`;
+  s += `<rect x="400" y="590" width="280" height="34" rx="17" fill="#F2D27A" ${o(5)}/>`;
+  // bad links, met schuim en een eendje op de rand
+  s += `<path d="M -60 1250 L 430 1250 Q 430 1440 300 1450 L -60 1450 Z" fill="#FFFFFF" ${o()}/>`;
+  s += `<rect x="-60" y="1228" width="510" height="34" rx="17" fill="#FFFFFF" ${o()}/>`;
+  s += [[60, 1210, 52], [150, 1196, 44], [240, 1212, 40], [320, 1204, 34], [0, 1218, 40]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#F7FBFC" ${o(5)}/>`).join('');
+  s += `<path d="M 300 1450 L 290 1490 M 120 1450 L 110 1490" ${o(10)}/>`;
+  s += `<ellipse cx="390" cy="1206" rx="34" ry="24" fill="#F2C230" ${o(5)}/><circle cx="404" cy="1172" r="18" fill="#F2C230" ${o(5)}/><path d="M 418 1172 L 438 1178 L 418 1184 Z" fill="#E8962E" ${o(3)}/><circle cx="406" cy="1166" r="3.5" fill="${I}"/>`;
+  // handdoekstang rechts
+  s += `<path d="M 860 1170 L 1060 1170" ${o(12)}/><path d="M 900 1170 L 900 1330 Q 960 1344 1020 1330 L 1020 1170 Z" fill="#E8573F" ${o(6)}/>`;
+  s += `<path d="M 900 1300 Q 960 1314 1020 1300" fill="none" stroke="#FFFFFF" stroke-width="10"/>`;
+  return s;
+}
+
+const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht, savanne, badkamer };
 // kleur voor tekst en tekeningen op het vlak
-const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6', savanne: '#16161A' };
+const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6', savanne: '#16161A', badkamer: '#16161A' };
 const svg = naam => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}</svg>`; };
 

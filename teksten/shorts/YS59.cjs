@@ -118,7 +118,7 @@ function santa(x, y, s = 1, o = {}) {
   // ogen, wenkbrauwen, wangen
   const kijk = o.kijk || [0, 0.1];
   g += oog(-24, hy - 6, 12, kijk) + oog(24, hy - 6, 12, kijk);
-  g += [-1, 1].map(z => { const d = `M ${z * 40} ${hy - 26} Q ${z * 24} ${hy - 40} ${z * 8} ${hy - 28}`; return band(d, 20) + band(d, 9, bk); }).join('');
+  g += [-1, 1].map(z => { const d = `M ${z * 38} ${hy - 28} Q ${z * 25} ${hy - 44} ${z * 11} ${hy - 35}`; return band(d, 16) + band(d, 8, bk); }).join('');
   g += wangen(0, hy + 6, 42, 13 + 5 * lach);
   // mond (lacht breder met o.lach), snor, neus
   const my = -302;
@@ -212,7 +212,7 @@ const kleuren = h => { const k = h.op('colors', 1.6), q = RIJ.map((_, i) => pop(
   return rij(h, q, []) + bordje('ALL COLORS + SIZES', zicht(h, k, 0.2)); };
 // 9 · eind jaren 1920: rood met wit bont is de standaard
 const standaard = h => { const t0 = h.op('settled', 1.6), m = RIJ.map((_, i) => h.zacht(klem((h.t - t0 - 0.12 * i) / 0.6)));
-  return rij(h, [1, 1, 1, 1, 1], m) + bonk(540, 760, klem((h.t - h.op('fur', 2.8)) / 0.5), 40)
+  return rij(h, [1, 1, 1, 1, 1], m) + bonk(540, 708, klem((h.t - h.op('fur', 2.8)) / 0.5), 30)
     + bordje('LATE 1920s', zicht(h, h.op('1920', 0.4), 0.2)); };
 // 11 · rood was al de standaard, en het paste bij de reclames
 const paste = h => { const a = pop(h, 0.05, 0.35), b = pop(h, h.op('matched', 2.0) - 0.5, 0.35), m = h.op('matched', 2.0);

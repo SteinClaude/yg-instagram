@@ -262,8 +262,8 @@ function D(o) {
   if (gloei > 0.02) s += `<g opacity="${gloei.toFixed(3)}">` + Array.from({ length: 9 }, (_, i) => {
     const a = (-180 + i * 22.5) * Math.PI / 180, r1 = 170, r2 = 214;
     return `<path d="M ${Math.cos(a) * r1} ${-400 + Math.sin(a) * r1} L ${Math.cos(a) * r2} ${-400 + Math.sin(a) * r2}" stroke="${K.geel}" stroke-width="14" stroke-linecap="round"/>` +
-      `<path d="M ${Math.cos(a) * r1} ${-400 + Math.sin(a) * r1} L ${Math.cos(a) * r2} ${-400 + Math.sin(a) * r2}" stroke="${K.inkt}" stroke-width="3" stroke-linecap="round" opacity="0.25"/>`;
-  }).join('') + `<circle cx="0" cy="-400" r="190" fill="${K.geel}" opacity="0.18"/></g>`;
+      `<path d="M ${Math.cos(a) * r1} ${-400 + Math.sin(a) * r1} L ${Math.cos(a) * r2} ${-400 + Math.sin(a) * r2}" stroke="${K.inkt}" stroke-width="3" stroke-linecap="round" stroke-opacity="0.25"/>`;
+  }).join('') + `<circle cx="0" cy="-400" r="190" fill="${K.geel}" fill-opacity="0.18"/></g>`;
   // fitting: metalen ringen
   const fitting = c => `<path d="M -70 -262 L 70 -262 L 64 -180 Q 0 -168 -64 -180 Z" fill="${c}"/>`;
   s += cel(fitting, '#C4BFB5', '#8F8A81', null, { dx: 8, dy: 6 });

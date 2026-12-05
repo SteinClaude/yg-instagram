@@ -1,0 +1,49 @@
+STUDIO.TXT — YS59 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS59" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 50,5 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, 1372kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (17/100 tekens):
+Why is Santa red?
+
+Beschrijving:
+Coca-Cola did not make Santa red. In 1931 the company asked illustrator Haddon Sundblom to paint Santa for its Christmas ads, and those paintings made him a warm, happy character. But Santa was red long before that: Robert Walter Weir showed St. Nicholas wearing red in the 1830s, Thomas Nast drew his first red-suited Santa around 1869, and after years of all kinds of styles, sizes and colors, a standard Santa in a red, fur-trimmed suit had emerged by the late 1920s. The red suit simply matched the company's advertising colors.
+
+What the sources say:
+- "Coca-Cola did not create the legend of Santa Claus." (The Coca-Cola Company, FAQ)
+- "in 1931, Coca-Cola commissioned illustrator Haddon Sundblom to paint Santa for Christmas advertisements." "Those paintings established Santa as a warm, happy character with human features" (The Coca-Cola Company, FAQ)
+- "St. Nicholas was shown wearing red in Robert Walter Weir's illustration" (c. 1836). (St. Nicholas Center)
+- Thomas Nast, Santa Claus and his Works, ca 1869: "First red suit for a Nast Santa" (St. Nicholas Center)
+- "Santa was then portrayed by dozens of artists in a wide variety of styles, sizes, and colors." By the late 1920s, "a standard American Santa—life-sized in a red, fur-trimmed suit—had emerged" (St. Nicholas Center)
+- "The red suit was a convenient feature of the character as it matched the advertising colours of the company." Verdict on "Coca-Cola made Santa red": "False" (Ferret Fact Service, 2017)
+
+Sources:
+The Coca-Cola Company, "Did Coca-Cola create Santa Claus?" (FAQ): https://www.coca-cola.com/gb/en/about-us/faq/did-coca-cola-create-santa-claus-0
+St. Nicholas Center, "Origin of Santa": https://www.stnicholascenter.org/who-is-st-nicholas/origin-of-santa
+Ferret Fact Service, "No, Santa Claus was not first dressed in red by Coca-Cola" (December 25, 2017): https://theferret.scot/fact-check-coca-cola-red-santa-claus-christmas/
+
+#Shorts #Santa #Christmas #history
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+santa, why is santa red, santa claus, red suit, santa history, christmas history, saint nicholas, thomas nast, haddon sundblom, christmas myth, christmas facts, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: zondag 13 december 2026, 20:00 (Amsterdam)
