@@ -1,3 +1,5 @@
+KLAAR: pakket YS60 (Why do snowflakes have six arms?, 43,0 s) ter keuring, voor ma 14 dec 20:00; vraag "Beide OK YS60" (pakket OK + bijschrift OK) · ce2be15
+KLAAR: pakket YS59 (Why is Santa red?, 50,5 s) ter keuring, voor zo 13 dec 20:00; vraag "Beide OK YS59" (pakket OK + bijschrift OK) · b96390d
 AFGEMAAKT: 7 af · 0 wacht op Andries · 1 blijft open (punt 1, de week zo 13 t/m za 19 dec: 7 video's, elk met proefversie en keuring; onderwerpen gekozen, eerste video in de maak) · ef94c7c
 KLAAR: koen-54 (AI-label op Instagram: API kan het sinds 22 jun 2026, is_ai_generated; automaat stuurt het nog niet) en koen-56 (account-3 accepteert alleen G-codes) nagekeken en gemeld in voorEva V-manon-koen-61; niets gewijzigd · ef94c7c
 KLAAR: studio.txt van YS54, YS55, YC03, YS56, YS57, YC04 en YS58 rechtgezet (stond nog "NIET ingepland"; eva-ronde-2dec) · ffeb89f

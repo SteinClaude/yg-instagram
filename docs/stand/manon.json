@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-05T19:24:00+01:00",
+  "tijd": "2026-12-05T20:07:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,8 @@
   },
   "status": "werkt",
   "af": [
+    "2026-12-05T20:06:00+01:00 YS60 \"Why do snowflakes have six arms?\" (ma 14 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 43,0 s, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS60\" gevraagd (ce2be15). Vastlopen van resvg opgelost (knipmasker buiten beeld tijdens een zweep).",
+    "2026-12-05T19:53:00+01:00 YS59 \"Why is Santa red?\" (zo 13 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 50,5 s, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS59\" gevraagd (b96390d).",
     "2026-12-05T19:24:00+01:00 YS59 \"Why is Santa red?\": script in de video gezet (teksten/shorts/YS59.cjs, onder het scriptakkoord van za 5 dec ±19:08), citaten van de drie bronpagina's nagelezen, bijschriften Instagram, TikTok en Snapchat geschreven. Controlebeelden in orde; de video rendert.",
     "2026-12-05T19:08:00+01:00 Scriptakkoord voor de week 13–19 dec vastgelegd (oplevering, buitenGit, commit).",
     "2026-12-05T18:30:00+01:00 Antwoord op eva-agenda-1 (meedenken over de Agenda) in docs/antwoord-eva-agenda-1-manon.md, na \"antwoord\" van Andries.",
@@ -119,11 +121,23 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "YS59: video renderen, beelden nakijken, pakket afmaken (studio.txt, upload, Instagram-reel en omslag, kaart met vraagt), dan \"Beide OK YS59\" vragen.",
-  "volgende": "YS59 (Why is Santa red?, zo 13 dec): na \"Goed, maak proefversie\" van Andries de proefversie maken; ondertussen bronnen voor ma 14 dec (sneeuwvlokken) klaarzetten. Daarna de rest van de week 13–19 dec. Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16).",
+  "bezig": "YS61 (Why do your fingers wrinkle in water?, di 15 dec): video renderen in het nieuwe decor badkamer, daarna pakket en \"Beide OK YS61\" vragen. YS59 en YS60 wachten op \"Beide OK\".",
+  "volgende": "YS62 (Rudolph), YS63 (zee zout), YS64 (Xmas), YS65 (blauwe lucht): bronnen nagelopen op za 5 dec (YS63: dat verdamping het zout achterlaat staat niet op de vier pagina's; eerst een bron daarvoor, anders die zin anders). Na elke \"Beide OK\": keuring.json, Instagram via inplannen.cjs (eerst --proef), YouTube Studio 17:00–17:45 (kanaal 1 nakijken). Later: weekanalyse ma 7 dec (cijfers via Eva), meetingsessie kanaal 1 elke zondag (H-finn-16), vastzetten op Instagram (Andries); week 14 dec logo YK02 en TikTok/Snapchat (Jesse); week 28 dec Wonderwick.",
   "kanNietVerder": null,
   "vragen": [],
   "buitenGit": [
+    {
+      "tijd": "2026-12-05T20:07:00+01:00",
+      "wat": "ElevenLabs voor YS61: 594 tekens (Laura en Liam). Bronnen van YS61 tot en met YS65 nagelezen (alleen lezen): PLOS ONE 2014 en 2021, Census, Chicago History Museum, NHPR, Library of Congress, NOAA, USGS, Cambridge, Grammarphobia, Wordorigins, Dictionary.com, NASA, Scientific American, Science News, NWS.",
+      "waar": "ElevenLabs en web (alleen lezen)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-05T20:07:00+01:00",
+      "wat": "ElevenLabs voor YS60: 544 tekens (Laura en Liam); citaten van Libbrecht (drie pagina's) en NOAA NESDIS nagelezen.",
+      "waar": "ElevenLabs en web (alleen lezen)",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-05T19:24:00+01:00",
       "wat": "ElevenLabs voor YS59: 616 tekens (Laura en Liam). Citaten nagelezen op de pagina's van Coca-Cola (FAQ), St. Nicholas Center en Ferret (alleen lezen).",
