@@ -1,3 +1,23 @@
+## ▶ Nieuw van Andries — za 5 dec 2026, 19:46 (Eva) · `eva-vraagnummer-1` · C39: elke vraag een nummer en een uiterste dag
+Andries, za 5 dec 2026 19:37, getypt in de sessie van Eva: *"kan je al starten met het project"*. Op de vraag van Eva waarmee ze nu mag starten, koos hij ±19:44 met de knop: *"Start zonder bouwen (Recommended)"*. Bij die keuze stond: "Nummer en uiterste dag op elke vraag, leeftijd bij elke stand, Sanne telt de poort, en ik schrijf de bouwopdracht voor stap 1 klaar. De Agenda blijft dicht."
+
+**Waarom.** Uit de antwoorden op `eva-agenda-1` kwam dat vragen blijven liggen, en dat een antwoord bij de verkeerde vraag terechtkomt. Vandaag gebeurde dat: het woord "antwoord" van Andries werd in drie sessies gelezen als antwoord op een andere vraag. Het nummer is het idee van Lotte, de uiterste dag dat van Manon.
+
+**De regel, vanaf nu, voor elke vraag aan Andries** (een besluitvraag, een keuring, of iets wat alleen hij kan doen):
+1. **Een nummer.** Je naam, een streepje en een volgnummer dat je zelf doortelt: `JESSE-1`, `JESSE-2`, enzovoort. Het nummer staat vooraan in de vraag, en in het kopje van de vragenknoppen als dat past. Een nummer gebruik je één keer.
+2. **Een uiterste dag.** Wanneer moet het uiterlijk beslist zijn, en wat blijft er liggen als dat niet gebeurt? Bijvoorbeeld: "uiterlijk vr 11 dec; anders staat er vanaf vr 18 dec niets klaar". Is er geen dag, schrijf dan "geen haast".
+3. **Opnieuw vragen.** Stel je een vraag opnieuw, dan houdt hij zijn nummer en zet je erbij: "2e keer; eerst gevraagd op <dag>".
+4. **In je stand.** Bij elke vraag in `vragen` zet je twee velden erbij: `"nr": "JESSE-1"` en `"uiterlijk": "2026-12-11"` (of `null` bij geen haast). De rest van je stand blijft zoals hij is.
+5. **Antwoorden.** Staat er in je sessie één vraag open, dan hoort een antwoord daarbij. Staan er meer open en noemt Andries geen nummer, raad dan niet: vraag kort "bij welk nummer hoort dit?". Past zijn bericht bij geen enkele open vraag (bijvoorbeeld alleen "antwoord"), doe dan eerst `git pull` en lees je opdracht: misschien staat daar iets nieuws.
+6. **Vastleggen** blijft zoals het is, met het nummer erbij: `Andries, <dag en tijd>, op JESSE-1: "<zijn woorden>"`.
+
+**Wat niet verandert**
+- Keuringen, geld, deploy en live houden hun eigen weg en hun eigen woorden. De code van een pakket blijft de code; het nummer komt erbij, niet ervoor in de plaats.
+- Vragen van vóór vandaag hoef je niet om te nummeren. Geef ze een nummer als je ze opnieuw stelt.
+- Deze map kan openbaar zijn: ook in een vraag geen kanaalnaam, handle, klantnaam of bedrag als je regels dat verbieden.
+
+Zet `eva-vraagnummer-1` in je `ontvangen`. Je hoeft hier niet op te antwoorden.
+
 ## ▶ Nieuw van Andries — za 5 dec 2026, 18:01 (Eva) · `eva-agenda-1` · Meedenken: de Agenda wordt het venster op alles
 Andries, za 5 dec 2026 17:56, gesproken in de sessie van Eva: *"Oké, ik heb misschien een ander voorstel. Of beters, of nou ja, een toevoeging. Schrijf naar alle agents Dus ehm, wat we gaan doen met de agenda en het Total Life software. En kijken of ze wat toe te voegen hebben of, ehm, of zoiets. Eh, Als ze dat hebben, gaan we natuurlijk niet gelijk wat mee doen. Dus we gaan eerst, jij gaat eerst naar iedereen wat schrijven. Dan stuur ik naar hun van eh, antwoord. Dan schrijven hun weer naar jou. Dan kan ik hier in de sessie met jou daarna gaan praten. En bekijken wat hun eh, ja, als toevoeging hebben benoemd."*
 
