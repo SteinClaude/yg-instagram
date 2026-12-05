@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is the sky blue?
+2. [antwoord, Liam] Because air scatters blue light the most!
+3. [vraag, Laura] Scatters?
+4. [antwoord, Liam] Sunlight has all the colors. Tiny air molecules bounce some of it around.
+5. [antwoord, Liam] Blue light gets scattered almost ten times as much as red.
+6. [vraag, Laura] Then why isn't the sky violet?
+7. [antwoord, Liam] Violet scatters even more! But sunlight has less violet than blue.
+8. [antwoord, Liam] And our eyes are more sensitive to blue.
+9. [vraag, Laura] So why are sunsets red?
+10. [antwoord, Liam] At sunset, light crosses much more air. The blue gets scattered away.
+11. [antwoord, Liam] Reds and oranges make it through. And on Mars, sunsets look bluish!
+12. [antwoord, Liam] So the sky is blue because air scatters blue light the most!
