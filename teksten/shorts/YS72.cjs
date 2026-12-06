@@ -44,7 +44,7 @@ const slot = h => sch(380, 850, pop(h, 0.1, 0.3), handschoen(380, 850, 1.2, ROOD
 module.exports = {
   ...K.basis('YS72', '2026-12-26-YS72-boxing-day', 'No. 72', 'BOXING DAY'),
   pakket: {
-    dag: 'zaterdag 26 december 2026', tijd: '17:30',
+    dag: 'zaterdag 26 december 2026', tijd: '20:00',
     gelezen: 'zo 6 dec 2026',
     titel: 'Why is it called Boxing Day?',
     intro: 'Boxing Day has nothing to do with the sport of boxing. In Britain, working people spent December 26 collecting their Christmas "boxes", or tips, from the people they had served all year. The earliest references, from the 1620s to 1640s, are about apprentices and servants receiving money gifts from their employers. At first the "box" was the container the money went into; later the word came to mean the gift itself. Churches also opened their alms boxes after Christmas and gave the money to the poor. Historians disagree on the exact origin.',

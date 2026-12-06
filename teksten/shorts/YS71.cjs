@@ -45,7 +45,7 @@ const slot = h => sch(540, 840, pop(h, 0.1, 0.35), kalender(540, 840, 1.3, 'DEC'
 module.exports = {
   ...K.basis('YS71', '2026-12-25-YS71-25-december', 'No. 71', 'DECEMBER 25'),
   pakket: {
-    dag: 'vrijdag 25 december 2026', tijd: '17:30',
+    dag: 'vrijdag 25 december 2026', tijd: '20:00',
     gelezen: 'zo 6 dec 2026',
     titel: 'Why is Christmas on December 25?',
     intro: 'Nobody knows for sure. The Gospels give no date for the birth of Jesus, not even the time of year. The oldest surviving record of December 25 as his birthday is in a Roman calendar list that historians think was first made in 336. There are two main theories: in 274 the Roman emperor Aurelian set up a feast of the Unconquered Sun on December 25; or early Christians believed Jesus was conceived and crucified on the same day of the year, March 25, and nine months later is December 25. And it was not simply taken from Saturnalia: that festival ended on December 23.',
