@@ -1,6 +1,6 @@
 # Schema kanaal 1 (YouTube en Instagram)
 
-Bijgewerkt: zo 6 dec 2026, ±09:15 (Manon). Daarvoor do 3 dec 2026, 20:28. Wat er staat, is ingepland. Wat nog wacht, staat erbij.
+Bijgewerkt: zo 6 dec 2026, 18:10 (Manon). Daarvoor do 3 dec 2026, 20:28. Wat er staat, is ingepland. Wat nog wacht, staat erbij.
 
 ## Wat er is afgesproken
 
@@ -41,13 +41,13 @@ Bijgewerkt: zo 6 dec 2026, ±09:15 (Manon). Daarvoor do 3 dec 2026, 20:28. Wat e
 | do 17 dec | — | YS63 · Why is the sea salty? | Ter keuring: wacht op "Beide OK YS63" (MANON-1, uiterlijk vr 11 dec; scriptakkoord za 5 dec ±19:08). |
 | vr 18 dec | — | YS64 · Why do we write "Xmas"? | Ter keuring: wacht op "Beide OK YS64" (MANON-1, uiterlijk vr 11 dec; scriptakkoord za 5 dec ±19:08). |
 | za 19 dec | — | YS65 · Why is the sky blue? | Ter keuring: wacht op "Beide OK YS65" (MANON-1, uiterlijk vr 11 dec; scriptakkoord za 5 dec ±19:08). |
-| zo 20 dec | — | YS66 · Why do we kiss under mistletoe? | Kerstweek, ter keuring: wacht op "Beide OK YS66" (MANON-3, uiterlijk vr 18 dec; besluit kerstweek zo 6 dec ±00:13). |
-| ma 21 dec | — | YS67 · Why do we send Christmas cards? | Kerstweek, ter keuring: wacht op "Beide OK YS67" (MANON-3, uiterlijk vr 18 dec; besluit kerstweek zo 6 dec ±00:13). |
-| di 22 dec | — | YS68 · Why do we put a tree inside at Christmas? | Kerstweek, ter keuring: wacht op "Beide OK YS68" (MANON-3, uiterlijk vr 18 dec; besluit kerstweek zo 6 dec ±00:13). |
-| wo 23 dec | — | YS69 · Why do we put lights on Christmas trees? | Kerstweek, ter keuring: wacht op "Beide OK YS69" (MANON-3, uiterlijk vr 18 dec; besluit kerstweek zo 6 dec ±00:13). |
-| do 24 dec | — | YS70 · Why do we hang stockings at Christmas? | Kerstweek, ter keuring: wacht op "Beide OK YS70" (MANON-3, uiterlijk vr 18 dec; besluit kerstweek zo 6 dec ±00:13). |
-| vr 25 dec | — | YS71 · Why is Christmas on December 25? | Kerstweek, ter keuring: wacht op "Beide OK YS71" (MANON-3, uiterlijk vr 18 dec; besluit kerstweek zo 6 dec ±00:13). |
-| za 26 dec | — | YS72 · Why is it called Boxing Day? | Kerstweek, ter keuring: wacht op "Beide OK YS72" (MANON-3, uiterlijk vr 18 dec; besluit kerstweek zo 6 dec ±00:13). |
+| zo 20 dec | — | YS66 · Why do we kiss under mistletoe? | Instagram ingepland via de automaat ("Beide OK YS66–YS72", Andries zo 6 dec 2026 18:02); YouTube volgt in het Studio-tijdvak (ma 7 dec 17:00–17:45). |
+| ma 21 dec | — | YS67 · Why do we send Christmas cards? | Instagram ingepland via de automaat ("Beide OK YS66–YS72", Andries zo 6 dec 2026 18:02); YouTube volgt in het Studio-tijdvak (ma 7 dec 17:00–17:45). |
+| di 22 dec | — | YS68 · Why do we put a tree inside at Christmas? | Instagram ingepland via de automaat ("Beide OK YS66–YS72", Andries zo 6 dec 2026 18:02); YouTube volgt in het Studio-tijdvak (ma 7 dec 17:00–17:45). |
+| wo 23 dec | — | YS69 · Why do we put lights on Christmas trees? | Instagram ingepland via de automaat ("Beide OK YS66–YS72", Andries zo 6 dec 2026 18:02); YouTube volgt in het Studio-tijdvak (ma 7 dec 17:00–17:45). |
+| do 24 dec | — | YS70 · Why do we hang stockings at Christmas? | Instagram ingepland via de automaat ("Beide OK YS66–YS72", Andries zo 6 dec 2026 18:02); YouTube volgt in het Studio-tijdvak (ma 7 dec 17:00–17:45). |
+| vr 25 dec | — | YS71 · Why is Christmas on December 25? | Instagram ingepland via de automaat ("Beide OK YS66–YS72", Andries zo 6 dec 2026 18:02); YouTube volgt in het Studio-tijdvak (ma 7 dec 17:00–17:45). |
+| za 26 dec | — | YS72 · Why is it called Boxing Day? | Instagram ingepland via de automaat ("Beide OK YS66–YS72", Andries zo 6 dec 2026 18:02); YouTube volgt in het Studio-tijdvak (ma 7 dec 17:00–17:45). |
 
 ## Let op
 
