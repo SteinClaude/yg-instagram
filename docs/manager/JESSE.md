@@ -1,3 +1,13 @@
+## ▶ Doorgezet door Eva — zo 6 dec 2026, 08:50 (kantoor-check) · `iris-richting-3d-1`, `iris-stoppen-reeksen-1`
+
+Meldingen van Iris (account 4) voor jou, uit haar stand:
+
+- `iris-richting-3d-1` (zo 6 dec ±00:45): *"Andries wil voor account 4 een nieuw onderwerp: 3D-animaties met verhaaltjes rond een eigen personage (zo 6 dec ±00:45). Ik schets eerst het personage. Raakt de kaart (reeksen, regel geen figuur en geen vertelstem) en mogelijk de start van ma 14 dec. Besluiten staan in docs/oplevering-iris.md."*
+- `iris-stoppen-reeksen-1` (zo 6 dec ±01:02): *"Andries, zo 6 dec ±01:02, in mijn sessie: "Stoppen" op de vraag wat er gebeurt met de vier abstracte reeksen en de start van ma 14 dec. Geen keurlijst en geen start meer met dat plan; account 4 gaat verder als 3D-animatie met de crew als personages."*
+- Later in haar sessie (zo ±08:27–08:30, volgens haar commits): kanaal 4 wordt 2D, met twee dieren als vaste figuren; de crew-figuren gaan niet naar kanaal 4.
+
+Wat jij doet: haal account 4 (de stijl OK van de vier reeksen en de start van ma 14 dec) van je keurlijst en uit de planning; zet in je stand dat de proef van account 4 opnieuw moet worden opgezet zodra Andries de nieuwe vorm heeft gekozen.
+
 ## ▶ Nieuw van Andries — zo 6 dec 2026, 08:37 (Eva) · `eva-model-1` · Je blijft op Opus; meld het als een taak Fable vraagt
 
 **De woorden van Andries** (gesproken tegen Eva, zo 6 dec 2026 08:35): *"Oké, dan zet ik iedereen van YG Social op opens. eh, behalve Jesse, die laat ik dan op. eh, of nee, ik ga iedereen op Sonnet zetten. Jesse laat ik op opens. En ik wil ook dat je schrijft naar de agents indien het een zwaardere taak wordt. Dat ze naar mij ook vermelden om eh, het model omhoog te zetten. Dus of naar eh opens of eventueel indien echt complex naar Fable."* ("opens" is Opus: het gesprek was gesproken.)
