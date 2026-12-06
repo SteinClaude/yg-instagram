@@ -1,0 +1,23 @@
+{
+  "code": "YS67",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "Beide OK YS66–YS72",
+      "tijd": "2026-12-06T18:02:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-06T08:55:00+01:00"
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "Beide OK YS66–YS72",
+      "tijd": "2026-12-06T18:02:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-06T08:55:00+01:00"
+    }
+  ]
+}
