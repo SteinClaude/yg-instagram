@@ -1,3 +1,5 @@
+KLAAR: kerstweek zo 20 t/m za 26 dec ter keuring: YS66 maretak, YS67 kerstkaarten, YS68 kerstboom, YS69 kerstlampjes, YS70 kousen, YS71 25 december, YS72 Boxing Day (elk 20:00); vraag "Beide OK <code>" per code (MANON-3, uiterlijk vr 18 dec) · tussenstand; YS70-YS72 renderen nog
+KLAAR: schema kanaal 1 tot en met za 26 dec, weekidee, ideeën oud en nieuw, zelfevaluatie; vraag MANON-4 (week 27 dec–2 jan, uiterlijk do 17 dec) · 7cc2b45
 KLAAR: pakket YS65 (Why is the sky blue?, 41,5 s) ter keuring, voor za 19 dec 20:00; vraag "Beide OK YS65" (pakket OK + bijschrift OK) · 5cb105c
 KLAAR: pakket YS64 (Why do we write Xmas?, 40,0 s) ter keuring, voor vr 18 dec 20:00; vraag "Beide OK YS64" (pakket OK + bijschrift OK) · e9ee22c
 KLAAR: pakket YS63 (Why is the sea salty?, 43,3 s) ter keuring, voor do 17 dec 20:00; vraag "Beide OK YS63" (pakket OK + bijschrift OK) · 3afeb2b
