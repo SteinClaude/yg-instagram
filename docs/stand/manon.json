@@ -1,14 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-06T09:00:00+01:00",
+  "tijd": "2026-12-06T09:30:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
-    "2026-12-06T09:40:00+01:00 Kerstweek zo 20 t/m za 26 dec gemaakt (YS66–YS69 ter keuring; YS70–YS72 renderen nog, pakket volgt) (besluit Andries zo 6 dec ±00:13 \"Kerstweek 20–26 dec\", \"Alle zeven\"; opdracht ±08:32 \"alles voor deze kanaal afmaken\"): YS66 maretak (46,1 s), YS67 kerstkaarten (41,8 s), YS68 kerstboom (40,0 s), YS69 kerstlampjes (46,4 s), YS70 kousen (39,5 s), YS71 25 december (44,4 s), YS72 Boxing Day (37,7 s); elk pakket met studio.txt, bronnen, upload onder 10 MB, Instagram-reel en omslag, bijschriften Instagram, TikTok en Snapchat, en een kaart die om pakket OK en bijschrift OK vraagt. Drie nieuwe kerstdecors (kerstkamer, werkplaats, dorp) en gedeelde kersttekeningen (teksten/shorts/_kerst.cjs). Citaten nagelezen op 17 pagina's; Pepys weggelaten (niet zelf nagelezen).",
+    "2026-12-06T09:30:00+01:00 Kerstweek zo 20 t/m za 26 dec helemaal gemaakt en ter keuring (besluit Andries zo 6 dec ±00:13 \"Kerstweek 20–26 dec\", \"Alle zeven\"; opdracht ±08:32 \"alles voor deze kanaal afmaken\"): YS66 maretak (46,1 s), YS67 kerstkaarten (41,8 s), YS68 kerstboom (40,0 s), YS69 kerstlampjes (46,4 s), YS70 kousen (39,5 s), YS71 25 december (44,4 s), YS72 Boxing Day (37,7 s); elk pakket met studio.txt, bronnen, upload onder 10 MB, Instagram-reel en omslag, bijschriften Instagram, TikTok en Snapchat, en een kaart die om pakket OK en bijschrift OK vraagt. Drie nieuwe kerstdecors (kerstkamer, werkplaats, dorp) en gedeelde kersttekeningen (teksten/shorts/_kerst.cjs). Citaten nagelezen op 17 pagina's; Pepys weggelaten (niet zelf nagelezen). (commit 4cfbecf)",
     "2026-12-06T09:15:00+01:00 Schema kanaal 1 bijgewerkt tot en met za 26 dec (week 13–19 en 20–26 dec ter keuring); weekidee (verzamelvideo \"7 Christmas questions in 3 minutes\"), ideeën voor oud en nieuw en zelfevaluatie in de oplevering (kop Meedenken); vragen MANON-3 en MANON-4.",
     "2026-12-05T20:35:00+01:00 YS65 \"Why is the sky blue?\" (za 19 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 41,5 s, decor green, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS65\" gevraagd (5cb105c). Citaten van NASA Space Place, Scientific American (2003), NWS Flagstaff en Science News (2005) nagelezen.",
     "2026-12-05T20:35:00+01:00 YS64 \"Why do we write Xmas?\" (vr 18 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 40,0 s, decor klas met krijttekeningen, pakket en kaart met vraagt; \"Beide OK YS64\" gevraagd (e9ee22c).",
