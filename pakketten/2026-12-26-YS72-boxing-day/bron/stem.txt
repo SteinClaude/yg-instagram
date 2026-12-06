@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is it called Boxing Day?
+2. [antwoord, Liam] It has nothing to do with boxing!
+3. [vraag, Laura] Then what box?
+4. [antwoord, Liam] On December 26, workers went to collect their Christmas boxes, or tips.
+5. [antwoord, Liam] The oldest records, from the 1620s, talk about apprentices and servants getting money gifts.
+6. [vraag, Laura] So the box was a present?
+7. [antwoord, Liam] At first, the box was the money box itself. Later, it meant the gift.
+8. [antwoord, Liam] Churches also opened their boxes and gave the money to the poor.
+9. [vraag, Laura] So which one came first?
+10. [antwoord, Liam] Historians disagree!
+11. [antwoord, Liam] So Boxing Day is about boxes of money, not boxing gloves!

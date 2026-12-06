@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why do we hang stockings at Christmas?
+2. [antwoord, Liam] Because of a legend about secret gold!
+3. [vraag, Laura] Secret gold?
+4. [antwoord, Liam] Saint Nicholas heard about a poor man with three daughters.
+5. [antwoord, Liam] The legend says he secretly tossed in gold, so they could marry.
+6. [antwoord, Liam] It flew through an open window and landed in a stocking!
+7. [vraag, Laura] So is that true?
+8. [antwoord, Liam] It's a legend. Some versions even say a shoe!
+9. [vraag, Laura] Then how did stockings get so famous?
+10. [antwoord, Liam] A Christmas poem from 1823 made them famous!
+11. [antwoord, Liam] It says the stockings were hung by the chimney with care.
+12. [antwoord, Liam] So we hang stockings because of a legend about secret gold!
