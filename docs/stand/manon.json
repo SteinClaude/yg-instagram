@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-06T18:10:00+01:00",
+  "tijd": "2026-12-06T18:05:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -159,6 +159,12 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-06T18:05:00+01:00",
+      "wat": "Andries, zo 6 dec 2026, in de sessie, op \"Zal ik YS66–YS72 nu in YouTube Studio inplannen?\": \"Ma 7 dec 17:00\". Dus YouTube Studio ma 7 dec in het tijdvak 17:00–17:45.",
+      "waar": "sessie (vragenknop)",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-06T18:02:00+01:00",
       "wat": "Andries, zo 6 dec 2026 18:02, in de sessie, op de vraag of hij de kerstweek keurt: \"Beide OK YS66–YS72\".",
