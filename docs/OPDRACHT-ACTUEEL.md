@@ -1,6 +1,43 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39); daarvoor za 5 dec 2026, 18:01 — Eva (`eva-agenda-1`, vraag om mee te denken)
+**Bijgewerkt:** zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+
+## ▶ Nieuw van Andries — zo 6 dec 2026, 08:37 (Eva) · `eva-model-1` · Je draait op Sonnet; meld het als een taak een zwaarder model vraagt
+
+**De woorden van Andries** (gesproken tegen Eva, zo 6 dec 2026 08:35): *"Oké, dan zet ik iedereen van YG Social op opens. eh, behalve Jesse, die laat ik dan op. eh, of nee, ik ga iedereen op Sonnet zetten. Jesse laat ik op opens. En ik wil ook dat je schrijft naar de agents indien het een zwaardere taak wordt. Dat ze naar mij ook vermelden om eh, het model omhoog te zetten. Dus of naar eh opens of eventueel indien echt complex naar Fable."* ("opens" is Opus: het gesprek was gesproken.)
+
+**Wat hij besloot:**
+
+- De makers van YG-Social (Manon, Finn, Koen en Iris) draaien op Sonnet. Jesse blijft op Opus.
+- Wordt een taak zwaarder, dan zeg je tegen Andries dat het model omhoog moet: naar Opus, of bij echt complex werk naar Fable.
+
+Het model kiest hij per sessie; jij kunt het niet zelf omzetten. Het gewone werk gaat goed op een lichter model en dat spaart zijn limiet.
+
+**Hoe je het doet** (invulling van Eva; zegt Andries het anders, dan geldt dat):
+
+1. **Vóór je aan een zware taak begint**, zet je als eerste regel van je antwoord: `MODEL OMHOOG: <de taak in een paar woorden> · advies: Opus` (of `Fable`) `· waarom: <één zin>`. Noem erbij op welk model je nu draait, als je dat kunt zien.
+2. **Wacht met die ene taak** tot hij het model heeft omgezet of zegt dat je zo doorgaat. Het gewone werk dat ernaast ligt, doe je intussen wel.
+3. **Is de zware taak af**, meld dan: `MODEL OMLAAG: <taak> is af, terug naar Sonnet kan.` Zo staat het zware model niet onnodig aan.
+4. Zet de melding ook in je stand, onder `vragen` (met een nummer, C39; `blokkeert` geldt alleen voor die ene taak).
+
+**Gewoon werk (Sonnet):** scripts, titels en bijschriften schrijven; bronnen nalopen; pakketkaarten; inplannen met de automaat; je stand, je oplevering en de weekanalyse.
+
+**Zwaarder (vraag Opus):**
+
+- nieuw gereedschap bouwen of bestaande code flink verbouwen;
+- een nieuwe reeks, een nieuw format of een nieuwe beeldaanpak ontwerpen;
+- een fout die je na twee pogingen niet hebt opgelost;
+- een keuze met gevolgen voor geld, rechten of beveiliging uitzoeken.
+
+**Echt complex (vraag Fable):**
+
+- de opzet van iets groots en nieuws, zoals een hele animatiepijplijn;
+- lang onderzoek met veel bronnen die elkaar tegenspreken;
+- iets waar je op Opus op bent vastgelopen.
+
+Twijfel je bij een nieuwe soort taak, meld het dan liever een keer te veel. Bij je gewone weekwerk hoeft het niet.
+
+Zet `eva-model-1` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — za 5 dec 2026, 19:46 (Eva) · `eva-vraagnummer-1` · C39: elke vraag een nummer en een uiterste dag
 Andries, za 5 dec 2026 19:37, getypt in de sessie van Eva: *"kan je al starten met het project"*. Op de vraag van Eva waarmee ze nu mag starten, koos hij ±19:44 met de knop: *"Start zonder bouwen (Recommended)"*. Bij die keuze stond: "Nummer en uiterste dag op elke vraag, leeftijd bij elke stand, Sanne telt de poort, en ik schrijf de bouwopdracht voor stap 1 klaar. De Agenda blijft dicht."
