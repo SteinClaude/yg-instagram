@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why do we put a tree inside at Christmas?
+2. [antwoord, Liam] Because a royal picture made it trendy!
+3. [vraag, Laura] A picture?
+4. [antwoord, Liam] Decorated trees started in the 1500s, in a region called Alsace.
+5. [antwoord, Liam] Back then it counted as German land. Today it's part of France!
+6. [vraag, Laura] So how did the rest of the world get it?
+7. [antwoord, Liam] In 1848, a London newspaper showed Queen Victoria's family around a tree.
+8. [antwoord, Liam] Her husband, Prince Albert, was German.
+9. [vraag, Laura] And America?
+10. [antwoord, Liam] In 1850, an American magazine printed the same picture.
+11. [antwoord, Liam] After that, it became a normal family tradition!
+12. [antwoord, Liam] So we bring a tree inside because a royal picture made it trendy!
