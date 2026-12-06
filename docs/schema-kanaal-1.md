@@ -51,6 +51,8 @@ Bijgewerkt: zo 6 dec 2026, 18:10 (Manon). Daarvoor do 3 dec 2026, 20:28. Wat er 
 
 ## Let op
 
+- **Kanaal 1 gaat na za 26 dec stil.** Andries, zo 6 dec 2026: "we gaan de voorraad opmaken en dan leggen we dit acount op stil, we gaan dan een langere tijd werken aan nieuwe content/videos". De voorraad (t/m za 26 dec) loopt leeg; er komen geen nieuwe shorts tot de nieuwe content klaar is.
+
 - **De automaat start sinds zo 29 nov op vaste tijden: 12:05, 16:05 en 20:05** (een geplande taak van Eva; de klok van GitHub blijft als reserve). Een Reel van 20:00 gaat dus binnen een paar minuten uit (`eva-automaat-8`, Andries zo 29 nov 12:00).
   - Daarvoor startte GitHub hem soms uren te laat (za 28 nov: YS48 pas om 21:46; `V-manon-automaat-laat`). Dat is hiermee opgelost.
 - **Geen rechercheurs (YC) tot 24 dec.** Het Flow-tegoed is op tot 24 dec; Andries do 3 dec ±20:27: "YC overslaan tot 24 dec (Recommended)". Di 15, vr 18 en di 22 dec komt er een duo-short.
