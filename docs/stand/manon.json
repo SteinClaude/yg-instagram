@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-06T18:13:00+01:00",
+  "tijd": "2026-12-08T21:33:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-08T21:33:00+01:00 Voorraadoverzicht kanaal 1 op di 8 dec nagekeken en aan Andries gemeld: t/m za 12 dec gekeurd en ingepland; YS59–YS65 (13–19 dec) zonder keuring (MANON-1, uiterlijk vr 11 dec); YS66–YS72 gekeurd en op Instagram ingepland maar nog niet in YouTube Studio (tijdvak ma 7 dec 17:00 gemist: sessie liep niet); weekanalyse ma 7 dec nog niet (cijfers Eva ontbreken).",
     "2026-12-06T18:10:00+01:00 Andries keurde YS66 t/m YS72 (\"Beide OK YS66–YS72\", zo 6 dec 18:02, sessie): keuring.json in elke map (4ccb396); Instagram via de automaat voor zo 20 t/m za 26 dec 20:00, na proef en verboden-woordencontrole (bb340e6, a396966, 0966186, d03dca9, f590792, 14059f1, b75b3bd). YouTube Studio volgt.",
     "2026-12-06T09:30:00+01:00 Kerstweek zo 20 t/m za 26 dec helemaal gemaakt en ter keuring (besluit Andries zo 6 dec ±00:13 \"Kerstweek 20–26 dec\", \"Alle zeven\"; opdracht ±08:32 \"alles voor deze kanaal afmaken\"): YS66 maretak (46,1 s), YS67 kerstkaarten (41,8 s), YS68 kerstboom (40,0 s), YS69 kerstlampjes (46,4 s), YS70 kousen (39,5 s), YS71 25 december (44,4 s), YS72 Boxing Day (37,7 s); elk pakket met studio.txt, bronnen, upload onder 10 MB, Instagram-reel en omslag, bijschriften Instagram, TikTok en Snapchat, en een kaart die om pakket OK en bijschrift OK vraagt. Drie nieuwe kerstdecors (kerstkamer, werkplaats, dorp) en gedeelde kersttekeningen (teksten/shorts/_kerst.cjs). Citaten nagelezen op 17 pagina's; Pepys weggelaten (niet zelf nagelezen). (commit 4cfbecf)",
     "2026-12-06T09:15:00+01:00 Schema kanaal 1 bijgewerkt tot en met za 26 dec (week 13–19 en 20–26 dec ter keuring); weekidee (verzamelvideo \"7 Christmas questions in 3 minutes\"), ideeën voor oud en nieuw en zelfevaluatie in de oplevering (kop Meedenken); vragen MANON-3 en MANON-4.",
@@ -129,8 +130,8 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Niets: YS66–YS72 ingepland op Instagram, Studio wacht op het tijdvak.",
-  "volgende": "Ma 7 dec 17:00: YS66–YS72 in YouTube Studio. Voorraad loopt tot za 26 dec (YS59–YS65 na MANON-1, uiterlijk vr 11 dec; YS66–YS72 ingepland); daarna staat kanaal 1 stil: geen nieuwe shorts. Ik werk dan aan nieuwe content (MANON-5). Ma 7 dec: weekanalyse.",
+  "bezig": "Niets: wacht op Andries (welke stap bij \"voorraad\": keuren week 13 dec, YS66–YS72 in Studio, of alleen overzicht).",
+  "volgende": "YS66–YS72 in YouTube Studio (17:00–17:45, Chrome open op kanaal 1) zodra Andries \"nu\" zegt of morgen in het tijdvak; MANON-1 vóór vr 11 dec; weekanalyse zodra Eva de cijfers heeft; MANON-5 (stil na 26 dec, nieuwe content).",
   "kanNietVerder": null,
   "vragen": [
     {
