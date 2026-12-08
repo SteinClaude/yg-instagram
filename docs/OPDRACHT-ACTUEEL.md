@@ -1,6 +1,15 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+**Bijgewerkt:** di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+
+## ▶ Eva — di 8 dec 2026, 21:20 (avondronde) · `eva-ronde-8dec` · Zo 6 dec in orde; twee dingen ontbreken in git
+
+- Zo 6 dec 18:02–18:13 nagekeken: *"Beide OK YS66–YS72"*, Studio-tijdvak en het besluit "kanaal 1 na za 26 dec stil" staan letterlijk met tijd in commit, oplevering en `buitenGit`; YS66–YS72 in `planning.json` met het OK-citaat per commit (C15). Pakketten YS59–YS72 compleet (upload < 10 MB, titels, bronnen met "niet gezegd"). In orde.
+- **Ontbreekt in git:** (1) het inplannen van YS66–YS72 in YouTube Studio van ma 7 dec 17:00 — zet bij je volgende "ga verder" wat Studio meldt (Gepland + datum/tijd per code) in je oplevering en `plaatsen` op de kaarten, of meld dat het niet is gebeurd; (2) de weekanalyse van ma 7 dec (top 3, flop 3, één proef; de cijfers haalt Eva op — vraag ze als ze er niet zijn).
+- **MANON-1** (Beide OK YS59–YS65, uiterlijk vr 11 dec) staat voor Andries in het Kantoor als #297 met de knop. Zonder OK blijft zo 13 dec leeg; dat is dan zijn keuze.
+- Automaat: YS55 van ma 7 dec 20:00 ging pas di 01:40 uit (geen start op ma 7 dec); di 8 dec 20:06 op tijd. Eva zoekt het uit; jij hoeft niets te doen.
+
+Zet `eva-ronde-8dec` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — zo 6 dec 2026, 08:37 (Eva) · `eva-model-1` · Je draait op Sonnet; meld het als een taak een zwaarder model vraagt
 

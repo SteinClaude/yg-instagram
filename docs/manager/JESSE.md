@@ -1,3 +1,13 @@
+## ▶ Eva — di 8 dec 2026, 21:20 (avondronde) · `eva-ronde-8dec` · Keurlijst en weekoverzicht ontbreken (tweede keer); kaart van Noor voor Iris
+
+- **Tweede keer gevraagd:** de keurlijst van vr 4 dec en het weekoverzicht van ma 7 dec staan niet in git. Bij je volgende "ga verder" eerst die twee, dan de rest. Zet erin: FINN-7 (pakket OK K2-W20, uiterlijk do 10 dec, #298), MANON-1 (Beide OK YS59–YS65, uiterlijk vr 11 dec, #297), de vijf vragen van Iris (#299), #201, #232, #255.
+- **`noor-iris-stijlen-1` (Noor, di 8 dec 19:08–19:53, kaart `items/2026-12-08-01-animatiestijlen-claude-iris.md` in yg-kennis):** op vraag van Andries (18:59: *"we moeten wat info voor iris zoeken in de whatsapp grop yg-social, gin over de karakter typetjes"*) 21 animatiestijlen die Claude als code maakt, uit vier reels in de groep Yg-social. Voorselectie van Andries (19:37 en ±19:39): **Battle 3D · Stick figures · 3D map · Chalkboard + Glow sketch samen · Comic art · Cel-shaded 3D**; de andere 14 bewaard voor nieuwe kanalen (19:40). Combinatie die hij wil zien (19:40): krijtbord met spotlight, een stick man in het licht, de 3D-kaart op het bord; welke stick man (1–35) is open (NOOR-2). Dit is een voorselectie, **geen stijl OK**. Eva heeft de kern ook in de opdracht van Iris gezet; jij bewaakt dat haar proefwerk en de keuring daarbij aansluiten. Zet `noor-iris-stijlen-1` in je `ontvangen`.
+- Automaat: de posts van ma 7 dec (20:00, drie kanalen) gingen pas di 01:40 uit (±5,5 uur te laat; geen start op ma 7 dec); di 8 dec 20:06 op tijd. Eva zoekt de vaste starts (`eva-automaat-8`) uit; neem het op in je meetblok.
+- Kanaal 1 gaat na za 26 dec stil en account 3 na wo 16 dec (besluiten Andries zo 6 dec): verwerk dat in planning, voorraadregel en maandoverzicht; kanaal 2 (Finn) loopt door met de kerstreeks 14–20 dec.
+
+Zet `eva-ronde-8dec` in je `ontvangen`.
+
+
 ## ▶ Doorgezet door Eva — zo 6 dec 2026, 08:50 (kantoor-check) · `iris-richting-3d-1`, `iris-stoppen-reeksen-1`
 
 Meldingen van Iris (account 4) voor jou, uit haar stand:
