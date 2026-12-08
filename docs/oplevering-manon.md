@@ -1,4 +1,4 @@
-KLAAR: voorraadoverzicht kanaal 1 di 8 dec: gat week 13 dec (YS59–YS65 zonder keuring, MANON-1 uiterlijk vr 11 dec); YS66–YS72 nog niet in Studio (tijdvak ma 7 dec gemist, sessie liep niet) · COMMIT
+KLAAR: voorraadoverzicht kanaal 1 di 8 dec: gat week 13 dec (YS59–YS65 zonder keuring, MANON-1 uiterlijk vr 11 dec); YS66–YS72 nog niet in Studio (tijdvak ma 7 dec gemist, sessie liep niet) · 80bca61
 KLAAR: besluit Andries zo 6 dec: voorraad opmaken, kanaal 1 daarna stil (laatste video za 26 dec), langere tijd nieuwe content; MANON-4 vervallen, MANON-5 gesteld · 5626729
 KLAAR: YS66–YS72 goedgekeurd ("Beide OK YS66–YS72", Andries zo 6 dec 18:02) en op Instagram ingepland (zo 20 t/m za 26 dec 20:00, automaat, bb340e6 t/m b75b3bd); YouTube Studio volgt ma 7 dec 17:00–17:45 · 4ccb396
 KLAAR: kerstweek zo 20 t/m za 26 dec ter keuring: YS66 maretak, YS67 kerstkaarten, YS68 kerstboom, YS69 kerstlampjes, YS70 kousen, YS71 25 december, YS72 Boxing Day (elk 20:00); vraag "Beide OK <code>" per code (MANON-3, uiterlijk vr 18 dec) · 4cfbecf
