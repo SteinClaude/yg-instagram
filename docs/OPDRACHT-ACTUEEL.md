@@ -1,6 +1,37 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+**Bijgewerkt:** wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+
+## ▶ Nieuw van Andries — wo 9 dec 2026, 16:10 (Eva) · `eva-vier-kanalen-1` · Alle vier de kanalen gaan door; wat dat voor jou betekent
+
+**De woorden van Andries** (gesproken tegen Eva, wo 9 dec 2026 tussen ±15:30 en 15:55; spraakherkenning, dus kleine fouten mogelijk: "regisseurs" betekent *rechercheurs van de politie* (Andries: *"Nee, regisseur van de politie."*), de naam van kanaal 2 is weggelaten (openbare map) en "kanaal 3" is het kanaal van Koen). Hij liep de kanalen een voor een door en besloot daarna:
+
+- Kanaal 1: *"Ja, hiervoor hebben wij twee soorten. Ik wil uh, dat uh, de voorraad gaan we uitrijden van de regisseurs. En Peertje. En dit wordt om en om geplaatst."*
+- Kanaal 2: *"Uh, wil ik het alleen gewoon even verbeteren. Dus betere animaties, etc. Maar de stijl blijft hetzelfde."* en *"van [weggelaten] wil ik ook in plaats van gaming sketches gewoon algemeen sketches gaan maken."*
+- Kanaal 3: *"Uh, uitbreiden, verbeteren, betere animaties maken. En niet alleen specifiek op GTA 5 laten lijken, maar ook gewoon uh, ja, algemeen."* (Hij zegt "GTA 5"; het account gaat over GTA 6. Eva leest dit als: niet alleen GTA, ook algemeen. Koen vraagt het na.)
+- Werkwijze van kanaal 4: *"Uh, voor kanaal 4 hoef ik eigenlijk niks met jou door te nemen, want dit zijn we nu aan het maken. Uh, wel zou ik denk ik de manier van hoe we filmpjes maken van kanaal 4 ook willen toepassen op kanaal 3. En kanaal 2."* en *"Dus dan wel van [weggelaten] houden bijvoorbeeld bij kanaal 2, maar wel bij de extra's van kanaal 4. Dus de animatie, het slagveld, dat soort dingen."*
+- Alle vier doorgaan (over zijn eerdere stop-besluiten van zo 6 dec, die hij maar even hardop had genoemd): *"Klopt, nee, ik had het even gezegd omdat ik gewoon even aan het kijken was hoe en wat. Maar ik heb dan een besluit gemaakt."* en *"Ja, dan gaan we de alle vier kanalen gewoon verder hoor."*
+- Op de vraag tot wanneer kanaal 1 doorgaat (15:55): *"Blijf gewoon lopen."*
+- Over het vastleggen (15:50): *"Ja, voordat je dit in de grid gaat zetten, doe het even met een agent nalopen. Uitgebreid en concreet uitwerken, zodat dit ook duidelijk doorgestuurd wordt."* Eva liep de vier opdrachten en de stand van elke repo na en schreef dit zo concreet mogelijk uit; waar iets nog een besluit van Andries nodig heeft, staat het hieronder als vraag.
+
+**Wat de vier kanalen samen betreft:**
+- De twee stop-besluiten van zo 6 dec **vervallen** door dit besluit: kanaal 1 "stil na za 26 dec" (18:13) en kanaal 3 "voorraad laten uitlopen en dan stil" (18:13). Eva schrijft ze niet verder voort; haal ze uit je stand en je planning, met de reden (Andries wo 9 dec ±15:55).
+- Dit gaat over wát er gemaakt wordt, niet over keuringen: elke code houdt zijn eigen script OK, pakket OK en stijl OK. Er is niets live gezet en niets ingepland op basis van dit bericht.
+- **De manier van maken van kanaal 4**, zoals Eva hem kent (Iris werkt hem uit, Eva vult aan zodra zij een proef heeft): elke video wordt met Andries **helemaal uitgewerkt** voor hij gemaakt wordt: een sterke haak in 2 seconden; een kaart of overzicht; één hoofdscène (het "slagveld": veel beweging, een tweede stem erbij); een stripmoment (een grappig, menselijk moment); een teller in beeld; een einde dat terugkomt op de haak; en **extra's** die Andries kiest uit ideeën van de maker (per video vijf of zes). Feiten altijd met één bron per feit, twijfel meld je. Engels, 30 tot 60 seconden. Alleen waar er echt een mythe in zit of waar mensen het niet zeker weten: een "mythe of waar"-moment, met bron. Het gereedschap van Iris is nog niet af (ze wacht op de stick man-varianten van Noor); ontwerp dus eerst op papier wat bij jouw kanaal past, en vraag via `voorEva` hoe Iris iets deed als je dat wilt zien. Je leest haar repo niet zelf.
+- **Een nieuwe beeldaanpak ontwerpen is zwaarder werk** (Andries, zo 6 dec 08:35, `eva-model-1`): zet vóór je daaraan begint als eerste regel van je antwoord `MODEL OMHOOG: <taak> · advies: Opus · waarom: <één zin>` en wacht met die ene taak tot hij het model heeft omgezet.
+- **Elke vraag aan Andries krijgt een nummer en een uiterste dag** (C39). Stel voor wat-vragen keuzes met je advies voor; hoe-vragen beslis je zelf.
+- **De plaatstijd 12:00** (Andries wo 9 dec 13:13) geldt alleen voor kanaal 4. Jullie tijden blijven zoals ze zijn, tenzij Andries iets anders zegt.
+
+**Voor Manon (kanaal 1):**
+
+1. **Wat Andries besloot:** kanaal 1 blijft lopen, zonder einddatum. Hij wil de voorraad **van de rechercheurs (de zaken, YC) en van Peertje** uitrijden, **om en om** geplaatst. Het besluit "stil na za 26 dec" (zo 6 dec 18:13) en je vraag MANON-5 (stil na 26 dec, nieuwe content) vervallen daarmee.
+2. **Eerst nakijken** (in je eigen map, geen vraag nodig): wat staat er nog aan rechercheurs-pakketten (YC, tot nu toe YC01–YC04 gepland van di 1 tot vr 11 dec) en aan Peertje-pakketten klaar of in voorraad, per code met status (gekeurd, ingepland, geplaatst)? Hoeveel gekeurde pakketten van elke soort liggen er nog voor na vr 12 dec?
+3. **Voorstel voor "om en om"** (hoe-vraag; je beslist zelf en meldt het in je oplevering): leg het ritme vast in een tabel per datum tot en met 26 dec (kerstweek 20–26 dec blijft zoals besloten, zo 6 dec 00:13: alle zeven video's over kerst), en daarna per dag. Is er van één van de twee soorten voorraad voor minder dan twee weken, zeg dat vooraf.
+4. **Een vraag voor Andries, met nummer** (vul het volgende MANON-nummer in; uiterlijk vr 11 dec, de dag van de keurlijst): *Wat gebeurt er na de voorraad?* Keuzes: (a) nieuwe rechercheurs-zaken en nieuwe Peertje-video's maken in de huidige vorm; (b) nieuwe video's maken met de werkwijze van kanaal 4 (zie hierboven, met extra's); (c) eerst alleen de voorraad uitrijden en daarna opnieuw beslissen. Zet je advies erbij, met de kosten (de stemmen komen uit het ElevenLabs-tegoed dat er is; er komt niets betaalds bij zonder zijn OK).
+5. **Wat al openstond blijft staan:** MANON-1 (Beide OK YS59–YS65, uiterlijk vr 11 dec, #297), het inplannen van YS66–YS72 in YouTube Studio (gemist ma 7 dec) en de weekanalyse van ma 7 dec zodra Eva de cijfers heeft. Is YS59–YS65 niet gekeurd, dan blijft 13–19 dec leeg: dat is dan zijn keuze.
+6. Zet in `voorEva` voor Jesse: kanaal 1 loopt door, ritme om en om, voorraadstand. Deze map is openbaar: geen kanaalnaam, handle of link in je stand of oplevering.
+
+Zet `eva-vier-kanalen-1` in je `ontvangen`.
 
 ## ▶ Eva — di 8 dec 2026, 21:20 (avondronde) · `eva-ronde-8dec` · Zo 6 dec in orde; twee dingen ontbreken in git
 
