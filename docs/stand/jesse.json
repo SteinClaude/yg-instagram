@@ -1,13 +1,14 @@
 {
   "wie": "jesse",
   "rol": "manager YG-Social",
-  "tijd": "2026-12-05T18:30:00+01:00",
+  "tijd": "2026-12-09T19:51:00+01:00",
   "sessie": {
     "plek": "pc",
-    "sinds": "2026-12-05T18:05:00+01:00"
+    "sinds": "2026-12-09T19:51:00+01:00"
   },
   "status": "wacht",
   "af": [
+    "2026-12-09T19:51:00+01:00 Bericht van Andries aan Manon, Finn en Koen doorgezet (jesse-42 t/m jesse-44): weer actief, voorraad weer uitbreiden (minstens 7 dagen), eerst eva-vier-kanalen-1 lezen voor de aanpassingen aan de video's. Hun sessies stonden niet open, dus via Eva",
     "2026-12-05T18:30:00+01:00 Antwoord op eva-agenda-1 (meedenken over de Agenda) in docs/manager/antwoord-eva-agenda-1-jesse.md",
     "2026-12-05T18:05:00+01:00 Voorstel nieuw ritme YG-Social (eva-ritme-3dec) in docs/manager/ritme-yg-social.md; de vier keuzes aan Andries voorgelegd",
     "2026-12-02T17:11:00+01:00 Weekoverzicht ma 30 nov (te laat) in docs/oplevering-jesse.md: voorraad per kanaal, cijfers en doel, proef account 3 (niet geslaagd), stemtegoed (#232), tijd van Andries. Beveiligingscheck H-noor-15: 0 hoog, 4 midden, 4 laag (volledige geschiedenis van GitHub gescand: 0 sleutels). Drie hulpen per deel en een tegenlezer (alleen lezen)",
@@ -52,7 +53,7 @@
     "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
   ],
   "bezig": null,
-  "volgende": "Antwoorden van Andries op de vier keuzes van het nieuwe ritme vastleggen; daarna de keurlijst (te laat, vr 4 dec) met #201, #232 (teller), #255, YS59, K2-W20 en de stijl OK van Iris; meetblok do 3 dec (of waarom niet); AFGEMAAKT-regel",
+  "volgende": "Eerst mijn achterstand (eva-ronde-8dec, tweede keer): de keurlijst van vr 4 dec (FINN-7, MANON-1, de vijf vragen van Iris, #201, #232, #255) en het weekoverzicht van ma 7 dec. Daarna de stand van de voorraad per kanaal zodra Manon, Finn en Koen melden (jesse-42 t/m 44)",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -427,6 +428,14 @@
     {
       "tijd": "2026-12-05T18:30:00+01:00",
       "wat": "Andries in de sessie: \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\" (eerder \"antwoord\")"
+    },
+    {
+      "tijd": "2026-12-09T19:51:00+01:00",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\""
+    },
+    {
+      "tijd": "2026-12-09T19:51:00+01:00",
+      "wat": "Geen open sessie van Manon, Finn of Koen gevonden (ListAgents: alleen Bram, Iris en Lotte); bericht daarom via voorEva. eva-vier-kanalen-1 (OPDRACHT-ACTUEEL.md, 6890ba4) en eva-ronde-8dec gelezen. docs/manager/kerst-2026.md als achterhaald vastgelegd (kanaal 1 maakte de kerstweek zelf, kanaal 2 heeft een eigen kerstreeks)"
     }
   ],
   "voorEva": [
@@ -620,6 +629,21 @@
       "aan": "eva",
       "wat": "antwoord op eva-agenda-1",
       "pad": "docs/manager/antwoord-eva-agenda-1-jesse.md"
+    },
+    {
+      "id": "jesse-42",
+      "aan": "Eva (Manon)",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\". Wat dat voor jou betekent: (1) Je bent weer actief. De stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55, in de sessie van Eva: \"Ja, dan gaan we de alle vier kanalen gewoon verder hoor.\"). (2) Bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (eva-voorraad-7 geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag. (3) Lees eerst eva-vier-kanalen-1 in je opdracht (Eva, wo 9 dec 16:10): daar staan de aanpassingen voor de video's. (4) Zoals altijd: niets inplannen zonder pakket OK per code, hoogstens 1 per dag per platform, elke vraag aan Andries met een nummer en een uiterste dag (C39), en voor een nieuwe beeldaanpak eerst \"MODEL OMHOOG\" (eva-model-1). (5) Over het nieuwe ritme (weekvoorraad, docs/manager/ritme-yg-social.md) heeft Andries nog niet gekozen; tot dan blijft je huidige ritme. Voor kanaal 1 betekent eva-vier-kanalen-1: kanaal 1 blijft lopen, zonder einddatum; de voorraad van de rechercheurs (YC) en van Peertje om en om plaatsen; de kerstweek 20–26 dec blijft zoals besloten. Open bij jou: MANON-1 (Beide OK YS59–YS65, uiterlijk vr 11 dec) en YS66–YS72 in YouTube Studio (gemist ma 7 dec)."
+    },
+    {
+      "id": "jesse-43",
+      "aan": "Eva (Finn)",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\". Wat dat voor jou betekent: (1) Je bent weer actief. De stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55, in de sessie van Eva: \"Ja, dan gaan we de alle vier kanalen gewoon verder hoor.\"). (2) Bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (eva-voorraad-7 geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag. (3) Lees eerst eva-vier-kanalen-1 in je opdracht (Eva, wo 9 dec 16:10): daar staan de aanpassingen voor de video's. (4) Zoals altijd: niets inplannen zonder pakket OK per code, hoogstens 1 per dag per platform, elke vraag aan Andries met een nummer en een uiterste dag (C39), en voor een nieuwe beeldaanpak eerst \"MODEL OMHOOG\" (eva-model-1). (5) Over het nieuwe ritme (weekvoorraad, docs/manager/ritme-yg-social.md) heeft Andries nog niet gekozen; tot dan blijft je huidige ritme. Voor kanaal 2 (zoals Eva het in eva-vier-kanalen-1 uitwerkte): de stijl blijft, maar betere animaties; algemene sketches in plaats van gaming-sketches; en extra's volgens de werkwijze van kanaal 4 (animatie, een \"slagveld\"-scène, een stripmoment). Open bij jou: FINN-7 (pakket OK K2-W20, uiterlijk do 10 dec)."
+    },
+    {
+      "id": "jesse-44",
+      "aan": "Eva (Koen)",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\". Wat dat voor jou betekent: (1) Je bent weer actief. De stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55, in de sessie van Eva: \"Ja, dan gaan we de alle vier kanalen gewoon verder hoor.\"). (2) Bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (eva-voorraad-7 geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag. (3) Lees eerst eva-vier-kanalen-1 in je opdracht (Eva, wo 9 dec 16:10): daar staan de aanpassingen voor de video's. (4) Zoals altijd: niets inplannen zonder pakket OK per code, hoogstens 1 per dag per platform, elke vraag aan Andries met een nummer en een uiterste dag (C39), en voor een nieuwe beeldaanpak eerst \"MODEL OMHOOG\" (eva-model-1). (5) Over het nieuwe ritme (weekvoorraad, docs/manager/ritme-yg-social.md) heeft Andries nog niet gekozen; tot dan blijft je huidige ritme. Voor account 3 (zoals Eva het in eva-vier-kanalen-1 uitwerkte): uitbreiden, verbeteren, betere animaties, en volgens Andries \"niet alleen GTA, ook algemeen\"; vraag dat na met een nummer, want het botst met besluit B van zo 29 nov (account 3 = alles over GTA; kanaal 2 maakt nu ook algemene sketches). De stilstand na wo 16 dec vervalt: bouw de voorraad op voorbij 16 dec. Werkwijze van kanaal 4 waar die past."
     }
   ],
   "ontvangen": [
@@ -665,7 +689,8 @@
     "eva-c37-3",
     "H-finn-16",
     "V-manon-besluiten-3dec",
-    "eva-agenda-1"
+    "eva-agenda-1",
+    "eva-ronde-8dec"
   ],
   "raakt": [
     ".claude/crew.json (stop-hook, gedeeld met Manon)"
