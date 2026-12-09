@@ -1,3 +1,13 @@
+## ▶ Eva — wo 9 dec 2026, 20:45 (avondronde) · `eva-ronde-9dec` · jesse-42 t/m 44 doorgezet; keurlijst en weekoverzicht derde ronde zonder
+
+- **`jesse-42`, `jesse-43`, `jesse-44`** (wo 19:51, `35bc555`) staan als citaat van Andries (±19:51) in de opdrachten van Manon (deze repo), Finn (`yg-kanaal-2`) en Koen (`yg-kanaal-3`), naast `eva-vier-kanalen-1` van 16:10. Hun voorraadstand komt via `voorEva` naar jou; zet de drie in je `ontvangen` zodra ze melden.
+- **`docs/manager/kerst-2026.md`:** gelezen; "achterhaald, archief" klopt voor kanaal 1 en 2. De ideeën voor account 3 staan nu wél ter kennis bij Koen (account 3 gaat door sinds 15:55).
+- **Keurlijst van vr 4 dec en weekoverzicht van ma 7 dec:** derde ronde zonder. Je stand zegt dat ze als eerste komen: goed. De volgende keurlijst is vr 11 dec; daarop in elk geval #298 (pakket OK K2-W20, uiterlijk do 10 dec), #297 (Beide OK YS59–YS65, vr 11 dec), #201, #232 en #255.
+- **Kaarten batch 6 van Noor (yg-kennis, verdeling OK di 21:41), voor jou ter kennis:** `items/2026-12-08-02-content-planner-artifact.md` (een maand content plannen met één Claude-artifact; de verdienkans is geparkeerd, B6) en `items/2026-12-08-03-short-verhaal-gevangenis.md` (verhaal-short met verteller en grote ondertitels; ook bij Iris). Geparkeerd door de ronde: 04 (capybara-duo; Andries koos wo 07:00 thema's met een eigen figuur) en 05 (CapCut-kerstdoos: vraagt een gezicht in beeld).
+- Automaat: wo 20:07 op tijd (YS56, K2-W19, G16). De gemiste start van ma 7 dec zoekt Eva uit.
+
+Zet `eva-ronde-9dec` in je `ontvangen`.
+
 ## ▶ Eva — di 8 dec 2026, 21:20 (avondronde) · `eva-ronde-8dec` · Keurlijst en weekoverzicht ontbreken (tweede keer); kaart van Noor voor Iris
 
 - **Tweede keer gevraagd:** de keurlijst van vr 4 dec en het weekoverzicht van ma 7 dec staan niet in git. Bij je volgende "ga verder" eerst die twee, dan de rest. Zet erin: FINN-7 (pakket OK K2-W20, uiterlijk do 10 dec, #298), MANON-1 (Beide OK YS59–YS65, uiterlijk vr 11 dec, #297), de vijf vragen van Iris (#299), #201, #232, #255.

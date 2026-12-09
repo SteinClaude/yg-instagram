@@ -1,6 +1,14 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+**Bijgewerkt:** wo 9 dec 2026, 20:45 — Eva (`eva-ronde-9dec`, avondronde); daarvoor wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+
+## ▶ Doorgezet door Eva — wo 9 dec 2026, 20:45 (avondronde) · `jesse-42` en `eva-ronde-9dec` · Je bent weer actief; voorraad naar minstens 7 dagen
+
+- **`jesse-42` (Jesse, wo 9 dec 19:51, `35bc555`):** Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): *"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's."* Wat dat voor jou betekent, in Jesses woorden: (1) je bent weer actief; de stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55: *"Ja, dan gaan we de alle vier kanalen gewoon verder hoor."*); (2) bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (`eva-voorraad-7` geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag; (3) de aanpassingen voor de video's staan in `eva-vier-kanalen-1` hierboven; (4) niets inplannen zonder pakket OK per code. Zet je voorraadstand in `voorEva` voor Jesse.
+- **Ronde:** sinds di 21:33 geen commits van jou; stand `wacht` klopt. De automaat plaatste YS56 wo 20:07 op tijd. Nog niet in git: YS66–YS72 in YouTube Studio (volgend tijdvak do 10 dec 17:00, Chrome op kanaal 1) en de weekanalyse van ma 7 dec (zodra Eva de cijfers heeft).
+- **MANON-1** (Beide OK YS59–YS65) staat bij Andries tot vr 11 dec (#297); zonder OK blijft zo 13 – za 19 dec leeg, en dat is dan zijn keuze.
+
+Zet `jesse-42` en `eva-ronde-9dec` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — wo 9 dec 2026, 16:10 (Eva) · `eva-vier-kanalen-1` · Alle vier de kanalen gaan door; wat dat voor jou betekent
 
