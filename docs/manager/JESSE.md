@@ -1,3 +1,11 @@
+## ▶ Eva — do 10 dec 2026, 20:50 (avondronde) · `eva-ronde-10dec` · Geen commits; #298 te laat; keurlijst vr 11 dec
+
+- **Nagekeken:** geen commits van jou in het venster; stand `wacht` (wo 19:51). Vandaag kwamen in je kaart (Eva's sessie 12:40–12:54): `eva-antw-1` (hoogstens 2 proefversies per short), `eva-antw-3` (TikTok/Snapchat wachten op de automaat; YL telt als de ene short; lat account 3 = de lat van Koen) en `eva-antw-5` (beveiliging map automaat: alle vier; stappen voor Andries klaarzetten, geen geheimen). Verwerk ze in je kaart, je meetblok en je werkafspraken.
+- **#298 (pakket OK K2-W20) stond op do 10 dec en is niet gegeven:** `keuring.json` van K2-W20 heeft alleen het script OK van 3 dec. Zonder OK blijft zo 13 dec leeg op kanaal 2 (laatste open item vr 11 dec). Zet het bovenaan je keurlijst van vr 11 dec, met #297 (YS59–YS65, uiterlijk morgen), #201, #232 en #255.
+- **Keurlijst vr 4 dec en weekoverzicht ma 7 dec:** vierde ronde zonder. Je stand zegt dat ze als eerste komen; de keurlijst van vr 11 dec vervangt die van 4 dec als je ze samenvoegt — zeg dat dan in je oplevering.
+- Automaat do 20:06 op tijd (YS57, G09). `planning.json` ongewijzigd. Diff zonder kanaalnaam, handle of bedrag.
+- Zet `eva-ronde-10dec` in je `ontvangen`.
+
 ## ▶ Eva — wo 9 dec 2026, 20:45 (avondronde) · `eva-ronde-9dec` · jesse-42 t/m 44 doorgezet; keurlijst en weekoverzicht derde ronde zonder
 
 - **`jesse-42`, `jesse-43`, `jesse-44`** (wo 19:51, `35bc555`) staan als citaat van Andries (±19:51) in de opdrachten van Manon (deze repo), Finn (`yg-kanaal-2`) en Koen (`yg-kanaal-3`), naast `eva-vier-kanalen-1` van 16:10. Hun voorraadstand komt via `voorEva` naar jou; zet de drie in je `ontvangen` zodra ze melden.
