@@ -2,6 +2,12 @@
 
 **Bijgewerkt:** wo 9 dec 2026, 20:45 — Eva (`eva-ronde-9dec`, avondronde); daarvoor wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
 
+## ▶ Nieuw van Andries — do 10 dec 2026, 12:40 (Eva) · `eva-antw-1` · Antwoord van Andries op een open vraag
+
+- **Andries, do 10 dec 2026 12:40 (via de vragenknoppen, in Eva's sessie), op de vraag of er hoogstens 2 proefversies per short komen voor kanaal 1, waarna de maker beslist: *"Hoogstens 2 proefversies (Recommended)"*.**
+- **Eva:** Dat is de regel: **hoogstens 2 proefversies per short**, daarna beslist de maker. Het pakket OK per code blijft altijd bij Andries. Zet het in je werkafspraken voor de makers en in je maandoverzicht.
+- Zet `eva-antw-1` in je `ontvangen`.
+
 ## ▶ Doorgezet door Eva — wo 9 dec 2026, 20:45 (avondronde) · `jesse-42` en `eva-ronde-9dec` · Je bent weer actief; voorraad naar minstens 7 dagen
 
 - **`jesse-42` (Jesse, wo 9 dec 19:51, `35bc555`):** Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): *"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's."* Wat dat voor jou betekent, in Jesses woorden: (1) je bent weer actief; de stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55: *"Ja, dan gaan we de alle vier kanalen gewoon verder hoor."*); (2) bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (`eva-voorraad-7` geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag; (3) de aanpassingen voor de video's staan in `eva-vier-kanalen-1` hierboven; (4) niets inplannen zonder pakket OK per code. Zet je voorraadstand in `voorEva` voor Jesse.
