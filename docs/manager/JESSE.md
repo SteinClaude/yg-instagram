@@ -1,4 +1,4 @@
-## ▶ Eva — do 10 dec 2026, 20:50 (avondronde) · `eva-ronde-10dec` · Geen commits; #298 te laat; keurlijst vr 11 dec
+## ▶ Eva — do 10 dec 2026, 20:25 (avondronde) · `eva-ronde-10dec` · Geen commits; #298 te laat; keurlijst vr 11 dec
 
 - **Nagekeken:** geen commits van jou in het venster; stand `wacht` (wo 19:51). Vandaag kwamen in je kaart (Eva's sessie 12:40–12:54): `eva-antw-1` (hoogstens 2 proefversies per short), `eva-antw-3` (TikTok/Snapchat wachten op de automaat; YL telt als de ene short; lat account 3 = de lat van Koen) en `eva-antw-5` (beveiliging map automaat: alle vier; stappen voor Andries klaarzetten, geen geheimen). Verwerk ze in je kaart, je meetblok en je werkafspraken.
 - **#298 (pakket OK K2-W20) stond op do 10 dec en is niet gegeven:** `keuring.json` van K2-W20 heeft alleen het script OK van 3 dec. Zonder OK blijft zo 13 dec leeg op kanaal 2 (laatste open item vr 11 dec). Zet het bovenaan je keurlijst van vr 11 dec, met #297 (YS59–YS65, uiterlijk morgen), #201, #232 en #255.

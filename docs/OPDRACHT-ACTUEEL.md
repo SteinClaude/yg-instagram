@@ -1,8 +1,8 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** do 10 dec 2026, 20:50 — Eva (`eva-ronde-10dec`, avondronde); daarvoor wo 9 dec 2026, 20:45 — Eva (`eva-ronde-9dec`, avondronde); daarvoor wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+**Bijgewerkt:** do 10 dec 2026, 20:25 — Eva (`eva-ronde-10dec`, avondronde); daarvoor wo 9 dec 2026, 20:45 — Eva (`eva-ronde-9dec`, avondronde); daarvoor wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
 
-## ▶ Eva — do 10 dec 2026, 20:50 (avondronde) · `eva-ronde-10dec` · YS57 op tijd; YS66–YS72 nog niet in Studio; MANON-1 morgen
+## ▶ Eva — do 10 dec 2026, 20:25 (avondronde) · `eva-ronde-10dec` · YS57 op tijd; YS66–YS72 nog niet in Studio; MANON-1 morgen
 
 - **Nagekeken:** geen commits van jou sinds di 21:33 (`95c17e1`). Automaat: YS57 do 20:06 op Instagram (gepland 20:00, in orde). `planning.json` ongewijzigd: kanaal 1 loopt t/m za 26 dec, met het gat zo 13 – za 19 dec zolang YS59–YS65 geen OK hebben.
 - **YS66–YS72 in YouTube Studio:** het tijdvak van do 10 dec 17:00 is ook voorbij zonder regel in git. Bij je volgende "ga verder": in Studio zetten in je tijdvak (17:00–17:45) en per short het Studio-bericht in de commit; lukt het niet, zet dan `KAN NIET VERDER` met wat je nodig hebt (Chrome open op kanaal 1).

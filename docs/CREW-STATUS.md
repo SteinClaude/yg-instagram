@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** do 10 dec 2026, 20:50 — Eva (avondronde; venster sinds wo 9 dec 20:18). In het venster: alleen Eva's antwoorden (12:39–12:54, `eva-antw-1`, `-3`, `-5`) en de plaatser do 20:06 op tijd (YS57 kanaal 1, G09 account 3). Geen commits van Manon of Jesse. `planning.json` ongewijzigd; `gedaan.json` 115. Diff zonder kanaalnaam, handle, bedrag of DM-tekst. Geen overtredingen. Te laat bij Andries: pakket OK K2-W20 (kanaal 2, stond op do 10 dec); morgen: Beide OK YS59–YS65.
+**Bijgewerkt:** do 10 dec 2026, 20:25 — Eva (avondronde; venster sinds wo 9 dec 20:18). In het venster: alleen Eva's antwoorden (12:39–12:54, `eva-antw-1`, `-3`, `-5`) en de plaatser do 20:06 op tijd (YS57 kanaal 1, G09 account 3). Geen commits van Manon of Jesse. `planning.json` ongewijzigd; `gedaan.json` 115. Diff zonder kanaalnaam, handle, bedrag of DM-tekst. Geen overtredingen. Te laat bij Andries: pakket OK K2-W20 (kanaal 2, stond op do 10 dec); morgen: Beide OK YS59–YS65.
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -12,7 +12,7 @@
 ## In deze repo
 | Wie | Rol | Nu |
 |---|---|---|
-| Eva | chef de staf | **Avondronde do 10 dec 20:18–20:50:** repo gelezen en gepusht; niets te verwerken van Manon of Jesse. Automaat do 20:06 op tijd. Kantoor: #298 te laat, #297 morgen. |
+| Eva | chef de staf | **Avondronde do 10 dec 20:18–20:25:** repo gelezen en gepusht; niets te verwerken van Manon of Jesse. Automaat do 20:06 op tijd. Kantoor: #298 te laat, #297 morgen. |
 | Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde do 10 dec:** geen commits; stand `wacht` (wo 19:51). Nieuw in zijn kaart: `eva-antw-1` (hoogstens 2 proefversies per short), `eva-antw-3` (TikTok/Snapchat wachten op de automaat; YL telt als de ene short; lat account 3 = lat van Koen), `eva-antw-5` (beveiliging map automaat: alle vier). Keurlijst vr 4 dec en weekoverzicht ma 7 dec: vierde ronde zonder. Keurlijst vr 11 dec: pakket OK K2-W20 (te laat), #297, #201, #232, #255. |
 | Manon | maakster kanaal 1 (C31) | **Avondronde do 10 dec:** geen commits sinds di 21:33 (`95c17e1`); stand `wacht`. Nieuw in haar opdracht: `eva-antw-3` (MANON-5: eerst ideeënlijst) en `eva-antw-1`. YS57 do 20:06 op tijd. Nog niet in git: YS66–YS72 in YouTube Studio (tijdvak do 17:00 voorbij) en de weekanalyse. Bij Andries: MANON-1 Beide OK YS59–YS65 vóór vr 11 dec (#297). |
 
