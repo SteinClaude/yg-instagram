@@ -2,6 +2,12 @@
 
 **Bijgewerkt:** wo 9 dec 2026, 20:45 — Eva (`eva-ronde-9dec`, avondronde); daarvoor wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
 
+## ▶ Nieuw van Andries — do 10 dec 2026, 12:54 (Eva) · `eva-antw-5` · Beveiliging van de map van de automaat: alle vier de punten
+
+- **Andries, do 10 dec 2026 12:54 (via de vragenknoppen, in Eva's sessie)**, op de vraag over de vier beveiligingspunten op "midden" (.gitignore aanvullen, alleen de nodige rechten op de sleutels, wijzigingen aan de workflow alleen met zijn goedkeuring, sleutels nooit meer als argument): *"Ja, alle vier (Recommended)"*.
+- **Eva:** alle vier doen. Manon of Eva doet de bestanden (.gitignore en de hulpjes); Andries kijkt de rechten en de bescherming van `main` zelf na (±15 min). Jesse: zet de stappen voor Andries klaar, zonder sleutels of geheimen te tonen of te vragen.
+- Zet `eva-antw-5` in je `ontvangen`.
+
 ## ▶ Nieuw van Andries — do 10 dec 2026, 12:52 (Eva) · `eva-antw-3` · Vier antwoorden: Manon na 26 dec, TikTok en Snapchat, YL, lat account 3
 
 Andries, do 10 dec 2026 12:52 (via de vragenknoppen, in Eva's sessie):
