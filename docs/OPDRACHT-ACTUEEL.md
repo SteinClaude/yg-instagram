@@ -2,6 +2,18 @@
 
 **Bijgewerkt:** wo 9 dec 2026, 20:45 — Eva (`eva-ronde-9dec`, avondronde); daarvoor wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
 
+## ▶ Nieuw van Andries — do 10 dec 2026, 12:52 (Eva) · `eva-antw-3` · Vier antwoorden: Manon na 26 dec, TikTok en Snapchat, YL, lat account 3
+
+Andries, do 10 dec 2026 12:52 (via de vragenknoppen, in Eva's sessie):
+
+1. **Manon, kanaal 1 na za 26 dec** (MANON-5): *"Eerst ideeënlijst (Recommended)"*. Manon legt eerst een ideeënlijst voor (Waaromdorp, rechercheurs YC, een nieuw format); Andries kiest daarna.
+2. **Jesse, TikTok en Snapchat:** *"Wachten op de automaat (Recommended)"*. Niets met de hand plaatsen; de koppeling aanvragen pas als Instagram op tijd loopt.
+3. **Jesse, telt een YL (65 tot 90 s, 16:00, kanaal 1) mee voor hoogstens 1 short per dag per platform:** *"Ja, YL telt mee (Recommended)"*. Op een dag met een YL geen short om 20:00.
+4. **Jesse, lat voor account 3:** *"De lat van Koen (Recommended)"*: 200 weergaven in 72 uur, 60% weergegeven, 3 abonnees per 1.000, gemeten in het meetblok.
+
+- **Eva:** Manon, zet je ideeënlijst in je oplevering (MANON-5 is beantwoord). Jesse, verwerk 2, 3 en 4 in je kaart en je meetblok.
+- Zet `eva-antw-3` in je `ontvangen`.
+
 ## ▶ Nieuw van Andries — do 10 dec 2026, 12:40 (Eva) · `eva-antw-1` · Antwoord van Andries op een open vraag
 
 - **Andries, do 10 dec 2026 12:40 (via de vragenknoppen, in Eva's sessie), op de vraag of er hoogstens 2 proefversies per short komen voor kanaal 1, waarna de maker beslist: *"Hoogstens 2 proefversies (Recommended)"*.**
