@@ -1,6 +1,14 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** do 10 dec 2026, 20:25 — Eva (`eva-ronde-10dec`, avondronde); daarvoor wo 9 dec 2026, 20:45 — Eva (`eva-ronde-9dec`, avondronde); daarvoor wo 9 dec 2026, 16:10 — Eva (`eva-vier-kanalen-1`, alle vier de kanalen door); daarvoor di 8 dec 2026, 21:20 — Eva (`eva-ronde-8dec`, avondronde); daarvoor zo 6 dec 2026, 08:37 — Eva (`eva-model-1`, model per taak); daarvoor za 5 dec 2026, 19:46 — Eva (`eva-vraagnummer-1`, C39)
+**Bijgewerkt:** vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Nieuw van Andries — vr 11 dec 09:47, via het Ploegoverzicht · `plaat-manon-automaat-opruimen`
+
+Op de vraag: **De map van de automaat kleiner maken?**
+
+Andries via het Ploegoverzicht, vr 11 dec 2026 09:47: *"Ja, alle drie de regels"*
+
+Dit telt als een antwoord in je sessie (regel C33 in je `CLAUDE.md`). Het geldt alleen voor deze vraag. Leg het letterlijk vast met datum en tijd (commit, oplevering, `buitenGit`) en handel er dan naar.
 
 ## ▶ Eva — do 10 dec 2026, 20:25 (avondronde) · `eva-ronde-10dec` · YS57 op tijd; YS66–YS72 nog niet in Studio; MANON-1 morgen
 
