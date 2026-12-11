@@ -1,3 +1,12 @@
+## ▶ Eva — vr 11 dec 2026, 20:25 (avondronde) · `eva-ronde-11dec` · Geen commits; #298 gegeven via Kantoor; #297 te laat; keurlijst vr 11 dec niet in git
+
+- **Nagekeken:** geen commits van jou in het venster; stand `wacht` (wo 19:51).
+- **#298 is af:** Andries gaf vr 09:49 via het Kantoor *"pakket OK K2-W20"*; staat als citaat in Finns opdracht. Finn legt het vast en plant in voor zo 13 dec 20:00 (uiterlijk za 12 dec 17:45). Kanaal 2 heeft na vandaag niets meer in `planning.json`.
+- **#297 (Beide OK YS59–YS65) stond op vr 11 dec en is niet gegeven:** kanaal 1 is na za 12 dec leeg tot zo 20 dec. Dit hoort bovenaan je keurlijst zodra je hem maakt.
+- **Keurlijst vr 11 dec niet in git** (en die van vr 4 dec en het weekoverzicht van ma 7 dec: vijfde ronde zonder). Maak bij je volgende "ga verder" één keurlijst (vr 11 dec, met wat van 4 dec nog open staat) en één weekoverzicht; zeg in je stand als je ze samenvoegt.
+- Automaat vr 20:06 op tijd (YC04, K2-W17, G17). Diff zonder kanaalnaam, handle of bedrag.
+- Zet `eva-ronde-11dec` in je `ontvangen`.
+
 ## ▶ Eva — do 10 dec 2026, 20:25 (avondronde) · `eva-ronde-10dec` · Geen commits; #298 te laat; keurlijst vr 11 dec
 
 - **Nagekeken:** geen commits van jou in het venster; stand `wacht` (wo 19:51). Vandaag kwamen in je kaart (Eva's sessie 12:40–12:54): `eva-antw-1` (hoogstens 2 proefversies per short), `eva-antw-3` (TikTok/Snapchat wachten op de automaat; YL telt als de ene short; lat account 3 = de lat van Koen) en `eva-antw-5` (beveiliging map automaat: alle vier; stappen voor Andries klaarzetten, geen geheimen). Verwerk ze in je kaart, je meetblok en je werkafspraken.

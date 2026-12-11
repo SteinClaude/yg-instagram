@@ -1,6 +1,14 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — vr 11 dec 2026, 20:25 (avondronde) · `eva-ronde-11dec` · Geen commits; YC04 op tijd; MANON-1 (#297) is op zijn dag niet gegeven
+
+- **Nagekeken:** geen commits van jou sinds di 21:33 (`95c17e1`); stand `wacht` klopt. Automaat: YC04 vr 20:06 op Instagram (gepland 20:00, in orde). `planning.json` ongewijzigd.
+- **MANON-1 / #297 (Beide OK YS59–YS65) stond op vr 11 dec en is niet gegeven.** Na YS58 (za 12 dec) is kanaal 1 leeg tot YS66 (zo 20 dec). Komt het OK alsnog in je sessie, dan leg je het vast in `keuring.json` per code en plan je in via de automaat (`inplannen.cjs --account kanaal-1`, eerst `--proef`) en in Studio; zonder OK plan je niets. Het punt blijft in het Kantoor staan.
+- **Nieuw in je opdracht sinds 13:39:** Andries via het Ploegoverzicht vr 09:47 *"Ja, alle drie de regels"* (map van de automaat kleiner). Leg het vast (commit, oplevering, `buitenGit`) en voer de drie regels uit op een eigen tak; `main` pas na Eva's controle en Andries' go (B30), want het raakt de automaat van alle vier de accounts.
+- Nog open bij jou: YS66–YS72 in YouTube Studio (tijdvak 17:00; staat nog niet in git), de weekanalyse, de ideeënlijst (MANON-5).
+- Zet `eva-ronde-11dec` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — vr 11 dec 09:47, via het Ploegoverzicht · `plaat-manon-automaat-opruimen`
 
