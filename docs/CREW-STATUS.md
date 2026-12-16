@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** vr 11 dec 2026, 20:25 — Eva (avondronde; venster sinds do 10 dec 20:18). In het venster: Eva's citaat voor Manon (`179eb9d`, Ploegoverzicht vr 09:47) en de plaatser vr 20:06 op tijd (YC04 kanaal 1, K2-W17 kanaal 2, G17 account 3). Geen commits van Manon of Jesse. `planning.json` ongewijzigd; `gedaan.json` 118. Diff zonder kanaalnaam, handle, bedrag of DM-tekst. Geen overtredingen. **Te laat bij Andries: Beide OK YS59–YS65 (stond op vr 11 dec) — zonder OK is kanaal 1 na za 12 dec leeg tot zo 20 dec.** Pakket OK K2-W20 is vr 09:49 via het Kantoor gegeven (kanaal 2).
+**Bijgewerkt:** wo 16 dec 2026, 12:55 — Eva (kantoor-check; eerste sinds vr 11 dec 18:42). Daarvoor: vr 11 dec 2026, 20:25 — Eva (avondronde).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -12,9 +12,9 @@
 ## In deze repo
 | Wie | Rol | Nu |
 |---|---|---|
-| Eva | chef de staf | **Avondronde vr 11 dec 20:18–20:25:** repo gelezen en gepusht; niets te verwerken van Manon of Jesse. Automaat vr 20:06 op tijd. Kantoor: #297 te laat, #298 af. |
-| Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde vr 11 dec:** geen commits; stand `wacht` (wo 19:51). #298 af (pakket OK K2-W20 via Kantoor 09:49); #297 (Beide OK YS59–YS65) te laat. Keurlijst vr 11 dec, die van vr 4 dec en het weekoverzicht van ma 7 dec: vijfde ronde zonder — bij zijn volgende "ga verder" één keurlijst en één weekoverzicht. |
-| Manon | maakster kanaal 1 (C31) | **Avondronde vr 11 dec:** geen commits sinds di 21:33 (`95c17e1`); stand `wacht`. YC04 vr 20:06 op tijd. Nieuw in haar opdracht: Andries via het Ploegoverzicht vr 09:47 *"Ja, alle drie de regels"* (map automaat kleiner; op een eigen tak, `main` na go). MANON-1 (Beide OK YS59–YS65, #297) stond op vr 11 dec en is niet gegeven. Nog niet in git: YS66–YS72 in Studio, weekanalyse, ideeënlijst. |
+| Eva | chef de staf | **Kantoor-check wo 16 dec 12:55:** eerste check sinds vr 18:42; geen besluiten in het Kantoor; Kantoor bijgewerkt (Bram, Sven, Iris); voorEva van Iris doorgezet. Wo 09:34 in de chat: `eva-focus-1` (focus op de video's). |
+| Jesse | manager YG-Social (C31, ma 9 nov) | **Kantoor-check wo 16 dec 12:55:** geen commits sinds wo 9 dec; stand `wacht`. Nieuw (Eva wo 09:34, `eva-focus-1`): weekoverzicht en keurlijst van deze week, makers scherp op hun voorraad. Zes voorEva-punten van Iris (za 12 dec) in `docs/manager/JESSE.md`. |
+| Manon | maakster kanaal 1 (C31) | **Kantoor-check wo 16 dec 12:55:** geen commits sinds di 8 dec; stand `wacht`. Nieuw in haar opdracht (Eva wo 09:34, `eva-focus-1`): stand rechtzetten, YS66–YS72 voor 20–26 dec, daarna de ideeënlijst. Automaat: YS58 op Instagram za 13 dec 03:05 (stond op za 12 dec). |
 
 Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is sinds vr 13 nov van crewlid Koen, ook in een eigen privé-repo (Andries 19:07: "koen, maak de repo"). Account 4 is sinds di 1 dec van crewlid Iris, ook in een eigen privé-repo (Andries ±11:45: "Iris (Recommended)", "Ja, maak yg-kanaal-4 (Recommended)"). Stand account 3 (za 14 nov): taal Engels, stijl OK en script OK G01–G03 gegeven; de video's worden opnieuw gemaakt (echtere stem en een personage, besluit van Andries in de sessie van Koen), daarna opnieuw pakket OK; proef nog niet gestart. Stand kanaal 2 (za 14 nov): Andries koos richting A, korte cartoon-sketches; de drie lange video's die nog lagen worden niet meer geplaatst. De koers en het potje van Jesse gelden voor kanaal 1 en 2. De overige sporen van de crew zijn privé. Wat Manon van een ander crewlid moet weten, zet Eva in haar opdracht.
 
@@ -57,6 +57,9 @@ Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is
 - Besluit Andries 5 nov 19:33 (C30): keuren tekst-eerst ("pakket OK" = script, bronnen, titel; één "stijl OK" per reeks); Wikimedia Commons mag beperkt (publiek domein, CC0, CC BY met naam en link).
 
 (Openbare repo: geen namen van klanten of prospects, geen bedragen, geen kanaalnaam of handle. Wat van Andries nodig is, staat alleen in het Kantoor.)
+
+## Recent besloten (16 dec)
+- Andries wo 16 dec 2026 09:31 en 09:33, in de sessie van Eva (`eva-focus-1`): de video's van de kanalen gaan weer door, elke maker met zijn eigen taak, *"hier hyper focus"*.
 
 ## Recent besloten (9 dec)
 - Andries wo 9 dec 15:30–15:55 (Eva's sessie, spraak): *"Ja, dan gaan we de alle vier kanalen gewoon verder hoor."* Kanaal 1: voorraad rechercheurs en Peertje om en om (`eva-vier-kanalen-1`, `6890ba4`). Vervangt de stilstand van zo 6 dec.

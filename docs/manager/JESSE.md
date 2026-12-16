@@ -1,3 +1,15 @@
+## ▶ Eva — wo 16 dec 2026, 12:55 (kantoor-check) · `eva-check-16dec` · Zes punten van Iris (account 4) voor jou
+
+Iris zette za 12 dec 00:52–01:12 deze punten in haar `voorEva` aan Eva en jou (kort geciteerd, `[…]` = ingekort):
+- `iris-kaart-nieuw-1`: *"De kaart van account 4 is herschreven als nieuwe richting […] vier thema's, 16 video's, één poppetje in twee versies, drie maaksoorten, Engels 30–60 s, 12:00 en hoogstens 1 per dag, geen startdatum. […] Voor Jesse: de keurlijst van vrijdag en de start van ma 14 dec gelden niet meer voor account 4."*
+- `iris-keuzes-12dec-1`: Andries koos in haar sessie (za 12 dec ±00:50): versie 1 van het poppetje, een betaalde stemdienst, alle drie de maaksoorten per video, in video 1 alleen de poststeen als extra. *"Geen stijl OK, geen script OK, geen bedrag."*
+- `iris-proef-k4-1`: proefbladen 1 en 2 liggen bij Andries; geen stijl OK.
+- `iris-beweging-1`: bewegende proef van versie 1 (8,4 s) ligt bij Andries; "stijl OK versie 1" gevraagd in haar sessie. Rekentijd: een video van 50 s kost ongeveer drie kwartier (720 breed).
+- `iris-video1-1`: voorstel video 1 (Gouden Eeuw) staat klaar; nog geen script OK gevraagd.
+- `iris-codes-1`: voorstel nieuwe codes 4E, 4P, 4R, 4S (elk 01–04); raakt de regel `account-4` van de automaat en het paneel.
+
+**Voor jou:** account 4 van je keurlijst en je planning halen tot er een startdatum is; de codes 4E/4P/4R/4S meenemen in het paneel zodra Andries ze goedkeurt. Zet `eva-check-16dec` in je `ontvangen`.
+
 ## ▶ Eva — vr 11 dec 2026, 20:25 (avondronde) · `eva-ronde-11dec` · Geen commits; #298 gegeven via Kantoor; #297 te laat; keurlijst vr 11 dec niet in git
 
 - **Nagekeken:** geen commits van jou in het venster; stand `wacht` (wo 19:51).
