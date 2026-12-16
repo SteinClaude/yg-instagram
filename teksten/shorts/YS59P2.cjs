@@ -5,7 +5,7 @@
 //  2. bronbalk: zelfde vorm en plek, andere kleur (inkt met geel in plaats van rood);
 //  3. de twee vitrines in het museum tonen per scène iets nieuws dat bij het onderwerp past;
 //  4. het uitlegvlak: de camera schuift langzaam in op het schilderij, zodat het oog bij wat er gezegd wordt blijft;
-//  5. en 6. letters en notitieblokje: het spiraalblok (optie A; de opties B en C staan op bron/opties-blokje.jpg);
+//  5. en 6. letters en notitieblokje: het gele memoblok (optie B; Andries wo 16 dec 2026 20:18: "b");
 //  7. Peertje en het Vraagteken dragen een passend stuk kleding: kerstmuts en sjaal. De poppetjes zelf blijven gelijk.
 const P = require('./YS59P.cjs');
 const I = '#16161A', ROOD = '#D9432B', GROEN = '#2F7D5B', BLAUW = '#4E8FB8', PAARS = '#7A5CC9', GEEL = '#F2C230', WIT = '#FFFDF7', BRUIN = '#7A4B2A';
@@ -65,7 +65,7 @@ const OUD = [0, 1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13];   // volgorde van de scèn
 const scenes = P.scenes.map((s, i) => {
   const oud = OUD[i], k = KAST[oud], uitleg = s.decor === 'museum' && s.shot !== 'dichtbij';
   const teken = s.teken;
-  return { ...s, kaartStijl: 'spiraal', bronKleur: 'inkt',
+  return { ...s, kaartStijl: 'memo', bronKleur: 'inkt',
     // camera schuift langzaam in op het schilderij (het uitlegvlak) terwijl Peertje uitlegt
     ...(uitleg ? { camera: { ...(s.camera || {}), zoom: [1.0, 1.07], midden: [540, 840] } } : {}),
     teken: h => (k ? vitrine(h, 190, k[0][0], k[0][1]) + vitrine(h, 890, k[1][0], k[1][1]) : '') + teken(h) };
