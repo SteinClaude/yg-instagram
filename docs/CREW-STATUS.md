@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** wo 16 dec 2026, 12:55 — Eva (kantoor-check; eerste sinds vr 11 dec 18:42). Daarvoor: vr 11 dec 2026, 20:25 — Eva (avondronde).
+**Bijgewerkt:** wo 16 dec 2026, 18:50 — Eva (kantoor-check). Daarvoor: wo 16 dec 2026, 12:55 — Eva (kantoor-check).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -12,9 +12,9 @@
 ## In deze repo
 | Wie | Rol | Nu |
 |---|---|---|
-| Eva | chef de staf | **Kantoor-check wo 16 dec 12:55:** eerste check sinds vr 18:42; geen besluiten in het Kantoor; Kantoor bijgewerkt (Bram, Sven, Iris); voorEva van Iris doorgezet. Wo 09:34 in de chat: `eva-focus-1` (focus op de video's). |
-| Jesse | manager YG-Social (C31, ma 9 nov) | **Kantoor-check wo 16 dec 12:55:** geen commits sinds wo 9 dec; stand `wacht`. Nieuw (Eva wo 09:34, `eva-focus-1`): weekoverzicht en keurlijst van deze week, makers scherp op hun voorraad. Zes voorEva-punten van Iris (za 12 dec) in `docs/manager/JESSE.md`. |
-| Manon | maakster kanaal 1 (C31) | **Kantoor-check wo 16 dec 12:55:** geen commits sinds di 8 dec; stand `wacht`. Nieuw in haar opdracht (Eva wo 09:34, `eva-focus-1`): stand rechtzetten, YS66–YS72 voor 20–26 dec, daarna de ideeënlijst. Automaat: YS58 op Instagram za 13 dec 03:05 (stond op za 12 dec). |
+| Eva | chef de staf | **Kantoor-check wo 16 dec 18:50:** geen nieuwe besluiten in het Kantoor ("stap 04 OK" blijft op nieuw, C17); Kantoor bijgewerkt (Manon, Sven, Finn, Koen, Iris, Bram). Wo 18:12 in yg-os: nalezing F0 en A1, go op de code (`1f9d527`; geen main van PJT, geen deploy). |
+| Jesse | manager YG-Social (C31, ma 9 nov) | **Kantoor-check wo 16 dec 18:50:** geen commits sinds wo 9 dec; stand `wacht`. Nieuw voor hem (in `docs/manager/JESSE.md`, `eva-check-16dec-2`): Iris geen stijl OK (`iris-geen-stijl-ok-1`), ElevenLabs-gebruik Finn K2-W21 (`finn-w21-1`). |
+| Manon | maakster kanaal 1 (C31) | **Kantoor-check wo 16 dec 18:50:** weer aan het werk in haar pc-sessie. Besluit Andries wo 16 dec (sessie): focus op het duo met hogere kwaliteit, YC vervalt (`7cac446`); MANON-6 gesteld; proefversie YS59P ter beoordeling (`abe31c8`, `05c6f49`). Niets ingepland; YS66–YS72 nog niet in Studio. |
 
 Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is sinds vr 13 nov van crewlid Koen, ook in een eigen privé-repo (Andries 19:07: "koen, maak de repo"). Account 4 is sinds di 1 dec van crewlid Iris, ook in een eigen privé-repo (Andries ±11:45: "Iris (Recommended)", "Ja, maak yg-kanaal-4 (Recommended)"). Stand account 3 (za 14 nov): taal Engels, stijl OK en script OK G01–G03 gegeven; de video's worden opnieuw gemaakt (echtere stem en een personage, besluit van Andries in de sessie van Koen), daarna opnieuw pakket OK; proef nog niet gestart. Stand kanaal 2 (za 14 nov): Andries koos richting A, korte cartoon-sketches; de drie lange video's die nog lagen worden niet meer geplaatst. De koers en het potje van Jesse gelden voor kanaal 1 en 2. De overige sporen van de crew zijn privé. Wat Manon van een ander crewlid moet weten, zet Eva in haar opdracht.
 
@@ -59,6 +59,7 @@ Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is
 (Openbare repo: geen namen van klanten of prospects, geen bedragen, geen kanaalnaam of handle. Wat van Andries nodig is, staat alleen in het Kantoor.)
 
 ## Recent besloten (16 dec)
+- Andries wo 16 dec 2026 (sessie Manon, spraak): *"Ja, ik wil de focus volledig gaan leggen op Peertje en het vraagteken ding. Alleen dan ook wel even kwalitatief gaan verbeteren."* — YC vervalt (`7cac446`).
 - Andries wo 16 dec 2026 09:31 en 09:33, in de sessie van Eva (`eva-focus-1`): de video's van de kanalen gaan weer door, elke maker met zijn eigen taak, *"hier hyper focus"*.
 
 ## Recent besloten (9 dec)
