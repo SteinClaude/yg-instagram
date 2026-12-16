@@ -1,3 +1,4 @@
+KLAAR: proefversie 1 kwaliteitsupgrade duo (YS59P, Why is Santa red?, 45,8 s): meegroeiende tijdlijnband, vaste jaarbadges, twee vulscènes minder; poppetjes ongewijzigd; ter beoordeling, niets ingepland · COMMIT
 KLAAR: besluit Andries wo 16 dec: focus op het duo met hogere kwaliteit, YC vervalt; MANON-5 beantwoord, MANON-6 gesteld · 7cac446
 KLAAR: voorraadoverzicht kanaal 1 di 8 dec: gat week 13 dec (YS59–YS65 zonder keuring, MANON-1 uiterlijk vr 11 dec); YS66–YS72 nog niet in Studio (tijdvak ma 7 dec gemist, sessie liep niet) · 80bca61
 KLAAR: besluit Andries zo 6 dec: voorraad opmaken, kanaal 1 daarna stil (laatste video za 26 dec), langere tijd nieuwe content; MANON-4 vervallen, MANON-5 gesteld · 5626729

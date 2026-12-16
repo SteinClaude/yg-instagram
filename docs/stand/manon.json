@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-16T18:12:00+01:00",
+  "tijd": "2026-12-16T18:14:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
+    "2026-12-16T18:14:00+01:00 Proefversie 1 van de kwaliteitsupgrade: YS59P (Why is Santa red?, 45,8 s) met een meegroeiende tijdlijnband onder het uitlegvlak, vaste jaarbadges en twee vulscènes minder; poppetjes, stemmen en bronnen ongewijzigd (teksten/shorts/YS59P.cjs). Overzicht nagekeken; volledige render loopt. Geen pakket, niets ingepland.",
     "2026-12-16T18:12:00+01:00 Antwoord Andries op \"wat moet er beter\": script, het informatieve deel en de graphics eromheen upgraden; de poppetjes blijven; Peertje zelf hoogstens een kleine upgrade zonder verandering. Vastgelegd; plan in de oplevering.",
     "2026-12-16T18:11:00+01:00 Besluit Andries wo 16 dec (spraak): focus volledig op Peertje en het Vraagteken, kwaliteit verbeteren; de rechercheurs (YC) slaan niet aan en zijn te AI, het duo is educatiever en duidelijk getekend. Vastgelegd in oplevering, buitenGit en schema; MANON-5 afgesloten (richting gekozen), MANON-6 gesteld.",
     "2026-12-08T21:33:00+01:00 Voorraadoverzicht kanaal 1 op di 8 dec nagekeken en aan Andries gemeld: t/m za 12 dec gekeurd en ingepland; YS59–YS65 (13–19 dec) zonder keuring (MANON-1, uiterlijk vr 11 dec); YS66–YS72 gekeurd en op Instagram ingepland maar nog niet in YouTube Studio (tijdvak ma 7 dec 17:00 gemist: sessie liep niet); weekanalyse ma 7 dec nog niet (cijfers Eva ontbreken).",
@@ -132,7 +133,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Niets: wacht op Andries (MANON-6 en keuring YS59–YS65 voor eventuele nieuwe data).",
+  "bezig": "Proefversie YS59P (kwaliteitsupgrade duo) renderen en aan Andries voorleggen; hoogstens 2 proefversies.",
   "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [
@@ -161,6 +162,12 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-16T18:14:00+01:00",
+      "wat": "Andries, wo 16 dec 2026 (spraak): \"Het laatste wat je net hoorde, Mine has a reindeer, dat moet je even niet meenemen, was vanuit een filmpje, maar voor de rest gewoon lekker verder gaan.\" Dus verder met de proefversie. ElevenLabs voor YS59P: 567 tekens (stemmen Laura en Liam).",
+      "waar": "sessie (spraak) en ElevenLabs",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-16T18:12:00+01:00",
       "wat": "Andries, wo 16 dec 2026, in de sessie (gesproken; tekst zoals de spraakherkenning hem doorgaf; een los zinnetje over een rendier erachter is weggelaten): \"Nee, het script kan in feite ook beter. Overnight. En sorry, er praat even iemand doorheen, want die zit op Google wat te doen, maar maakt niet uit. Even kijken, dus ik wil ja, gewoon beter. Het moet gewoon beter worden. En de filmpjes mogen beter, het informatieve deel mag beter. Ja, weergave als graphics en zo kunnen we misschien ook even gaan upgraden. Dus de poppetjes houden we echt wel hetzelfde, maar alles daaromheen even upgraden. En misschien hem ook zelf een beetje een extra upgrade geven, maar niet veranderen.\"",
