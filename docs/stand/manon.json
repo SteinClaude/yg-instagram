@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-16T18:14:00+01:00",
+  "tijd": "2026-12-16T19:35:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
     "2026-12-16T18:14:00+01:00 Proefversie 1 van de kwaliteitsupgrade: YS59P (Why is Santa red?, 45,8 s) met een meegroeiende tijdlijnband onder het uitlegvlak, vaste jaarbadges en twee vulscènes minder; poppetjes, stemmen en bronnen ongewijzigd (teksten/shorts/YS59P.cjs). Overzicht nagekeken; volledige render loopt. Geen pakket, niets ingepland.",
     "2026-12-16T18:12:00+01:00 Antwoord Andries op \"wat moet er beter\": script, het informatieve deel en de graphics eromheen upgraden; de poppetjes blijven; Peertje zelf hoogstens een kleine upgrade zonder verandering. Vastgelegd; plan in de oplevering.",
@@ -133,7 +133,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Proefversie YS59P (kwaliteitsupgrade duo) renderen en aan Andries voorleggen; hoogstens 2 proefversies.",
+  "bezig": "Wacht op de opmerkingen van Andries bij proefversie YS59P (hij kijkt en noemt punten; ik noteer in docs/feedback-duo-kwaliteit.md).",
   "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [
@@ -162,6 +162,12 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-16T19:35:00+01:00",
+      "wat": "Andries, wo 16 dec 2026 (spraak): \"Je moet even alles gaan noteren, want ik ga jou af en toe muten en het filmpje aanzetten en die muten. Dus het gaat wel even duren.\" Daarvoor: \"Ik ga je zo meteen de informatie geven wat je moet weten voor het aanpassen van de video. Ik ga hem dan gewoon bekijken en dan ga ik opnoemen wat ik veranderd wil hebben.\" Gesprek en filmpje op de achtergrond zijn weggelaten.",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-16T18:14:00+01:00",
       "wat": "Andries, wo 16 dec 2026 (spraak): \"Het laatste wat je net hoorde, Mine has a reindeer, dat moet je even niet meenemen, was vanuit een filmpje, maar voor de rest gewoon lekker verder gaan.\" Dus verder met de proefversie. ElevenLabs voor YS59P: 567 tekens (stemmen Laura en Liam).",
