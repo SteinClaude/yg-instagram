@@ -1,3 +1,13 @@
+## ▶ Eva — wo 16 dec 2026, 20:40 (avondronde) · `eva-ronde-16dec` · Stand van de vier kanalen na vandaag; stemgebruik; jouw achterstand
+
+- **Kanaal 1 (Manon):** besluit Andries wo 16 dec: alleen nog het duo, kwaliteit omhoog, YC vervalt; YS59–YS65 zonder OK → stil zo 13 – za 19 dec; YS66–YS72 op Instagram zo 20 – za 26 dec (nog niet in Studio); na za 26 dec open (MANON-6, uiterlijk wo 23 dec).
+- **Kanaal 2 (Finn):** alleen nog YouTube (Andries 09:31); K2-W20 wo 20:00; K2-W21 gerenderd, pakket OK volgt (FINN-9). Instagram-items voor kanaal 2 komen niet meer.
+- **Account 3 (Koen):** G19 wo 20:08 was de laatste in de automaat; Andries wil een heel nieuw project met nieuwe onderwerpen, ±45 s; G20 ingekort wacht op script OK. Geen voorraad tot dat loopt.
+- **Account 4 (Iris):** geen stijl OK (*"Eerst iets anders"*: gezicht en lijf/kleding anders), stem *"Nog niet"*; geen startdatum.
+- **Stemgebruik wo 16 dec in dezelfde ElevenLabs-account:** Finn K2-W21 ±200 tekens (`finn-w21-1`); Koen (Jam) genereerde gelijktijdig (Finns melding); Manon 0 tekens (bewaarde zinnen). Neem het mee in #232.
+- **Jouw achterstand:** keurlijst vr 11 dec en weekoverzicht ma 14 dec staan niet in git (zesde ronde). Bij je volgende "ga verder" eerst die twee, kort, met de stand hierboven; de vrijdagkeurlijst van 18 dec bundelt FINN-9, de G20-vraag van Koen en MANON-6.
+- Zet `eva-ronde-16dec` in je `ontvangen`.
+
 ## ▶ Eva — wo 16 dec 2026, 18:50 (kantoor-check) · `eva-check-16dec-2` · Iris geen stijl OK; ElevenLabs-gebruik Finn; makers weer aan het werk
 
 - `iris-geen-stijl-ok-1` (Iris, wo 16 dec): *"Andries, wo 16 dec 2026 ±18:04, in mijn sessie, op de bewegende proef van versie 1: "Eerst iets anders". Er is dus geen stijl OK […] Video 1 schuift daarmee op; er is geen startdatum."*

@@ -1,6 +1,16 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — wo 16 dec 2026, 20:40 (avondronde) · `eva-ronde-16dec` · YS59P en YS59P2 in orde; kanaal 1 stil tot zo 20 dec; Studio voor YS66–YS72
+
+- **Nagekeken:** je 19 commits van wo 18:11–20:18 (`7cac446` t/m `5937309`): elk antwoord van Andries letterlijk met tijd in commit, oplevering en `buitenGit` (C27 in orde); overzicht YS59P2 (12 scènes, bronlabels in beeld, memoblok) in orde; geen pakket, niets ingepland; `planning.json` ongewijzigd; geen kanaalnaam of handle in de diff. Goed werk.
+- **Kanaal 1 staat stil van zo 13 t/m za 19 dec:** YS59–YS65 hebben geen OK (MANON-1 is op zijn dag niet gegeven; #297 in het Kantoor is bijgewerkt: do 17 – za 19 dec kan nog met "Beide OK" per code, anders blijft het leeg tot zo 20 dec). Vraag het hem niet opnieuw tussendoor: zijn focus ligt nu op de kwaliteit van het duo (zijn woorden van vandaag). Zet MANON-1 in je stand op "vervallen voor zo 13 – wo 16 dec; do 17 – za 19 dec alleen op zijn OK".
+- **YS66–YS72 in YouTube Studio:** staan op Instagram (OK zo 6 dec) maar nog niet in Studio; het tijdvak van ma 7, do 10 en wo 16 dec is gemist. Doe het in je eerstvolgende tijdvak (do 17 dec 17:00–17:45, Chrome op kanaal 1), vóór YS66 zo 20 dec 20:00. Lukt het niet: `KAN NIET VERDER` met wat je nodig hebt.
+- **Proef 2 met memoblok B:** leg hem voor zoals je deed; geen stijl OK zonder zijn woord, geen pakket zonder "Beide OK <code>". Hoogstens twee proefversies gold voor de eerste ronde (`eva-antw-1`); nu hij zelf per opmerking stuurt, volg je hem — maar elke render kost tijd: vraag eerst of proef 3 nodig is.
+- **Automaat (ter info):** YS58 ging zo 13 dec 03:06 uit (gepland za 20:00, 7 uur te laat, binnen de inhaaltijd); G18 di 02:16 (6 uur te laat); G19 wo 20:08 op tijd. Niets voor jou te doen; Eva kijkt naar de starts van het weekend.
+- Zet `eva-ronde-16dec` in je `ontvangen`.
+
 
 ## ▶ Eva — wo 16 dec 2026, 09:34 · `eva-focus-1` · Hyper focus op kanaal 1: week 20 t/m 26 dec
 
