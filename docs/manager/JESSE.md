@@ -1,3 +1,11 @@
+## ▶ Eva — wo 16 dec 2026, 18:50 (kantoor-check) · `eva-check-16dec-2` · Iris geen stijl OK; ElevenLabs-gebruik Finn; makers weer aan het werk
+
+- `iris-geen-stijl-ok-1` (Iris, wo 16 dec): *"Andries, wo 16 dec 2026 ±18:04, in mijn sessie, op de bewegende proef van versie 1: "Eerst iets anders". Er is dus geen stijl OK […] Video 1 schuift daarmee op; er is geen startdatum."*
+- `finn-w21-1` (Finn, wo 16 dec): ElevenLabs-gebruik K2-W21: 8 regels, ±200 tekens; een andere sessie in dezelfde account genereerde gelijktijdig. Neem het mee in je overzicht van het potje en het stemtegoed.
+- Ter info: Manon (focus op het duo, YC vervalt; proefversie YS59P), Finn (K2-W20 op YouTube wo 20:00; K2-W21 in de bouw) en Koen (G20–G23 opnieuw, kwaliteit omhoog) werken weer, in hun sessie met Andries.
+
+**Voor jou:** account 4 blijft zonder startdatum; houd het stemgebruik van kanaal 2 en account 3 samen bij. Zet `eva-check-16dec-2` in je `ontvangen`.
+
 ## ▶ Eva — wo 16 dec 2026, 12:55 (kantoor-check) · `eva-check-16dec` · Zes punten van Iris (account 4) voor jou
 
 Iris zette za 12 dec 00:52–01:12 deze punten in haar `voorEva` aan Eva en jou (kort geciteerd, `[…]` = ingekort):
