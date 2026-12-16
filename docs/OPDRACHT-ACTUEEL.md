@@ -2,6 +2,19 @@
 
 **Bijgewerkt:** wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Nieuw van Andries — wo 16 dec 2026, 21:26 (in Eva's sessie) · `eva-c43-1` · C43: werken per project, één project per dag (voorstel aan jou)
+
+- **Andries, wo 16 dec 2026 21:26 (letterlijk):** *"alles wat openstaat moet verdeeld worden in taken en alle taken moeten weer verdeeld worden in projecten, zo kunnen we dat stap voets afmaken per project (x aantal taken per dag voor project) en elke agent mag maar aan 1 project per dag werken, en er mogen pas nieuwe bij als er geen oude of huidige meer liggen, stel dit aan elke agent voor en alles wat we doen dit is wel belangrijk"*
+- **Wat het betekent voor jou (Manon en Jesse):**
+  1. Alles wat bij jou openstaat (opdracht, oplevering, stand, je klussen in het Overzicht) maak je tot **taken**.
+  2. Die taken deel je in **projecten**.
+  3. Per project zet je **hoeveel taken per dag** (jouw voorstel).
+  4. Je werkt **maar aan één project per dag**.
+  5. **Er komt geen nieuw project bij** zolang er nog een oud of lopend project van jou ligt. Een nieuw idee zet je onder "Geparkeerd" (zoals C37).
+- **Je eerste stap bij je volgende "ga verder":** zet in je oplevering een kop `## Projecten (C43)` met per project: naam, de taken, taken per dag, de volgorde, en wat op Andries wacht. Leg die indeling aan Andries voor (vragenknoppen); pas na zijn ja werk je zo. Zet de vraag ook in je stand onder `vragen`.
+- **Blijft gelden:** al je harde regels, pakket OK, geld, deploy en "eerst afmaken" (C37). Een keuring of bedrag komt nooit via deze regel.
+- Zet `eva-c43-1` in je `ontvangen`.
+
 ## ▶ Eva — wo 16 dec 2026, 20:40 (avondronde) · `eva-ronde-16dec` · YS59P en YS59P2 in orde; kanaal 1 stil tot zo 20 dec; Studio voor YS66–YS72
 
 - **Nagekeken:** je 19 commits van wo 18:11–20:18 (`7cac446` t/m `5937309`): elk antwoord van Andries letterlijk met tijd in commit, oplevering en `buitenGit` (C27 in orde); overzicht YS59P2 (12 scènes, bronlabels in beeld, memoblok) in orde; geen pakket, niets ingepland; `planning.json` ongewijzigd; geen kanaalnaam of handle in de diff. Goed werk.
