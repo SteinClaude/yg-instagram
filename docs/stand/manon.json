@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-16T19:55:00+01:00",
+  "tijd": "2026-12-16T20:06:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
     "2026-12-16T19:55:00+01:00 Proefversie 2 (YS59P2) met de 7 opmerkingen van Andries: mond volgt de stem (mond 2), bronbalk in inkt/geel, vitrines per scène gevuld, camera schuift in op het uitlegvlak, spiraalblok bovenin (opties A/B/C op bron/opties-blokje.jpg), kerstmuts voor Peertje en sjaal voor het Vraagteken (kleding per video, ontwerp zelf ongewijzigd). Gereedschap: figuur.cjs (KLEDING), short.cjs (mondVorm2, BRONKLEUR, KAARTEN), alles opt-in; oude shorts ongewijzigd.",
     "2026-12-16T18:14:00+01:00 Proefversie 1 van de kwaliteitsupgrade: YS59P (Why is Santa red?, 45,8 s) met een meegroeiende tijdlijnband onder het uitlegvlak, vaste jaarbadges en twee vulscènes minder; poppetjes, stemmen en bronnen ongewijzigd (teksten/shorts/YS59P.cjs). Overzicht nagekeken; volledige render loopt. Geen pakket, niets ingepland.",
@@ -134,7 +134,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Volledige render van proef 2 (YS59P2) loopt; daarna aan Andries voorleggen. Geen pakket, niets ingepland, geen stijl OK.",
+  "bezig": "Proef 2 (YS59P2, 45,8 s) gerenderd en nagekeken op de bewegingscontrole; ligt bij Andries ter beoordeling, met de keuze voor het notitieblokje (A spiraal, B memo, C dossier). Hoogstens 2 proefversies: dit is de laatste.",
   "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [
