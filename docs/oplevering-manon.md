@@ -1,3 +1,4 @@
+KLAAR: besluit Andries wo 16 dec: focus op het duo met hogere kwaliteit, YC vervalt; MANON-5 beantwoord, MANON-6 gesteld · COMMIT
 KLAAR: voorraadoverzicht kanaal 1 di 8 dec: gat week 13 dec (YS59–YS65 zonder keuring, MANON-1 uiterlijk vr 11 dec); YS66–YS72 nog niet in Studio (tijdvak ma 7 dec gemist, sessie liep niet) · 80bca61
 KLAAR: besluit Andries zo 6 dec: voorraad opmaken, kanaal 1 daarna stil (laatste video za 26 dec), langere tijd nieuwe content; MANON-4 vervallen, MANON-5 gesteld · 5626729
 KLAAR: YS66–YS72 goedgekeurd ("Beide OK YS66–YS72", Andries zo 6 dec 18:02) en op Instagram ingepland (zo 20 t/m za 26 dec 20:00, automaat, bb340e6 t/m b75b3bd); YouTube Studio volgt ma 7 dec 17:00–17:45 · 4ccb396
@@ -357,6 +358,7 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- wo 16 dec 2026, in de sessie (gesproken, via de spraakverbinding; tekst zoals de spraakherkenning hem doorgaf): "Ja, ik wil de focus volledig gaan leggen op Peertje en het vraagteken ding. Alleen dan ook wel even kwalitatief gaan verbeteren." Daarna: "Dus de regisseur en zo was een leuk idee, maar ja, het slaat niet echt aan en het is een beetje te AI. En Peertje en het vraagteken zijn echt wel school-educatiever gericht. Het is dan wel AI, maar het is wel gewoon echt nep, zeg maar." Dus: het duo (YS) wordt de enige reeks van kanaal 1; de rechercheurs (YC) vervallen; de kwaliteit van het duo gaat omhoog. Geen pakket OK of stijl OK: een verbeterde stijl leg ik eerst als proefversie voor. MANON-5 (richting) is hiermee beantwoord.
 - zo 6 dec 2026, in de sessie (getypt): "we gaan de voorraad opmaken en dan leggen we dit acount op stil, we gaan dan een langere tijd werken aan nieuwe content/videos". Dus: de voorraad loopt leeg (laatste video za 26 dec), daarna staat kanaal 1 stil en maak ik een langere tijd nieuwe content. Er komt geen week 27 dec–2 jan en geen verzamelvideo: MANON-4 vervalt. Open: hoe lang en welke richting (MANON-5).
 - zo 6 dec 2026, in de sessie, op "Zal ik YS66–YS72 nu in YouTube Studio inplannen?" (keuzes: Ja, nu; Ma 7 dec 17:00): "Ma 7 dec 17:00". YouTube Studio voor YS66–YS72 dus ma 7 dec 17:00–17:45.
 - zo 6 dec 2026 18:02, in de sessie (getypt), op MANON-3 "Keur je de zeven kerstvideo's (YS66–YS72)?": "Beide OK YS66–YS72". Pakket OK en bijschrift OK voor elk van de zeven codes; Instagram nu ingepland, YouTube in het Studio-tijdvak. MANON-3: afgesloten.
@@ -701,7 +703,7 @@ KLAAR: K04 en T02 ingepland (K04 Salon Lindaveer ma 9 nov 19:00 · T02 wo 11 nov
 
 ## Vragen (vraag · mijn aanname · wat ik ondertussen doe · blokkeert ja/nee)
 
-- **MANON-5 (zo 6 dec 2026; uiterlijk zo 20 dec) — Hoe lang stil, en welke richting voor de nieuwe content?** Keuzes: Waaromdorp en YC uitwerken; iets nieuws bedenken; eerst een ideeënlijst voorleggen. · *Advies:* eerst een ideeënlijst. · *Aanname:* stil vanaf zo 27 dec, geen nieuwe shorts; ik maak de ideeënlijst na de keuring van YS59–YS65. · *Blokkeert:* nee.
+- **MANON-6 (wo 16 dec 2026; uiterlijk wo 23 dec) — Wat moet er beter aan het duo, en stil of doorgaan na za 26 dec?** Keuzes: eerst verbeteren, kanaal stil na 26 dec; verbeteren en doorgaan met duo-shorts; eerst een proefversie van de verbeterde stijl. · *Advies:* eerst een proefversie (hoogstens 2). · *Aanname:* tot zijn antwoord maak ik niets nieuws; YS66–YS72 lopen gewoon uit. · *Blokkeert:* nee.
 
 - **MANON-1 (za 5 dec 2026; uiterlijk vr 11 dec) — Beide OK YS59 t/m YS65?** De week zo 13 t/m za 19 dec staat klaar: zeven video's, elk met pakket, bijschriften en kaart. Keuren per code ("Beide OK YS59" enz.), in het paneel of in de sessie. Zonder OK vóór vr 11 dec staat YS59 zo 13 dec niet op tijd in Studio en de automaat. · *Aanname:* geen; keuring is een harde stop. · *Ondertussen:* niets inplannen; na de weekanalyse van ma 7 dec de onderwerpen voor 20–26 dec voorbereiden. · *Blokkeert:* ja (publicatie).
 

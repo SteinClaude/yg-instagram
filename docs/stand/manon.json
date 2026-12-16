@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-08T21:33:00+01:00",
+  "tijd": "2026-12-16T18:11:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-16T18:11:00+01:00 Besluit Andries wo 16 dec (spraak): focus volledig op Peertje en het Vraagteken, kwaliteit verbeteren; de rechercheurs (YC) slaan niet aan en zijn te AI, het duo is educatiever en duidelijk getekend. Vastgelegd in oplevering, buitenGit en schema; MANON-5 afgesloten (richting gekozen), MANON-6 gesteld.",
     "2026-12-08T21:33:00+01:00 Voorraadoverzicht kanaal 1 op di 8 dec nagekeken en aan Andries gemeld: t/m za 12 dec gekeurd en ingepland; YS59–YS65 (13–19 dec) zonder keuring (MANON-1, uiterlijk vr 11 dec); YS66–YS72 gekeurd en op Instagram ingepland maar nog niet in YouTube Studio (tijdvak ma 7 dec 17:00 gemist: sessie liep niet); weekanalyse ma 7 dec nog niet (cijfers Eva ontbreken).",
     "2026-12-06T18:10:00+01:00 Andries keurde YS66 t/m YS72 (\"Beide OK YS66–YS72\", zo 6 dec 18:02, sessie): keuring.json in elke map (4ccb396); Instagram via de automaat voor zo 20 t/m za 26 dec 20:00, na proef en verboden-woordencontrole (bb340e6, a396966, 0966186, d03dca9, f590792, 14059f1, b75b3bd). YouTube Studio volgt.",
     "2026-12-06T09:30:00+01:00 Kerstweek zo 20 t/m za 26 dec helemaal gemaakt en ter keuring (besluit Andries zo 6 dec ±00:13 \"Kerstweek 20–26 dec\", \"Alle zeven\"; opdracht ±08:32 \"alles voor deze kanaal afmaken\"): YS66 maretak (46,1 s), YS67 kerstkaarten (41,8 s), YS68 kerstboom (40,0 s), YS69 kerstlampjes (46,4 s), YS70 kousen (39,5 s), YS71 25 december (44,4 s), YS72 Boxing Day (37,7 s); elk pakket met studio.txt, bronnen, upload onder 10 MB, Instagram-reel en omslag, bijschriften Instagram, TikTok en Snapchat, en een kaart die om pakket OK en bijschrift OK vraagt. Drie nieuwe kerstdecors (kerstkamer, werkplaats, dorp) en gedeelde kersttekeningen (teksten/shorts/_kerst.cjs). Citaten nagelezen op 17 pagina's; Pepys weggelaten (niet zelf nagelezen). (commit 4cfbecf)",
@@ -130,8 +131,8 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Niets: wacht op Andries (welke stap bij \"voorraad\": keuren week 13 dec, YS66–YS72 in Studio, of alleen overzicht).",
-  "volgende": "YS66–YS72 in YouTube Studio (17:00–17:45, Chrome open op kanaal 1) zodra Andries \"nu\" zegt of morgen in het tijdvak; MANON-1 vóór vr 11 dec; weekanalyse zodra Eva de cijfers heeft; MANON-5 (stil na 26 dec, nieuwe content).",
+  "bezig": "Niets: wacht op Andries (MANON-6 en keuring YS59–YS65 voor eventuele nieuwe data).",
+  "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [
     {
@@ -145,21 +146,27 @@
       "blokkeert": true
     },
     {
-      "nr": "MANON-5",
-      "uiterlijk": "2026-12-20",
+      "nr": "MANON-6",
+      "uiterlijk": "2026-12-23",
       "aan": "andries",
       "soort": "besluit",
-      "vraag": "MANON-5 · Kanaal 1 gaat na za 26 dec stil en ik werk aan nieuwe content. Hoe lang ongeveer, en welke richting eerst (Waaromdorp met museum en tijdreizen, rechercheurs YC met Flow-tegoed vanaf 24 dec, of iets nieuws)?",
+      "vraag": "MANON-6 · Focus op het duo (Peertje en het Vraagteken), met hogere kwaliteit. Wat moet er beter, in welke volgorde? En blijft kanaal 1 na za 26 dec stil terwijl ik dat verbeter, of loopt het duo door?",
       "keuzes": [
-        "Waaromdorp en YC uitwerken",
-        "Iets nieuws bedenken",
-        "Eerst ideeënlijst voorleggen"
+        "Eerst verbeteren, kanaal stil na 26 dec",
+        "Verbeteren en doorgaan met duo-shorts",
+        "Eerst proefversie van de verbeterde stijl"
       ],
-      "advies": "Eerst een ideeënlijst voorleggen (Waaromdorp, YC, nieuw format), dan kiezen.",
+      "advies": "Eerst een proefversie van de verbeterde stijl (hoogstens 2 proefversies), dan beslissen over stil of doorgaan.",
       "blokkeert": false
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-16T18:11:00+01:00",
+      "wat": "Andries, wo 16 dec 2026, in de sessie (gesproken; tekst zoals de spraakherkenning hem doorgaf): \"Ja, ik wil de focus volledig gaan leggen op Peertje en het vraagteken ding. Alleen dan ook wel even kwalitatief gaan verbeteren.\" en daarna: \"Dus de regisseur en zo was een leuk idee, maar ja, het slaat niet echt aan en het is een beetje te AI. En Peertje en het vraagteken zijn echt wel school-educatiever gericht. Het is dan wel AI, maar het is wel gewoon echt nep, zeg maar.\"",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-06T18:13:00+01:00",
       "wat": "Andries, zo 6 dec 2026, in de sessie: \"we gaan de voorraad opmaken en dan leggen we dit acount op stil, we gaan dan een langere tijd werken aan nieuwe content/videos\". Kanaal 1 stil na de voorraad (laatste video za 26 dec); MANON-4 vervalt.",
@@ -367,6 +374,11 @@
       "id": "V-manon-stil-1",
       "aan": "eva, jesse",
       "wat": "Besluit Andries zo 6 dec 2026: kanaal 1 gaat na de voorraad (laatste video za 26 dec) stil; Manon werkt een langere tijd aan nieuwe content. Gevolgen voor planning, maandoverzicht, YouTube-doel (1.000 abonnees vóór 31 mrt 2027) en het potje ElevenLabs liggen bij Jesse en Eva."
+    },
+    {
+      "id": "V-manon-focus-duo",
+      "aan": "eva, jesse",
+      "wat": "Besluit Andries wo 16 dec 2026: kanaal 1 focust volledig op Peertje en het Vraagteken (duo); de rechercheurs (YC) vervallen (\"het slaat niet echt aan en het is een beetje te AI\"); kwaliteit van het duo verbeteren. Raakt het Flow-tegoed (geen YC meer), de ElevenLabs-stemmen en het maandoverzicht."
     }
   ],
   "ontvangen": [

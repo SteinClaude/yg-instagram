@@ -51,6 +51,8 @@ Bijgewerkt: zo 6 dec 2026, 18:10 (Manon). Daarvoor do 3 dec 2026, 20:28. Wat er 
 
 ## Let op
 
+- **Focus op het duo, YC vervalt.** Andries, wo 16 dec 2026: "Ja, ik wil de focus volledig gaan leggen op Peertje en het vraagteken ding. Alleen dan ook wel even kwalitatief gaan verbeteren." Reden: "het slaat niet echt aan en het is een beetje te AI" (rechercheurs).
+
 - **Kanaal 1 gaat na za 26 dec stil.** Andries, zo 6 dec 2026: "we gaan de voorraad opmaken en dan leggen we dit acount op stil, we gaan dan een langere tijd werken aan nieuwe content/videos". De voorraad (t/m za 26 dec) loopt leeg; er komen geen nieuwe shorts tot de nieuwe content klaar is.
 
 - **De automaat start sinds zo 29 nov op vaste tijden: 12:05, 16:05 en 20:05** (een geplande taak van Eva; de klok van GitHub blijft als reserve). Een Reel van 20:00 gaat dus binnen een paar minuten uit (`eva-automaat-8`, Andries zo 29 nov 12:00).
