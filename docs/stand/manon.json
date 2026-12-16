@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-16T18:11:00+01:00",
+  "tijd": "2026-12-16T18:12:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-16T18:12:00+01:00 Antwoord Andries op \"wat moet er beter\": script, het informatieve deel en de graphics eromheen upgraden; de poppetjes blijven; Peertje zelf hoogstens een kleine upgrade zonder verandering. Vastgelegd; plan in de oplevering.",
     "2026-12-16T18:11:00+01:00 Besluit Andries wo 16 dec (spraak): focus volledig op Peertje en het Vraagteken, kwaliteit verbeteren; de rechercheurs (YC) slaan niet aan en zijn te AI, het duo is educatiever en duidelijk getekend. Vastgelegd in oplevering, buitenGit en schema; MANON-5 afgesloten (richting gekozen), MANON-6 gesteld.",
     "2026-12-08T21:33:00+01:00 Voorraadoverzicht kanaal 1 op di 8 dec nagekeken en aan Andries gemeld: t/m za 12 dec gekeurd en ingepland; YS59–YS65 (13–19 dec) zonder keuring (MANON-1, uiterlijk vr 11 dec); YS66–YS72 gekeurd en op Instagram ingepland maar nog niet in YouTube Studio (tijdvak ma 7 dec 17:00 gemist: sessie liep niet); weekanalyse ma 7 dec nog niet (cijfers Eva ontbreken).",
     "2026-12-06T18:10:00+01:00 Andries keurde YS66 t/m YS72 (\"Beide OK YS66–YS72\", zo 6 dec 18:02, sessie): keuring.json in elke map (4ccb396); Instagram via de automaat voor zo 20 t/m za 26 dec 20:00, na proef en verboden-woordencontrole (bb340e6, a396966, 0966186, d03dca9, f590792, 14059f1, b75b3bd). YouTube Studio volgt.",
@@ -150,17 +151,22 @@
       "uiterlijk": "2026-12-23",
       "aan": "andries",
       "soort": "besluit",
-      "vraag": "MANON-6 · Focus op het duo (Peertje en het Vraagteken), met hogere kwaliteit. Wat moet er beter, in welke volgorde? En blijft kanaal 1 na za 26 dec stil terwijl ik dat verbeter, of loopt het duo door?",
+      "vraag": "MANON-6 · Kwaliteit duo: wat beter moet is beantwoord (script, informatief deel, graphics; poppetjes blijven). Nog open: blijft kanaal 1 na za 26 dec stil terwijl ik dat verbeter, of loopt het duo door? En akkoord dat ik als eerste één verbeterde proefversie maak?",
       "keuzes": [
-        "Eerst verbeteren, kanaal stil na 26 dec",
-        "Verbeteren en doorgaan met duo-shorts",
-        "Eerst proefversie van de verbeterde stijl"
+        "Proefversie maken, kanaal stil na 26 dec",
+        "Proefversie maken en doorgaan met duo-shorts"
       ],
-      "advies": "Eerst een proefversie van de verbeterde stijl (hoogstens 2 proefversies), dan beslissen over stil of doorgaan.",
+      "advies": "Proefversie maken, kanaal stil na 26 dec: eerst kwaliteit, dan pas opnieuw posten.",
       "blokkeert": false
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-16T18:12:00+01:00",
+      "wat": "Andries, wo 16 dec 2026, in de sessie (gesproken; tekst zoals de spraakherkenning hem doorgaf; een los zinnetje over een rendier erachter is weggelaten): \"Nee, het script kan in feite ook beter. Overnight. En sorry, er praat even iemand doorheen, want die zit op Google wat te doen, maar maakt niet uit. Even kijken, dus ik wil ja, gewoon beter. Het moet gewoon beter worden. En de filmpjes mogen beter, het informatieve deel mag beter. Ja, weergave als graphics en zo kunnen we misschien ook even gaan upgraden. Dus de poppetjes houden we echt wel hetzelfde, maar alles daaromheen even upgraden. En misschien hem ook zelf een beetje een extra upgrade geven, maar niet veranderen.\"",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
     {
       "tijd": "2026-12-16T18:11:00+01:00",
       "wat": "Andries, wo 16 dec 2026, in de sessie (gesproken; tekst zoals de spraakherkenning hem doorgaf): \"Ja, ik wil de focus volledig gaan leggen op Peertje en het vraagteken ding. Alleen dan ook wel even kwalitatief gaan verbeteren.\" en daarna: \"Dus de regisseur en zo was een leuk idee, maar ja, het slaat niet echt aan en het is een beetje te AI. En Peertje en het vraagteken zijn echt wel school-educatiever gericht. Het is dan wel AI, maar het is wel gewoon echt nep, zeg maar.\"",
