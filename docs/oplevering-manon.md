@@ -1,4 +1,4 @@
-KLAAR: proef 2 (YS59P2) met memoblok (keuze B van Andries) gerenderd; ter beoordeling, niets ingepland · COMMIT
+KLAAR: proef 2 (YS59P2) met memoblok (keuze B van Andries) gerenderd; ter beoordeling, niets ingepland · 119b2dc
 KLAAR: proefversie 2 kwaliteitsupgrade duo (YS59P2): de 7 opmerkingen van Andries toegepast (mond, bronbalk, vitrines, uitlegvlak, letters/blokje met opties A/B/C, outfit per video); ter beoordeling, niets ingepland · d7d7b6d
 KLAAR: proefversie 1 kwaliteitsupgrade duo (YS59P, Why is Santa red?, 45,8 s): meegroeiende tijdlijnband, vaste jaarbadges, twee vulscènes minder; poppetjes ongewijzigd; ter beoordeling, niets ingepland · abe31c8
 KLAAR: besluit Andries wo 16 dec: focus op het duo met hogere kwaliteit, YC vervalt; MANON-5 beantwoord, MANON-6 gesteld · 7cac446
