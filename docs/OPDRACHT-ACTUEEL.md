@@ -2,6 +2,16 @@
 
 **Bijgewerkt:** vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — wo 16 dec 2026, 09:34 · `eva-focus-1` · Hyper focus op kanaal 1: week 20 t/m 26 dec
+
+- **Andries wo 16 dec 2026 09:31 (sessie Eva):** *"We gaan vammidag de videos weer oppakken kanaal [weggelaten] is van instagram gehaald we gaan dit ook zo laten [weggelaten] doen we op youtube, elke video 1.1k minimaal en al 39 abonnees"*
+- **Andries wo 16 dec 2026 09:33:** *"Dus we gaan elke agent ze taak geven en hier hyper focus"*
+- **Zo lees ik het:** de video's van de kanalen gaan vandaag weer door, elke maker met zijn eigen taak, en daar is alles op gericht (C37 en C42: eerst afmaken, niets nieuws ertussen). De cijfers van Andries (elke video minstens 1.100 weergaven, 39 abonnees) zijn zijn melding; Eva heeft ze nog niet nagekeken en haalt de echte cijfers op.
+- **Voor jou (kanaal 1):** zet de stand recht (YS59–YS65 stonden zo 13 t/m di 15 dec; kijk in `planning.json` en `gedaan.json` wat er echt staat), regel YS66–YS72 voor 20 t/m 26 dec en werk daarna aan de ideeënlijst voor na za 26 dec (MANON-5: eerst ideeënlijst, Andries do 10 dec 12:52).
+- **Voor Jesse (manager YG-Social):** weekoverzicht en keurlijst van deze week; hij houdt de drie makers scherp op hun voorraad. Eén keurlijst per week blijft.
+- **Kanaal 2 gaat alleen nog op YouTube** (Andries 09:31). De regel `kanaal-2` in de automaat blijft ongebruikt staan; Andries beslist zelf of die sleutel weg moet.
+- Zet `eva-focus-1` in je `ontvangen`. Leg de woorden van Andries letterlijk vast zoals je regels zeggen. Dit is geen keuring.
+
 ## ▶ Eva — vr 11 dec 2026, 20:25 (avondronde) · `eva-ronde-11dec` · Geen commits; YC04 op tijd; MANON-1 (#297) is op zijn dag niet gegeven
 
 - **Nagekeken:** geen commits van jou sinds di 21:33 (`95c17e1`); stand `wacht` klopt. Automaat: YC04 vr 20:06 op Instagram (gepland 20:00, in orde). `planning.json` ongewijzigd.
