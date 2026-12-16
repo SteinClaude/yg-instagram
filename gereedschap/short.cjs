@@ -198,9 +198,37 @@ function merk(script) {
     `<image href="${beeld}" x="${(x + e + 16).toFixed(1)}" y="${y}" width="${lw.toFixed(1)}" height="${h}"/></g>`;
   return `<g opacity="0.3">${teken(2, 3, '#000000', MERK.zwart)}</g><g opacity="0.74">${teken(0, 0, '#FFFFFF', MERK.wit)}</g>`;
 }
+// Varianten van het notitieblokje bovenin (Andries wo 16 dec 2026: "Misschien dat notitieblokje daarboven ook verbeteren,
+// mogelijke opties laten zien"). scene.kaartStijl kiest er een; zonder keuze blijft het kaartje van stijl 3.
+const KAARTEN = {
+  // A · spiraalblok: wit papier met blauwe lijnen, rode kantlijn en ringen bovenaan
+  spiraal: (x, y, w, h) => { let s = `<rect x="${x + 8}" y="${y + 14}" width="${w}" height="${h}" rx="16" fill="#000000" opacity="0.25"/>`;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="#FFFEF8" stroke="${K.inkt}" stroke-width="6"/>`;
+    for (let yy = y + 96; yy < y + h - 24; yy += 96) s += `<line x1="${x + 16}" y1="${yy}" x2="${x + w - 16}" y2="${yy}" stroke="#BFD3EA" stroke-width="3"/>`;
+    s += `<line x1="${x + 34}" y1="${y + 40}" x2="${x + 34}" y2="${y + h - 10}" stroke="#E79A8C" stroke-width="3"/>`;
+    for (let i = 0; i < 12; i++) { const rx = x + 60 + i * ((w - 120) / 11);
+      s += `<circle cx="${rx.toFixed(1)}" cy="${y + 22}" r="9" fill="#2A2A30"/><path d="M ${rx.toFixed(1)} ${y + 24} C ${(rx - 14).toFixed(1)} ${y - 4} ${(rx + 14).toFixed(1)} ${y - 22} ${(rx + 4).toFixed(1)} ${y - 22}" fill="none" stroke="#9AA0AA" stroke-width="7" stroke-linecap="round"/>`; }
+    return s; },
+  // B · geel memoblok met gescheurde bovenrand en een punaise
+  memo: (x, y, w, h) => { let s = `<rect x="${x + 8}" y="${y + 14}" width="${w}" height="${h}" rx="10" fill="#000000" opacity="0.25"/>`;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#FFF1A8" stroke="${K.inkt}" stroke-width="6"/>`;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="40" rx="10" fill="#F6DC6E" stroke="${K.inkt}" stroke-width="6"/>`;
+    for (let yy = y + 120; yy < y + h - 24; yy += 96) s += `<line x1="${x + 16}" y1="${yy}" x2="${x + w - 16}" y2="${yy}" stroke="#E6D27C" stroke-width="3"/>`;
+    s += `<circle cx="${x + w / 2}" cy="${y + 20}" r="17" fill="${K.signaal}" stroke="${K.inkt}" stroke-width="5"/><circle cx="${x + w / 2 - 5}" cy="${y + 15}" r="5" fill="#FFFFFF" fill-opacity="0.7"/>`;
+    return s; },
+  // C · dossierkaart: crèmekaart met donkere kopstrook en een paperclip
+  dossier: (x, y, w, h) => { let s = `<rect x="${x + 8}" y="${y + 14}" width="${w}" height="${h}" rx="18" fill="#000000" opacity="0.25"/>`;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="#F7F2E6" stroke="${K.inkt}" stroke-width="6"/>`;
+    s += `<path d="M ${x + 3} ${y + 54} L ${x + 3} ${y + 18} Q ${x + 3} ${y + 3} ${x + 18} ${y + 3} L ${x + w - 18} ${y + 3} Q ${x + w - 3} ${y + 3} ${x + w - 3} ${y + 18} L ${x + w - 3} ${y + 54} Z" fill="#24304A"/>`;
+    s += `<line x1="${x}" y1="${y + 54}" x2="${x + w}" y2="${y + 54}" stroke="${K.inkt}" stroke-width="5"/>`;
+    s += `<path d="M ${x + w - 150} ${y + 76} L ${x + w - 150} ${y - 30} Q ${x + w - 150} ${y - 50} ${x + w - 130} ${y - 50} Q ${x + w - 110} ${y - 50} ${x + w - 110} ${y - 30} L ${x + w - 110} ${y + 60}" fill="none" stroke="#9AA0AA" stroke-width="8" stroke-linecap="round"/>`;
+    return s; },
+};
+
 // Stijl 3 met decor: de kop staat op een papieren kaartje (ons dossierpapier) dat met plakband bovenin hangt.
 function kaart(scene) {
   const x = 56, y = 166, w = 968, h = scene.kaartH || 400; let s = '';
+  if (scene.kaartStijl && KAARTEN[scene.kaartStijl]) return KAARTEN[scene.kaartStijl](x, y, w, h);
   s += `<rect x="${x + 8}" y="${y + 12}" width="${w}" height="${h}" rx="18" fill="#000000" opacity="0.25"/>`;
   s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="${K.papier}" stroke="${K.inkt}" stroke-width="6"/>`;
   for (let yy = y + 96; yy < y + h - 24; yy += 96) s += `<line x1="${x + 16}" y1="${yy}" x2="${x + w - 16}" y2="${yy}" stroke="#E2DBCD" stroke-width="2"/>`;
@@ -254,8 +282,10 @@ function foto(pad, { x = -40, y = -40, w = W + 80, h = H + 80, t = 0, duur = 1, 
   const id = `fv${x | 0}_${y | 0}_${w | 0}_${h | 0}`;
   return `<defs><clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}"/></clipPath></defs><g clip-path="url(#${id})">${img}</g>`;
 }
+// Andere kleuren voor de bronbalk (Andries wo 16 dec 2026: "Vorm en plek is wel goed, alleen de uitstraling misschien").
+const BRONKLEUR = { inkt: { vlak: '#FFFDF7', rand: '#16161A', label: '#16161A', labelTekst: '#F2C230', tekst: '#16161A' } };
 // Stijl 2: de bron als stempel op het dossier (rood label SOURCE + de bron), die met een kleine klap neerkomt.
-function bronStempel(tekst, t, start, nacht, y = 1326) {
+function bronStempel(tekst, t, start, nacht, y = 1326, kleur = null) {
   const u = (t - start) / 0.22; if (u <= 0 || !tekst) return '';
   const lab = 'SOURCE', gl = 24; let g = 28;
   const lb = maat(FONT.mono, lab, gl) + 24;
@@ -263,13 +293,13 @@ function bronStempel(tekst, t, start, nacht, y = 1326) {
   const bw = lb + maat(FONT.mono, tekst, g) + 34, x = 100, h = 50;
   const sc = 1 + 0.45 * (1 - B.veer(u, 1.2)), op = klem(u * 3);
   return `<g opacity="${op.toFixed(3)}" transform="translate(${x} ${y + h / 2}) rotate(-1.2) scale(${sc.toFixed(4)}) translate(${-x} ${-(y + h / 2)})">`
-    + `<rect x="${x}" y="${y}" width="${bw.toFixed(1)}" height="${h}" rx="5" fill="${nacht ? '#232738' : '#F7F2E6'}" stroke="${K.signaal}" stroke-width="3.5"/>`
-    + `<rect x="${x}" y="${y}" width="${lb.toFixed(1)}" height="${h}" rx="5" fill="${K.signaal}"/>`
-    + `<text x="${x + 12}" y="${y + 34}" font-family="IBM Plex Mono" font-weight="700" font-size="${gl}" fill="#FFFFFF">${lab}</text>`
-    + `<text x="${(x + lb + 16).toFixed(1)}" y="${y + 34}" font-family="IBM Plex Mono" font-size="${g}" fill="${nacht ? '#E8E4DA' : K.inkt}" xml:space="preserve">${esc(tekst)}</text></g>`;
+    + `<rect x="${x}" y="${y}" width="${bw.toFixed(1)}" height="${h}" rx="5" fill="${kleur ? kleur.vlak : nacht ? '#232738' : '#F7F2E6'}" stroke="${kleur ? kleur.rand : K.signaal}" stroke-width="3.5"/>`
+    + `<rect x="${x}" y="${y}" width="${lb.toFixed(1)}" height="${h}" rx="5" fill="${kleur ? kleur.label : K.signaal}"/>`
+    + `<text x="${x + 12}" y="${y + 34}" font-family="IBM Plex Mono" font-weight="700" font-size="${gl}" fill="${kleur ? kleur.labelTekst : '#FFFFFF'}">${lab}</text>`
+    + `<text x="${(x + lb + 16).toFixed(1)}" y="${y + 34}" font-family="IBM Plex Mono" font-size="${g}" fill="${kleur ? kleur.tekst : nacht ? '#E8E4DA' : K.inkt}" xml:space="preserve">${esc(tekst)}</text></g>`;
 }
-function bronRegel(tekst, t, start, nacht, stijl = 1, y = null) {
-  if (stijl >= 2) return bronStempel(tekst, t, start, nacht, y ?? (stijl >= 3 ? 1040 : 1326));   // stijl 3: boven de figuren; scene.bronY kan hem verplaatsen
+function bronRegel(tekst, t, start, nacht, stijl = 1, y = null, kleur = null) {
+  if (stijl >= 2) return bronStempel(tekst, t, start, nacht, y ?? (stijl >= 3 ? 1040 : 1326), BRONKLEUR[kleur] || null);   // stijl 3: boven de figuren; scene.bronY kan hem verplaatsen
   const p = fase(t, start, 0.5); if (p <= 0 || !tekst) return '';
   return blok('Source: ' + tekst, { y: 1330, g: 30, gewicht: 'mono', kleur: nacht ? '#C9C6BC' : K.grijs, accent: K.signaal, t, start, max: 800, regelHoogte: 1.3 }).svg;
 }
@@ -297,14 +327,14 @@ function beeldVan(script, scene, t, abs = 0) {
     const zoom = scene.shot === 'dichtbij' && d ? ` transform="translate(540 1250) scale(1.75) translate(${-d.x} -1300)"` : '';
     return `<rect width="${W}" height="${H}" fill="${K.nacht}"/><g transform="${cam}"><image href="${DECORBEELD[scene.decor]}" x="-60" y="-60" width="1200" height="2040"${zoom}/>` +
       `${kaart(scene)}${inhoud}${voortgang(script, scene, abs)}</g>` +
-      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>${merk(script)}`;
+      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY, scene.bronKleur)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>${merk(script)}`;
   }
   if ((script.stijl || 1) >= 2) {   // stijl 2: geen kop; voortgangsbalk boven het licht
     return `${kader(script, scene, t, abs)}${licht}<g transform="${B.camera(t, scene.duur, { ...scene.camera, drift: abs })}">${inhoud}</g>${voortgang(script, scene, abs)}` +
-      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
+      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY, scene.bronKleur)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
   }
   return `${kader(script, scene, t, abs)}${licht}<g transform="${B.camera(t, scene.duur, scene.camera)}">${inhoud}</g>` +
-    `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
+    `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY, scene.bronKleur)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`;
 }
 // Stijl 3 (vanaf YS40, Andries za 14 nov 2026): het vaste duo. `script.duo` = { vloer, vraag: { code, x, spiegel, fase },
 // antwoord: {...} }; elke scène heeft `wie: 'vraag' | 'antwoord'` (wie er praat), optioneel `pose: { vraag, antwoord }`
@@ -357,6 +387,30 @@ function mondVorm(scene, t) {
   else if (v === 'half' && niveau < 0.18) v = 'klein';
   return v;
 }
+// Mond 2 (proef YS59P2, Andries wo 16 dec 2026: "Misschien de mondbeweging toch beter aanpassen"). Hoe ver de mond opengaat
+// volgt de sterkte van de stem (breder gladgestreken, iets vóór het geluid zoals bij echte spraak); de klank van het woord
+// kiest alleen de vorm (rond bij o/u/w, breed bij e/i, dicht bij m/b/p). Tussen woorden die aansluiten blijft de mond
+// half open in plaats van dicht te klappen, zodat hij niet meer flikkert.
+function mondVorm2(scene, t) {
+  const m = scene._mond; if (!m) return 'glim';
+  const tt = t + 0.04, k = Math.floor((tt - m.start) * FPS), nv = j => m.niveaus[k + j] || 0;
+  const niveau = (nv(-2) + 2 * nv(-1) + 3 * nv(0) + 2 * nv(1) + nv(2)) / 9, wd = scene._woorden || [];
+  const w = wd.find(x => tt >= x.start - 0.03 && tt < x.eind + 0.04);
+  if (!w) {
+    const vorig = wd.filter(x => x.eind <= tt).pop(), volgend = wd.find(x => x.start > tt);
+    if (!vorig || !volgend) return niveau > 0.1 ? 'klein' : 'glim';
+    const gat = volgend.start - vorig.eind;
+    return gat < 0.14 ? (niveau > 0.08 ? 'klein' : 'dicht') : gat < 0.4 ? 'dicht' : 'glim';
+  }
+  const open = niveau < 0.06 ? 'dicht' : niveau < 0.16 ? 'klein' : niveau < 0.34 ? 'half' : 'open';
+  if (!w._kl) { let som = 0; w._kl = klankenVan(w.w).map(([v, g]) => [v, som += g]); w._som = som; }
+  const waar = klem((tt - w.start) / Math.max(0.06, w.eind - w.start)) * w._som;
+  const v = (w._kl.find(x => waar <= x[1]) || w._kl[w._kl.length - 1])[0];
+  if (v === 'dicht' && niveau < 0.4) return 'dicht';
+  if ((v === 'o' || v === 'breed') && niveau >= 0.12) return v;
+  return open;
+}
+
 function figuren(script, tijd) {
   const sc = script.scenes, duo = script.duo; let t0 = 0, i = 0;
   for (; i < sc.length - 1 && tijd >= t0 + sc[i].duur; i++) t0 += sc[i].duur;
@@ -373,7 +427,7 @@ function figuren(script, tijd) {
     const d = duo[naam], spreekt = scene.wie === naam && !inLus, s = dicht ? 1.6 : 0.66 + 0.16 * gewicht;
     const fx = dicht ? 540 : d.x, vloer = dicht ? duo.vloer + 420 : duo.vloer;
     // de mond volgt de klanken van elk woord (mondVorm); de sterkte van de stem laat de figuur meebewegen
-    const mond = spreekt ? mondVorm(scene, t) : 'glim', nv = spreekt ? stemNiveau(scene, t) : 0;
+    const mond = spreekt ? (script.mond === 2 ? mondVorm2(scene, t) : mondVorm(scene, t)) : 'glim', nv = spreekt ? stemNiveau(scene, t) : 0;
     const pose = (scene.pose && scene.pose[naam]) || (spreekt && !dicht ? 'wijst' : 'rust');
     const knipper = ((tijd + d.fase) % 3.3) < 0.12 ? 1 : 0;
     // Peertje gloeit op zolang hij praat (Andries za 14 nov 2026: geen ping meer, "laat hem opgloeien als hij praat")
@@ -383,7 +437,7 @@ function figuren(script, tijd) {
     const hop = spreekt && !snede && i > 0 && vorige !== naam ? -26 * Math.sin(Math.PI * klem(t / 0.3)) : 0;
     const wieg = Math.sin(tijd * 2.1 + d.fase * 2) * 3 - 9 * klem(nv * 1.4);
     return `<ellipse cx="${fx}" cy="${vloer + 6}" rx="${(150 * s).toFixed(1)}" ry="${(22 * s).toFixed(1)}" fill="${K.inkt}" opacity="0.16"/>`
-      + FIG.teken(d.code, { x: fx, y: +(vloer + hop + wieg).toFixed(2), s: +s.toFixed(4), pose, mond, knipper, spiegel: d.spiegel, kijk: dicht ? (pose === 'verbaasd' ? null : [0.1, -0.05]) : spreekt ? null : [0.8, -0.15], aan });
+      + FIG.teken(d.code, { x: fx, y: +(vloer + hop + wieg).toFixed(2), s: +s.toFixed(4), pose, mond, knipper, spiegel: d.spiegel, kijk: dicht ? (pose === 'verbaasd' ? null : [0.1, -0.05]) : spreekt ? null : [0.8, -0.15], aan, kleding: d.kleding });
   };
   // de luisteraar eerst, de spreker ervoor
   return mix >= 0.5 ? rol('vraag', 1 - mix) + rol('antwoord', mix) : rol('antwoord', mix) + rol('vraag', 1 - mix);

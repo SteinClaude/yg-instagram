@@ -670,14 +670,31 @@ const ONTWERPEN = {
   K: { naam: 'De collega', teken: Kfig, kleuren: ['#5E6440', '#ECE7DC', '#7A2E2A', '#C9C4BA'], regel: 'Oudere rechercheur met de map vol bronnen. Hij controleert elk feit voordat het dossier dicht gaat.' },
 };
 
-function teken(code, { x = 0, y = 0, s = 1, pose = 'rust', kijk = null, mond: mondType = 'glim', knipper = 0, spiegel = false, aan = undefined } = {}) {
+// Kleding per video (Andries wo 16 dec 2026: "peertje en vraagteken moeten ook per video een passende outfit erbij hebben.
+// Dus voor de rest blijft het hetzelfde"). Een klein stuk kleding bovenop het vaste ontwerp, in de eigen tekenstijl.
+const KLEDING = {
+  // kerstmuts voor Peertje: zit schuin op de bol (top van het glas op y -548)
+  kerstmuts: () => `<g transform="rotate(-10 0 -540)">`
+    + `<path d="M -96 -512 Q -86 -596 6 -628 Q 62 -644 118 -604 Q 88 -596 76 -570 Q 70 -546 92 -512 Z" fill="#000000" fill-opacity="0.2" transform="translate(8 8)"/>`
+    + `<path d="M -96 -512 Q -86 -596 6 -628 Q 62 -644 118 -604 Q 88 -596 76 -570 Q 70 -546 92 -512 Z" fill="${K.signaal}" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + `<path d="M -60 -556 Q -44 -600 6 -616" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-opacity="0.45"/>`
+    + `<rect x="-112" y="-536" width="222" height="50" rx="25" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN}"/>`
+    + `<circle cx="122" cy="-604" r="27" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN}"/></g>`,
+  // sjaal voor het Vraagteken: om de steel, met een slip die naar beneden hangt
+  sjaal: () => `<path d="M 40 -262 Q 70 -200 56 -150 L 96 -146 Q 106 -204 78 -258 Z" fill="#2F7D5B" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<path d="M 62 -196 L 96 -192 M 58 -172 L 98 -168" stroke="#FFFDF7" stroke-width="7"/>`
+    + `<rect x="-52" y="-282" width="136" height="44" rx="22" fill="#2F7D5B" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}"/>`
+    + `<path d="M -22 -280 L -22 -240 M 16 -282 L 16 -238 M 54 -280 L 54 -240" stroke="#FFFDF7" stroke-width="7"/>`,
+};
+
+function teken(code, { x = 0, y = 0, s = 1, pose = 'rust', kijk = null, mond: mondType = 'glim', knipper = 0, spiegel = false, aan = undefined, kleding = null } = {}) {
   const O = ONTWERPEN[code];
   if (!O) throw new Error('onbekend ontwerp ' + code);
   const k = kijk || (pose === 'wijst' ? [0.75, -0.55] : pose === 'verbaasd' ? [0, -0.35] : [0.2, 0.1]);
   const mt = pose === 'verbaasd' && mondType === 'glim' ? 'o' : mondType;
   // het lijf buigt mee met de houding: wijzen = iets naar de kant leunen, verbaasd = sprongetje en rekken
   const houding = pose === 'wijst' ? `rotate(4 0 0)` : pose === 'verbaasd' ? `translate(0 -18) scale(0.97 1.04)` : '';
-  return `<g transform="translate(${x} ${y}) scale(${spiegel ? -s : s} ${s})"><g transform="${houding}">${O.teken({ pose, kijk: k, mondType: mt, open: 1 - knipper, aan })}</g></g>`;
+  return `<g transform="translate(${x} ${y}) scale(${spiegel ? -s : s} ${s})"><g transform="${houding}">${O.teken({ pose, kijk: k, mondType: mt, open: 1 - knipper, aan })}${kleding && KLEDING[kleding] ? KLEDING[kleding]() : ''}</g></g>`;
 }
 
-module.exports = { teken, ONTWERPEN, K };
+module.exports = { teken, ONTWERPEN, K, KLEDING };
