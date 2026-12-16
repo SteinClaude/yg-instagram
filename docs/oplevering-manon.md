@@ -1,4 +1,4 @@
-KLAAR: besluit Andries wo 16 dec: focus op het duo met hogere kwaliteit, YC vervalt; MANON-5 beantwoord, MANON-6 gesteld · COMMIT
+KLAAR: besluit Andries wo 16 dec: focus op het duo met hogere kwaliteit, YC vervalt; MANON-5 beantwoord, MANON-6 gesteld · 7cac446
 KLAAR: voorraadoverzicht kanaal 1 di 8 dec: gat week 13 dec (YS59–YS65 zonder keuring, MANON-1 uiterlijk vr 11 dec); YS66–YS72 nog niet in Studio (tijdvak ma 7 dec gemist, sessie liep niet) · 80bca61
 KLAAR: besluit Andries zo 6 dec: voorraad opmaken, kanaal 1 daarna stil (laatste video za 26 dec), langere tijd nieuwe content; MANON-4 vervallen, MANON-5 gesteld · 5626729
 KLAAR: YS66–YS72 goedgekeurd ("Beide OK YS66–YS72", Andries zo 6 dec 18:02) en op Instagram ingepland (zo 20 t/m za 26 dec 20:00, automaat, bb340e6 t/m b75b3bd); YouTube Studio volgt ma 7 dec 17:00–17:45 · 4ccb396
