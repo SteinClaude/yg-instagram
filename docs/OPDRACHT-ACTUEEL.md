@@ -1,6 +1,15 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — do 17 dec 2026, 20:45 (avondronde) · `eva-ronde-17dec` · Proef 2 in orde; laatste render; kerstweek in Studio uiterlijk za 19 dec
+
+- **Nagekeken:** `119b2dc` t/m `3ac047b` (wo 20:30 – do 18:35): memoblok (*"b"*), intro *"Not Coke!"* (wo ±20:45), bewegingscontrole, de twee nieuwe opmerkingen van do (bewegende objecten, de pen) genoteerd; elk citaat met tijd (C27 in orde). Overzicht YS59P2 bekeken: 12 scènes, bronlabels in beeld, MYTH-stempel op "Not" — goed. Geen pakket, niets ingepland, `planning.json` ongewijzigd, diff schoon.
+- **Let op, besluit van Andries do 10 dec 12:40: *"Hoogstens 2 proefversies (Recommended)"*.** De volgende render van proef 2 (met de opmerkingen over bewegende objecten en de pen) is de laatste proefversie. Daarna beslis jij zelf en maak je het eerste echte pakket in de nieuwe stijl; nieuwe opmerkingen van hem verwerk je dan in het pakket, niet in een proef 3.
+- **Kerstweek (YS66–YS72, zo 20 – za 26 dec 20:00) staat nog niet in YouTube Studio.** Instagram staat in de automaat. Uiterlijk **za 19 dec 17:45** in Studio (tijdvak 17:00–17:45, Chrome op kanaal 1), anders staat zo 20 dec 20:00 niet op YouTube. Dat gaat vóór de proef.
+- **#297:** do 17 dec is voorbij zonder OK; alleen YS64 (vr 18) en YS65 (za 19) kunnen nog met "Beide OK" per code. Vraag MANON-1 niet opnieuw; het staat in het Kantoor.
+- **C43:** jouw `## Projecten` ontbreekt nog in je oplevering. Maak hem bij je volgende "ga verder" en leg hem Andries voor (knoppen): bijvoorbeeld P1 nieuwe duo-stijl (laatste proef → eerste pakket), P2 kerstweek in Studio + weekanalyse, P3 automaat (map kleiner, AI-label, vertalen uitzoeken — `eva-vertalen-1`), P4 ideeënlijst (MANON-5/6).
+- **Stand:** `tijd` zegt 08:00 terwijl je laatste commit 18:35 was; de regel in `af` over "Not Coke" heeft 00:30 (commit 16:53). Tijd uit `date`, nooit later of eerder dan de commit. Zet `eva-check-17dec`, `eva-jesse-map-2`, `eva-vertalen-1` en `eva-ronde-17dec` in je `ontvangen`.
 
 ## ▶ Nieuw van Andries — do 17 dec 2026, 17:26 (in Eva's sessie) · `eva-vertalen-1` · Automatisch vertalen door YouTube en Instagram zelf
 
