@@ -19,6 +19,9 @@ const FER = 'Ferret 2017';
 const I = '#16161A', GEEL = '#F2C230', ROOD = '#D9432B', GROEN = '#4E9A4A', BLAUW = '#4E8FB8', PAARS = '#7A5CC9';
 const VLAK = '#FBF7EC', WARM = '#F08A3C', MESSING = '#C9962E', GRIJS = '#8A8F99';
 const klem = x => Math.max(0, Math.min(1, x));
+// Opt-in voor de kwaliteitsproef (YS59P2, Andries do 17 dec 2026: "hogere kwaliteit van de objecten die bewegen",
+// "de pen die tekent op t bord beter bijv dat soort dingen"). Staat uit: YS59 zelf blijft precies gelijk.
+const OPT = { hoog: false };
 const pop = (h, start, d = 0.3) => h.veer(h.klem((h.t - start) / d));
 const zicht = (h, start, d = 0.12) => h.klem((h.t - start) / d).toFixed(3);
 const sch = (x, y, q, inhoud) => `<g transform="translate(${x} ${y}) scale(${(0.6 + 0.4 * q).toFixed(3)}) translate(${-x} ${-y})" opacity="${Math.min(1, q * 3).toFixed(3)}">${inhoud}</g>`;
@@ -69,13 +72,50 @@ const bonk = (x, y, p, r = 46) => { if (p <= 0 || p >= 1) return ''; const q = M
   return `<path d="M ${pts.join(' L ')} Z" fill="${GEEL}" fill-opacity="${q.toFixed(3)}" stroke="${I}" stroke-width="6" stroke-opacity="${q.toFixed(3)}" stroke-linejoin="round"/>`; };
 // Een klein glinstersterretje (vier punten)
 const glinster = (x, y, r, q) => { if (q <= 0) return ''; const k = r * Math.min(1, q), d = `M ${f1(x)} ${f1(y - k)} Q ${f1(x + k * 0.18)} ${f1(y - k * 0.18)} ${f1(x + k)} ${f1(y)} Q ${f1(x + k * 0.18)} ${f1(y + k * 0.18)} ${f1(x)} ${f1(y + k)} Q ${f1(x - k * 0.18)} ${f1(y + k * 0.18)} ${f1(x - k)} ${f1(y)} Q ${f1(x - k * 0.18)} ${f1(y - k * 0.18)} ${f1(x)} ${f1(y - k)} Z`;
+  if (OPT.hoog) { const sc = 1 + 0.35 * Math.sin(Math.PI * klem(q)), rot = 45 * (1 - klem(q));
+    return `<g transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(rot)}) scale(${sc.toFixed(3)}) translate(${f1(-x)} ${f1(-y)})" opacity="${Math.min(1, q * 2).toFixed(3)}">`
+      + `<path d="${d}" fill="${GEEL}" stroke="${I}" stroke-width="5" stroke-linejoin="round"/><circle cx="${f1(x - k * 0.12)}" cy="${f1(y - k * 0.12)}" r="${f1(k * 0.16)}" fill="#FFFFFF"/></g>`; }
   return `<path d="${d}" fill="${GEEL}" stroke="${I}" stroke-width="5" stroke-linejoin="round" opacity="${Math.min(1, q * 2).toFixed(3)}"/>`; };
 // Een stempel die op het beeld slaat
-const stempel = (x, y, tekst, q, hoek = -9) => { if (q <= 0) return ''; const sc = 1 + 0.7 * (1 - klem(q)), w = tekst.length * 48 * 0.62 + 54;
+const stempel = (x, y, tekst, q, hoek = -9) => { if (q <= 0) return ''; if (OPT.hoog) return stempelHoog(x, y, tekst, q, hoek); const sc = 1 + 0.7 * (1 - klem(q)), w = tekst.length * 48 * 0.62 + 54;
   return `<g transform="translate(${x} ${y}) rotate(${hoek}) scale(${sc.toFixed(3)})" opacity="${Math.min(1, q * 2.5).toFixed(3)}">`
     + `<rect x="${f1(-w / 2)}" y="-48" width="${f1(w)}" height="86" rx="10" fill="${VLAK}" fill-opacity="0.92" stroke="${ROOD}" stroke-width="9"/>`
     + `<rect x="${f1(-w / 2 + 11)}" y="-37" width="${f1(w - 22)}" height="64" rx="6" fill="none" stroke="${ROOD}" stroke-width="3"/>${label(0, 14, tekst, ROOD, 1, 48)}</g>`; };
 
+// De stempel in de proef: valt van boven, deukt even in bij de klap, met inktspatjes en een schaduw. q ruw: 1 = de klap.
+function stempelHoog(x, y, tekst, q, hoek) {
+  const w = tekst.length * 48 * 0.62 + 54, na = Math.max(0, q - 1) * 0.2, v = klem(q);
+  const val = (1 - v) * (1 - v), sc = 1 + 0.9 * val, deuk = na > 0 ? Math.exp(-na * 9) * Math.cos(na * 40) : 0;
+  const sx = sc * (1 + 0.1 * deuk), sy = sc * (1 - 0.12 * deuk), dy = -60 * val, op = Math.min(1, v * 2.5);
+  let g = `<g transform="translate(${x} ${f1(y + dy)}) rotate(${hoek}) scale(${sx.toFixed(3)} ${sy.toFixed(3)})" opacity="${op.toFixed(3)}">`;
+  g += `<rect x="${f1(-w / 2 + 8)}" y="-38" width="${f1(w)}" height="86" rx="10" fill="${I}" fill-opacity="${(0.18 * v).toFixed(3)}"/>`;
+  g += `<rect x="${f1(-w / 2)}" y="-48" width="${f1(w)}" height="86" rx="10" fill="${VLAK}" fill-opacity="0.95" stroke="${ROOD}" stroke-width="9"/>`;
+  g += `<rect x="${f1(-w / 2 + 11)}" y="-37" width="${f1(w - 22)}" height="64" rx="6" fill="none" stroke="${ROOD}" stroke-width="3"/>${label(0, 14, tekst, ROOD, 1, 48)}`;
+  // inkt die niet helemaal pakte: kleine lichte plekjes in de letters en de rand
+  for (let i = 0; i < 11; i++) g += `<circle cx="${f1(-w / 2 + 16 + ((i * 47) % (w - 32)))}" cy="${f1(-36 + ((i * 29) % 70))}" r="${(2 + (i % 3) * 1.2).toFixed(1)}" fill="${VLAK}" fill-opacity="0.85"/>`;
+  g += '</g>';
+  // klapstreepjes en inktspatjes net na de klap
+  if (na > 0 && na < 0.3) { const e = na / 0.3, o = (1 - e).toFixed(3);
+    for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4 + 0.3, r1 = w * 0.55 + 20 * e, r2 = r1 + 26;
+      g += `<path d="M ${f1(x + Math.cos(a) * r1)} ${f1(y + Math.sin(a) * r1 * 0.55)} L ${f1(x + Math.cos(a) * r2)} ${f1(y + Math.sin(a) * r2 * 0.55)}" stroke="${I}" stroke-width="6" stroke-linecap="round" stroke-opacity="${o}"/>`; }
+    for (let i = 0; i < 5; i++) { const a = i * 1.37 + 0.6, r = w * 0.5 + 34 * e;
+      g += `<circle cx="${f1(x + Math.cos(a) * r)}" cy="${f1(y + Math.sin(a) * r * 0.5)}" r="${f1(5 + (i % 2) * 3)}" fill="${ROOD}" fill-opacity="${o}"/>`; } }
+  return g;
+}
+// Een echte tekenpen (kroontjespen): punt op 0,0, wijst omlaag; in de stijl van het duo met schaduwkant en glans
+function pen(x, y, hoek, op = 1) {
+  const lijf = 'M -14 -62 L -14 -206 Q -14 -222 0 -224 Q 14 -222 14 -206 L 14 -62 Z';
+  let g = `<g transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(hoek)}) scale(0.72)" opacity="${(+op).toFixed(3)}">`;
+  g += `<g transform="translate(16 10)"><path d="${lijf}" fill="${I}" fill-opacity="0.16"/><path d="M 0 0 L -12 -36 L 12 -36 Z" fill="${I}" fill-opacity="0.16"/></g>`;
+  g += duoCel(lijf, '#2F3A5C', '#1E2640', 5, 6, 12);
+  g += glans('M -6 -80 L -6 -200', 5, 0.55);
+  g += duoCel('M -15 -36 L -15 -64 L 15 -64 L 15 -36 Z', MESSING, '#9C7220', 3, 3, 10);
+  g += `<path d="M -15 -50 L 15 -50" stroke="${I}" stroke-width="3" stroke-opacity="0.5"/>`;
+  g += duoCel('M 0 0 Q -4 -10 -12 -24 Q -14 -32 -11 -37 L 11 -37 Q 14 -32 12 -24 Q 4 -10 0 0 Z', '#D9DDE5', '#9EA4B0', 3, 3, 9);
+  g += `<path d="M 0 -2 L 0 -26" stroke="${I}" stroke-width="2.5"/><circle cx="0" cy="-27" r="3.2" fill="${I}"/>`;
+  g += `<path d="M 0 0 L -2 -8 L 2 -8 Z" fill="${ROOD}"/>`;
+  return g + '</g>';
+}
 // ---------------------------------------------------------------- Santa, van voren
 // Grond op y = 0, ongeveer 520 hoog (met muts) en 360 breed. o.pak en o.bont: [kleur, schaduw]; o.dik −0.3..1 (lijf);
 // o.lach 0..1; o.zwaai: een getal laat de rechterarm zwaaien; o.kijk: richting van de ogen.
@@ -178,11 +218,30 @@ function oudDoek(h, rood) {
 function tekenvel(h, u) {
   let g = `<rect x="140" y="670" width="800" height="330" fill="#EFE6D0"/>`;
   for (let i = 0; i < 9; i++) g += `<path d="M ${170 + i * 26} 990 L ${206 + i * 26} 950" stroke="#C9BC9C" stroke-width="3"/><path d="M ${730 + i * 22} 700 L ${760 + i * 22} 668" stroke="#C9BC9C" stroke-width="3"/>`;
+  if (OPT.hoog) return g + tekenvelHoog(h, u);
   g += santa(540, 988, 0.56, { pak: mengPaar(PAK.sepia, PAK.rood, u), lach: 0.7, dik: 0.5 });
   if (u > 0 && u < 1) { const px = 540 + 46 * Math.sin(h.t * 15), py = 988 - 0.56 * (110 + 260 * u);
     g += `<g transform="translate(${f1(px)} ${f1(py)}) rotate(32)"><rect x="-9" y="-160" width="18" height="138" rx="6" fill="#3A2A20" stroke="${I}" stroke-width="5"/>`
       + `<path d="M -11 -24 L 11 -24 L 0 8 Z" fill="#B8BCC6" stroke="${I}" stroke-width="5" stroke-linejoin="round"/></g>`; }
   return g;
+}
+// Proef: de pen kleurt het pak in van onder naar boven (zigzag), het rood volgt de pen, met verse arceerstreepjes.
+function tekenvelHoog(h, u) {
+  const S = 0.56, top = 988 - S * 470, onder = 988 - S * 20, yL = onder + (top - onder) * u;
+  const zz = tt => Math.asin(Math.sin(tt * 11)) / (Math.PI / 2);   // driehoeksgolf −1..1: echte heen-en-weer-streken
+  const breed = yy => { const r = klem((yy - top) / (onder - top)); return 48 + 40 * Math.sin(Math.PI * Math.min(1, r * 1.2)); };
+  const id = uid('tv');
+  let g = santa(540, 988, S, { pak: PAK.sepia, lach: 0.7, dik: 0.5 });
+  if (u <= 0) return g;
+  g += `<clipPath id="${id}"><rect x="140" y="${f1(yL)}" width="800" height="${f1(1000 - yL)}"/></clipPath><g clip-path="url(#${id})">${santa(540, 988, S, { pak: PAK.rood, lach: 0.7, dik: 0.5 })}</g>`;
+  if (u >= 1) return g;
+  // verse streken net onder de pen
+  let d = '';
+  for (let k = 0; k <= 10; k++) { const tt = h.t - k * 0.016, yy = yL + k * 2.2, xx = 540 + breed(yy) * zz(tt); d += (k ? ' L ' : 'M ') + f1(xx) + ' ' + f1(yy); }
+  g += `<path d="${d}" fill="none" stroke="${ROOD}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>`;
+  const px = 540 + breed(yL) * zz(h.t), dx = Math.cos(h.t * 11);   // de pen kantelt mee met de richting van de streek
+  const op = Math.min(klem(u / 0.04), klem((1 - u) / 0.04));
+  return g + pen(px, yL - 2, 38 + 6 * dx, op);
 }
 // Vijf Santa's in allerlei kleuren en maten; m = 0..1 maakt ze allemaal rood met wit bont en even groot (eind jaren 1920)
 const RIJ = [[220, 0.42, 0.0, PAK.groen, BONT], [380, 0.53, 0.8, PAK.blauw, ZAND], [540, 0.32, -0.2, PAK.bruin, BONT], [700, 0.56, 1.0, PAK.paars, ZAND], [860, 0.4, 0.2, PAK.rood, ASGRIJS]];
@@ -194,7 +253,7 @@ const rij = (h, q, m) => `<path d="M 140 992 L 940 992" stroke="#D8CCB1" stroke-
 // 1 · haak: Santa in de sneeuw; op "didn't" slaat de stempel MYTH erop
 const SX = 540, SY = 1110;
 const haak = h => sneeuw(h) + sch(SX, SY - 260, pop(h, 0, 0.3), santa(SX, SY, 1.02, { zwaai: h.t, lach: 0.8 }))
-  + stempel(838, 800, 'MYTH!', klem((h.t - h.op('didn', 0.6)) / 0.2));
+  + stempel(838, 800, 'MYTH!', (h.t - h.op('didn', 0.6)) / 0.2);
 // 3 · 1931: een reclameaffiche met een warme, vrolijke Santa
 const reclame = h => { const q = pop(h, 0, 0.35), j = h.zacht(klem((h.t - h.op('jolly', 1.8)) / 0.4)), w = h.op('warm', 1.5);
   return sch(540, 835, q, affiche(540, 682, 280, 312, { lach: 0.45 + 0.55 * j }))
@@ -229,7 +288,7 @@ const vorm = h => { const c = h.op('create', 1.2), s = h.op('shape', 2.6), j = h
 // 14 · slot: terug in de sneeuw; de stempel, en de tijdlijn: rood vóór 1931
 const TIJD = [['1830s', 190], ['1869', 400], ['1920s', 610], ['1931', 860]];
 const slot = h => { const f = h.op('first', 1.4);
-  let g = sneeuw(h) + santa(SX, SY, 1.02, { zwaai: h.t, lach: 0.9 }) + stempel(838, 800, 'MYTH!', klem((h.t - h.op('Not', 0.1)) / 0.2));
+  let g = sneeuw(h) + santa(SX, SY, 1.02, { zwaai: h.t, lach: 0.9 }) + stempel(838, 800, 'MYTH!', (h.t - h.op('Not', 0.1)) / 0.2);
   TIJD.forEach(([t, x], i) => { const q = pop(h, 0.35 + 0.18 * i, 0.3), pulse = i < 3 ? 1 + 0.12 * Math.sin(klem((h.t - f) / 0.5) * Math.PI) : 1;
     if (q > 0) g += sch(x, 495, q, `<g transform="translate(${x} 495) scale(${pulse.toFixed(3)}) translate(${-x} -495)">${tag(x, 505, t, i < 3 ? ROOD : GRIJS, 1, 32)}</g>`);
     if (i && q > 0.5) g += pijl(TIJD[i - 1][1] + 68, 494, x - 74, 494, I, Math.min(1, (q - 0.5) * 2), 6); });
@@ -316,3 +375,4 @@ module.exports = {
       teken: h => slot(h) + h.kin('Red *first*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
   ],
 };
+module.exports.OPT = OPT;
