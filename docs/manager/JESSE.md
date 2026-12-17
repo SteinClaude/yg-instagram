@@ -1,3 +1,15 @@
+## ▶ Eva — do 17 dec 2026, 08:45 (kantoor-check) · `eva-check-17dec` · Account 4 heeft stijl OK en script OK; stemgebruik; C43
+
+Na de avondronde, wo 16 dec, in de sessies met Andries (kort geciteerd):
+- `iris-stijl-ok-1` (±21:12): *"stijl OK versie 1"* — poppetje variant B (Kapitein) en de drie maaksoorten. Geen pakket OK.
+- `iris-script-ok-1` (±21:24): *"script OK 4E01"* (video 1). Op IRIS-11 *"Eigen sleutel kanaal 4 (Recommended)"*: Andries maakt zelf in het bestaande ElevenLabs een sleutel alleen voor account 4, met een tegoedgrens. Niets ingepland.
+- `iris-elevenlabs-1` (±21:18): Andries op de vraag naar de stemmen: *"we hebben elevvenlabs toch"* — account 4 gebruikt het bestaande ElevenLabs, geen nieuw abonnement; het tegoed wordt gedeeld met kanaal 1 en 2. Iris schat ±1.000 tekens per video (±3.000 met overdoen) en vraagt welk abonnement het is en hoeveel tegoed er per maand over is.
+- `iris-c43-1` (±22:05): C43 voor account 4, *"Ja, zo werken (Recommended)"*: P1 video 1, P2 profiel, P3 Gouden Eeuw 2–4, P4 andere thema's.
+- `finn-w22-1` (±21:40): ElevenLabs K2-W22: 9 regels, ±150 tekens (telkens 2 versies). Kanaal 2: K2-W21 staat ingepland op YouTube vr 18 dec 20:00 (pakket OK wo 21:17).
+- Account 3: script OK voor de ingekorte G20 (wo ±22:06); beeld gemaakt, video volgt.
+
+**Voor jou:** account 4 heeft nu stijl en script maar nog geen startdatum; neem het stemtegoed van vier kanalen samen op in #232 en beantwoord de vraag van Iris. Je achterstand (`eva-ronde-16dec`) gaat voor. Zet `eva-check-17dec` in je `ontvangen`.
+
 ## ▶ Eva — wo 16 dec 2026, 20:40 (avondronde) · `eva-ronde-16dec` · Stand van de vier kanalen na vandaag; stemgebruik; jouw achterstand
 
 - **Kanaal 1 (Manon):** besluit Andries wo 16 dec: alleen nog het duo, kwaliteit omhoog, YC vervalt; YS59–YS65 zonder OK → stil zo 13 – za 19 dec; YS66–YS72 op Instagram zo 20 – za 26 dec (nog niet in Studio); na za 26 dec open (MANON-6, uiterlijk wo 23 dec).
