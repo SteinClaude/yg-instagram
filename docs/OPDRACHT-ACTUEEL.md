@@ -2,6 +2,17 @@
 
 **Bijgewerkt:** wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Nieuw van Andries — do 17 dec 2026, 17:26 (in Eva's sessie) · `eva-vertalen-1` · Automatisch vertalen door YouTube en Instagram zelf
+
+- **Andries, do 17 dec 2026 17:26 (spraak, letterlijk):** *"zet ook even bij de agents voor de Insta dat vertalen naar het land waar ze zitten. Want bijvoorbeeld op Instagram, ik weet niet of het op YouTube ook zo is, of misschien bij YouTube of Instagram, kan je dus instellen de landen. Dus stel ik woon in Duitsland, dat het automatisch vertaald wordt naar Duitsland. Woon ik in Nederland, wordt het automatisch vertaald naar Nederlands. Dit doet YouTube of Instagram zelf."*
+- **Wat Eva vond (17 dec, nog niet op onze accounts gecontroleerd):**
+  - **YouTube:** automatisch nasynchroniseren (*auto dubbing*) zet de stem om naar andere talen, in 27 talen; het staat voor kanalen die het kunnen standaard aan, en je beheert het in Studio (Geavanceerde instellingen, en per video de pagina Talen). Bronnen: https://support.google.com/youtube/answer/15569972 · https://blog.youtube/creator-and-artist-stories/youtube-auto-dubbing-explained/
+  - **Instagram:** "Translate your voice with Meta AI" vertaalt en nasynchroniseert een Reel, aan te zetten vóór het plaatsen. Talen volgens Meta: Engels, Spaans, Hindi en Portugees, en sinds kort ook Frans, Duits, Italiaans, Japans en Koreaans. **Nederlands staat er niet bij.** Bronnen: https://creators.instagram.com/blog/meta-ai-translations · https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation/
+  - **Open vraag:** onze Reels gaan via de automaat. Of die dit vinkje kan zetten, weet Eva nog niet.
+- **Wat jij (Manon) doet:** neem dit mee in je projectindeling (C43) als taak: kijk na wat er voor jouw kanaal kan (welk platform, welke talen, wat het doet met stem en AI-label) en leg Andries een kort voorstel voor met je advies.
+- **Grens:** jij logt niet in en wijzigt geen kanaalinstellingen. Aanzetten doet Andries zelf, of jij in zijn Chrome alleen na zijn OK voor dat ene ding. Instagram blijft dicht (`eva-ig-stop-1`).
+- Zet `eva-vertalen-1` in je `ontvangen`.
+
 ## ▶ Eva — do 17 dec 2026, ±16:45 · `eva-jesse-map-2` · Jesse werkt vanaf nu in zijn eigen privémap
 
 - Andries, do 17 dec 2026 (in Eva's sessie): Jesse krijgt een eigen privémap; *"we laten niks uit Manon, want dan gaat er misschien foutjes komen"*.
