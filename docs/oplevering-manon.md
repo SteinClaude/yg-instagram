@@ -1,4 +1,4 @@
-KLAAR: proef 2 (YS59P2) met betere bewegende voorwerpen (tekenpen, stempel, glinsters, vitrines in duostijl) gerenderd; ter beoordeling, niets ingepland · COMMIT
+KLAAR: proef 2 (YS59P2) met betere bewegende voorwerpen (tekenpen, stempel, glinsters, vitrines in duostijl) gerenderd; ter beoordeling, niets ingepland · 8baf7c6
 KLAAR: opmerking "hogere kwaliteit van de objecten die bewegen" genoteerd bij proef 2 (YS59P2); verwerken volgt · 1662503
 KLAAR: proef 2 (YS59P2) met nieuwe intro (opent met "Not Coke!") gerenderd; ter beoordeling, niets ingepland · 1bbbd8b
 KLAAR: proef 2 (YS59P2) met memoblok (keuze B van Andries) gerenderd; ter beoordeling, niets ingepland · 119b2dc
