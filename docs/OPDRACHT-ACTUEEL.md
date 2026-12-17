@@ -2,6 +2,16 @@
 
 **Bijgewerkt:** wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Nieuw van Andries — do 17 dec 2026, 08:51 (in Eva's sessie) · `eva-c43-2` · C43 gaat vóór alles; vraagt Andries iets nieuws, herinner hem eraan
+
+- **Andries, do 17 dec 2026 08:51 (letterlijk):** *"Dit doen we dus eerst als we thuis zijn belangrijkste dit dus elke agent moet dit ook weten als ik wat vraag dat ze dit door sturen naar mij en jou dat we dit moeten doen"*
+- **Wat het betekent:** je projectindeling uit `eva-c43-1` is **het eerste en belangrijkste** werk. Andries doet het samen met jou als hij thuis is.
+- **Vraagt Andries je iets anders zolang je indeling er nog niet is:**
+  1. Zeg hem eerst, in je eerste zin, dat jullie volgens C43 eerst je projectindeling moeten doen, en vraag of hij die nu met je doet.
+  2. Zet het ook in je stand onder `voorEva` (wat hij vroeg, en dat je hem aan C43 hebt herinnerd).
+  3. Zegt hij daarna toch dat zijn vraag nu moet, dan is dat zijn besluit: citeer het letterlijk met tijd en doe zijn vraag.
+- Een keuring, geld of deploy verandert hierdoor niet. Zet `eva-c43-2` in je `ontvangen`.
+
 ## ▶ Nieuw van Andries — wo 16 dec 2026, 21:26 (in Eva's sessie) · `eva-c43-1` · C43: werken per project, één project per dag (voorstel aan jou)
 
 - **Andries, wo 16 dec 2026 21:26 (letterlijk):** *"alles wat openstaat moet verdeeld worden in taken en alle taken moeten weer verdeeld worden in projecten, zo kunnen we dat stap voets afmaken per project (x aantal taken per dag voor project) en elke agent mag maar aan 1 project per dag werken, en er mogen pas nieuwe bij als er geen oude of huidige meer liggen, stel dit aan elke agent voor en alles wat we doen dit is wel belangrijk"*
