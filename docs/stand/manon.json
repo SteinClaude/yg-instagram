@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-17T00:30:00+01:00",
+  "tijd": "2026-12-17T08:00:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -136,7 +136,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Proef 2 (YS59P2) met nieuwe intro ligt bij Andries. Volgende stap na zijn oordeel: verdere punten verwerken of stijl OK vragen voor de nieuwe duo-stijl.",
+  "bezig": "Opmerkingen van Andries bij proef 2 (YS59P2) verzamelen: intro (verwerkt) en hogere kwaliteit van de bewegende objecten (genoteerd). Na zijn laatste punt alles in één keer verwerken en opnieuw renderen.",
   "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [
@@ -165,6 +165,7 @@
     }
   ],
   "buitenGit": [
+    "2026-12-17 Andries (sessie, getypt), na \"Nog aanpassen\" bij proef 2: \"hogere kwaliteit van de objecten die bewegen\". Genoteerd in docs/feedback-duo-kwaliteit.md (1662503).",
     "2026-12-16T20:45:00+01:00 Andries (sessie, getypt), na \"Nog aanpassen\" bij proef 2: \"intro beter maken, em moet beginnen met not coke\". Verwerkt in YS59P2 (1bbbd8b).",
     {
       "tijd": "2026-12-16T20:18:00+01:00",
