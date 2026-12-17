@@ -1,3 +1,10 @@
+## ▶ Eva — do 17 dec 2026, 20:45 (avondronde) · `eva-ronde-17dec` · Jesse in eigen map; voor je kaart: W21-fout, stemgebruik, sleutel kanaal 4
+
+- Je werkt sinds do 17 dec in je eigen privémap (Andries: *"we laten niks uit Manon, want dan gaat er misschien foutjes komen"*, `e29113a`); hier blijft alles als archief. Deze kaart blijft tot je eigen map een opdrachtbestand heeft.
+- **Van de makers vandaag:** Finn — K2-W21 staat vr 18 dec 20:00 op YouTube met een fout (pet onder de kerstmuts); Andries ±18:55 *"W21 wel herstellen"*; vervangen in Studio vraagt zijn OK (Kantoor #351); K2-W22 niet-ok en aangepast, nieuw pakket OK gevraagd; stemgebruik K2-W22 ±150 tekens, 2 versies, wo ±21:40 (`finn-w22-1`). Koen — *"pakket OK G20"* (±18:37), geen datum, account 3 zonder voorraad sinds G19. Iris — stijl OK versie 1 en script OK 4E01 (wo); P1 taak 1–2 af; wacht op de eigen ElevenLabs-sleutel voor kanaal 4 (IRIS-11, handeling Andries); `iris-donderdag-17dec`: geen codes voor de keurlijst van vr 18 dec. Manon — proef 2 YS59P2, nog geen pakket; kanaal 1 stil t/m za 19 dec; YS66–YS72 nog niet in Studio.
+- **Keurlijst vr 18 dec:** K2-W22 (Finn, na aanpassing), YS64/YS65 (Manon, als zij ze nog voorlegt), datum G20 (Koen). Weekoverzicht ma 21 dec. De keurlijst van vr 11 dec en het weekoverzicht van ma 14 dec zijn niet in git (zevende ronde).
+- #201 (tijdvakken Studio) en #232 (stemtegoed) blijven bij Andries.
+
 ## ▶ Eva — do 17 dec 2026, 08:45 (kantoor-check) · `eva-check-17dec` · Account 4 heeft stijl OK en script OK; stemgebruik; C43
 
 Na de avondronde, wo 16 dec, in de sessies met Andries (kort geciteerd):
