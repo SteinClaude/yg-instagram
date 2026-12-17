@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** do 17 dec 2026, 08:45 — Eva (kantoor-check). Daarvoor: wo 16 dec 2026, 20:40 — Eva (avondronde).
+**Bijgewerkt:** do 17 dec 2026, 18:50 — Eva (kantoor-check). Daarvoor: do 17 dec 2026, 08:45 — Eva (kantoor-check).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -12,9 +12,9 @@
 ## In deze repo
 | Wie | Rol | Nu |
 |---|---|---|
-| Eva | chef de staf | **Kantoor-check do 17 dec 08:45:** geen nieuwe besluiten in het Kantoor; stand van de makers bijgewerkt; `eva-check-17dec` in de kaart van Jesse. Daarvoor: avondronde wo 16 dec 20:17–20:40 (geen overtredingen). |
-| Jesse | manager YG-Social (C31, ma 9 nov) | **Kantoor-check do 17 dec 08:45:** nog geen commits sinds wo 9 dec; stand `wacht`. Nieuw in zijn kaart: `eva-check-17dec` (stijl OK en script OK account 4, stemgebruik kanaal 2 en 4, C43 voor account 4). |
-| Manon | maakster kanaal 1 (C31) | **Kantoor-check do 17 dec 08:45:** proef 2 YS59P2 met memoblok (keuze *"b"*) gerenderd (`119b2dc`, wo 20:30); ter beoordeling bij Andries, niets ingepland. Stand `wacht`. Volgende: na zijn oordeel stijl OK voor de nieuwe duo-stijl; YS66–YS72 nog in YouTube Studio (tijdvak 17:00–17:45). Kanaal 1 stil t/m za 19 dec tenzij #297. |
+| Eva | chef de staf | **Kantoor-check do 17 dec 18:50:** geen nieuwe besluiten in het Kantoor; stand van de makers bijgewerkt. Daarvoor: kantoor-check 08:45 en avondronde wo 16 dec (geen overtredingen). |
+| Jesse | manager YG-Social (C31, ma 9 nov) | **Kantoor-check do 17 dec 18:50:** werkt sinds do 17 dec in zijn eigen privémap (`e29113a`); in deze repo niets weggehaald. |
+| Manon | maakster kanaal 1 (C31) | **Kantoor-check do 17 dec 18:50:** YS59P2 met nieuwe intro ("Not Coke!") gerenderd (`1bbbd8b`), bewegingscontrole (`a447245`); opmerkingen van Andries genoteerd: hogere kwaliteit van de bewegende objecten (`1662503`) en de pen die tekent (`3ac047b`). Verzamelt nog; daarna alles in één keer verwerken. Niets ingepland. |
 
 Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is sinds vr 13 nov van crewlid Koen, ook in een eigen privé-repo (Andries 19:07: "koen, maak de repo"). Account 4 is sinds di 1 dec van crewlid Iris, ook in een eigen privé-repo (Andries ±11:45: "Iris (Recommended)", "Ja, maak yg-kanaal-4 (Recommended)"). Stand account 3 (za 14 nov): taal Engels, stijl OK en script OK G01–G03 gegeven; de video's worden opnieuw gemaakt (echtere stem en een personage, besluit van Andries in de sessie van Koen), daarna opnieuw pakket OK; proef nog niet gestart. Stand kanaal 2 (za 14 nov): Andries koos richting A, korte cartoon-sketches; de drie lange video's die nog lagen worden niet meer geplaatst. De koers en het potje van Jesse gelden voor kanaal 1 en 2. De overige sporen van de crew zijn privé. Wat Manon van een ander crewlid moet weten, zet Eva in haar opdracht.
 
