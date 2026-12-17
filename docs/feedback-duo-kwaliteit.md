@@ -12,3 +12,7 @@ Opmerkingen (letterlijk, spraakherkenning), nieuwste onderaan:
 - wo 16 dec 2026 19:39, vervolg op punt 5: "Met letters. Misschien dat notitieblokje daarboven ook verbeteren, mogelijke opties laten zien." (De tekst gaat over de letters zelf. Het notitieblokje met de ondertitel bovenin ook verbeteren; ik laat bij proef 2 een paar opties zien, bijvoorbeeld drie varianten van blokje en letter, en jij kiest.)
 - wo 16 dec 2026 19:39, over de poppetjes: "En peertje en vraagteken moeten ook per video een passende outfit erbij hebben. Dus voor de rest blijft het hetzelfde, maar gewoon een kleine detail onderwerp. Van de video moeten ze dragen." (Peertje en het Vraagteken houden hun ontwerp, maar dragen per video een klein, passend kledingdetail bij het onderwerp, bijvoorbeeld een muts of sjaal bij kerst. Dit is de kleine extra upgrade die hij eerder noemde: niet veranderen, wel afwerken.)
 - wo 16 dec 2026 20:18, keuze notitieblokje uit de opties A/B/C: "b" (B · memoblok, geel met punaise).
+
+Opmerkingen bij proef 2 (YS59P2), na "Nog aanpassen":
+
+- wo 16 dec 2026 ±20:45, getypt: "intro beter maken, em moet beginnen met not coke" (De stem opent nu met "Coca-Cola didn't make Santa red!", terwijl in beeld "Not Coke!" staat. Nieuw: de eerste woorden zijn "Not Coke!", daarna in één zin waarom: "Not Coke! Santa was red long before their ads." Het Vraagteken reageert met "What? Everyone says Coke did it!". Het einde "Not Coke. Santa was red first!" sluit zo terug op het begin.)

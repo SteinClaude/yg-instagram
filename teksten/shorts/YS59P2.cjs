@@ -62,7 +62,18 @@ const KAST = {
   11: [['penseel'], ['cadeau']],
 };
 const OUD = [0, 1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13];   // volgorde van de scènes in proef 1
-const scenes = P.scenes.map((s, i) => {
+// Intro (Andries wo 16 dec 2026 ±20:45: "intro beter maken, em moet beginnen met not coke"): de stem opent met "Not Coke!",
+// gelijk met de tekst in beeld; het einde ("Not Coke. Santa was red first!") sluit daarop aan.
+const INTRO = [
+  { stem: 'Not Coke! Santa was red long before their ads.', stemStart: 0.05, bronStart: 'long', camera: { zoom: [1, 1.06], stoot: ['Not', 'red'] },
+    geluid: [[0.04, 'klap'], ['Not', 'boem', 0.75], ['red', 'ding', 0.5]],
+    // de stempel MYTH! viel op "didn't"; dat woord is weg, dus hij valt nu op "Not"
+    tekenOm: oud => h => { const h2 = Object.create(h); h2.op = (w, f) => h.op(w === 'didn' ? 'Not' : w, f); return oud(h2); } },
+  { stem: 'What? Everyone says Coke did it!' },
+];
+const scenes = P.scenes.map((s0, i) => {
+  const { tekenOm, ...nieuw } = INTRO[i] || {};
+  const s = { ...s0, ...nieuw, ...(tekenOm ? { teken: tekenOm(s0.teken) } : {}) };
   const oud = OUD[i], k = KAST[oud], uitleg = s.decor === 'museum' && s.shot !== 'dichtbij';
   const teken = s.teken;
   return { ...s, kaartStijl: 'memo', bronKleur: 'inkt',
