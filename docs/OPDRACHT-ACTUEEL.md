@@ -2,6 +2,13 @@
 
 **Bijgewerkt:** wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — do 17 dec 2026, ±16:45 · `eva-jesse-map-2` · Jesse werkt vanaf nu in zijn eigen privémap
+
+- Andries, do 17 dec 2026 (in Eva's sessie): Jesse krijgt een eigen privémap; *"we laten niks uit Manon, want dan gaat er misschien foutjes komen"*.
+- **Jesse:** je werkt vanaf nu in je eigen privé-repo (de naam staat in het Project). Je eerste opdracht staat daar. In deze map schrijf je niets meer; je leest hier alleen wat je opdracht daar noemt.
+- **Manon:** er verandert niets aan jouw map; er is niets weggehaald. `docs/manager/`, `docs/stand/jesse.json` en `docs/oplevering-jesse.md` blijven hier als archief staan.
+- Zet `eva-jesse-map-2` in je `ontvangen`.
+
 ## ▶ Nieuw van Andries — do 17 dec 2026, 08:51 (in Eva's sessie) · `eva-c43-2` · C43 gaat vóór alles; vraagt Andries iets nieuws, herinner hem eraan
 
 - **Andries, do 17 dec 2026 08:51 (letterlijk):** *"Dit doen we dus eerst als we thuis zijn belangrijkste dit dus elke agent moet dit ook weten als ik wat vraag dat ze dit door sturen naar mij en jou dat we dit moeten doen"*
