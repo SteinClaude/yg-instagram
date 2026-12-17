@@ -365,6 +365,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- do 17 dec 2026 (sessie, getypt), vervolg: "de pen die tekent op t bord beter bijv dat soort dingen". Genoteerd; wordt verwerkt in YS59P2.
+
 - do 17 dec 2026 (sessie, getypt), na "Nog aanpassen" bij proef 2: "hogere kwaliteit van de objecten die bewegen". Genoteerd; wordt verwerkt in YS59P2 (1662503).
 
 - wo 16 dec 2026 ±20:45 (sessie, getypt), na "Nog aanpassen" bij proef 2: "intro beter maken, em moet beginnen met not coke". Verwerkt in YS59P2: de stem opent met "Not Coke!" (1bbbd8b).
