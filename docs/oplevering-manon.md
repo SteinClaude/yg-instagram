@@ -1,3 +1,4 @@
+KLAAR: proef 2 (YS59P2) met nieuwe intro (opent met "Not Coke!") gerenderd; ter beoordeling, niets ingepland · 1bbbd8b
 KLAAR: proef 2 (YS59P2) met memoblok (keuze B van Andries) gerenderd; ter beoordeling, niets ingepland · 119b2dc
 KLAAR: proefversie 2 kwaliteitsupgrade duo (YS59P2): de 7 opmerkingen van Andries toegepast (mond, bronbalk, vitrines, uitlegvlak, letters/blokje met opties A/B/C, outfit per video); ter beoordeling, niets ingepland · d7d7b6d
 KLAAR: proefversie 1 kwaliteitsupgrade duo (YS59P, Why is Santa red?, 45,8 s): meegroeiende tijdlijnband, vaste jaarbadges, twee vulscènes minder; poppetjes ongewijzigd; ter beoordeling, niets ingepland · abe31c8
@@ -362,6 +363,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+
+- wo 16 dec 2026 ±20:45 (sessie, getypt), na "Nog aanpassen" bij proef 2: "intro beter maken, em moet beginnen met not coke". Verwerkt in YS59P2: de stem opent met "Not Coke!" (1bbbd8b).
 
 - wo 16 dec 2026 20:18 (sessie): notitieblokje voor het duo: "b" (B, het gele memoblok).
 
