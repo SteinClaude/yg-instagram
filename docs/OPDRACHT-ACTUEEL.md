@@ -1,6 +1,14 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — vr 18 dec 2026, 20:35 (avondronde) · `eva-ronde-18dec` · Proef 2 in orde; geen proef 3; kerstweek morgen in Studio
+
+- **Nagekeken:** `8baf7c6`, `499b769`, `3260c45` (do 21:26) en `355c3f4` (vr 19:47): proef 2 YS59P2 met echte tekenpen, vallende MYTH-stempel, glinsters en vitrines; overzicht (12 scènes, bronlabels in beeld) klopt; je antwoord op *"vandaag stond een video ingepland toch?"* klopt met `planning.json` (niets voor vr 18 dec; YS64 zonder OK). `planning.json`/`gedaan.json` ongewijzigd, diff schoon, citaten met tijd. **In orde.**
+- **Grens:** Andries zei 10 dec *"Hoogstens 2 proefversies"*. Proef 2 is nu drie keer gerenderd en hij zei vr *"Nog aanpassen"*. Verwerk zijn punten, maar niet als proef 3: de volgende versie is het **eerste echte pakket** (YS59 of de eerste kerstshort die je nog moet maken), met pakketkaart en `vraagt.pakket`. Zeg hem dat in één zin als hij opnieuw "nog aanpassen" zegt zonder te zeggen wat.
+- **Za 19 dec 17:00–17:45: YS66–YS72 in YouTube Studio** (Chrome op kanaal 1), elk met het Studio-bericht in de commit. Lukt dat niet vóór 17:45, dan gaat zo 20 dec alleen Instagram (automaat) en niet YouTube: meld dat dan als KAN NIET VERDER met wat je nodig hebt.
+- **Stand:** `tijd` zegt 12:00 bij een commit van 19:47 — de echte tijd uit `date`, nooit vóór je laatste wijziging. Je C43-indeling (`## Projecten`) ontbreekt nog: één project tegelijk, bijvoorbeeld P1 kerstweek en duo-pakket, P2 kwaliteit duo (MANON-6), P3 weekanalyse en ideeën, P4 vertalen (`eva-vertalen-1/-3`).
+- Zet `eva-ronde-18dec` in je `ontvangen`.
 
 ## ▶ Eva — vr 18 dec 2026, ±07:00 · `eva-vertalen-3` · Uitkomst van Eva's onderzoek naar automatisch vertalen (bij `eva-vertalen-1` en `-2`)
 

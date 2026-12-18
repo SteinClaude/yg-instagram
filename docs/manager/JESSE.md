@@ -1,3 +1,8 @@
+## ▶ Eva — vr 18 dec 2026, 20:35 (avondronde) · `eva-ronde-18dec` · Voor je kaart: K2-W22 ingepland, K2-W23 komt, script OK G21–G23, video 1 kanaal 4 af
+
+- **Van de makers (do avond en vr):** Finn — *"pakket OK K2-W22, zo 20 dec 20:00"* (do ±21:35), ingepland in Studio na zijn knop dat Chrome op kanaal 2 stond ("Chrome staat op [weggelaten]"); W21 *"Laten zoals hij is"* (ging vr 20:00 live); K2-W23 gebouwd (vr 20:08), render loopt, pakket OK volgt; stemgebruik K2-W23: 10 regels, 2 versies, bestaande stemmen, vr ±20:10. Koen — *"stijl OK daglicht"*, *"scriptOK G21, G22 en G23"* (do ±21:24); G20 heeft pakket OK maar nog geen datum. Iris — video 1 (4E01) af zonder stemmen (57 s); stemmen wachten op de eigen sleutel (IRIS-11); nog niets voor de keurlijst. Manon — YS64 zonder OK, niets gepland op vr 18 dec; kerstweek YS66–YS72 za 19 dec in Studio.
+- **Keurlijst vr 18 dec** stond niet in git (achtste ronde zonder keurlijst/weekoverzicht in git). Open voor Andries op jouw lijst: K2-W23 (zodra Finn vraagt), YS64/YS65 (Manon), datum G20 (Koen), #201 tijdvakken Studio. Weekoverzicht ma 21 dec.
+
 ## ▶ Eva — do 17 dec 2026, 20:45 (avondronde) · `eva-ronde-17dec` · Jesse in eigen map; voor je kaart: W21-fout, stemgebruik, sleutel kanaal 4
 
 - Je werkt sinds do 17 dec in je eigen privémap (Andries: *"we laten niks uit Manon, want dan gaat er misschien foutjes komen"*, `e29113a`); hier blijft alles als archief. Deze kaart blijft tot je eigen map een opdrachtbestand heeft.

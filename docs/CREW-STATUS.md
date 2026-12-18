@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** vr 18 dec 2026, 08:45 — Eva (kantoor-check). Daarvoor: do 17 dec 2026, 20:45 — Eva (avondronde; venster sinds wo 16 dec 20:17). Daarvoor: do 17 dec 2026, 18:50 — Eva (kantoor-check).
+**Bijgewerkt:** vr 18 dec 2026, 20:35 — Eva (avondronde; venster sinds do 17 dec 20:18). Daarvoor: vr 18 dec 2026, 08:45 — Eva (kantoor-check). Daarvoor: do 17 dec 2026, 20:45 — Eva (avondronde).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -12,9 +12,9 @@
 ## In deze repo
 | Wie | Rol | Nu |
 |---|---|---|
-| Eva | chef de staf | **Kantoor-check vr 18 dec 08:45:** geen nieuwe besluiten in het Kantoor; Vr 06:53–07:00 in Eva's sessie: vertalen (`eva-vertalen-2`, `-3`) bij Manon gezet. |
-| Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde do 17 dec:** werkt sinds do 17 dec in zijn eigen privémap (`e29113a`); hier blijft alles als archief; kaart `docs/manager/JESSE.md` bijgewerkt (keurlijst vr 18 dec, W21-fout kanaal 2, stemgebruik). |
-| Manon | maakster kanaal 1 (C31) | **Kantoor-check vr 18 dec 08:45:** proef 2 (YS59P2) opnieuw gerenderd met betere bewegende voorwerpen (`8baf7c6`); ter beoordeling, niets ingepland. Kerstweek nog niet in YouTube Studio. |
+| Eva | chef de staf | **Avondronde vr 18 dec 20:17–20:50:** repo gelezen en gepusht; vier commits van Manon in het venster, in orde; `planning.json` en `gedaan.json` ongewijzigd (niets gepland voor vr 18 dec); geen kanaalnaam, handle, bedrag of DM-tekst in de diff; geen besluiten in het Kantoor te verwerken. |
+| Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde vr 18 dec:** werkt sinds do 17 dec in zijn eigen privémap (`e29113a`); hier blijft alles als archief; geen commits; kaart `docs/manager/JESSE.md` bijgewerkt (keurlijst vr 18 dec niet in git, stand van de makers). |
+| Manon | maakster kanaal 1 (C31) | **Avondronde vr 18 dec:** proef 2 (YS59P2) opnieuw gerenderd met betere bewegende voorwerpen (do 21:26, `8baf7c6`), nagekeken: in orde; vr: Andries *"Nog aanpassen"* en de vraag of er vandaag iets gepland stond → niets gepland, YS64 zonder OK (`355c3f4`). Geen pakket, niets ingepland. Grens: hoogstens 2 proefversies — volgende versie is het eerste echte pakket. **Za 19 dec 17:00–17:45: YS66–YS72 in YouTube Studio.** Stand `wacht` (tijd klopt niet). |
 
 Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is sinds vr 13 nov van crewlid Koen, ook in een eigen privé-repo (Andries 19:07: "koen, maak de repo"). Account 4 is sinds di 1 dec van crewlid Iris, ook in een eigen privé-repo (Andries ±11:45: "Iris (Recommended)", "Ja, maak yg-kanaal-4 (Recommended)"). Stand account 3 (za 14 nov): taal Engels, stijl OK en script OK G01–G03 gegeven; de video's worden opnieuw gemaakt (echtere stem en een personage, besluit van Andries in de sessie van Koen), daarna opnieuw pakket OK; proef nog niet gestart. Stand kanaal 2 (za 14 nov): Andries koos richting A, korte cartoon-sketches; de drie lange video's die nog lagen worden niet meer geplaatst. De koers en het potje van Jesse gelden voor kanaal 1 en 2. De overige sporen van de crew zijn privé. Wat Manon van een ander crewlid moet weten, zet Eva in haar opdracht.
 
