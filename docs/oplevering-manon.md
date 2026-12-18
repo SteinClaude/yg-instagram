@@ -1,3 +1,4 @@
+KLAAR: YS64 gekeurd ("Beide OK YS64", vr 18 dec 21:00) en op Instagram ingepland voor za 19 dec 20:00 (verschoven: OK kwam na 20:00); YouTube Studio za 19 dec 17:00–17:45 · 6298046
 KLAAR: YS64 ter keuring getoond aan Andries (voor vr 18 dec 20:00); wacht op "Beide OK YS64" · stand
 KLAAR: vraag Andries vr 18 dec nagekeken: niets ingepland vandaag (YS64 zonder pakket OK); eerstvolgende YS66 zo 20 dec · stand
 KLAAR: proef 2 (YS59P2) met betere bewegende voorwerpen (tekenpen, stempel, glinsters, vitrines in duostijl) gerenderd; ter beoordeling, niets ingepland · 8baf7c6
@@ -367,6 +368,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+
+- vr 18 dec 2026 21:00 (sessie, getypt): "Beide OK YS64". Instagram ingepland za 19 dec 20:00 (6298046); YouTube za 19 dec in het Studio-tijdvak.
 
 - vr 18 dec 2026 (vragenknop, sessie), YS64 na het museum-punt: "YS64 zo laten (Recommended)". Museum en reizen gelden voor de nieuwe duo-stijl.
 

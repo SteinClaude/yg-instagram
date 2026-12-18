@@ -1,5 +1,5 @@
 STUDIO.TXT — YS64 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS64" van Andries.
+Status: pakket OK en bijschrift OK ("Beide OK YS64", Andries vr 18 dec 2026 21:00, sessie). Instagram ingepland za 19 dec 2026 20:00 (automaat, 6298046). YouTube: inplannen in Studio za 19 dec 17:00–17:45.
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 30 fps, H.264, 40,0 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
@@ -47,4 +47,4 @@ Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
 Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
 
 == Zichtbaarheid ==
-Plannen: vrijdag 18 december 2026, 20:00 (Amsterdam)
+Plannen: zaterdag 19 december 2026, 20:00 (Amsterdam) (verschoven: de keuring kwam vr 18 dec om 21:00, na het tijdstip van 20:00)
