@@ -368,6 +368,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- vr 18 dec 2026 (vragenknop, sessie), YS64 na het museum-punt: "YS64 zo laten (Recommended)". Museum en reizen gelden voor de nieuwe duo-stijl.
+
 - vr 18 dec 2026 (sessie, getypt), bij YS64: "kunnen we ze elke keer in het museum zetten in plaats van de school omgeving?, en mischien hun ook naar de plek nemen naar wat past in t verhaal". Genoteerd voor de nieuwe duo-stijl.
 
 - do 17 dec 2026 (sessie, getypt), vervolg: "de pen die tekent op t bord beter bijv dat soort dingen". Genoteerd; wordt verwerkt in YS59P2.
