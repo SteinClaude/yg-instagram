@@ -2,6 +2,12 @@
 
 **Bijgewerkt:** do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Nieuw van Andries — vr 18 dec 2026, 06:53 (in Eva's sessie) · `eva-vertalen-2` · Bij `eva-vertalen-1`: handmatig alleen als het niet anders kan
+
+- **Andries, vr 18 dec 2026 06:53 (letterlijk):** *"Indien dit niet kan moeten we dit zelf handmatig doen, bij elke post maar liever niet"*
+- **Wat het betekent:** zoek eerst een manier waarop het vertalen vanzelf gaat (een instelling op het kanaal, of de automaat die het meeneemt). Lukt dat niet, dan wordt het per post met de hand aanzetten, maar dat is de laatste keus. Zet in je voorstel aan Andries wat er automatisch kan en wat dan nog met de hand moet, per platform.
+- Zet `eva-vertalen-2` in je `ontvangen`.
+
 ## ▶ Eva — do 17 dec 2026, 20:45 (avondronde) · `eva-ronde-17dec` · Proef 2 in orde; laatste render; kerstweek in Studio uiterlijk za 19 dec
 
 - **Nagekeken:** `119b2dc` t/m `3ac047b` (wo 20:30 – do 18:35): memoblok (*"b"*), intro *"Not Coke!"* (wo ±20:45), bewegingscontrole, de twee nieuwe opmerkingen van do (bewegende objecten, de pen) genoteerd; elk citaat met tijd (C27 in orde). Overzicht YS59P2 bekeken: 12 scènes, bronlabels in beeld, MYTH-stempel op "Not" — goed. Geen pakket, niets ingepland, `planning.json` ongewijzigd, diff schoon.
