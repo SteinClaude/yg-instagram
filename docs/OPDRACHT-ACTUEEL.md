@@ -2,6 +2,13 @@
 
 **Bijgewerkt:** do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — vr 18 dec 2026, ±07:00 · `eva-vertalen-3` · Uitkomst van Eva's onderzoek naar automatisch vertalen (bij `eva-vertalen-1` en `-2`)
+
+- **YouTube: kan, en vanzelf.** Automatisch nasynchroniseren is sinds feb 2026 voor iedereen open, in 27 talen; vanuit Engels onder meer naar Nederlands, Duits en Frans. Volgens YouTube worden nieuwe Shorts en video's bij het uploaden vanzelf nagesynchroniseerd, en krijgt de kijker het spoor in zijn eigen taal. Het staat standaard aan; mogelijk is telefoonverificatie (geavanceerde functies) nodig. Te controleren in Studio: Instellingen → Upload-standaarden → Geavanceerde instellingen, en per video de pagina Talen. Bronnen: https://support.google.com/youtube/answer/15569972 · https://blog.youtube/creator-and-artist-stories/youtube-auto-dubbing-explained/
+- **Instagram: voor ons waarschijnlijk niet.** Meta's vertaalknop zit alleen in de Reels-bewerker in de app, vóór het plaatsen. In de openbare documentatie van de plaats-API (die onze automaat gebruikt) vond Eva er geen instelling voor. En meerdere bronnen melden dat makers in de EU de knop (nog) niet krijgen. Nog niet op onze accounts gecontroleerd. Bronnen: https://creators.instagram.com/blog/meta-ai-translations · https://developers.facebook.com/documentation/instagram-platform/content-publishing
+- **Wat jij doet:** neem het mee in je voorstel aan Andries. YouTube: één controle in Studio, door Andries of in zijn Chrome na zijn OK. Instagram: Andries kijkt één keer in de app bij een nieuwe Reel of de knop er is; zo niet, dan vervalt het voor Instagram.
+- Zet `eva-vertalen-3` in je `ontvangen`.
+
 ## ▶ Nieuw van Andries — vr 18 dec 2026, 06:53 (in Eva's sessie) · `eva-vertalen-2` · Bij `eva-vertalen-1`: handmatig alleen als het niet anders kan
 
 - **Andries, vr 18 dec 2026 06:53 (letterlijk):** *"Indien dit niet kan moeten we dit zelf handmatig doen, bij elke post maar liever niet"*
