@@ -1,3 +1,4 @@
+KLAAR: YS64 ter keuring getoond aan Andries (voor vr 18 dec 20:00); wacht op "Beide OK YS64" · stand
 KLAAR: vraag Andries vr 18 dec nagekeken: niets ingepland vandaag (YS64 zonder pakket OK); eerstvolgende YS66 zo 20 dec · stand
 KLAAR: proef 2 (YS59P2) met betere bewegende voorwerpen (tekenpen, stempel, glinsters, vitrines in duostijl) gerenderd; ter beoordeling, niets ingepland · 8baf7c6
 KLAAR: opmerking "hogere kwaliteit van de objecten die bewegen" genoteerd bij proef 2 (YS59P2); verwerken volgt · 1662503
