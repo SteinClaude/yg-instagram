@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-17T09:30:00+01:00",
+  "tijd": "2026-12-18T12:00:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-18T12:00:00+01:00 Vraag Andries \"vandaag stond een video ingepland toch?\" nagekeken: niets voor vr 18 dec op kanaal 1; YS64 (Xmas) is klaar maar heeft geen pakket OK (geen keuring.json), dus niet ingepland. Eerstvolgende: YS66 zo 20 dec 20:00 (Instagram via de automaat; YouTube Studio uiterlijk za 19 dec 17:45). Aangeboden: na \"Beide OK YS64\" alsnog vandaag inplannen.",
     "2026-12-17T09:30:00+01:00 Proef 2 (YS59P2) na \"hogere kwaliteit van de objecten die bewegen\" en \"de pen die tekent op t bord beter\": een echte tekenpen (kroontjespen in duostijl) kleurt het pak van onder naar boven in met verse streken; de MYTH!-stempel valt neer, deukt in en spat; glinsters draaien en veren; de vitrinevoorwerpen in duostijl (inktrand, schaduwkant, glans) met lichte zweefbeweging en glinster bij binnenkomst. Opt-in (OPT.hoog in YS59.cjs); YS59 zelf nagekeken: gelijk. Opnieuw gerenderd (47,1 s).",
     "2026-12-17T00:30:00+01:00 Proef 2 (YS59P2) bijgewerkt na \"intro beter maken, em moet beginnen met not coke\" (Andries wo 16 dec ±20:45): de stem opent met \"Not Coke! Santa was red long before their ads.\", het Vraagteken reageert met \"What? Everyone says Coke did it!\", de stempel MYTH! valt op \"Not\"; opnieuw gerenderd (47,1 s). Niets ingepland, geen stijl OK (1bbbd8b).",
     "2026-12-16T20:30:00+01:00 Proef 2 (YS59P2) opnieuw gerenderd met het memoblok (keuze B); bewegingscontrole nagekeken.",
@@ -137,7 +138,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Proef 2 (YS59P2) met intro en betere bewegende voorwerpen ligt bij Andries. Volgende stap: verdere punten verwerken of stijl OK vragen voor de nieuwe duo-stijl.",
+  "bezig": "Wacht op Andries: zijn punten bij proef 2 (YS59P2, laatste proefversie) en eventueel \"Beide OK YS64\" voor vandaag.",
   "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [
@@ -166,6 +167,7 @@
     }
   ],
   "buitenGit": [
+    "2026-12-18 Andries (sessie, getypt): \"Nog aanpassen\" bij proef 2 en \"vandaag stond een video ingepland toch?\". Antwoord: nee, YS64 heeft geen pakket OK.",
     "2026-12-17 Andries (sessie, getypt): \"begin\" (na de punten bij proef 2). Verwerkt.",
     "2026-12-17 Andries (sessie, getypt), vervolg: \"de pen die tekent op t bord beter bijv dat soort dingen\". Genoteerd in docs/feedback-duo-kwaliteit.md.",
     "2026-12-17 Andries (sessie, getypt), na \"Nog aanpassen\" bij proef 2: \"hogere kwaliteit van de objecten die bewegen\". Genoteerd in docs/feedback-duo-kwaliteit.md (1662503).",
