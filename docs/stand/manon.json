@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T11:40:00+01:00",
+  "tijd": "2026-12-19T12:40:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "werkt",
   "af": [
+    "2026-12-19T12:40:00+01:00 Kerstversiering in de achtergrond (Andries za 19 dec): kerstlaag in decor.cjs (slinger met lichtjes, kransen, kerstboom; klas, museum, bureau, rome, winter), YS64, YS67 en YS71 opnieuw gerenderd met uploads, reels en omslagen (0fe3c4e); Instagram ingetrokken en opnieuw ingepland op dezelfde dag en tijd: YS64 za 19 dec (37a3a79), YS67 ma 21 dec (c7f2e10), YS71 vr 25 dec (6b5a34d), elk 20:00. YS66, YS68, YS69, YS70, YS72 spelen al in kerstdecors: ongewijzigd.",
     "2026-12-19T10:45:00+01:00 Proef 2 (YS59P2, laatste versie) opnieuw getoond op verzoek van Andries (\"laat maar zien\"); wacht op zijn punten.",
     "2026-12-18T21:20:00+01:00 YS64 gekeurd (\"Beide OK YS64\", Andries vr 18 dec 21:00, sessie; keuring.json 160b0b3) en op Instagram ingepland voor za 19 dec 20:00 via de automaat (6298046), na proef en verboden-woordencontrole. Verschoven van vr 18 dec 20:00: de keuring kwam om 21:00, na het tijdstip en na het Studio-tijdvak. YouTube volgt za 19 dec 17:00–17:45, samen met YS66–YS72.",
     "2026-12-18T12:15:00+01:00 YS64 (Why do we write Xmas?) ter keuring getoond aan Andries op zijn verzoek (\"dan doen we die video even bekijken en keur ik hem\"); wacht op \"Beide OK YS64\" voor vr 18 dec 20:00.",
@@ -141,7 +142,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Kerstversiering in de achtergrond (tot en met za 26 dec): YS64, YS67 en YS71 opnieuw renderen, daarna Instagram opnieuw inplannen met de nieuwe video's; 17:00–17:45 YS64 en YS66–YS72 in YouTube Studio.",
+  "bezig": "17:00–17:45: YS64 en YS66–YS72 in YouTube Studio (nieuwe uploads voor YS64, YS67, YS71). Daarna: punten bij proef 2.",
   "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [

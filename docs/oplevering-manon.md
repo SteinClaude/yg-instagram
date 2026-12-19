@@ -1,3 +1,4 @@
+KLAAR: kerstversiering in de achtergrond; YS64, YS67, YS71 opnieuw gemaakt en op Instagram opnieuw ingepland (zelfde dag en tijd) · 6b5a34d
 KLAAR: proef 2 (YS59P2) opnieuw getoond aan Andries; wacht op zijn punten; vanmiddag 17:00–17:45 YS64 en YS66–YS72 in Studio · stand
 KLAAR: YS64 gekeurd ("Beide OK YS64", vr 18 dec 21:00) en op Instagram ingepland voor za 19 dec 20:00 (verschoven: OK kwam na 20:00); YouTube Studio za 19 dec 17:00–17:45 · 6298046
 KLAAR: YS64 ter keuring getoond aan Andries (voor vr 18 dec 20:00); wacht op "Beide OK YS64" · stand
