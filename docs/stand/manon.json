@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T18:52:00+01:00",
+  "tijd": "2026-12-19T19:52:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-19T19:50:00+01:00 YS63 gekeurd en op Instagram ingepland voor zo 27 dec 2026 20:00 (3bfe705); kaart en studio.txt bijgewerkt.",
     "2026-12-19T18:50:00+01:00 YS63 \"Why is the sea salty?\" in de nieuwe duo-stijl gemaakt (43,7 s): museum als thuisbasis, reis naar de haven en terug, opening met verrassend feit (NOAA, nagelezen), mond 2, memoblok B, bronbalk in inkt, vitrines per scène, kapiteinspet en matrozenhalsdoek (figuur.cjs). studio.txt, bronnen.md, video-upload.mp4, reel en bijschriften bijgewerkt; pakketkaart vraagt pakket en bijschrift.",
     "2026-12-19T18:11:00+01:00 MANON-6 beantwoord: \"Stil, eerst nieuwe stijl\"; vraag gesloten.",
     "2026-12-19T17:12:00+01:00 YouTube Studio kanaal 1: YS64 (19 dec) en YS66–YS72 (20–26 dec) ingepland, elk 20:00; Studio meldt per video \"Video gepland\"; lijst nagekeken: alle acht Gepland. Kaarten (plaatsen youtube) en studio.txt bijgewerkt.",
@@ -145,8 +146,8 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Niets in uitvoering. YS63 ligt ter keuring.",
-  "volgende": "Na stijl OK en pakket OK: datum voor YS63 kiezen en inplannen (YouTube Studio en Instagram). Daarna volgende pakketten in de nieuwe stijl. Weekanalyse zodra Eva de cijfers heeft.",
+  "bezig": "Niets in uitvoering.",
+  "volgende": "Zo 20 dec 17:00–17:45: YS63 in YouTube Studio inplannen voor zo 27 dec 20:00 (Chrome op kanaal 1). Daarna volgende pakketten in de nieuwe duo-stijl (stijl OK za 19 dec), elk met eigen pakket OK; weekanalyse zodra Eva de cijfers heeft.",
   "kanNietVerder": null,
   "vragen": [],
   "buitenGit": [
