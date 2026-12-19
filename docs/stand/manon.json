@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T12:40:00+01:00",
+  "tijd": "2026-12-19T16:50:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -171,6 +171,7 @@
     }
   ],
   "buitenGit": [
+    "2026-12-19 16:50 Andries (sessie, getypt), na het bekijken van de nieuwe YS64 met kerstversiering: \"deze is ok\".",
     "2026-12-19 Andries (sessie, getypt): \"ik wil dat vanaf nu tot 2e kerst dag we de achtergrond ook kerst decor gaan toevoegen in deze periode dus kerstboom, versiering(lichtjes) kerst kransen ect.\" Kerstlaag gemaakt (decor.cjs, opt-in kerstDecor); YS64, YS67 en YS71 worden opnieuw gerenderd; YS66, YS68, YS69, YS70 en YS72 spelen al in kerstdecors.",
     "2026-12-19 Andries (sessie, getypt): \"deze video stond nog niet online toch\". Antwoord: nee, proef 2 is een proef; YS59 zelf kreeg nooit een OK en staat nergens online of ingepland.",
     "2026-12-19 Andries (sessie, getypt): \"laat maar zien\". Proef 2 getoond.",
