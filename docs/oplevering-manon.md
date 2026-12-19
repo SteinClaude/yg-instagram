@@ -1,3 +1,4 @@
+KLAAR: YS64 en YS66–YS72 ingepland in YouTube Studio, kanaal 1 (Andries wisselde om ±17:00 zelf naar kanaal 1: "Gewisseld"); Studio meldt per video "Video gepland", openbaar op 19, 20, 21, 22, 23, 24, 25 en 26 december 2026 om 20:00 (YS72: na de SD-verwerking); Studio-lijst nagekeken: alle acht Gepland; uploads YS64, YS67, YS71 met kerstversiering · stand
 KLAAR: kerstversiering in de achtergrond; YS64, YS67, YS71 opnieuw gemaakt en op Instagram opnieuw ingepland (zelfde dag en tijd) · 6b5a34d
 KLAAR: proef 2 (YS59P2) opnieuw getoond aan Andries; wacht op zijn punten; vanmiddag 17:00–17:45 YS64 en YS66–YS72 in Studio · stand
 KLAAR: YS64 gekeurd ("Beide OK YS64", vr 18 dec 21:00) en op Instagram ingepland voor za 19 dec 20:00 (verschoven: OK kwam na 20:00); YouTube Studio za 19 dec 17:00–17:45 · 6298046
