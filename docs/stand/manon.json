@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T17:15:00+01:00",
+  "tijd": "2026-12-19T18:10:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -148,26 +148,16 @@
   "kanNietVerder": null,
   "vragen": [
     {
-      "nr": "MANON-1",
-      "uiterlijk": "2026-12-11",
-      "aan": "andries",
-      "soort": "keuring",
-      "vraag": "MANON-1 · Beide OK (pakket OK + bijschrift OK) voor YS59 t/m YS65, de week zo 13 t/m za 19 dec, elke dag 20:00 op YouTube en Instagram. Uiterlijk vr 11 dec; anders staat YS59 zo 13 dec niet op tijd in Studio en in de automaat, en schuift de hele week op.",
-      "keuzes": [],
-      "advies": "Keuren gaat per code in het paneel of in de sessie (\"Beide OK YS59\" enz.), niet via het Ploegoverzicht (C33).",
-      "blokkeert": true
-    },
-    {
       "nr": "MANON-6",
       "uiterlijk": "2026-12-23",
       "aan": "andries",
       "soort": "besluit",
-      "vraag": "MANON-6 · Kwaliteit duo: wat beter moet is beantwoord (script, informatief deel, graphics; poppetjes blijven). Nog open: blijft kanaal 1 na za 26 dec stil terwijl ik dat verbeter, of loopt het duo door? En akkoord dat ik als eerste één verbeterde proefversie maak?",
+      "vraag": "MANON-6 · Na za 26 dec: blijft kanaal 1 stil terwijl ik de nieuwe duo-stijl afmaak, of maak ik meteen een weekvoorraad voor 27 dec – 2 jan? En proef 2 (\"Nog aanpassen\"): zijn museum als thuisbasis en reizen naar de plek alle punten, of wil je nog meer? Voorstel: het eerste echte pakket in de nieuwe stijl over een onderwerp zonder kerst.",
       "keuzes": [
         "Proefversie maken, kanaal stil na 26 dec",
         "Proefversie maken en doorgaan met duo-shorts"
       ],
-      "advies": "Proefversie maken, kanaal stil na 26 dec: eerst kwaliteit, dan pas opnieuw posten.",
+      "advies": "Stil na 26 dec en eerst één pakket in de nieuwe stijl (niet-kerstonderwerp), daarna stijl OK en pas dan weer posten.",
       "blokkeert": false
     }
   ],
