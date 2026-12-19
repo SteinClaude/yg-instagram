@@ -1,0 +1,49 @@
+STUDIO.TXT — YS75 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS75" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 53,1 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,8 MB; H.264 twee passen, 1298kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (26/100 tekens):
+Why do we have leap years?
+
+Beschrijving:
+The year 2000 was a leap year, but 1900 was not. The reason: a year of seasons lasts about 365.2422 days, which no calendar of whole days can match. Julius Caesar's calendar solved most of it with three years of 365 days and one of 366. But that is a little too much: over a century the difference adds up to a little over three quarters of a day. So in 1582 the Gregorian calendar added a rule: years divisible by 4 are leap years, except century years that are not divisible by 400. Ten days were removed from the calendar to catch up.
+
+What the sources say:
+- "This means that the year 2000 was a leap year, although 1900 was not." (Royal Museums Greenwich)
+- "The Solar year is 365.2422 days long, a length which no calendar year can accommodate." (Royal Museums Greenwich)
+- "This was achieved by having three years containing 365 days and one year containing 366 days." (Royal Museums Greenwich, on the Julian calendar)
+- "Over a century this difference accumulates to a little over three quarters of a day." (US Naval Observatory)
+- "years evenly divisible by 4 are leap years, with the exception of centurial years that are not evenly divisible by 400." (US Naval Observatory)
+- "Finally, ten days were removed from the calendar to return the vernal equinox to March 21" (Royal Museums Greenwich, Alan Longstaff, 2005)
+
+Sources:
+Royal Museums Greenwich, "Which years are leap years and can you have leap seconds?": https://www.rmg.co.uk/stories/time/which-years-are-leap-years-can-you-have-leap-seconds
+US Naval Observatory, "Leap Years": https://aa.usno.navy.mil/faq/leap_years
+Royal Museums Greenwich, Alan Longstaff, "Calendars from around the world" (National Maritime Museum, 2005): https://www.rmg.co.uk/sites/default/files/Calendars-from-around-the-world.pdf
+
+#Shorts #leapyear #calendar #science
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+leap year, why do we have leap years, february 29, calendar, gregorian calendar, julian calendar, 1900, 2000, 2100, astronomy, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: zaterdag 2 januari 2027, 20:00 (Amsterdam)

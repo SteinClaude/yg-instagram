@@ -1,6 +1,6 @@
 Why is the sky blue?
 
-Because air scatters blue light the most! Sunlight looks white, but it's a mix of all the colors of the rainbow. When it enters the air, tiny gas molecules bounce some of that light around, and blue light, with its shorter waves, gets scattered almost ten times as much as red.
+Air scatters blue light almost ten times more than red! Sunlight looks white, but it's a mix of all the colors of the rainbow. When it enters the air, tiny gas molecules bounce some of that light around, and blue light, with its shorter waves, gets scattered the most.
 
 So why isn't the sky violet? Violet scatters even a bit more than blue, but there is less violet than blue in sunlight, and our eyes are more sensitive to blue.
 

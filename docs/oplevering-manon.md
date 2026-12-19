@@ -1,3 +1,4 @@
+KLAAR: weekvoorraad 28 dec – 3 jan klaar ter keuring in de nieuwe duo-stijl: YS65 (ma 28), YS61 (di 29), YS60 (wo 30), YS73 (do 31), YS74 (vr 1 jan), YS75 (za 2 jan), YS76 (zo 3 jan), elk 20:00; video, studio.txt, bronnen, reel, bijschriften en kaarten; vraagt "Beide OK <code>" per code; niets ingepland · stand
 KLAAR: weekvoorraad 28 dec – 3 jan, scripts in de nieuwe duo-stijl (YS65, YS61, YS60 omgezet; nieuw YS73–YS76 met bronnen), 12 outfits; renders lopen · 57c7518
 KLAAR: YS63 gekeurd ("stijl OK, Beide OK YS63", za 19 dec 19:47) en op Instagram ingepland voor zo 27 dec 2026 20:00 (3bfe705); YouTube Studio zo 20 dec 17:00–17:45 · stand
 KLAAR: YS63 "Why is the sea salty?" als eerste pakket in de nieuwe duo-stijl (museum als thuisbasis, reis naar de haven, opening met verrassend feit, mond 2, memoblok, inktbronbalk, vitrines, kapiteinspet en halsdoek), 43,7 s; ter keuring: stijl OK nieuwe duo-stijl en Beide OK YS63 · stand
