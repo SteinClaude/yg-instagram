@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** za 19 dec 2026, 12:45 — Eva (kantoor-check). Sinds 08:50: Manon kerstversiering, YS64, YS67 en YS71 opnieuw ingepland. Daarvoor: za 19 dec 2026, 08:50 — Eva (kantoor-check). Daarvoor: vr 18 dec 2026, 20:35 — Eva (avondronde; venster sinds do 17 dec 20:18). Daarvoor: vr 18 dec 2026, 08:45 — Eva (kantoor-check). Daarvoor: do 17 dec 2026, 20:45 — Eva (avondronde).
+**Bijgewerkt:** za 19 dec 2026, 18:45 — Eva (kantoor-check). Sinds 12:45: Manon kerstweek in YouTube Studio ingepland, kanaal 1 stil na 26 dec, YS63 in de nieuwe duo-stijl. Daarvoor: za 19 dec 2026, 12:45 — Eva (kantoor-check). Sinds 08:50: Manon kerstversiering, YS64, YS67 en YS71 opnieuw ingepland. Daarvoor: za 19 dec 2026, 08:50 — Eva (kantoor-check). Daarvoor: vr 18 dec 2026, 20:35 — Eva (avondronde; venster sinds do 17 dec 20:18). Daarvoor: vr 18 dec 2026, 08:45 — Eva (kantoor-check). Daarvoor: do 17 dec 2026, 20:45 — Eva (avondronde).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -14,7 +14,7 @@
 |---|---|---|
 | Eva | chef de staf | **Avondronde vr 18 dec 20:17–20:50:** repo gelezen en gepusht; vier commits van Manon in het venster, in orde; `planning.json` en `gedaan.json` ongewijzigd (niets gepland voor vr 18 dec); geen kanaalnaam, handle, bedrag of DM-tekst in de diff; geen besluiten in het Kantoor te verwerken. |
 | Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde vr 18 dec:** werkt sinds do 17 dec in zijn eigen privémap (`e29113a`); hier blijft alles als archief; geen commits; kaart `docs/manager/JESSE.md` bijgewerkt (keurlijst vr 18 dec niet in git, stand van de makers). |
-| Manon | maakster kanaal 1 (C31) | **Kantoor-check za 19 dec 12:45:** Andries za 19 dec (sessie, getypt): *"ik wil dat vanaf nu tot 2e kerst dag we de achtergrond ook kerst decor gaan toevoegen in deze periode dus kerstboom, versiering(lichtjes) kerst kransen ect."* → kerstlaag in het decor; YS64, YS67 en YS71 opnieuw gemaakt (alleen de stijl) en op Instagram ingetrokken en opnieuw ingepland, zelfde dag en tijd, met de bestaande OK's (`6b5a34d`). Proef 2 opnieuw getoond; wacht op zijn punten. **Vandaag 17:00–17:45:** YS64 en YS66–YS72 in YouTube Studio. Diff schoon. |
+| Manon | maakster kanaal 1 (C31) | **Kantoor-check za 19 dec 18:45:** Andries 16:50 *"deze is ok"* (nieuwe YS64 met kerstversiering, `4a1f662`); ±17:00 *"Gewisseld"* (Chrome op kanaal 1) → YS64 en YS66–YS72 ingepland in YouTube Studio, 19 t/m 26 dec 20:00 (`9136bea`). 18:11 MANON-6 *"Stil, eerst nieuwe stijl"*: kanaal 1 stil na 26 dec; MANON-1 vervallen (`63cdf49`). Bezig: YS63 als eerste pakket in de nieuwe duo-stijl (`956c01f`, `5aaa526`); daarna stijl OK en "Beide OK YS63" vragen. Stand `werkt`. |
 
 Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is sinds vr 13 nov van crewlid Koen, ook in een eigen privé-repo (Andries 19:07: "koen, maak de repo"). Account 4 is sinds di 1 dec van crewlid Iris, ook in een eigen privé-repo (Andries ±11:45: "Iris (Recommended)", "Ja, maak yg-kanaal-4 (Recommended)"). Stand account 3 (za 14 nov): taal Engels, stijl OK en script OK G01–G03 gegeven; de video's worden opnieuw gemaakt (echtere stem en een personage, besluit van Andries in de sessie van Koen), daarna opnieuw pakket OK; proef nog niet gestart. Stand kanaal 2 (za 14 nov): Andries koos richting A, korte cartoon-sketches; de drie lange video's die nog lagen worden niet meer geplaatst. De koers en het potje van Jesse gelden voor kanaal 1 en 2. De overige sporen van de crew zijn privé. Wat Manon van een ander crewlid moet weten, zet Eva in haar opdracht.
 
@@ -58,6 +58,9 @@ Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is
 - Besluit Andries 5 nov 19:33 (C30): keuren tekst-eerst ("pakket OK" = script, bronnen, titel; één "stijl OK" per reeks); Wikimedia Commons mag beperkt (publiek domein, CC0, CC BY met naam en link).
 
 (Openbare repo: geen namen van klanten of prospects, geen bedragen, geen kanaalnaam of handle. Wat van Andries nodig is, staat alleen in het Kantoor.)
+
+## Recent besloten (19 dec)
+- Manon za 19 dec (Andries in haar sessie): 16:50 *"deze is ok"* (nieuwe YS64 met kerstversiering); ±17:00 *"Gewisseld"* (kanaal 1 in Studio); 18:11 MANON-6 *"Stil, eerst nieuwe stijl"*.
 
 ## Recent besloten (vr 18 dec)
 - Vertalen: vr 06:53 *"Indien dit niet kan moeten we dit zelf handmatig doen, bij elke post maar liever niet"* (`eva-vertalen-2`).
