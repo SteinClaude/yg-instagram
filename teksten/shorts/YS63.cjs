@@ -193,7 +193,7 @@ module.exports = {
   nummer: 'No. 63',
   onderwerp: 'SALTY SEA',
   pakket: {
-    dag: 'datum volgt na stijl OK en pakket OK (kanaal 1 stil na za 26 dec 2026)', tijd: '20:00',
+    dag: 'zondag 27 december 2026', tijd: '20:00',
     gelezen: 'za 5 dec 2026; openingszin za 19 dec 2026',
     titel: 'Why is the sea salty?',
     intro: 'Most of the salt in the sea comes from rocks on land. Rainwater is slightly acidic, so it wears away rocks and releases salts. Rivers carry an estimated four billion tons of dissolved salts to the ocean every year. Rivers do not taste salty, because their salt is very diluted and rain keeps refilling them with fresh water. In the sea the salt stays: when seawater evaporates, the salts are left behind. Vents and underwater volcanoes on the seafloor add salts too. By some estimates, the ocean\'s salt, spread over the land, would form a layer more than 500 feet (166 meters) thick.',
