@@ -121,7 +121,7 @@ const verdamp = h => { const te = h.op('evaporates', 0.9), u = klem((h.t - te) /
   for (let i = 0; i < 4; i++) { const v = (h.t * 0.6 + i * 0.25) % 1, x = 420 + i * 120, y = 870 - v * 170;
     if (u > 0) g += `<path d="M ${x} ${f1(y)} q 14 -16 0 -32 q -14 -16 0 -32" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-opacity="${(0.9 * (1 - v)).toFixed(3)}"/>`; }
   for (let i = 0; i < 9; i++) g += korrel(220 + i * 80, 975 - (i % 2) * 10, 10, klem((h.t - ts) / 0.3 + 0.3), i * 17);
-  return g + tag(860, 700, 'WATER UP', BLAUW, zicht(h, te, 0.2), 24) + tag(860, 1062, 'SALT STAYS', ROOD, zicht(h, h.op('stays', 2.6), 0.2), 28); };
+  return g + tag(860, 700, 'WATER UP', BLAUW, zicht(h, te, 0.2), 24) + tag(560, 1062, 'SALT STAYS', ROOD, zicht(h, h.op('stays', 2.6), 0.2), 28); };
 // 10 · ook bronnen en vulkanen op de zeebodem
 const bodem = h => { const tv = h.op('Vents', 0.5), tw = h.op('volcanoes', 1.2);
   let g = `<rect x="150" y="680" width="780" height="315" fill="${ZEED}" stroke="${I}" stroke-width="7"/>`;
@@ -134,7 +134,7 @@ const bodem = h => { const tv = h.op('Vents', 0.5), tw = h.op('volcanoes', 1.2);
   const gl = klem((h.t - tw + 0.2) / 0.4);
   g += `<path d="M 700 820 L 760 820 L 744 806 L 716 806 Z" fill="${ROOD}" opacity="${gl.toFixed(3)}"/><circle cx="730" cy="800" r="${f1(20 + 10 * Math.sin(h.t * 6))}" fill="#FF8A3C" fill-opacity="${(0.5 * gl).toFixed(3)}"/>`;
   for (let i = 0; i < 4; i++) { const v = (h.t * 0.45 + i * 0.25) % 1; g += korrel(330 + 400 * (i % 2) + (i > 1 ? 30 : -30), 820 - v * 120, 8, (1 - v) * gl, i * 33); }
-  return g + tag(330, 1062, 'VENTS', I, zicht(h, tv, 0.2), 28) + tag(760, 1062, 'VOLCANOES', ROOD, zicht(h, tw, 0.2), 26); };
+  return g + tag(330, 730, 'VENTS', I, zicht(h, tv, 0.2), 28) + tag(730, 730, 'VOLCANOES', ROOD, zicht(h, tw, 0.2), 26); };
 // 11 · al dat zout over het land: een laag van meer dan 500 voet
 const laag = h => { const u = h.zacht(klem((h.t - h.op('cover', 1.4)) / 1.4)), H = 200 * u;
   let g = `<rect x="150" y="900" width="780" height="95" fill="${GROEN}" stroke="${I}" stroke-width="7"/>`;
@@ -144,7 +144,7 @@ const laag = h => { const u = h.zacht(klem((h.t - h.op('cover', 1.4)) / 1.4)), H
   if (H > 1) g += `<rect x="150" y="${f1(900 - H)}" width="780" height="${f1(H)}" fill="${ZOUT}" fill-opacity="0.72" stroke="${I}" stroke-width="6"/>`
     + Array.from({ length: 12 }, (_, i) => korrel(190 + i * 64, 900 - H * 0.5 + Math.sin(i * 2.3) * H * 0.3, 7, 0.6, i * 23)).join('');
   g += `<path d="M 900 900 L 900 ${f1(900 - Math.max(H, 4))}" stroke="${ROOD}" stroke-width="8"/>` + `<path d="M 884 900 L 916 900 M 884 ${f1(900 - H)} L 916 ${f1(900 - H)}" stroke="${ROOD}" stroke-width="8"/>`;
-  return g + tag(780, 1062, '500+ FEET', ROOD, zicht(h, h.op('500', 2.6), 0.2), 28) + tag(250, 700, 'SOME ESTIMATES', I, zicht(h, h.op('estimates', 0.5), 0.2), 22); };
+  return g + tag(700, 700, '500+ FEET', ROOD, zicht(h, h.op('500', 2.6), 0.2), 28) + tag(250, 700, 'SOME ESTIMATES', I, zicht(h, h.op('estimates', 0.5), 0.2), 22); };
 // 12 · slot: regen, rots, rivier, zee
 const slot = h => { const tr = h.op('rock', 2.4);
   let g = rots(330, 990, 0.95, 1) + wolk(330, 740, 0.75, h.t, { regen: 1, tot: 900 }) + zee(640, 930, 880, 995, h.t);
@@ -231,7 +231,7 @@ module.exports = {
   },
   scenes: [
     // museum (thuisbasis): de opening is een verrassend feit
-    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: 'Most of the salt in the sea comes from rocks!', stemStart: 0.05, bron: NOAA, bronStart: 'rocks', bronY: 1128, camera: { ...INZOOM, stoot: ['rocks'] }, geluid: [[0.04, 'klap'], ['salt', 'tik', 0.45], ['rocks', 'boem', 0.7]],
+    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: 'Most of the salt in the sea comes from rocks!', stemStart: 0.05, bron: NOAA, bronStart: 'rocks', bronY: 580, camera: { ...INZOOM, stoot: ['rocks'] }, geluid: [[0.04, 'klap'], ['salt', 'tik', 0.45], ['rocks', 'boem', 0.7]],
       teken: kast('vaatje', 'rots', h => haak(h) + h.kin('Salt from *rocks*!', { y: 300, g: 112, t: h.t, start: 0, stap: 0.07 }).svg) },
     { wie: 'vraag', decor: 'museum', shot: 'dichtbij', duur: 1.0, stem: 'Rocks? How do rocks get into the sea?', pose: { vraag: 'verbaasd' }, camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
       teken: h => h.kin('*Rocks*? How?', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
@@ -251,9 +251,9 @@ module.exports = {
     { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: 'No! Vents and volcanoes on the seafloor add salt too.', in: 'zweep', pose: { antwoord: 'verbaasd' }, bron: NOAA, bronStart: 'Vents', bronY: 1128, camera: { zoom: [1, 1.04] }, geluid: [[0.05, 'klap', 0.45], ['Vents', 'whoosh', 0.4], ['volcanoes', 'boem', 0.55]],
       teken: h => bodem(h) + h.kin('*Vents* and volcanoes!', { y: 300, g: 100, t: h.t, start: 0.05 }).svg },
     // terug in het museum
-    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: "By some estimates, the sea's salt would cover all land over 500 feet deep!", in: 'masker', bron: USGS, bronStart: 'estimates', bronY: 1128, camera: { ...INZOOM, stoot: ['500'] }, geluid: [[0.05, 'whoosh', 0.45], ['cover', 'stijg', 0.5], ['500', 'boem', 0.55], ['deep', 'ding', 0.45]],
+    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: "By some estimates, the sea's salt would cover all land over 500 feet deep!", in: 'masker', bron: USGS, bronStart: 'estimates', bronY: 580, camera: { ...INZOOM, stoot: ['500'] }, geluid: [[0.05, 'whoosh', 0.45], ['cover', 'stijg', 0.5], ['500', 'boem', 0.55], ['deep', 'ding', 0.45]],
       teken: kast('pot', 'vulkaan', h => laag(h) + h.kin('Over *500 feet*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg) },
-    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: 'So most of the salt in the sea? It started out as rock!', in: 'zweep', bron: NOAA, bronStart: 'rock', bronY: 1128, camera: { ...INZOOM, zoom: [1.07, 1.0] }, geluid: [[0.2, 'whoosh', 0.4], ['rock', 'ding', 0.55], [-0.6, 'stijg', 0.5]],
+    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: 'So most of the salt in the sea? It started out as rock!', in: 'zweep', bron: NOAA, bronStart: 'rock', bronY: 580, camera: { ...INZOOM, zoom: [1.07, 1.0] }, geluid: [[0.2, 'whoosh', 0.4], ['rock', 'ding', 0.55], [-0.6, 'stijg', 0.5]],
       teken: kast('schelp', 'wolk', h => slot(h) + h.kin('It was *rock*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg) },
   ],
 };
