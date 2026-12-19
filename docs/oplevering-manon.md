@@ -375,6 +375,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- za 19 dec 2026 19:47 (sessie, knop): "stijl OK, Beide OK YS63". Stijl OK voor de nieuwe duo-stijl (museum als thuisbasis en reizen naar de plek, mond 2, memoblok B, bronbalk in inkt, vitrines per scène, outfit per video, betere voorwerpen); geldt voor alle volgende pakketten in deze stijl. Pakket OK en bijschrift OK voor YS63. MANON-7 gesloten.
+
 - za 19 dec 2026 18:11 (sessie, knop op de vraag "Wat doen we na 26 dec?"): "Stil, eerst nieuwe stijl". Beantwoordt MANON-6: kanaal 1 stil na za 26 dec; eerst één echt pakket in de nieuwe duo-stijl, daarna stijl OK en pas dan weer posten.
 
 - za 19 dec 2026 16:50 (sessie, getypt), na het bekijken van de nieuwe YS64 met kerstversiering: "deze is ok". De versie met kerstdecor blijft zoals hij is (Instagram vanavond 20:00; YouTube in het Studio-tijdvak van vandaag).

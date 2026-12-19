@@ -148,19 +148,9 @@
   "bezig": "Niets in uitvoering. YS63 ligt ter keuring.",
   "volgende": "Na stijl OK en pakket OK: datum voor YS63 kiezen en inplannen (YouTube Studio en Instagram). Daarna volgende pakketten in de nieuwe stijl. Weekanalyse zodra Eva de cijfers heeft.",
   "kanNietVerder": null,
-  "vragen": [
-    {
-      "nr": "MANON-7",
-      "uiterlijk": "2026-12-23",
-      "aan": "andries",
-      "soort": "keuring",
-      "vraag": "MANON-7 · YS63 \"Why is the sea salty?\" is het eerste pakket in de nieuwe duo-stijl. Graag \"stijl OK\" voor de nieuwe duo-stijl en \"Beide OK YS63\" (pakket en bijschrift).",
-      "keuzes": [],
-      "advies": "Keuren gaat in de sessie of in het paneel, niet via het Ploegoverzicht (C33).",
-      "blokkeert": true
-    }
-  ],
+  "vragen": [],
   "buitenGit": [
+    "2026-12-19 19:47 Andries (sessie, knop): \"stijl OK, Beide OK YS63\" (stijl OK nieuwe duo-stijl; pakket OK en bijschrift OK YS63).",
     "2026-12-19 18:11 Andries (sessie, knop): \"Stil, eerst nieuwe stijl\" (MANON-6: kanaal 1 stil na 26 dec; eerst één pakket in de nieuwe duo-stijl).",
     "2026-12-19 ±17:00–17:12 YouTube Studio (Chrome van Andries, Claude in Chrome): Andries wisselde zelf naar kanaal 1 (sessie, getypt: \"Gewisseld\"); YS64 en YS66–YS72 geüpload (video-upload.mp4) en ingepland, 19 t/m 26 dec 2026 elk 20:00; Studio: \"Video gepland\" per video. Geen kanaalinstellingen gewijzigd.",
     "2026-12-19 16:50 Andries (sessie, getypt), na het bekijken van de nieuwe YS64 met kerstversiering: \"deze is ok\".",
