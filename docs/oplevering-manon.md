@@ -1,3 +1,4 @@
+KLAAR: MANON-6 beantwoord ("Stil, eerst nieuwe stijl", za 19 dec 18:11): kanaal 1 stil na 26 dec; eerste pakket in de nieuwe duo-stijl gestart · stand
 KLAAR: Andries gevraagd wat nu (MANON-6: stil of doorgaan na 26 dec; laatste punten proef 2); MANON-1 vervallen (YS59–YS65 niet gekeurd, week voorbij) · stand
 KLAAR: YS64 en YS66–YS72 ingepland in YouTube Studio, kanaal 1 (Andries wisselde om ±17:00 zelf naar kanaal 1: "Gewisseld"); Studio meldt per video "Video gepland", openbaar op 19, 20, 21, 22, 23, 24, 25 en 26 december 2026 om 20:00 (YS72: na de SD-verwerking); Studio-lijst nagekeken: alle acht Gepland; uploads YS64, YS67, YS71 met kerstversiering · stand
 KLAAR: kerstversiering in de achtergrond; YS64, YS67, YS71 opnieuw gemaakt en op Instagram opnieuw ingepland (zelfde dag en tijd) · 6b5a34d
@@ -372,6 +373,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+
+- za 19 dec 2026 18:11 (sessie, knop op de vraag "Wat doen we na 26 dec?"): "Stil, eerst nieuwe stijl". Beantwoordt MANON-6: kanaal 1 stil na za 26 dec; eerst één echt pakket in de nieuwe duo-stijl, daarna stijl OK en pas dan weer posten.
 
 - za 19 dec 2026 16:50 (sessie, getypt), na het bekijken van de nieuwe YS64 met kerstversiering: "deze is ok". De versie met kerstdecor blijft zoals hij is (Instagram vanavond 20:00; YouTube in het Studio-tijdvak van vandaag).
 

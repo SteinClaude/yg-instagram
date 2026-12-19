@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T18:10:00+01:00",
+  "tijd": "2026-12-19T18:15:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
+    "2026-12-19T18:11:00+01:00 MANON-6 beantwoord: \"Stil, eerst nieuwe stijl\"; vraag gesloten.",
     "2026-12-19T17:12:00+01:00 YouTube Studio kanaal 1: YS64 (19 dec) en YS66–YS72 (20–26 dec) ingepland, elk 20:00; Studio meldt per video \"Video gepland\"; lijst nagekeken: alle acht Gepland. Kaarten (plaatsen youtube) en studio.txt bijgewerkt.",
     "2026-12-19T12:40:00+01:00 Kerstversiering in de achtergrond (Andries za 19 dec): kerstlaag in decor.cjs (slinger met lichtjes, kransen, kerstboom; klas, museum, bureau, rome, winter), YS64, YS67 en YS71 opnieuw gerenderd met uploads, reels en omslagen (0fe3c4e); Instagram ingetrokken en opnieuw ingepland op dezelfde dag en tijd: YS64 za 19 dec (37a3a79), YS67 ma 21 dec (c7f2e10), YS71 vr 25 dec (6b5a34d), elk 20:00. YS66, YS68, YS69, YS70, YS72 spelen al in kerstdecors: ongewijzigd.",
     "2026-12-19T10:45:00+01:00 Proef 2 (YS59P2, laatste versie) opnieuw getoond op verzoek van Andries (\"laat maar zien\"); wacht op zijn punten.",
@@ -143,25 +144,12 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Niets in uitvoering. Kanaal 1 staat tot en met za 26 dec op YouTube en Instagram ingepland.",
-  "volgende": "Punten van Andries bij proef 2 (volgende versie van YS59 = eerste echte pakket in de nieuwe duo-stijl, met museum als thuisbasis en kerstversiering); MANON-6 (deadline wo 23 dec); weekanalyse zodra Eva de cijfers heeft. YC (Flow, Waaromdorp) niet meer uitwerken.",
+  "bezig": "Eerste echte pakket in de nieuwe duo-stijl: YS63 \"Why is the sea salty?\" opnieuw opgebouwd, met het museum als thuisbasis, een reis naar de zee en alle verbeterpunten (mond, bronbalk, vitrines, uitlegvlak, memoblok B, outfit, betere pen en voorwerpen). Geen kerstdecor: dit pakket komt na de kerst.",
+  "volgende": "Na de render: YS63 aan Andries laten zien en vragen om \"stijl OK\" voor de nieuwe duo-stijl en \"Beide OK YS63\". Weekanalyse zodra Eva de cijfers heeft.",
   "kanNietVerder": null,
-  "vragen": [
-    {
-      "nr": "MANON-6",
-      "uiterlijk": "2026-12-23",
-      "aan": "andries",
-      "soort": "besluit",
-      "vraag": "MANON-6 · Na za 26 dec: blijft kanaal 1 stil terwijl ik de nieuwe duo-stijl afmaak, of maak ik meteen een weekvoorraad voor 27 dec – 2 jan? En proef 2 (\"Nog aanpassen\"): zijn museum als thuisbasis en reizen naar de plek alle punten, of wil je nog meer? Voorstel: het eerste echte pakket in de nieuwe stijl over een onderwerp zonder kerst.",
-      "keuzes": [
-        "Proefversie maken, kanaal stil na 26 dec",
-        "Proefversie maken en doorgaan met duo-shorts"
-      ],
-      "advies": "Stil na 26 dec en eerst één pakket in de nieuwe stijl (niet-kerstonderwerp), daarna stijl OK en pas dan weer posten.",
-      "blokkeert": false
-    }
-  ],
+  "vragen": [],
   "buitenGit": [
+    "2026-12-19 18:11 Andries (sessie, knop): \"Stil, eerst nieuwe stijl\" (MANON-6: kanaal 1 stil na 26 dec; eerst één pakket in de nieuwe duo-stijl).",
     "2026-12-19 ±17:00–17:12 YouTube Studio (Chrome van Andries, Claude in Chrome): Andries wisselde zelf naar kanaal 1 (sessie, getypt: \"Gewisseld\"); YS64 en YS66–YS72 geüpload (video-upload.mp4) en ingepland, 19 t/m 26 dec 2026 elk 20:00; Studio: \"Video gepland\" per video. Geen kanaalinstellingen gewijzigd.",
     "2026-12-19 16:50 Andries (sessie, getypt), na het bekijken van de nieuwe YS64 met kerstversiering: \"deze is ok\".",
     "2026-12-19 Andries (sessie, getypt): \"ik wil dat vanaf nu tot 2e kerst dag we de achtergrond ook kerst decor gaan toevoegen in deze periode dus kerstboom, versiering(lichtjes) kerst kransen ect.\" Kerstlaag gemaakt (decor.cjs, opt-in kerstDecor); YS64, YS67 en YS71 worden opnieuw gerenderd; YS66, YS68, YS69, YS70 en YS72 spelen al in kerstdecors.",
