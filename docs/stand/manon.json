@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-18T21:20:00+01:00",
+  "tijd": "2026-12-19T10:45:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,7 @@
   },
   "status": "wacht",
   "af": [
+    "2026-12-19T10:45:00+01:00 Proef 2 (YS59P2, laatste versie) opnieuw getoond op verzoek van Andries (\"laat maar zien\"); wacht op zijn punten.",
     "2026-12-18T21:20:00+01:00 YS64 gekeurd (\"Beide OK YS64\", Andries vr 18 dec 21:00, sessie; keuring.json 160b0b3) en op Instagram ingepland voor za 19 dec 20:00 via de automaat (6298046), na proef en verboden-woordencontrole. Verschoven van vr 18 dec 20:00: de keuring kwam om 21:00, na het tijdstip en na het Studio-tijdvak. YouTube volgt za 19 dec 17:00–17:45, samen met YS66–YS72.",
     "2026-12-18T12:15:00+01:00 YS64 (Why do we write Xmas?) ter keuring getoond aan Andries op zijn verzoek (\"dan doen we die video even bekijken en keur ik hem\"); wacht op \"Beide OK YS64\" voor vr 18 dec 20:00.",
     "2026-12-18T12:00:00+01:00 Vraag Andries \"vandaag stond een video ingepland toch?\" nagekeken: niets voor vr 18 dec op kanaal 1; YS64 (Xmas) is klaar maar heeft geen pakket OK (geen keuring.json), dus niet ingepland. Eerstvolgende: YS66 zo 20 dec 20:00 (Instagram via de automaat; YouTube Studio uiterlijk za 19 dec 17:45). Aangeboden: na \"Beide OK YS64\" alsnog vandaag inplannen.",
@@ -169,6 +170,7 @@
     }
   ],
   "buitenGit": [
+    "2026-12-19 Andries (sessie, getypt): \"laat maar zien\". Proef 2 getoond.",
     "2026-12-18T21:00:00+01:00 Andries (sessie, getypt): \"Beide OK YS64\". Vastgelegd in keuring.json (160b0b3); Instagram ingepland za 19 dec 20:00 (6298046).",
     "2026-12-18 Andries (vragenknop, sessie), op wat er met YS64 gebeurt na het museum-punt: \"YS64 zo laten (Recommended)\". Museum en reizen naar de plek gelden voor de nieuwe duo-stijl.",
     "2026-12-18 Andries (sessie, getypt), bij YS64: \"kunnen we ze elke keer in het museum zetten in plaats van de school omgeving?, en mischien hun ook naar de plek nemen naar wat past in t verhaal\". Genoteerd in docs/feedback-duo-kwaliteit.md.",
