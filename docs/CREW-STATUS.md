@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** vr 18 dec 2026, 20:35 — Eva (avondronde; venster sinds do 17 dec 20:18). Daarvoor: vr 18 dec 2026, 08:45 — Eva (kantoor-check). Daarvoor: do 17 dec 2026, 20:45 — Eva (avondronde).
+**Bijgewerkt:** za 19 dec 2026, 08:50 — Eva (kantoor-check). Daarvoor: vr 18 dec 2026, 20:35 — Eva (avondronde; venster sinds do 17 dec 20:18). Daarvoor: vr 18 dec 2026, 08:45 — Eva (kantoor-check). Daarvoor: do 17 dec 2026, 20:45 — Eva (avondronde).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -14,7 +14,7 @@
 |---|---|---|
 | Eva | chef de staf | **Avondronde vr 18 dec 20:17–20:50:** repo gelezen en gepusht; vier commits van Manon in het venster, in orde; `planning.json` en `gedaan.json` ongewijzigd (niets gepland voor vr 18 dec); geen kanaalnaam, handle, bedrag of DM-tekst in de diff; geen besluiten in het Kantoor te verwerken. |
 | Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde vr 18 dec:** werkt sinds do 17 dec in zijn eigen privémap (`e29113a`); hier blijft alles als archief; geen commits; kaart `docs/manager/JESSE.md` bijgewerkt (keurlijst vr 18 dec niet in git, stand van de makers). |
-| Manon | maakster kanaal 1 (C31) | **Avondronde vr 18 dec:** proef 2 (YS59P2) opnieuw gerenderd met betere bewegende voorwerpen (do 21:26, `8baf7c6`), nagekeken: in orde; vr: Andries *"Nog aanpassen"* en de vraag of er vandaag iets gepland stond → niets gepland, YS64 zonder OK (`355c3f4`). Geen pakket, niets ingepland. Grens: hoogstens 2 proefversies — volgende versie is het eerste echte pakket. **Za 19 dec 17:00–17:45: YS66–YS72 in YouTube Studio.** Stand `wacht` (tijd klopt niet). |
+| Manon | maakster kanaal 1 (C31) | **Kantoor-check za 19 dec 08:50:** Andries vr 18 dec 21:00 (sessie, getypt) *"Beide OK YS64"* (`160b0b3`) → YS64 via de automaat op Instagram ingepland voor **za 19 dec 20:00** (`6298046`; verschoven omdat de OK na 20:00 kwam); *"YS64 zo laten (Recommended)"*, museum en reizen gelden voor de nieuwe duo-stijl. Diff nagekeken: schoon. Stand `wacht`. **Vandaag 17:00–17:45: YS64 en YS66–YS72 in YouTube Studio.** Open: punten bij proef 2 (volgende versie = eerste echte pakket), MANON-6, weekanalyse. |
 
 Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is sinds vr 13 nov van crewlid Koen, ook in een eigen privé-repo (Andries 19:07: "koen, maak de repo"). Account 4 is sinds di 1 dec van crewlid Iris, ook in een eigen privé-repo (Andries ±11:45: "Iris (Recommended)", "Ja, maak yg-kanaal-4 (Recommended)"). Stand account 3 (za 14 nov): taal Engels, stijl OK en script OK G01–G03 gegeven; de video's worden opnieuw gemaakt (echtere stem en een personage, besluit van Andries in de sessie van Koen), daarna opnieuw pakket OK; proef nog niet gestart. Stand kanaal 2 (za 14 nov): Andries koos richting A, korte cartoon-sketches; de drie lange video's die nog lagen worden niet meer geplaatst. De koers en het potje van Jesse gelden voor kanaal 1 en 2. De overige sporen van de crew zijn privé. Wat Manon van een ander crewlid moet weten, zet Eva in haar opdracht.
 
