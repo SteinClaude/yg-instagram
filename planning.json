@@ -1780,6 +1780,23 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-21-k3-g20",
+      "datum": "2026-12-21",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/G20.mp4"
+      ],
+      "omslag": "account-3/G20.jpg",
+      "omslagMs": 800,
+      "titel": "Account 3 G20: GTA 6 logic: a mountain hike in Florida",
+      "tekst": "GTA 6 logic: a mountain hike in Florida\n\nGTA 6 has Mount Kalaga, \"a national landmark\". Real Florida's highest point is Britton Hill: 345 feet, the lowest high point of any state in America. The yellow trail takes about 45 minutes, and there are picnic tables. Sources: Rockstar Games, USGS, Visit Florida and Visit South Walton.\n\nNot affiliated with Rockstar Games or Take-Two Interactive. All visuals are original animation. Voices: AI-generated.\n\n#gta6 #gtavi #grandtheftauto #florida #hiking",
+      "inhaaluren": 18,
+      "eenmalig": true
+    },
+    {
       "id": "2026-12-21-k1-ys67",
       "datum": "2026-12-21",
       "tijd": "20:00",
