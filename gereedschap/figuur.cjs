@@ -685,6 +685,21 @@ const KLEDING = {
     + `<path d="M 62 -196 L 96 -192 M 58 -172 L 98 -168" stroke="#FFFDF7" stroke-width="7"/>`
     + `<rect x="-52" y="-282" width="136" height="44" rx="22" fill="#2F7D5B" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}"/>`
     + `<path d="M -22 -280 L -22 -240 M 16 -282 L 16 -238 M 54 -280 L 54 -240" stroke="#FFFDF7" stroke-width="7"/>`,
+  // kapiteinspet voor Peertje (zee-onderwerpen): witte bol, blauwe band, zwarte klep en een gouden anker
+  kapiteinspet: () => `<g transform="rotate(-6 0 -540)">`
+    + `<path d="M -104 -560 Q -112 -628 0 -640 Q 112 -628 104 -560 Z" fill="#000000" fill-opacity="0.2" transform="translate(8 8)"/>`
+    + `<path d="M -104 -560 Q -112 -628 0 -640 Q 112 -628 104 -560 Z" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + `<path d="M -70 -606 Q -30 -628 20 -626" fill="none" stroke="#C9D3DC" stroke-width="12" stroke-linecap="round"/>`
+    + `<rect x="-100" y="-566" width="200" height="40" rx="8" fill="#2D4A7A" stroke="${K.inkt}" stroke-width="${LIJN}"/>`
+    + `<path d="M -96 -528 Q 0 -500 96 -528 Q 60 -506 0 -504 Q -60 -506 -96 -528 Z" fill="${K.inkt}" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<circle cx="0" cy="-560" r="17" fill="${K.geel}" stroke="${K.inkt}" stroke-width="5"/>`
+    + `<path d="M 0 -570 L 0 -550 M -9 -556 Q 0 -546 9 -556 M -6 -566 L 6 -566" fill="none" stroke="${K.inkt}" stroke-width="4" stroke-linecap="round"/></g>`,
+  // matrozenhalsdoek voor het Vraagteken: blauw met witte streepjes, om de steel geknoopt
+  halsdoek: () => `<path d="M -40 -256 L 72 -256 L 16 -160 Z" fill="#2D4A7A" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<path d="M -22 -240 L 54 -240 M -8 -216 L 40 -216" stroke="#FFFDF7" stroke-width="7" stroke-linecap="round"/>`
+    + `<rect x="-56" y="-284" width="144" height="40" rx="20" fill="#2D4A7A" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}"/>`
+    + `<path d="M -42 -264 L 74 -264" stroke="#FFFDF7" stroke-width="6" stroke-linecap="round"/>`
+    + `<ellipse cx="16" cy="-254" rx="20" ry="16" fill="#2D4A7A" stroke="${K.inkt}" stroke-width="${LIJN * 0.7}"/>`,
 };
 
 function teken(code, { x = 0, y = 0, s = 1, pose = 'rust', kijk = null, mond: mondType = 'glim', knipper = 0, spiegel = false, aan = undefined, kleding = null } = {}) {

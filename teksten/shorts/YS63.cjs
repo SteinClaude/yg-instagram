@@ -1,4 +1,13 @@
 // YS63 — Why is the sea salty?
+// VERSIE 3 (za 19 dec 2026): het eerste echte pakket in de nieuwe duo-stijl (Andries za 19 dec 2026 18:11: "Stil, eerst
+// nieuwe stijl"). Alle punten van Andries bij de proeven (letterlijk in docs/feedback-duo-kwaliteit.md):
+//  - het museum is de vaste thuisbasis, en het duo reist naar de plek van het verhaal: hier de haven, en terug;
+//  - de opening is een verrassend feit ("Most of the salt in the sea comes from rocks!"), het einde koppelt daarop terug;
+//  - mond volgt de stem (mond 2), bronbalk in inkt met geel, memoblok B, camera schuift in op het uitlegvlak;
+//  - de vitrines in het museum tonen per scène iets dat bij het onderwerp past, getekend in de stijl van het duo;
+//  - outfit voor deze video: kapiteinspet (Peertje) en matrozenhalsdoek (het Vraagteken).
+// Geen kerstversiering: dit pakket komt na de kerst. Versie 2 (haven, scriptakkoord za 5 dec) staat in de git-geschiedenis.
+// Nieuwe zin bij de bron, nagelezen za 19 dec 2026: NOAA "Rocks on land are the major source of salts dissolved in seawater."
 // Reeks B · Everyday Things. VORM 3 (haak in de eerste seconde, kort, lus) en STIJL 3 (Andries za 14 nov 2026 ±20:43:
 // "stijl OK stijl 3"): het vaste duo in getekende decors. Met watermerk (Andries zo 15 nov 2026 ±12:50 en ±13:26).
 // Onderwerp: Andries do 3 dec 2026 ±20:27 ("Mix, 3 kerst + 4 (Recommended)"; do 17 dec de zee). Script: scriptakkoord
@@ -80,7 +89,7 @@ const zon = (x, y, r, t) => [0, 1, 2, 3, 4, 5, 6, 7].map(i => { const a = i * Ma
 const haak = h => { const sch1 = Math.sin(h.t * 14) * 10;
   let g = zee(150, 930, 880, 995, h.t) + `<g transform="translate(540 720) scale(1.3) translate(-540 -720)">${vaatje(540, 720, 160 + sch1)}</g>`;
   for (let i = 0; i < 8; i++) { const v = (h.t * 1.4 + i * 0.13) % 1; g += korrel(540 + (i - 4) * 10 + Math.sin(i * 3) * 30 * v, 822 + v * 90, 8, 1 - v * 0.5, i * 20); }
-  return sch(540, 860, pop(h, 0, 0.3), g) + tag(860, 700, 'SALTY!', ROOD, zicht(h, h.op('salty', 0.7), 0.2), 30); };
+  return sch(540, 860, pop(h, 0, 0.3), g) + tag(860, 700, 'SALTY!', ROOD, zicht(h, h.op('salt', 0.7), 0.2), 30); };
 // 2 · regen breekt gesteente af
 const regenRots = h => { const tb = h.op('breaks', 1.0), b = klem((h.t - tb) / 0.6);
   return rots(560, 990, 1.3, b) + wolk(560, 740, 1.0, h.t, { regen: 1, tot: 900 }) + bonk(560, 900, klem((h.t - tb) / 0.5), 40); };
@@ -137,15 +146,40 @@ const laag = h => { const u = h.zacht(klem((h.t - h.op('cover', 1.4)) / 1.4)), H
   g += `<path d="M 900 900 L 900 ${f1(900 - Math.max(H, 4))}" stroke="${ROOD}" stroke-width="8"/>` + `<path d="M 884 900 L 916 900 M 884 ${f1(900 - H)} L 916 ${f1(900 - H)}" stroke="${ROOD}" stroke-width="8"/>`;
   return g + tag(780, 1062, '500+ FEET', ROOD, zicht(h, h.op('500', 2.6), 0.2), 28) + tag(250, 700, 'SOME ESTIMATES', I, zicht(h, h.op('estimates', 0.5), 0.2), 22); };
 // 12 · slot: regen, rots, rivier, zee
-const slot = h => { const tr = h.op('rocks', 2.4);
+const slot = h => { const tr = h.op('rock', 2.4);
   let g = rots(330, 990, 0.95, 1) + wolk(330, 740, 0.75, h.t, { regen: 1, tot: 900 }) + zee(640, 930, 880, 995, h.t);
   g += pijl(470, 950, 630, 930, I, zicht(h, 1.0, 0.2), 8);
   for (let i = 0; i < 3; i++) { const v = (h.t * 0.6 + i / 3) % 1; g += korrel(470 + 160 * v, 950 - 20 * v, 9, 1, i * 40); }
   return g + glinster(800, 820, 24, klem((h.t - tr) / 0.3)) + tag(860, 700, 'SALTY!', ROOD, zicht(h, tr, 0.2), 30); };
 
+// ---------------------------------------------------------------- vitrines in het museum (rond 0,0; bodem op y 70)
+const VR = {
+  vaatje: () => vaatje(0, -6, 0),
+  rots: () => rots(0, 66, 0.52, 1),
+  wolk: () => wolk(0, 10, 0.5, 0, {}),
+  schelp: () => cel('M -56 50 Q -60 -10 0 -54 Q 60 -10 56 50 Q 0 66 -56 50 Z', 0, 6, '#F4C9B0', '#D9A285', 12)
+    + '<path d="M 0 -46 L 0 52 M -28 -26 L -18 54 M 28 -26 L 18 54 M -48 4 L -40 52 M 48 4 L 40 52" stroke="#16161A" stroke-width="5" stroke-linecap="round" fill="none"/>'
+    + cel('M -22 50 L 22 50 L 16 70 L -16 70 Z', 0, 60, '#F4C9B0', '#D9A285', 10),
+  pot: () => cel('M -40 -30 L 40 -30 L 44 70 L -44 70 Z', 0, 20, '#E4F1F6', '#B8CFD8', 12) + cel('M -46 -52 L 46 -52 L 46 -30 L -46 -30 Z', 0, -41, ROOD, '#A8301E', 12)
+    + [[-20, 40], [4, 50], [22, 34], [-6, 22], [14, 56], [-26, 58]].map(([x, y], i) => korrel(x, y, 9, 1, i * 25)).join('') + label(0, 10, 'SEA SALT', I, 1, 13),
+  vulkaan: () => cel('M -60 70 L -18 -30 L 18 -30 L 60 70 Z', 0, 30, '#7A6A60', '#5A4C44', 12) + '<path d="M -18 -30 L 18 -30 L 10 -40 L -10 -40 Z" fill="#D9432B"/>'
+    + '<circle cx="0" cy="-58" r="16" fill="#FF8A3C" fill-opacity="0.6"/>',
+};
+const vster = (x, y, r, q) => q <= 0 || q >= 1 ? '' : glinster(x, y, r * Math.sin(q * Math.PI), 1);
+const vitrine = (h, x, ding) => { const q = h.veer(h.klem((h.t - 0.15) / 0.35)), zw = 3 * Math.sin(h.t * 2.2 + x * 0.01), dr = 2.5 * Math.sin(h.t * 1.5 + x * 0.02);
+  return `<rect x="${x - 66}" y="1060" width="132" height="176" fill="#E4EEF0" stroke="${I}" stroke-width="6"/>`
+    + `<ellipse cx="${x}" cy="1222" rx="${f1(46 - zw)}" ry="8" fill="${I}" fill-opacity="0.16"/>`
+    + `<g transform="translate(${x} ${f1(1150 + zw)}) rotate(${dr.toFixed(2)}) scale(${(0.78 * (0.55 + 0.45 * q)).toFixed(3)})" opacity="${Math.min(1, q * 2).toFixed(3)}">${VR[ding]()}</g>`
+    + vster(x + 40, 1092, 16, h.klem((h.t - 0.3) / 0.5))
+    + `<path d="M ${x - 46} 1080 L ${x - 46} 1150" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-opacity="0.7"/>`; };
+const kast = (a, b, teken) => h => vitrine(h, 190, a) + vitrine(h, 890, b) + teken(h);
+// uitleg in het museum: de camera schuift langzaam in op het uitlegvlak
+const INZOOM = { zoom: [1.0, 1.07], midden: [540, 840] };
+
 module.exports = {
   code: 'YS63',
-  versie: 2,
+  versie: 3,
+  mond: 2,   // de mond volgt de stem (proef 2, Andries wo 16 dec 2026)
   vorm: 3,
   lus: 0.5,
   stijl: 3,   // stijl OK: Andries za 14 nov 2026 ±20:43, "stijl OK stijl 3"
@@ -154,16 +188,17 @@ module.exports = {
   stem: { stem: 'am_fenrir', tempo: 1.1 },
   // Stemmen van ElevenLabs, gekozen door Andries (za 14 nov 2026 ±20:02: "vraag tegen laura, peertje liam")
   stemmen: { vraag: { dienst: 'elevenlabs', stem: 'FGY2WhTYpPnrIDTdsKH5', naam: 'Laura', tempo: 1.12 }, antwoord: { dienst: 'elevenlabs', stem: 'TX3LPaxmHKxFdv7VOQHJ', naam: 'Liam', tempo: 1.12 } },
-  duo: { vloer: 1590, vraag: { code: 'A', x: 285, spiegel: false, fase: 0.4 }, antwoord: { code: 'D', x: 785, spiegel: true, fase: 1.9 } },
+  duo: { vloer: 1590, vraag: { code: 'A', x: 285, spiegel: false, fase: 0.4, kleding: 'halsdoek' }, antwoord: { code: 'D', x: 785, spiegel: true, fase: 1.9, kleding: 'kapiteinspet' } },
   map: '2026-12-17-YS63-zoute-zee',
   nummer: 'No. 63',
   onderwerp: 'SALTY SEA',
   pakket: {
-    dag: 'donderdag 17 december 2026', tijd: '20:00',
-    gelezen: 'za 5 dec 2026',
+    dag: 'datum volgt na stijl OK en pakket OK (kanaal 1 stil na za 26 dec 2026)', tijd: '20:00',
+    gelezen: 'za 5 dec 2026; openingszin za 19 dec 2026',
     titel: 'Why is the sea salty?',
-    intro: 'The salt in the sea comes mostly from rocks on land. Rainwater is slightly acidic, so it wears away rocks and releases salts. Rivers carry an estimated four billion tons of dissolved salts to the ocean every year. Rivers do not taste salty, because their salt is very diluted and rain keeps refilling them with fresh water. In the sea the salt stays: when seawater evaporates, the salts are left behind. Vents and underwater volcanoes on the seafloor add salts too. By some estimates, the ocean\'s salt, spread over the land, would form a layer more than 500 feet (166 meters) thick.',
-    feiten: ['"Rainwater that falls on land is slightly acidic, so it erodes rocks." (NOAA National Ocean Service)',
+    intro: 'Most of the salt in the sea comes from rocks on land. Rainwater is slightly acidic, so it wears away rocks and releases salts. Rivers carry an estimated four billion tons of dissolved salts to the ocean every year. Rivers do not taste salty, because their salt is very diluted and rain keeps refilling them with fresh water. In the sea the salt stays: when seawater evaporates, the salts are left behind. Vents and underwater volcanoes on the seafloor add salts too. By some estimates, the ocean\'s salt, spread over the land, would form a layer more than 500 feet (166 meters) thick.',
+    feiten: ['"Rocks on land are the major source of salts dissolved in seawater." (NOAA National Ocean Service)',
+      '"Rainwater that falls on land is slightly acidic, so it erodes rocks." (NOAA National Ocean Service)',
       '"rivers carry an estimated four billion tons of dissolved salts to the ocean annually." (NOAA National Ocean Service)',
       '"Rain replenishes freshwater in rivers and streams, so they don\'t taste salty." (NOAA National Ocean Service)',
       'River water "does contain salt—just a very low concentration." (Stedmon and Visser, Frontiers for Young Minds, 2023)',
@@ -177,7 +212,8 @@ module.exports = {
     hashtags: '#Shorts #ocean #sea #science',
     tags: 'why is the sea salty, why is the ocean salty, ocean, sea, salt, rain, rivers, rocks, earth science, everyday science, why things are the way they are, shorts',
     md: [['NOAA National Ocean Service, "Why is the ocean salty?" (gelezen 5 dec 2026)', 'https://oceanservice.noaa.gov/facts/whysalty.html',
-      ['"Rainwater that falls on land is slightly acidic, so it erodes rocks." Daarom: "Rain is slightly acidic. It wears away rocks and frees tiny bits of salt."',
+      ['"Rocks on land are the major source of salts dissolved in seawater." Daarom: "Most of the salt in the sea comes from rocks!" en het slot "It started out as rock!" (nagelezen za 19 dec 2026).',
+        '"Rainwater that falls on land is slightly acidic, so it erodes rocks." Daarom: "Rain is slightly acidic. It wears away rocks and frees tiny bits of salt."',
         '"Another source of salts in the ocean is hydrothermal fluids, which come from vents in the seafloor."',
         '"Some ocean salts come from underwater volcanic eruptions". Daarom: "Vents and volcanoes on the seafloor add salt too."',
         '"The average salinity is about 35 parts per thousand." (niet in de video)']],
@@ -194,13 +230,13 @@ module.exports = {
     niet: '- Niet gezegd: een percentage natrium en chloride; "de zee wordt elk jaar zouter"; verdamping als bron van zout (het zout blijft alleen achter); een exact gemiddeld zoutgehalte. De laag van 500 voet is een schatting ("By some estimates"). Zoutvaatje, rotsen, rivier, bron, vulkaan, decor en figuren zijn eigen tekenwerk.',
   },
   scenes: [
-    { wie: 'vraag', decor: 'haven', duur: 1.0, stem: 'Why is the sea salty?', stemStart: 0.05, camera: { zoom: [1, 1.06], stoot: [0.15] }, geluid: [[0.12, 'klap'], [0.12, 'boem', 0.6], ['salty', 'tik', 0.45]],
-      teken: h => haak(h) + h.kin('Why so *salty*?', { y: 300, g: 112, t: h.t, start: 0, stap: 0.07 }).svg },
-    { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: 'Because rain breaks down rocks!', bron: USGS, bronStart: 'rocks', bronY: 1128, camera: { zoom: [1, 1.05], stoot: ['breaks'] }, geluid: [[0.1, 'whoosh', 0.35], ['breaks', 'boem', 0.6], ['rocks', 'klap', 0.45]],
-      teken: h => regenRots(h) + h.kin('Rain breaks *rocks*!', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
-    { wie: 'vraag', decor: 'haven', shot: 'dichtbij', duur: 1.0, stem: 'Rocks? How?', pose: { vraag: 'verbaasd' }, camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
-      teken: h => h.kin('*Rocks*?', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: 'Rain is slightly acidic. It wears away rocks and frees tiny bits of salt.', in: 'zweep', bron: NOAA, bronStart: 'acidic', bronY: 1128, camera: { zoom: [1, 1.04] }, geluid: [[0.2, 'whoosh', 0.4], ['wears', 'tik', 0.45], ['frees', 'pop', 0.5]],
+    // museum (thuisbasis): de opening is een verrassend feit
+    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: 'Most of the salt in the sea comes from rocks!', stemStart: 0.05, bron: NOAA, bronStart: 'rocks', bronY: 1128, camera: { ...INZOOM, stoot: ['rocks'] }, geluid: [[0.04, 'klap'], ['salt', 'tik', 0.45], ['rocks', 'boem', 0.7]],
+      teken: kast('vaatje', 'rots', h => haak(h) + h.kin('Salt from *rocks*!', { y: 300, g: 112, t: h.t, start: 0, stap: 0.07 }).svg) },
+    { wie: 'vraag', decor: 'museum', shot: 'dichtbij', duur: 1.0, stem: 'Rocks? How do rocks get into the sea?', pose: { vraag: 'verbaasd' }, camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
+      teken: h => h.kin('*Rocks*? How?', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
+    // reis naar de haven
+    { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: "Come see! Rain is slightly acidic. It wears away rocks and frees tiny bits of salt.", in: 'masker', bron: NOAA, bronStart: 'acidic', bronY: 1128, camera: { zoom: [1, 1.04] }, geluid: [[0.05, 'whoosh', 0.5], ['wears', 'tik', 0.45], ['frees', 'pop', 0.5]],
       teken: h => zuur(h) + h.kin('Rain frees *salt*.', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
     { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: 'Rivers carry that salt to the sea: about four billion tons every year!', bron: NOAA, bronStart: 'billion', bronY: 1128, camera: { zoom: [1.02, 1.05], stoot: ['billion'] }, geluid: [[0.1, 'whoosh', 0.35], ['billion', 'boem', 0.55], ['year', 'ding', 0.45]],
       teken: h => rivier(h) + h.kin('*4 billion* tons!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
@@ -214,9 +250,12 @@ module.exports = {
       teken: h => h.kin('The *only* source?', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
     { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: 'No! Vents and volcanoes on the seafloor add salt too.', in: 'zweep', pose: { antwoord: 'verbaasd' }, bron: NOAA, bronStart: 'Vents', bronY: 1128, camera: { zoom: [1, 1.04] }, geluid: [[0.05, 'klap', 0.45], ['Vents', 'whoosh', 0.4], ['volcanoes', 'boem', 0.55]],
       teken: h => bodem(h) + h.kin('*Vents* and volcanoes!', { y: 300, g: 100, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: "By some estimates, the sea's salt would cover all land over 500 feet deep!", bron: USGS, bronStart: 'estimates', bronY: 1128, camera: { zoom: [1.02, 1.05], stoot: ['500'] }, geluid: [['cover', 'stijg', 0.5], ['500', 'boem', 0.55], ['deep', 'ding', 0.45]],
-      teken: h => laag(h) + h.kin('Over *500 feet*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', decor: 'haven', duur: 1.0, stem: 'So the sea is salty because rain breaks down rocks!', in: 'zweep', bron: USGS, bronStart: 'rocks', bronY: 1128, camera: { zoom: [1.03, 1.0] }, geluid: [[0.2, 'whoosh', 0.4], ['rocks', 'ding', 0.55], [-0.6, 'stijg', 0.5]],
-      teken: h => slot(h) + h.kin('Rain breaks *rocks*!', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
+    // terug in het museum
+    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: "By some estimates, the sea's salt would cover all land over 500 feet deep!", in: 'masker', bron: USGS, bronStart: 'estimates', bronY: 1128, camera: { ...INZOOM, stoot: ['500'] }, geluid: [[0.05, 'whoosh', 0.45], ['cover', 'stijg', 0.5], ['500', 'boem', 0.55], ['deep', 'ding', 0.45]],
+      teken: kast('pot', 'vulkaan', h => laag(h) + h.kin('Over *500 feet*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg) },
+    { wie: 'antwoord', decor: 'museum', duur: 1.0, stem: 'So most of the salt in the sea? It started out as rock!', in: 'zweep', bron: NOAA, bronStart: 'rock', bronY: 1128, camera: { ...INZOOM, zoom: [1.07, 1.0] }, geluid: [[0.2, 'whoosh', 0.4], ['rock', 'ding', 0.55], [-0.6, 'stijg', 0.5]],
+      teken: kast('schelp', 'wolk', h => slot(h) + h.kin('It was *rock*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg) },
   ],
 };
+// nieuwe duo-stijl op elke scène: memoblok B en de bronbalk in inkt met geel (proef 2, Andries wo 16 dec 2026)
+module.exports.scenes = module.exports.scenes.map(s => ({ ...s, kaartStijl: 'memo', bronKleur: 'inkt' }));
