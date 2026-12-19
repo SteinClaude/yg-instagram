@@ -128,7 +128,7 @@ module.exports = {
   nummer: 'No. 65',
   onderwerp: 'BLUE SKY',
   pakket: {
-    dag: 'zaterdag 19 december 2026', tijd: '20:00',
+    dag: 'maandag 28 december 2026', tijd: '20:00',
     gelezen: 'za 5 dec 2026',
     titel: 'Why is the sky blue?',
     intro: 'Sunlight is a mix of all the colors. When it enters the air, tiny gas molecules scatter some of that light in all directions, and blue light, with its shorter waves, is scattered almost ten times as efficiently as red. Violet is scattered even a bit more, but more of the sunlight is blue than violet, and our eyes are more sensitive to blue, so the sky looks blue. At sunset, sunlight crosses much more air, the blue is scattered away, and reds and oranges get through. On Mars it works the other way around: the sky around the setting Sun turns blue-gray.',
@@ -187,3 +187,27 @@ module.exports = {
       teken: h => slot(h) + h.kin('Air scatters *blue*!', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
   ],
 };
+
+// Nieuwe duo-stijl (stijl OK Andries za 19 dec 2026 19:47). Opening met een verrassend feit (Scientific American:
+// "blue light is scattered into other directions almost 10 times as efficiently as red light"), het museum als
+// thuisbasis, reis naar het park voor de uitleg, terug in het museum voor het slot. Outfit: zonnehoed en verrekijker.
+{
+  const DS = require('./duostijl.cjs'), V = require('./vitrine-dingen.cjs');
+  module.exports = DS.zetOm(module.exports, {
+    pas: {
+      0: { wie: 'antwoord', stem: 'Air scatters blue light almost ten times more than red!', bron: SCI, bronStart: 'ten', bronY: 1128,
+        camera: { zoom: [1, 1.06], stoot: ['ten'] }, geluid: [[0.12, 'klap'], [0.12, 'boem', 0.6], ['ten', 'ding', 0.45]],
+        teken: h => tien(h) + h.kin('Almost *10x*!', { y: 300, g: 112, t: h.t, start: 0, stap: 0.07 }).svg },
+      1: { wie: 'vraag', shot: 'dichtbij', stem: 'Ten times? Is that why the sky is blue?', pose: { vraag: 'verbaasd' }, bron: undefined, bronStart: undefined,
+        camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
+        teken: h => h.kin('Why *blue*?', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
+      4: { stem: 'Blue travels as shorter, smaller waves. So it scatters the most!', bron: NASA, bronStart: 'shorter',
+        camera: { zoom: [1.02, 1.05], stoot: ['most'] }, geluid: [['shorter', 'pop', 0.45], ['most', 'ding', 0.5]],
+        teken: h => meest(h) + h.kin('Short waves *scatter*!', { y: 300, g: 104, t: h.t, start: 0.05 }).svg },
+    },
+    weg: [2],
+    thuis: [0, 1, 10],
+    kast: { 0: [V.zon, V.prisma], 10: [V.oog, V.regenboog] },
+    kleding: { vraag: 'verrekijker', antwoord: 'zonnehoed' },
+  });
+}

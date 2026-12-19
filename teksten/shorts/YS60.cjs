@@ -179,7 +179,7 @@ module.exports = {
   nummer: 'No. 60',
   onderwerp: 'SNOWFLAKES',
   pakket: {
-    dag: 'maandag 14 december 2026', tijd: '20:00',
+    dag: 'woensdag 30 december 2026', tijd: '20:00',
     gelezen: 'za 5 dec 2026',
     titel: 'Why do snowflakes have six arms?',
     intro: 'Because ice is made of hexagons. Inside ice, water molecules lock into a six-sided pattern, so a snow crystal starts as a tiny six-sided plate, and its arms sprout from the six corners. The arms match because they travel together: all six take the same path through the cloud and feel the same changes at the same time. Most snow crystals are lopsided, though, and some even have twelve arms, when two crystals collide and stick together.',
@@ -235,3 +235,21 @@ module.exports = {
       teken: h => slot(h) + h.kin('Six *arms*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
   ],
 };
+
+// Nieuwe duo-stijl (stijl OK Andries za 19 dec 2026 19:47). Opening met een verrassend feit in plaats van een vraag
+// (Libbrecht: de zeshoekige vorm komt van het kristalrooster van ijs); het museum is de thuisbasis, het duo reist naar
+// de sneeuw en komt terug voor het slot. Outfit: wintermuts en sjaal. Geen kerstversiering (na 2e kerstdag).
+{
+  const DS = require('./duostijl.cjs'), V = require('./vitrine-dingen.cjs');
+  module.exports = DS.zetOm(module.exports, {
+    pas: {
+      0: { wie: 'antwoord', stem: "Ice is built from tiny hexagons. That's why snowflakes have six arms!", bron: LIB, bronStart: 'hexagons', bronY: 1128,
+        camera: { zoom: [1, 1.06], stoot: ['hexagons'] }, geluid: [[0.12, 'klap'], [0.12, 'boem', 0.6], ['hexagons', 'ding', 0.45], ['six', 'tik', 0.4]],
+        teken: h => zeshoek(h) + h.kin('*Hexagons*!', { y: 300, g: 112, t: h.t, start: 0, stap: 0.07 }).svg },
+    },
+    weg: [1],
+    thuis: [0, 1, 10],
+    kast: { 0: [V.sneeuwvlok, V.ijsblok], 10: [V.sneeuwbol, V.want] },
+    kleding: { vraag: 'sjaal', antwoord: 'wintermuts' },
+  });
+}

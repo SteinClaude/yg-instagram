@@ -700,6 +700,84 @@ const KLEDING = {
     + `<rect x="-56" y="-284" width="144" height="40" rx="20" fill="#2D4A7A" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}"/>`
     + `<path d="M -42 -264 L 74 -264" stroke="#FFFDF7" stroke-width="6" stroke-linecap="round"/>`
     + `<ellipse cx="16" cy="-254" rx="20" ry="16" fill="#2D4A7A" stroke="${K.inkt}" stroke-width="${LIJN * 0.7}"/>`,
+  // gebreide wintermuts met pompon voor Peertje (sneeuw, winter)
+  wintermuts: () => `<g transform="rotate(-5 0 -540)">`
+    + `<path d="M -100 -540 Q -104 -640 0 -650 Q 104 -640 100 -540 Z" fill="#000000" fill-opacity="0.2" transform="translate(8 8)"/>`
+    + `<path d="M -100 -540 Q -104 -640 0 -650 Q 104 -640 100 -540 Z" fill="#2F7D5B" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + `<path d="M -60 -560 L -60 -620 M -20 -556 L -20 -640 M 20 -556 L 20 -640 M 60 -560 L 60 -620" stroke="#24624A" stroke-width="8" stroke-linecap="round"/>`
+    + `<rect x="-108" y="-560" width="216" height="44" rx="14" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN}"/>`
+    + `<path d="M -90 -538 L 90 -538" stroke="#D9432B" stroke-width="8" stroke-dasharray="14 12"/>`
+    + `<circle cx="0" cy="-664" r="30" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN}"/><circle cx="-9" cy="-673" r="8" fill="#FFFFFF"/></g>`,
+  // douchemuts voor Peertje (badkamer): bolle plastic muts met elastiek en stipjes
+  douchemuts: () => `<g transform="rotate(-4 0 -540)">`
+    + `<path d="M -112 -536 Q -128 -650 0 -660 Q 128 -650 112 -536 Q 0 -512 -112 -536 Z" fill="#000000" fill-opacity="0.2" transform="translate(8 8)"/>`
+    + `<path d="M -112 -536 Q -128 -650 0 -660 Q 128 -650 112 -536 Q 0 -512 -112 -536 Z" fill="#9FD3E6" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + `<path d="M -112 -536 Q -104 -520 -92 -536 Q -80 -520 -68 -536 Q -56 -520 -44 -536 Q -32 -520 -20 -536 Q -8 -520 4 -536 Q 16 -520 28 -536 Q 40 -520 52 -536 Q 64 -520 76 -536 Q 88 -520 100 -536 Q 106 -526 112 -536" fill="none" stroke="${K.inkt}" stroke-width="6" stroke-linejoin="round"/>`
+    + [[-56, -600], [0, -628], [52, -596], [-14, -572], [70, -560], [-80, -566]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" fill="#FFFDF7"/>`).join('')
+    + `<path d="M -70 -620 Q -36 -646 6 -646" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-opacity="0.6"/></g>`,
+  // handdoek om de nek van het Vraagteken (badkamer): wit met blauwe strepen, twee hangende slippen
+  handdoek: () => `<path d="M -40 -262 L -56 -150 L -14 -146 L -6 -256 Z" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<path d="M 46 -262 L 64 -150 L 104 -156 L 82 -258 Z" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<path d="M -50 -176 L -12 -172 M 60 -178 L 98 -182" stroke="#4E8FB8" stroke-width="9"/>`
+    + `<rect x="-60" y="-288" width="152" height="46" rx="23" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}"/>`
+    + `<path d="M -40 -266 L 74 -266" stroke="#4E8FB8" stroke-width="8" stroke-linecap="round"/>`,
+  // strooien zonnehoed voor Peertje (buiten, lucht en zon)
+  zonnehoed: () => `<g transform="rotate(-6 0 -540)">`
+    + `<ellipse cx="8" cy="-534" rx="168" ry="34" fill="#000000" fill-opacity="0.2"/>`
+    + `<ellipse cx="0" cy="-542" rx="168" ry="34" fill="#E8C66A" stroke="${K.inkt}" stroke-width="${LIJN}"/>`
+    + `<path d="M -92 -548 Q -96 -640 0 -646 Q 96 -640 92 -548 Z" fill="#E8C66A" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + `<path d="M -92 -572 Q 0 -556 92 -572 L 92 -548 Q 0 -532 -92 -548 Z" fill="#D9432B" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<path d="M -60 -600 L 60 -600 M -70 -624 L 50 -624 M -130 -536 L 130 -536" stroke="#C9A24C" stroke-width="5" stroke-linecap="round"/></g>`,
+  // feesthoedje voor Peertje (oud en nieuw): puntmuts met strepen en een kwastje
+  feesthoed: () => `<g transform="rotate(10 0 -540)">`
+    + `<path d="M -66 -548 L 0 -720 L 66 -548 Z" fill="#000000" fill-opacity="0.2" transform="translate(8 6)"/>`
+    + `<path d="M -66 -548 L 0 -720 L 66 -548 Z" fill="#7A5CC9" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + `<path d="M -40 -600 L 40 -590 M -22 -648 L 22 -642" stroke="#F2C230" stroke-width="12" stroke-linecap="round"/>`
+    + [[-30, -572], [26, -570], [0, -618]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="6" fill="#FFFDF7"/>`).join('')
+    + `<path d="M -70 -548 Q 0 -530 70 -548" fill="none" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linecap="round"/>`
+    + [0, 1, 2, 3, 4].map(i => `<path d="M 0 -722 L ${-22 + i * 11} -752" stroke="${['#D9432B', '#F2C230', '#4E9A4A', '#4E8FB8', '#D9432B'][i]}" stroke-width="7" stroke-linecap="round"/>`).join('') + `</g>`,
+  // vlinderstrik voor het Vraagteken (feest): rood met witte stippen
+  strik: () => `<path d="M 16 -258 L -40 -288 L -40 -226 Z" fill="#D9432B" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<path d="M 16 -258 L 72 -288 L 72 -226 Z" fill="#D9432B" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + [[-24, -270], [-24, -246], [56, -270], [56, -246]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="#FFFDF7"/>`).join('')
+    + `<rect x="4" y="-270" width="24" height="24" rx="6" fill="#A8301E" stroke="${K.inkt}" stroke-width="${LIJN * 0.7}"/>`,
+  // lauwerkrans voor Peertje (Rome)
+  lauwerkrans: () => { let g = `<path d="M -104 -560 Q 0 -640 104 -560" fill="none" stroke="#6E8F3A" stroke-width="10" stroke-linecap="round"/>`;
+    for (let i = 0; i < 6; i++) for (const z of [-1, 1]) { const u = (i + 0.5) / 6, x = z * (104 - u * 96), y = -560 - Math.sin(u * Math.PI / 2) * 74, a = z * (-40 + u * 60);
+      g += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="24" ry="11" transform="rotate(${a.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})" fill="#7FA344" stroke="${K.inkt}" stroke-width="5"/>`; }
+    return `<g transform="translate(0 44) scale(1.08 1)">` + g + `<circle cx="0" cy="-636" r="10" fill="#F2C230" stroke="${K.inkt}" stroke-width="5"/></g>`; },
+  // toga-sjerp voor het Vraagteken (Rome): witte doek over de schouder met een rode zoom
+  toga: () => `<path d="M -50 -280 Q 20 -250 86 -150 L 52 -132 Q 0 -220 -60 -240 Z" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="${LIJN * 0.8}" stroke-linejoin="round"/>`
+    + `<path d="M -54 -262 Q 14 -236 70 -142" fill="none" stroke="#A8301E" stroke-width="9" stroke-linecap="round"/>`
+    + `<circle cx="-40" cy="-262" r="12" fill="#F2C230" stroke="${K.inkt}" stroke-width="5"/>`,
+  // kikkermuts voor Peertje (schrikkeljaar: leap)
+  kikkermuts: () => `<g transform="rotate(-4 0 -540)">`
+    + `<path d="M -104 -536 Q -108 -628 0 -634 Q 108 -628 104 -536 Z" fill="#000000" fill-opacity="0.2" transform="translate(8 8)"/>`
+    + `<path d="M -104 -536 Q -108 -628 0 -634 Q 108 -628 104 -536 Z" fill="#5FAE5A" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + [-50, 50].map(x => `<circle cx="${x}" cy="-640" r="30" fill="#5FAE5A" stroke="${K.inkt}" stroke-width="${LIJN}"/><circle cx="${x}" cy="-642" r="17" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="5"/><circle cx="${x + 3}" cy="-640" r="8" fill="${K.inkt}"/>`).join('')
+    + `<path d="M -40 -572 Q 0 -548 40 -572" fill="none" stroke="${K.inkt}" stroke-width="7" stroke-linecap="round"/>`
+    + `<path d="M -108 -540 Q 0 -516 108 -540" fill="none" stroke="#3F7F3B" stroke-width="12" stroke-linecap="round"/></g>`,
+  // stopwatch aan een koord om de nek van het Vraagteken (tijd)
+  stopwatch: () => `<path d="M -40 -276 Q 16 -214 72 -276" fill="none" stroke="#D9432B" stroke-width="8" stroke-linecap="round"/>`
+    + `<rect x="8" y="-234" width="16" height="14" rx="3" fill="#C9962E" stroke="${K.inkt}" stroke-width="5"/>`
+    + `<circle cx="16" cy="-190" r="32" fill="#C9962E" stroke="${K.inkt}" stroke-width="${LIJN * 0.7}"/><circle cx="16" cy="-190" r="23" fill="#FFFDF7" stroke="${K.inkt}" stroke-width="4"/>`
+    + `<path d="M 16 -190 L 16 -206 M 16 -190 L 28 -184" stroke="${K.inkt}" stroke-width="5" stroke-linecap="round"/>`,
+  // sterrenkijkershoed voor Peertje (de week: zeven hemellichten)
+  sterrenhoed: () => `<g transform="rotate(-8 0 -540)">`
+    + `<ellipse cx="6" cy="-536" rx="140" ry="28" fill="#000000" fill-opacity="0.2"/>`
+    + `<ellipse cx="0" cy="-544" rx="140" ry="28" fill="#2D3A7A" stroke="${K.inkt}" stroke-width="${LIJN}"/>`
+    + `<path d="M -76 -552 Q -30 -640 20 -700 Q 34 -716 44 -700 L 76 -552 Z" fill="#2D3A7A" stroke="${K.inkt}" stroke-width="${LIJN}" stroke-linejoin="round"/>`
+    + `<path d="M -10 -620 a 16 16 0 1 0 14 -22 a 12 12 0 1 1 -14 22 Z" fill="#F2C230"/>`
+    + [[30, -660, 9], [40, -590, 11], [-40, -580, 8]].map(([x, y, r]) => `<path d="M ${x} ${y - r} L ${x + r * 0.3} ${y - r * 0.3} L ${x + r} ${y} L ${x + r * 0.3} ${y + r * 0.3} L ${x} ${y + r} L ${x - r * 0.3} ${y + r * 0.3} L ${x - r} ${y} L ${x - r * 0.3} ${y - r * 0.3} Z" fill="#F2C230"/>`).join('') + `</g>`,
+  // maanhanger aan een ketting voor het Vraagteken
+  maanhanger: () => `<path d="M -40 -276 Q 16 -220 72 -276" fill="none" stroke="#C9962E" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 10"/>`
+    + `<path d="M 30 -232 A 26 26 0 1 0 30 -184 A 20 20 0 1 1 30 -232 Z" fill="#F2C230" stroke="${K.inkt}" stroke-width="5" stroke-linejoin="round"/>`,
+  // verrekijker aan een band om de nek van het Vraagteken (buiten kijken)
+  verrekijker: () => `<path d="M -40 -276 Q 16 -200 72 -276" fill="none" stroke="#6E4627" stroke-width="10" stroke-linecap="round"/>`
+    + `<rect x="-8" y="-214" width="32" height="44" rx="10" fill="#3A3A44" stroke="${K.inkt}" stroke-width="${LIJN * 0.7}"/>`
+    + `<rect x="28" y="-214" width="32" height="44" rx="10" fill="#3A3A44" stroke="${K.inkt}" stroke-width="${LIJN * 0.7}"/>`
+    + `<rect x="18" y="-202" width="16" height="16" fill="#3A3A44" stroke="${K.inkt}" stroke-width="5"/>`
+    + `<circle cx="8" cy="-178" r="11" fill="#9FD3E6" stroke="${K.inkt}" stroke-width="5"/><circle cx="44" cy="-178" r="11" fill="#9FD3E6" stroke="${K.inkt}" stroke-width="5"/>`,
 };
 
 function teken(code, { x = 0, y = 0, s = 1, pose = 'rust', kijk = null, mond: mondType = 'glim', knipper = 0, spiegel = false, aan = undefined, kleding = null } = {}) {

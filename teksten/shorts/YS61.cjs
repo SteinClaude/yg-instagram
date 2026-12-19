@@ -171,7 +171,7 @@ module.exports = {
   nummer: 'No. 61',
   onderwerp: 'WRINKLY FINGERS',
   pakket: {
-    dag: 'dinsdag 15 december 2026', tijd: '20:00',
+    dag: 'dinsdag 29 december 2026', tijd: '20:00',
     gelezen: 'za 5 dec 2026',
     titel: 'Why do your fingers wrinkle in water?',
     intro: 'Wrinkly bath fingers are not just soggy skin. Finger wrinkling depends on your nervous system: in water, the small blood vessels in your fingertips narrow, and that pulls the skin into little valleys. Doctors have known since the 1930s that fingers with damaged nerves do not wrinkle. Why we wrinkle is still open: in 2013, people with wrinkly fingers moved wet marbles 12% faster; in 2014, another team found no advantage; and in 2021, wrinkly fingers needed less grip force to hold a wet object.',
@@ -232,3 +232,14 @@ module.exports = {
       teken: h => slot(h) + h.kin('Your *nerves*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
   ],
 };
+
+// Nieuwe duo-stijl (stijl OK Andries za 19 dec 2026 19:47). Opening blijft het verrassende feit; het museum is de
+// thuisbasis, het duo reist naar de badkamer voor de uitleg en komt terug voor het slot. Outfit: douchemuts en handdoek.
+{
+  const DS = require('./duostijl.cjs'), V = require('./vitrine-dingen.cjs');
+  module.exports = DS.zetOm(module.exports, {
+    thuis: [0, 1, 11],
+    kast: { 0: [V.badeend, V.zeep], 11: [V.knikkers, V.handdoekje] },
+    kleding: { vraag: 'handdoek', antwoord: 'douchemuts' },
+  });
+}
