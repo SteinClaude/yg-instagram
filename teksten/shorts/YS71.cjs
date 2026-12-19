@@ -43,6 +43,7 @@ const slot = h => sch(540, 840, pop(h, 0.1, 0.35), kalender(540, 840, 1.3, 'DEC'
   + tag(540, 1062, '1,700 YEARS OLD', ROOD, zicht(h, h.op('1,700', 2.4), 0.2), 26) + glinster(820, 740, 24, klem((h.t - h.op('old', 3.0)) / 0.3));
 
 module.exports = {
+  kerstDecor: true,   // Andries za 19 dec 2026: kerstversiering in de achtergrond tot en met 2e kerstdag
   ...K.basis('YS71', '2026-12-25-YS71-25-december', 'No. 71', 'DECEMBER 25'),
   pakket: {
     dag: 'vrijdag 25 december 2026', tijd: '20:00',

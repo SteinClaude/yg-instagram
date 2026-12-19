@@ -171,7 +171,7 @@ async function bereidPapier() {
 const DECORBEELD = {};
 async function bereidDecor(script) {
   for (const naam of new Set(script.scenes.map(s => s.decor).filter(Boolean))) if (!DECORBEELD[naam]) {
-    const png = new Resvg(DECOR.svg(naam), { font: { fontFiles, loadSystemFonts: false, defaultFontFamily: 'Instrument Sans' }, fitTo: { mode: 'width', value: 1800 } }).render().asPng();
+    const png = new Resvg(DECOR.svg(naam, { kerst: !!script.kerstDecor }), { font: { fontFiles, loadSystemFonts: false, defaultFontFamily: 'Instrument Sans' }, fitTo: { mode: 'width', value: 1800 } }).render().asPng();
     DECORBEELD[naam] = 'data:image/jpeg;base64,' + (await sharp(png).jpeg({ quality: 92 }).toBuffer()).toString('base64');
   }
 }

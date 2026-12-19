@@ -56,6 +56,7 @@ const zeldzaam = h => { const tf = h.op('thirty', 2.0);
 const slot = h => [0, 1, 2, 3].map(i => { const q = pop(h, 0.1 + i * 0.12, 0.35); return sch(300 + i * 160, 840, q, kaartje(300 + i * 160, 840 - 8 * Math.sin(h.t * 2 + i), 0.85, -10 + i * 7)); }).join('') + glinster(860, 760, 24, klem((h.t - h.op('mail', 2.4)) / 0.3));
 
 module.exports = {
+  kerstDecor: true,   // Andries za 19 dec 2026: kerstversiering in de achtergrond tot en met 2e kerstdag
   ...K.basis('YS67', '2026-12-21-YS67-kerstkaarten', 'No. 67', 'CHRISTMAS CARDS'),
   pakket: {
     dag: 'maandag 21 december 2026', tijd: '20:00',

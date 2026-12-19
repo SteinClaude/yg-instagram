@@ -370,6 +370,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- za 19 dec 2026 (sessie, getypt): "ik wil dat vanaf nu tot 2e kerst dag we de achtergrond ook kerst decor gaan toevoegen in deze periode dus kerstboom, versiering(lichtjes) kerst kransen ect." Alleen de stijl verandert (decor), script, bronnen en titel niet; de keuringen van YS64, YS67 en YS71 blijven gelden (C30). Voorbeeld: docs/kerstdecor-voorbeeld.jpg.
+
 - vr 18 dec 2026 21:00 (sessie, getypt): "Beide OK YS64". Instagram ingepland za 19 dec 20:00 (6298046); YouTube za 19 dec in het Studio-tijdvak.
 
 - vr 18 dec 2026 (vragenknop, sessie), YS64 na het museum-punt: "YS64 zo laten (Recommended)". Museum en reizen gelden voor de nieuwe duo-stijl.

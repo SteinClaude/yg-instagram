@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T10:50:00+01:00",
+  "tijd": "2026-12-19T11:40:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-12-19T10:45:00+01:00 Proef 2 (YS59P2, laatste versie) opnieuw getoond op verzoek van Andries (\"laat maar zien\"); wacht op zijn punten.",
     "2026-12-18T21:20:00+01:00 YS64 gekeurd (\"Beide OK YS64\", Andries vr 18 dec 21:00, sessie; keuring.json 160b0b3) en op Instagram ingepland voor za 19 dec 20:00 via de automaat (6298046), na proef en verboden-woordencontrole. Verschoven van vr 18 dec 20:00: de keuring kwam om 21:00, na het tijdstip en na het Studio-tijdvak. YouTube volgt za 19 dec 17:00–17:45, samen met YS66–YS72.",
@@ -141,7 +141,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Wacht op Andries: zijn punten bij proef 2 (YS59P2). Za 19 dec 17:00–17:45: YS64 en YS66–YS72 in YouTube Studio (Chrome open op kanaal 1).",
+  "bezig": "Kerstversiering in de achtergrond (tot en met za 26 dec): YS64, YS67 en YS71 opnieuw renderen, daarna Instagram opnieuw inplannen met de nieuwe video's; 17:00–17:45 YS64 en YS66–YS72 in YouTube Studio.",
   "volgende": "YS66–YS72 in YouTube Studio (tijdvak 17:00–17:45, Chrome open op kanaal 1; tijdvak van vandaag voorbij); weekanalyse zodra Eva de cijfers heeft; na MANON-6 een proefversie van de verbeterde duo-stijl. YC (Flow, Waaromdorp) niet meer uitwerken.",
   "kanNietVerder": null,
   "vragen": [
@@ -170,6 +170,7 @@
     }
   ],
   "buitenGit": [
+    "2026-12-19 Andries (sessie, getypt): \"ik wil dat vanaf nu tot 2e kerst dag we de achtergrond ook kerst decor gaan toevoegen in deze periode dus kerstboom, versiering(lichtjes) kerst kransen ect.\" Kerstlaag gemaakt (decor.cjs, opt-in kerstDecor); YS64, YS67 en YS71 worden opnieuw gerenderd; YS66, YS68, YS69, YS70 en YS72 spelen al in kerstdecors.",
     "2026-12-19 Andries (sessie, getypt): \"deze video stond nog niet online toch\". Antwoord: nee, proef 2 is een proef; YS59 zelf kreeg nooit een OK en staat nergens online of ingepland.",
     "2026-12-19 Andries (sessie, getypt): \"laat maar zien\". Proef 2 getoond.",
     "2026-12-18T21:00:00+01:00 Andries (sessie, getypt): \"Beide OK YS64\". Vastgelegd in keuring.json (160b0b3); Instagram ingepland za 19 dec 20:00 (6298046).",

@@ -91,6 +91,7 @@ const slot = h => { const tg = h.op('Greek', 2.4), q = klem((h.t - tg) / 0.4);
     + krijt(540, 935, 'X = CHRIST, IN GREEK', klem((h.t - 0.6) / 1.0), KRIJTG, 40, 3) + glinster(300, 720, 26, q) + glinster(800, 720, 20, q); };
 
 module.exports = {
+  kerstDecor: true,   // Andries za 19 dec 2026: kerstversiering in de achtergrond tot en met 2e kerstdag
   code: 'YS64',
   versie: 2,
   vorm: 3,

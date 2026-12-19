@@ -687,10 +687,63 @@ function dorp() {
   return s;
 }
 
+
+// ---------------------------------------------------------------- kerstversiering (opt-in, script.kerstDecor)
+// Andries za 19 dec 2026 (sessie, getypt): "ik wil dat vanaf nu tot 2e kerst dag we de achtergrond ook kerst decor gaan
+// toevoegen in deze periode dus kerstboom, versiering(lichtjes) kerst kransen ect." Een laag bovenop het gewone decor,
+// buiten het VLAK en buiten de plek van de figuren. Decors die al kerst zijn (kerstkamer, werkplaats, dorp) blijven gelijk.
+const KR = { groen: '#2F7D5B', groenD: '#1F5A40', rood: '#D9432B', geel: '#F2C230', blauw: '#4E8FB8', wit: '#FFFDF7', bruin: '#7A4B2A' };
+const LAMP = [KR.rood, KR.geel, KR.blauw, '#5DBB63', '#F08A3C'];
+const kLampje = (x, y, i, r = 9) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r * 2.2}" fill="${LAMP[i % 5]}" fill-opacity="0.22"/>`
+  + `<ellipse cx="${x.toFixed(1)}" cy="${(y + 2).toFixed(1)}" rx="${r * 0.8}" ry="${r}" fill="${LAMP[i % 5]}" ${o(4)}/><circle cx="${(x - r * 0.3).toFixed(1)}" cy="${(y - r * 0.2).toFixed(1)}" r="${(r * 0.28).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.8"/>`;
+// guirlande met lichtjes die in bogen hangt van x1 naar x2 op hoogte y
+function kSlinger(x1, x2, y, bogen = 4, zak = 34) {
+  const w = (x2 - x1) / bogen; let d = `M ${x1} ${y}`, s = '';
+  for (let b = 0; b < bogen; b++) d += ` Q ${x1 + w * (b + 0.5)} ${y + zak * 2} ${x1 + w * (b + 1)} ${y}`;
+  s += `<path d="${d}" fill="none" stroke="${I}" stroke-width="30" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${KR.groen}" stroke-width="20" stroke-linecap="round"/>`;
+  s += `<path d="${d}" fill="none" stroke="${KR.groenD}" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round"/>`;
+  let i = 0;
+  for (let b = 0; b < bogen; b++) for (const u of [0.2, 0.5, 0.8]) { const x0 = x1 + w * b, xx = x0 + w * u, yy = y + 4 * zak * u * (1 - u) * 1 + 12; s += kLampje(xx, yy, i++); }
+  for (let b = 0; b <= bogen; b++) s += kStrik(x1 + w * b, y);
+  return s; }
+const kStrik = (x, y) => `<path d="M ${x} ${y} Q ${x - 26} ${y - 22} ${x - 30} ${y + 2} Q ${x - 26} ${y + 18} ${x} ${y} Q ${x + 26} ${y - 22} ${x + 30} ${y + 2} Q ${x + 26} ${y + 18} ${x} ${y} Z" fill="${KR.rood}" ${o(5)}/>`
+  + `<path d="M ${x - 4} ${y + 4} L ${x - 12} ${y + 30} M ${x + 4} ${y + 4} L ${x + 12} ${y + 30}" stroke="${I}" stroke-width="14" stroke-linecap="round"/><path d="M ${x - 4} ${y + 4} L ${x - 12} ${y + 30} M ${x + 4} ${y + 4} L ${x + 12} ${y + 30}" stroke="${KR.rood}" stroke-width="7" stroke-linecap="round"/>`
+  + `<circle cx="${x}" cy="${y + 1}" r="7" fill="${KR.rood}" ${o(4)}/>`;
+// kerstkrans met strik en besjes
+function kKrans(x, y, r = 46) {
+  let s = `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${I}" stroke-width="${r * 0.62}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${KR.groen}" stroke-width="${r * 0.46}"/>`;
+  for (let i = 0; i < 14; i++) { const a = i * Math.PI / 7, xx = x + Math.cos(a) * r, yy = y + Math.sin(a) * r;
+    s += `<path d="M ${(xx - 8).toFixed(1)} ${(yy - 3).toFixed(1)} L ${(xx + 8).toFixed(1)} ${(yy + 3).toFixed(1)}" stroke="${KR.groenD}" stroke-width="5" stroke-linecap="round"/>`; }
+  for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3 + 0.4; s += `<circle cx="${(x + Math.cos(a) * r * 1.08).toFixed(1)}" cy="${(y + Math.sin(a) * r * 1.08).toFixed(1)}" r="7" fill="${KR.rood}" ${o(3)}/>`; }
+  return s + kStrik(x, y + r * 0.95); }
+// kerstboom met lichtjes, ballen, piek en pakjes; voet op (x, y), hoogte h
+function kBoom(x, y, h = 330, pakjes = true) {
+  const k = h / 330; let s = `<ellipse cx="${x}" cy="${y + 4}" rx="${110 * k}" ry="${14 * k}" fill="${I}" fill-opacity="0.15"/>`;
+  s += `<rect x="${x - 16 * k}" y="${y - 44 * k}" width="${32 * k}" height="${44 * k}" fill="${KR.bruin}" ${o(6)}/>`;
+  const kLaag = (yy, w, hh) => `<path d="M ${x} ${yy - hh} L ${x + w} ${yy} Q ${x} ${yy + 16 * k} ${x - w} ${yy} Z" fill="${KR.groen}" ${o(7)}/>`
+    + `<path d="M ${x} ${yy - hh} L ${x + w} ${yy} Q ${x + w * 0.4} ${yy + 10 * k} ${x + w * 0.15} ${yy + 6 * k} Z" fill="${KR.groenD}"/>`;
+  s += kLaag(y - 40 * k, 100 * k, 120 * k) + kLaag(y - 120 * k, 80 * k, 110 * k) + kLaag(y - 195 * k, 58 * k, 100 * k);
+  // lichtjessnoer in een spiraal
+  let i = 0; for (const [yy, w] of [[y - 70 * k, 80], [y - 150 * k, 62], [y - 225 * k, 40]]) for (let j = -2; j <= 2; j++) s += kLampje(x + j * w * k * 0.42, yy + Math.abs(j) * -6 * k, i++, 7 * k);
+  s += `<path d="M ${x} ${y - 318 * k} L ${x + 10 * k} ${y - 298 * k} L ${x + 32 * k} ${y - 296 * k} L ${x + 15 * k} ${y - 282 * k} L ${x + 21 * k} ${y - 260 * k} L ${x} ${y - 272 * k} L ${x - 21 * k} ${y - 260 * k} L ${x - 15 * k} ${y - 282 * k} L ${x - 32 * k} ${y - 296 * k} L ${x - 10 * k} ${y - 298 * k} Z" fill="${KR.geel}" ${o(5)}/>`;
+  if (pakjes) [[-70, KR.rood, 52], [60, KR.blauw, 44], [-10, KR.geel, 36]].forEach(([dx, c, w]) => { const px = x + dx * k, ww = w * k;
+    s += `<rect x="${px - ww / 2}" y="${y - ww * 0.85}" width="${ww}" height="${ww * 0.85}" rx="4" fill="${c}" ${o(5)}/><path d="M ${px} ${y - ww * 0.85} L ${px} ${y} M ${px - ww / 2} ${y - ww * 0.45} L ${px + ww / 2} ${y - ww * 0.45}" stroke="${KR.wit}" stroke-width="${6 * k}"/>`; });
+  return s; }
+// lichtjes op een bestaande dennenboom (driehoek van top tx,ty tot voet breedte w op hoogte h)
+const kBoomLicht = (tx, ty, w, h, n = 3) => { let s = '', i = 0; for (let r = 1; r <= n; r++) { const yy = ty + h * r / (n + 0.6), ww = w * r / (n + 0.6) * 0.8;
+  for (let j = -1; j <= 1; j++) s += kLampje(tx + j * ww * 0.6, yy - Math.abs(j) * 6, i++ + r, 9); } return s; };
+const KERST = {
+  klas: () => kSlinger(110, 970, 618, 4) + kKrans(62, 820) + kKrans(1018, 820) + kBoom(985, 1500, 340),
+  museum: () => kSlinger(80, 1000, 612, 4) + kKrans(40, 860, 40) + kKrans(1040, 860, 40) + kBoom(36, 1490, 230, false) + kBoom(1044, 1490, 230, false),
+  bureau: () => kSlinger(110, 970, 612, 4) + kKrans(1012, 800) + kBoom(110, 1060, 240, false),
+  rome: () => kSlinger(60, 1020, 610, 4) + kKrans(40, 880, 40) + kKrans(1040, 880, 40),
+  winter: () => kBoomLicht(30, 940, 140, 300) + kBoomLicht(1000, 930, 160, 340) + kKrans(960, 1050, 30),
+};
 const DECORS = { kamer, klas, rome, atelier, baan, straat, green, haven, plein, museum, tijdmachine, bureau, boerderij, winter, bakkerij, markt, nacht, savanne, badkamer, kerstkamer, werkplaats, dorp };
 // kleur voor tekst en tekeningen op het vlak
 const INKT = { kamer: '#16161A', klas: '#F4F1E6', rome: '#16161A', atelier: '#16161A', baan: '#F4F1E6', straat: '#16161A', green: '#16161A', haven: '#16161A', plein: '#16161A', museum: '#16161A', tijdmachine: '#8FE3C9', bureau: '#16161A', boerderij: '#16161A', winter: '#16161A', bakkerij: '#16161A', markt: '#16161A', nacht: '#F4F1E6', savanne: '#16161A', badkamer: '#16161A', kerstkamer: '#16161A', werkplaats: '#16161A', dorp: '#16161A' };
-const svg = naam => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}</svg>`; };
+const svg = (naam, opt = {}) => { if (!DECORS[naam]) throw new Error('onbekend decor ' + naam);
+  const extra = opt.kerst && KERST[naam] ? KERST[naam]() : '';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2040" viewBox="-60 -60 1200 2040">${DECORS[naam]()}${extra}</svg>`; };
 
-module.exports = { svg, VLAK, INKT, NAMEN: Object.keys(DECORS) };
+module.exports = { svg, VLAK, INKT, NAMEN: Object.keys(DECORS), KERSTNAMEN: Object.keys(KERST) };
