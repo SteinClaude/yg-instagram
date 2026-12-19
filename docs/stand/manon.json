@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T19:52:00+01:00",
+  "tijd": "2026-12-19T20:22:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
+    "2026-12-19T20:20:00+01:00 Weekvoorraad 28 dec – 3 jan: scripts YS65, YS61, YS60 omgezet naar de nieuwe duo-stijl; nieuw YS73 (bal oud en nieuw), YS74 (1 januari), YS75 (schrikkeljaar), YS76 (zeven dagen), bronnen nagelezen; 12 nieuwe outfits (57c7518).",
     "2026-12-19T19:50:00+01:00 YS63 gekeurd en op Instagram ingepland voor zo 27 dec 2026 20:00 (3bfe705); kaart en studio.txt bijgewerkt.",
     "2026-12-19T18:50:00+01:00 YS63 \"Why is the sea salty?\" in de nieuwe duo-stijl gemaakt (43,7 s): museum als thuisbasis, reis naar de haven en terug, opening met verrassend feit (NOAA, nagelezen), mond 2, memoblok B, bronbalk in inkt, vitrines per scène, kapiteinspet en matrozenhalsdoek (figuur.cjs). studio.txt, bronnen.md, video-upload.mp4, reel en bijschriften bijgewerkt; pakketkaart vraagt pakket en bijschrift.",
     "2026-12-19T18:11:00+01:00 MANON-6 beantwoord: \"Stil, eerst nieuwe stijl\"; vraag gesloten.",
@@ -146,11 +147,12 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Niets in uitvoering.",
-  "volgende": "Zo 20 dec 17:00–17:45: YS63 in YouTube Studio inplannen voor zo 27 dec 20:00 (Chrome op kanaal 1). Daarna volgende pakketten in de nieuwe duo-stijl (stijl OK za 19 dec), elk met eigen pakket OK; weekanalyse zodra Eva de cijfers heeft.",
+  "bezig": "Renders van de weekvoorraad (YS65 loopt; daarna YS61, YS60, YS73–YS76), dan pakketten afmaken en ter keuring voorleggen.",
+  "volgende": "Na de renders: controleren, studio.txt, kaarten (vraagt pakket en bijschrift), reels; Andries vragen om pakket OK en bijschrift OK per code. Zo 20 dec 17:00–17:45 YS63 in Studio.",
   "kanNietVerder": null,
   "vragen": [],
   "buitenGit": [
+    "2026-12-19 ±19:55 Andries (sessie, knop): \"Ja, weekvoorraad\".",
     "2026-12-19 19:47 Andries (sessie, knop): \"stijl OK, Beide OK YS63\" (stijl OK nieuwe duo-stijl; pakket OK en bijschrift OK YS63).",
     "2026-12-19 18:11 Andries (sessie, knop): \"Stil, eerst nieuwe stijl\" (MANON-6: kanaal 1 stil na 26 dec; eerst één pakket in de nieuwe duo-stijl).",
     "2026-12-19 ±17:00–17:12 YouTube Studio (Chrome van Andries, Claude in Chrome): Andries wisselde zelf naar kanaal 1 (sessie, getypt: \"Gewisseld\"); YS64 en YS66–YS72 geüpload (video-upload.mp4) en ingepland, 19 t/m 26 dec 2026 elk 20:00; Studio: \"Video gepland\" per video. Geen kanaalinstellingen gewijzigd.",

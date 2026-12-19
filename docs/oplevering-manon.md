@@ -1,3 +1,4 @@
+KLAAR: weekvoorraad 28 dec – 3 jan, scripts in de nieuwe duo-stijl (YS65, YS61, YS60 omgezet; nieuw YS73–YS76 met bronnen), 12 outfits; renders lopen · 57c7518
 KLAAR: YS63 gekeurd ("stijl OK, Beide OK YS63", za 19 dec 19:47) en op Instagram ingepland voor zo 27 dec 2026 20:00 (3bfe705); YouTube Studio zo 20 dec 17:00–17:45 · stand
 KLAAR: YS63 "Why is the sea salty?" als eerste pakket in de nieuwe duo-stijl (museum als thuisbasis, reis naar de haven, opening met verrassend feit, mond 2, memoblok, inktbronbalk, vitrines, kapiteinspet en halsdoek), 43,7 s; ter keuring: stijl OK nieuwe duo-stijl en Beide OK YS63 · stand
 KLAAR: MANON-6 beantwoord ("Stil, eerst nieuwe stijl", za 19 dec 18:11): kanaal 1 stil na 26 dec; eerste pakket in de nieuwe duo-stijl gestart · stand
@@ -375,6 +376,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+
+- za 19 dec 2026 ±19:55 (sessie, knop): "Ja, weekvoorraad". Weekvoorraad in de nieuwe stijl vanaf ma 28 dec.
 
 - za 19 dec 2026 19:47 (sessie, knop): "stijl OK, Beide OK YS63". Stijl OK voor de nieuwe duo-stijl (museum als thuisbasis en reizen naar de plek, mond 2, memoblok B, bronbalk in inkt, vitrines per scène, outfit per video, betere voorwerpen); geldt voor alle volgende pakketten in deze stijl. Pakket OK en bijschrift OK voor YS63. MANON-7 gesloten.
 
