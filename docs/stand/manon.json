@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-19T17:19:35+00:00",
+  "tijd": "2026-12-19T18:52:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-12-19T18:50:00+01:00 YS63 \"Why is the sea salty?\" in de nieuwe duo-stijl gemaakt (43,7 s): museum als thuisbasis, reis naar de haven en terug, opening met verrassend feit (NOAA, nagelezen), mond 2, memoblok B, bronbalk in inkt, vitrines per scène, kapiteinspet en matrozenhalsdoek (figuur.cjs). studio.txt, bronnen.md, video-upload.mp4, reel en bijschriften bijgewerkt; pakketkaart vraagt pakket en bijschrift.",
     "2026-12-19T18:11:00+01:00 MANON-6 beantwoord: \"Stil, eerst nieuwe stijl\"; vraag gesloten.",
     "2026-12-19T17:12:00+01:00 YouTube Studio kanaal 1: YS64 (19 dec) en YS66–YS72 (20–26 dec) ingepland, elk 20:00; Studio meldt per video \"Video gepland\"; lijst nagekeken: alle acht Gepland. Kaarten (plaatsen youtube) en studio.txt bijgewerkt.",
     "2026-12-19T12:40:00+01:00 Kerstversiering in de achtergrond (Andries za 19 dec): kerstlaag in decor.cjs (slinger met lichtjes, kransen, kerstboom; klas, museum, bureau, rome, winter), YS64, YS67 en YS71 opnieuw gerenderd met uploads, reels en omslagen (0fe3c4e); Instagram ingetrokken en opnieuw ingepland op dezelfde dag en tijd: YS64 za 19 dec (37a3a79), YS67 ma 21 dec (c7f2e10), YS71 vr 25 dec (6b5a34d), elk 20:00. YS66, YS68, YS69, YS70, YS72 spelen al in kerstdecors: ongewijzigd.",
@@ -144,10 +145,21 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": "Eerste echte pakket in de nieuwe duo-stijl: YS63 \"Why is the sea salty?\" opnieuw opgebouwd, met het museum als thuisbasis, een reis naar de zee en alle verbeterpunten (mond, bronbalk, vitrines, uitlegvlak, memoblok B, outfit, betere pen en voorwerpen). Geen kerstdecor: dit pakket komt na de kerst.",
-  "volgende": "Na de render: YS63 aan Andries laten zien en vragen om \"stijl OK\" voor de nieuwe duo-stijl en \"Beide OK YS63\". Weekanalyse zodra Eva de cijfers heeft.",
+  "bezig": "Niets in uitvoering. YS63 ligt ter keuring.",
+  "volgende": "Na stijl OK en pakket OK: datum voor YS63 kiezen en inplannen (YouTube Studio en Instagram). Daarna volgende pakketten in de nieuwe stijl. Weekanalyse zodra Eva de cijfers heeft.",
   "kanNietVerder": null,
-  "vragen": [],
+  "vragen": [
+    {
+      "nr": "MANON-7",
+      "uiterlijk": "2026-12-23",
+      "aan": "andries",
+      "soort": "keuring",
+      "vraag": "MANON-7 · YS63 \"Why is the sea salty?\" is het eerste pakket in de nieuwe duo-stijl. Graag \"stijl OK\" voor de nieuwe duo-stijl en \"Beide OK YS63\" (pakket en bijschrift).",
+      "keuzes": [],
+      "advies": "Keuren gaat in de sessie of in het paneel, niet via het Ploegoverzicht (C33).",
+      "blokkeert": true
+    }
+  ],
   "buitenGit": [
     "2026-12-19 18:11 Andries (sessie, knop): \"Stil, eerst nieuwe stijl\" (MANON-6: kanaal 1 stil na 26 dec; eerst één pakket in de nieuwe duo-stijl).",
     "2026-12-19 ±17:00–17:12 YouTube Studio (Chrome van Andries, Claude in Chrome): Andries wisselde zelf naar kanaal 1 (sessie, getypt: \"Gewisseld\"); YS64 en YS66–YS72 geüpload (video-upload.mp4) en ingepland, 19 t/m 26 dec 2026 elk 20:00; Studio: \"Video gepland\" per video. Geen kanaalinstellingen gewijzigd.",

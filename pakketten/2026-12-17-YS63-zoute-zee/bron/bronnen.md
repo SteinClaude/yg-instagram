@@ -1,12 +1,13 @@
 # Bronnen YS63
 
-Gelezen op za 5 dec 2026 (Manon). Elke bewering in de video staat hieronder bij zijn bron.
+Gelezen op za 5 dec 2026; openingszin za 19 dec 2026 (Manon). Elke bewering in de video staat hieronder bij zijn bron.
 
 Script van de video: `teksten/shorts/YS63.cjs` · maken: `node gereedschap/short.cjs YS63` en `node gereedschap/short/pakket.cjs YS63`
 
 ## NOAA National Ocean Service, "Why is the ocean salty?" (gelezen 5 dec 2026)
 https://oceanservice.noaa.gov/facts/whysalty.html
 
+- "Rocks on land are the major source of salts dissolved in seawater." Daarom: "Most of the salt in the sea comes from rocks!" en het slot "It started out as rock!" (nagelezen za 19 dec 2026).
 - "Rainwater that falls on land is slightly acidic, so it erodes rocks." Daarom: "Rain is slightly acidic. It wears away rocks and frees tiny bits of salt."
 - "Another source of salts in the ocean is hydrothermal fluids, which come from vents in the seafloor."
 - "Some ocean salts come from underwater volcanic eruptions". Daarom: "Vents and volcanoes on the seafloor add salt too."

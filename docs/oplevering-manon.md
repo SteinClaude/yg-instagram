@@ -1,3 +1,4 @@
+KLAAR: YS63 "Why is the sea salty?" als eerste pakket in de nieuwe duo-stijl (museum als thuisbasis, reis naar de haven, opening met verrassend feit, mond 2, memoblok, inktbronbalk, vitrines, kapiteinspet en halsdoek), 43,7 s; ter keuring: stijl OK nieuwe duo-stijl en Beide OK YS63 · stand
 KLAAR: MANON-6 beantwoord ("Stil, eerst nieuwe stijl", za 19 dec 18:11): kanaal 1 stil na 26 dec; eerste pakket in de nieuwe duo-stijl gestart · stand
 KLAAR: Andries gevraagd wat nu (MANON-6: stil of doorgaan na 26 dec; laatste punten proef 2); MANON-1 vervallen (YS59–YS65 niet gekeurd, week voorbij) · stand
 KLAAR: YS64 en YS66–YS72 ingepland in YouTube Studio, kanaal 1 (Andries wisselde om ±17:00 zelf naar kanaal 1: "Gewisseld"); Studio meldt per video "Video gepland", openbaar op 19, 20, 21, 22, 23, 24, 25 en 26 december 2026 om 20:00 (YS72: na de SD-verwerking); Studio-lijst nagekeken: alle acht Gepland; uploads YS64, YS67, YS71 met kerstversiering · stand
