@@ -178,7 +178,7 @@ const INZOOM = { zoom: [1.0, 1.07], midden: [540, 840] };
 
 module.exports = {
   code: 'YS63',
-  versie: 3,
+  versie: 2,   // versie van de maker (short.cjs), niet van het script; dit is scriptversie 3
   mond: 2,   // de mond volgt de stem (proef 2, Andries wo 16 dec 2026)
   vorm: 3,
   lus: 0.5,
