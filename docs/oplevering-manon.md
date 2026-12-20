@@ -1,3 +1,4 @@
+KLAAR: scripts YS78–YS83 (5–10 jan) in de nieuwe uitleg, YS78 ingepakt, bijschriften; renders YS79–YS83 lopen; Studio-inplannen wacht op kanaal 1 in Chrome · stand
 KLAAR: YS77 (knopen) af in de nieuwe uitleg, ter keuring (pakket en bijschrift); voorraad YS78–YS83 in de maak · stand
 KLAAR: proef YS77 versie 2 (rijkere tekeningen, duo in de verhaalscènes, meer beweging) ter beoordeling; niets ingepland · stand
 KLAAR: proef nieuwe uitleg YS77 (knopen): duo in het museum, zoom het schilderij in, schermvullende getekende verhaalscènes met beweging, terug naar het museum; ter beoordeling, niets ingepland · stand
