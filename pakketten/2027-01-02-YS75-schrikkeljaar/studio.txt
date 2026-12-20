@@ -1,5 +1,5 @@
 STUDIO.TXT — YS75 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS75" van Andries.
+Status: pakket OK en bijschrift OK ("Beide OK alle zeven", Andries zo 20 dec 2026 ±09:48, sessie). Instagram: via de automaat za 2 jan 20:00. YouTube: inplannen in Studio (17:00–17:45).
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 30 fps, H.264, 53,1 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
