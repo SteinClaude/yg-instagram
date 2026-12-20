@@ -19,7 +19,7 @@ const brief = (x, y, s = 1, r = 0, zegel = 0) => `<g transform="translate(${f1(x
   + `<path d="M -60 30 L 30 30 M -60 48 L 10 48" stroke="#8A7A5A" stroke-width="6" stroke-linecap="round"/>`
   + (zegel > 0 ? `<g transform="translate(70 -36) scale(${(0.3 * Math.min(1, zegel)).toFixed(3)})">${pennyBlack(0, 0, 1)}</g>` : '') + '</g>';
 const munt = (x, y, s = 1, kleur = '#C98A3A') => `<g transform="translate(${f1(x)} ${f1(y)}) scale(${s})">` + cel(ellD(0, 0, 40, 40), 0, 0, kleur, '#9A6A2A', 8)
-  + `<circle cx="0" cy="0" r="27" fill="none" stroke="#9A6A2A" stroke-width="5"/><text x="0" y="12" text-anchor="middle" font-family="Archivo Black, Inter" font-size="34" fill="#6E4A1A">d</text>` + glans('M -24 -14 Q -16 -26 -4 -30', 6, 0.6) + '</g>';
+  + `<circle cx="0" cy="0" r="27" fill="none" stroke="#9A6A2A" stroke-width="5"/><text x="0" y="12" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="34" fill="#6E4A1A">d</text>` + glans('M -24 -14 Q -16 -26 -4 -30', 6, 0.6) + '</g>';
 // Penny Black: zwart zegeltje met tandjes en een eenvoudig profiel (geen gezicht), "ONE PENNY" onderin
 const pennyBlack = (x, y, s = 1) => { let t = '';
   for (let k = -4; k <= 4; k++) t += `<circle cx="${k * 26}" cy="-130" r="10" fill="${WIT}"/><circle cx="${k * 26}" cy="130" r="10" fill="${WIT}"/>`;
@@ -93,7 +93,7 @@ const zegel = h => { const k = h.op('Penny', 1.0), q = klem((h.t - k) / 0.35);
 // 6 · drukte bij het postkantoor; brieven vliegen; twee keer zoveel
 const druk = h => { let g = kamer(h.t, { muur: '#E4D2AE', raam: [760, 560, 220, 300] });
   g += cel('M -120 1300 L 1200 1300 L 1200 1420 L -120 1420 Z', 540, 1360, HOUT, HOUTD, 12) + `<rect x="-120" y="1290" width="1320" height="24" fill="${HOUTL}" stroke="${I}" stroke-width="6"/>`;
-  g += `<rect x="140" y="560" width="420" height="120" rx="10" fill="${ROOD}" stroke="${I}" stroke-width="8"/><text x="350" y="640" text-anchor="middle" font-family="Archivo Black, Inter" font-size="62" fill="${WIT}">POST</text>`;
+  g += `<rect x="140" y="560" width="420" height="120" rx="10" fill="${ROOD}" stroke="${I}" stroke-width="8"/><text x="350" y="640" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="62" fill="${WIT}">POST</text>`;
   for (let k = 0; k < 9; k++) { const u = ((h.t * 0.6 + k / 9) % 1), x = 100 + ((k * 211) % 900), y = 1260 - 520 * u; g += brief(x + Math.sin(u * 6 + k) * 30, y, 0.5, Math.sin(h.t * 3 + k) * 20, 1); }
   [[150, '#7A5CC9', true], [330, '#3F7A4E', false], [510, '#2D2D36', false]].forEach(([x, k, j], i) => { g += mens(x + Math.sin(h.t * 2 + i) * 6, 1700, 0.95, { t: h.t + i, hoofd: i === 2 ? 'hogehoed' : 'geen', romp: k, rompD: '#00000044', jurk: j, armL: 20, armR: 60, inHand: brief(30, 0, 0.35, 0, 1), kijk: 1 }); });
   return g + bord(800, 800, '×2', 'BY 1841', klem((h.t - h.op('twice', 0.8)) / 0.3), { g: 130 }); };

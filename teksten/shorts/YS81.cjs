@@ -43,7 +43,7 @@ const klok24 = (x, y, r, q, t) => { let g = `<g transform="translate(${x} ${y})"
   return g + '</g>'; };
 
 // ---------------------------------------------------------------- museumscènes
-const bordje = h => `<rect x="140" y="670" width="800" height="330" fill="#F3E3C0"/>` + `<g transform="translate(0 0)">${paal(360, 940, 0.3 + 0.4 * ((h.t * 0.3) % 1), 0.9)}</g>` + `<circle cx="760" cy="760" r="44" fill="#FFF4C8" stroke="#F2C230" stroke-width="6"/>` + `<text x="660" y="950" font-family="Archivo Black, Inter" font-size="90" fill="${I}">24</text>`;
+const bordje = h => `<rect x="140" y="670" width="800" height="330" fill="#F3E3C0"/>` + `<g transform="translate(0 0)">${paal(360, 940, 0.3 + 0.4 * ((h.t * 0.3) % 1), 0.9)}</g>` + `<circle cx="760" cy="760" r="44" fill="#FFF4C8" stroke="#F2C230" stroke-width="6"/>` + `<text x="660" y="950" font-family="Archivo Black, Inter" font-weight="900" font-size="90" fill="${I}">24</text>`;
 const haak = h => sch(540, 835, pop(h, 0, 0.3), bordje(h)) + tag(540, 720, 'SUMMER ≠ WINTER', ROOD, zicht(h, h.op('summer', 1.0), 0.2), 28);
 const slot = h => `<rect x="140" y="670" width="800" height="330" fill="#F3E3C0"/>` + klok24(540, 835, 140, 1, h.t);
 
@@ -56,7 +56,7 @@ const stok = h => { const u = klem(h.t / Math.max(1.5, h.duur));
 // 2 · de T-klok van 1500 v.Chr.: de dag in 12 delen
 const tbalk = h => { const u = klem((h.t - 0.2) / Math.max(1.6, h.duur - 0.4)), n = Math.min(12, Math.floor(klem((h.t - h.op('twelve', 1.2)) / 0.8) * 12));
   let g = woestijn(h.t) + tklok(540, 1500, u, 1.1);
-  for (let k = 0; k < n; k++) g += `<text x="${f1(540 + (-380 + k * 63 + 31) * 1.1)}" y="1420" text-anchor="middle" font-family="Archivo Black, Inter" font-size="34" fill="${ROOD}">${k + 1}</text>`;
+  for (let k = 0; k < n; k++) g += `<text x="${f1(540 + (-380 + k * 63 + 31) * 1.1)}" y="1420" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="34" fill="${ROOD}">${k + 1}</text>`;
   g += mens(900, 1860, 1.0, { t: h.t, hoofd: 'hoofddoek', romp: WIT, rompD: '#D9D6E2', huid: HUID2, armL: 20, armR: 120, kijk: -1 });
   return g + tag(540, 760, '1500 BC', I, zicht(h, h.op('1500', 0.4), 0.2), 52) + bord(540, 1000, '12', 'DAY PARTS', klem((h.t - h.op('twelve', 1.2)) / 0.3), { g: 110 }); };
 // 3 · 's nachts: geen schaduw, dus sterren tellen
@@ -64,7 +64,7 @@ const sterren = h => { const q = klem((h.t - h.op('stars', 0.6)) / 1.6);
   let g = woestijn(h.t, true);
   for (let k = 0; k < 12; k++) { const x = 140 + k * 72, y = 820 + Math.sin(k * 1.3) * 90, on = k < q * 12;
     g += `<circle cx="${x}" cy="${y}" r="${on ? 40 : 0}" fill="${GEEL}" fill-opacity="0.25"/>` + `<path d="M ${x} ${y - 22} l 7 15 l 16 2 l -12 11 l 4 16 l -15 -9 l -15 9 l 4 -16 l -12 -11 l 16 -2 Z" fill="${on ? GEEL : '#8A8AA8'}" stroke="${I}" stroke-width="4"/>`;
-    if (on) g += `<text x="${x}" y="${f1(y + 64)}" text-anchor="middle" font-family="Archivo Black, Inter" font-size="30" fill="${WIT}">${k + 1}</text>`; }
+    if (on) g += `<text x="${x}" y="${f1(y + 64)}" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="30" fill="${WIT}">${k + 1}</text>`; }
   g += mens(540, 1860, 1.05, { t: h.t, hoofd: 'hoofddoek', romp: '#3B3F78', rompD: '#2A2E5A', huid: HUID2, armL: 20, armR: 160, kijk: 1, mond: 'o' });
   return g + bord(540, 1180, '12', 'NIGHT STARS', klem((h.t - h.op('twelve', 1.6)) / 0.3), { g: 110 }); };
 // 4 · sterrentabel binnen in een kistdeksel
@@ -75,7 +75,7 @@ const tabel = h => { let g = kamer(h.t, { muur: '#C9A87A', muurD: '#B3905E', vlo
 // 5 · zomeruren lang, winteruren kort: twee balken
 const seizoen = h => { const q = h.zacht(klem((h.t - 0.3) / 1.2));
   let g = lucht(h.t, { boven: '#8CC8E8', onder: '#FBE3B4', zon: [180, 560], vogels: false }) + `<rect x="-200" y="1000" width="1480" height="1100" fill="${ZAND}"/>`;
-  const bar = (y, n, w, kl, txt) => { let s = `<text x="140" y="${y - 30}" font-family="Archivo Black, Inter" font-size="54" fill="${I}">${txt}</text>`;
+  const bar = (y, n, w, kl, txt) => { let s = `<text x="140" y="${y - 30}" font-family="Archivo Black, Inter" font-weight="900" font-size="54" fill="${I}">${txt}</text>`;
     for (let k = 0; k < n; k++) s += `<rect x="${f1(140 + k * w * q)}" y="${y}" width="${f1(Math.max(1, w * q - 6))}" height="120" rx="10" fill="${kl}" stroke="${I}" stroke-width="6"/>`; return s; };
   g += bar(1180, 12, 66, '#F2A03A', 'SUMMER HOUR') + bar(1480, 12, 44, '#7DBDE6', 'WINTER HOUR');
   return g + tag(540, 820, 'NOT THE SAME!', ROOD, zicht(h, h.op('shorter', 1.0), 0.2), 44); };
