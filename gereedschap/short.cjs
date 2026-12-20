@@ -324,7 +324,9 @@ function beeldVan(script, scene, t, abs = 0) {
   const licht = scene.nacht ? '' : `<rect width="${W}" height="${H}" fill="url(#licht)"/>`;
   if (scene.verhaal) {   // verhaalscène (Andries zo 20 dec 2026): de camera is het bord in gezoomd; het verhaal vult het scherm
     const cam = B.camera(t, scene.duur, { ...scene.camera, drift: abs });
-    return `<rect width="${W}" height="${H}" fill="${K.nacht}"/><g transform="${cam}">${inhoud}</g>${kaart(scene)}${scene.tekst ? scene.tekst({ t, duur: scene.duur, ...HULP(script, scene) }) : ''}${voortgang(script, scene, abs)}` +
+    const p = scene.duoPlek, duoV = p && script.duo ? `<g transform="translate(${p.x} ${p.y}) scale(${p.s}) translate(-540 ${-script.duo.vloer})">${figuren(script, abs)}</g>` : '';   // het duo staat zelf in het verhaal
+    const voor = scene.voor ? scene.voor({ t, duur: scene.duur, ...HULP(script, scene) }) : '';
+    return `<rect width="${W}" height="${H}" fill="${K.nacht}"/><g transform="${cam}">${inhoud}${duoV}${voor}</g>${kaart(scene)}${scene.tekst ? scene.tekst({ t, duur: scene.duur, ...HULP(script, scene) }) : ''}${voortgang(script, scene, abs)}` +
       `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY ?? 1790, scene.bronKleur)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>${merk(script)}`;
   }
   if ((script.stijl || 1) >= 3 && scene.decor) {   // stijl 3: decor, kaartje met de kop, alles in één camera
