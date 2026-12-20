@@ -1,3 +1,4 @@
+KLAAR: YS77 (knopen) af in de nieuwe uitleg, ter keuring (pakket en bijschrift); voorraad YS78–YS83 in de maak · stand
 KLAAR: proef YS77 versie 2 (rijkere tekeningen, duo in de verhaalscènes, meer beweging) ter beoordeling; niets ingepland · stand
 KLAAR: proef nieuwe uitleg YS77 (knopen): duo in het museum, zoom het schilderij in, schermvullende getekende verhaalscènes met beweging, terug naar het museum; ter beoordeling, niets ingepland · stand
 KLAAR: weekvoorraad gekeurd ("Beide OK alle zeven", zo 20 dec ±09:48) en op Instagram ingepland, elk 20:00: YS65 28 dec, YS61 29 dec, YS60 30 dec, YS73 31 dec, YS74 1 jan, YS75 2 jan, YS76 3 jan; YouTube Studio vandaag 17:00–17:45 samen met YS63 · 2b9d488
@@ -380,6 +381,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+
+- zo 20 dec 2026 ±12:45 (sessie, knop) op proef YS77 versie 2: "Goed, maak af". De nieuwe uitleg (zoom het bord in, schermvullende verhaalscènes met het duo erin) wordt de opbouw voor de nieuwe voorraad; YS77 afgemaakt, YS78–YS83 volgen.
 
 - zo 20 dec 2026 ±11:35 (sessie, knoppen) op de proef YS77: "Nog aanpassen"; op mijn vraag wat: "Rijkere tekeningen,Duo in de verhaalscènes,Meer beweging". Uitvoering: proef versie 2.
 

@@ -1,0 +1,47 @@
+STUDIO.TXT — YS77 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS77" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 45,2 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, 1549kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (36/100 tekens):
+Why do ships measure speed in knots?
+
+Beschrijving:
+Sailors once measured a ship's speed with a rope full of knots. From the stern, a wooden "chip" was dropped into the sea, tied to a line on a spool. As the ship sailed on, the line ran out. Knots were tied along it at even distances. The officer of the watch timed it with a sandglass, maybe 30 seconds, and shouted "Belay!". Then the sailors counted how many knots had run out: that was the speed in knots. A knot is one nautical mile per hour. Ships use instruments now, but the name stuck.
+
+What the sources say:
+- The chip log is "a wooden, weighted, triangular drag device" known as the "ship" or "chip", dropped "into the sea from the stern of the ship." (Royal Museums Greenwich)
+- "The line is divided by evenly spaced knots which act as markers." (Royal Museums Greenwich)
+- "The officer of the watch, with sandglass in hand, times the log... and shouts 'Belay!' at a specified interval (it might be 30 seconds)." (Royal Museums Greenwich)
+- "A knot is a unit of speed, equal to exactly one nautical mile (nm) per hour." (Royal Museums Greenwich)
+- A sailor "counted the knots as they passed between his fingers" while another watched "the 30-second glass". (MIT School of Engineering)
+
+Sources:
+Royal Museums Greenwich, John Prescott, "Knots: measuring speed at sea": https://www.rmg.co.uk/stories/maritime-history/knots-measuring-speed-sea
+MIT School of Engineering, Ask an Engineer, Sarah Jensen, "Why is speed at sea measured in knots?" (September 17, 2012): https://engineering.mit.edu/ask-an-engineer/why-is-speed-at-sea-measured-in-knots
+
+#Shorts #sailing #ships #history
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+knots, knot, ship speed, chip log, sailors, sandglass, nautical mile, sailing, history, why things are the way they are, everyday history, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: maandag 4 januari 2027, 20:00 (Amsterdam)
