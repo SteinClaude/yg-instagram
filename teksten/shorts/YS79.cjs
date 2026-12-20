@@ -61,7 +61,7 @@ const knippen = h => { const k = Math.floor(h.t / 0.6), u = (h.t % 0.6) / 0.6, o
 // 2 · beetje bij beetje groeit de hoop zilver
 const stapel = h => { const n = Math.floor(8 + h.t * 26);
   let g = kamer(h.t, { muur: '#5A4A3E', muurD: '#4A3C32', vloer: '#4A3A2A', raam: null }) + `<rect x="-200" y="-200" width="1480" height="2400" fill="#0A0A1A" fill-opacity="0.35"/>` + tafel(540, 1420, 760, { kleed: null }) + kaars(200, 1414, h.t, 1.1);
-  g += hoop(560, 1400, Math.min(120, n));
+  g += `<g transform="translate(560 1400) scale(2.6) translate(-560 -1400)">${hoop(560, 1400, Math.min(120, n))}</g>`;
   for (let i = 0; i < 3; i++) { const q = ((h.t * 0.8 + i / 3) % 1); g += `<path d="M ${f1(500 + i * 50)} ${f1(900 + 480 * q)} q 14 -10 28 0" fill="none" stroke="${ZILVER}" stroke-width="8" stroke-linecap="round" opacity="${(1 - q * 0.3).toFixed(2)}"/>`; }
   return g + glinster(700, 1200, 34, (h.t % 1.2) / 1.2) + glinster(440, 1260, 26, ((h.t + 0.5) % 1.2) / 1.2); };
 // 3 · 1662: de schroefpers in de munt slaat nieuwe munten

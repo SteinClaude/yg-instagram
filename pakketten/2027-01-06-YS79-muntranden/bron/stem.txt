@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] People used to shave the silver off their coins!
+2. [vraag, Laura] Shave a coin? Why would anyone do that?
+3. [antwoord, Liam] Coins were made of real silver. So crooks clipped tiny bits off the edges.
+4. [antwoord, Liam] Bit by bit, a pile of silver grew.
+5. [antwoord, Liam] So from 1662, the Mint made coins with a big new machine.
+6. [antwoord, Liam] It gave every coin a neat, ridged edge. Clip one, and everyone could see!
+7. [vraag, Laura] And some edges had words on them?
+8. [antwoord, Liam] Yes! Decus et tutamen. That means: an ornament and a safeguard.
+9. [antwoord, Liam] In 1696, Isaac Newton joined the Mint. He went after clippers, and questioned criminals himself!
+10. [vraag, Laura] And the coins in my pocket?
+11. [antwoord, Liam] Many still have those ridges. A little safeguard, from the days of silver clippers!
