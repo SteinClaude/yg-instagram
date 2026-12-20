@@ -1,3 +1,4 @@
+KLAAR: proef nieuwe uitleg YS77 (knopen): duo in het museum, zoom het schilderij in, schermvullende getekende verhaalscènes met beweging, terug naar het museum; ter beoordeling, niets ingepland · stand
 KLAAR: weekvoorraad gekeurd ("Beide OK alle zeven", zo 20 dec ±09:48) en op Instagram ingepland, elk 20:00: YS65 28 dec, YS61 29 dec, YS60 30 dec, YS73 31 dec, YS74 1 jan, YS75 2 jan, YS76 3 jan; YouTube Studio vandaag 17:00–17:45 samen met YS63 · 2b9d488
 KLAAR: weekvoorraad 28 dec – 3 jan klaar ter keuring in de nieuwe duo-stijl: YS65 (ma 28), YS61 (di 29), YS60 (wo 30), YS73 (do 31), YS74 (vr 1 jan), YS75 (za 2 jan), YS76 (zo 3 jan), elk 20:00; video, studio.txt, bronnen, reel, bijschriften en kaarten; vraagt "Beide OK <code>" per code; niets ingepland · stand
 KLAAR: weekvoorraad 28 dec – 3 jan, scripts in de nieuwe duo-stijl (YS65, YS61, YS60 omgezet; nieuw YS73–YS76 met bronnen), 12 outfits; renders lopen · 57c7518
@@ -378,6 +379,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+
+- zo 20 dec 2026 ±10:05 (sessie): "meer vooraad maken maar dan de uitleg over t onderwerp doen zo als de uitleg als met de rechecheurs". Op mijn vraag hoe (zelf getekend of Flow-clips): "ik wil de zelfde style als de recheceurs, dus peertje en vraag teken beginnen en dan in zoomen op het bord er achter dan de getekende secnes ook bewegende dingen". Uitvoering: eerst een proef (YS77), daarna de voorraad.
 
 - zo 20 dec 2026 ±09:48 (sessie, knop): "Beide OK alle zeven". Pakket OK en bijschrift OK voor YS65, YS61, YS60, YS73, YS74, YS75 en YS76 (gevraagd za 19 dec 21:44, met de zeven codes en video's erbij; YS65 en YS60 met gewijzigd script).
 

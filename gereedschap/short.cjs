@@ -322,6 +322,11 @@ function beeldVan(script, scene, t, abs = 0) {
     return `${kader2(script)}<g transform="${cam}">${achter}</g>${verloop2()}<g transform="${cam}">${inhoud}</g>` +
     `${kop2(script)}${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, true)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>`; }
   const licht = scene.nacht ? '' : `<rect width="${W}" height="${H}" fill="url(#licht)"/>`;
+  if (scene.verhaal) {   // verhaalscène (Andries zo 20 dec 2026): de camera is het bord in gezoomd; het verhaal vult het scherm
+    const cam = B.camera(t, scene.duur, { ...scene.camera, drift: abs });
+    return `<rect width="${W}" height="${H}" fill="${K.nacht}"/><g transform="${cam}">${inhoud}</g>${kaart(scene)}${scene.tekst ? scene.tekst({ t, duur: scene.duur, ...HULP(script, scene) }) : ''}${voortgang(script, scene, abs)}` +
+      `${bronRegel(scene.bron, t, scene.bronStart ?? 0.6, scene.nacht, script.stijl, scene.bronY ?? 1790, scene.bronKleur)}<rect width="${W}" height="${H}" fill="url(#vignet)"/>${merk(script)}`;
+  }
   if ((script.stijl || 1) >= 3 && scene.decor) {   // stijl 3: decor, kaartje met de kop, alles in één camera
     const cam = B.camera(t, scene.duur, { ...scene.camera, drift: abs }), d = script.duo && script.duo[scene.wie];
     const zoom = scene.shot === 'dichtbij' && d ? ` transform="translate(540 1250) scale(1.75) translate(${-d.x} -1300)"` : '';
@@ -449,6 +454,25 @@ function svgVoor(script, tijd) {
     const scene = sc[i];
     if (tijd < t0 + scene.duur || i === sc.length - 1) {
       const t = tijd - t0;
+      const metFig = (sc0, tt, ab) => beeldVan(script, sc0, tt, ab) + ((script.stijl || 1) >= 3 && script.duo && !sc0.verhaal ? figuren(script, ab) : '');
+      const BORD = scene.in === 'bord' ? { x: 90, y: 621, w: 906, h: 414, cx: 543, cy: 828 } : { x: 120, y: 635, w: 840, h: 387, cx: 540, cy: 828 }, BD = scene.inDuur || 0.9;
+      if (script.versie === 2 && (scene.in === 'bord' || scene.in === 'uitbord') && i > 0 && t < BD) {
+        const naar = scene.in === 'bord', e = B.zacht(t / BD), q = naar ? e : 1 - e;   // q: 0 = museum, 1 = in het bord
+        const museum = naar ? metFig(sc[i - 1], sc[i - 1].duur - 0.001, t0 - 0.001) : metFig(scene, t, tijd);
+        const verhaal = naar ? metFig(scene, t, tijd) : metFig(sc[i - 1], sc[i - 1].duur - 0.001, t0 - 0.001);
+        const z = 1 + 2.2 * q * q, r = { x: BORD.x * (1 - q), y: BORD.y * (1 - q), w: BORD.w + (W - BORD.w) * q, h: BORD.h + (H - BORD.h) * q };
+        const venster = `<clipPath id="bordvenster"><rect x="${r.x.toFixed(1)}" y="${r.y.toFixed(1)}" width="${r.w.toFixed(1)}" height="${r.h.toFixed(1)}"/></clipPath>`;
+        const vs = (0.55 + 0.45 * q), vx = BORD.cx * (1 - q) + 540 * q, vy = BORD.cy * (1 - q) + 960 * q;
+        const lijst = `<rect x="${r.x.toFixed(1)}" y="${r.y.toFixed(1)}" width="${r.w.toFixed(1)}" height="${r.h.toFixed(1)}" fill="none" stroke="#C9A227" stroke-width="${(18 * (1 - q) + 4).toFixed(1)}" stroke-opacity="${(1 - q * q).toFixed(3)}"/>`;
+        const lijf2 = `${venster}<rect width="${W}" height="${H}" fill="${K.nacht}"/>${q > 0.8 ? '' : `<g transform="translate(${BORD.cx} ${BORD.cy}) scale(${z.toFixed(4)}) translate(${-BORD.cx} ${-BORD.cy})">${museum}</g>`}` +
+          `<g clip-path="url(#bordvenster)" opacity="${Math.min(1, q * 4).toFixed(3)}"><g transform="translate(${vx.toFixed(1)} ${vy.toFixed(1)}) scale(${vs.toFixed(4)}) translate(-540 -960)">${verhaal}</g></g>${lijst}`;
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${B.DEFS}${lijf2}</svg>`;
+      }
+      if (scene.verhaal || (i > 0 && sc[i - 1].verhaal && scene.in && t < B.OVERGANG_DUUR)) {   // verhaal ↔ verhaal: figuren per beeld
+        let l = metFig(scene, t, tijd);
+        if (script.versie === 2 && scene.in && i > 0 && t < B.OVERGANG_DUUR) l = B.overgang(scene.in, B.uit(t / B.OVERGANG_DUUR), metFig(sc[i - 1], sc[i - 1].duur - 0.001, t0 - 0.001), l, i);
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${B.DEFS}${l}</svg>`;
+      }
       let lijf = beeldVan(script, scene, t, tijd);
       if (script.versie === 2 && scene.in && i > 0 && t < B.OVERGANG_DUUR) {
         const vorige = beeldVan(script, sc[i - 1], sc[i - 1].duur - 0.001, t0 - 0.001);

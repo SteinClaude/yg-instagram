@@ -39,6 +39,10 @@ function zetOm(script, { thuis = [], kast = {}, kleding = {}, pas = {}, weg = []
     if (nuThuis) s.decor = 'museum';
     // reizen: overgang met een masker als het duo van plek wisselt
     if (i > 0 && vorigThuis !== nuThuis) s.in = 'masker';
+    // verhaalscènes (Andries zo 20 dec 2026): vanuit het museum zoomt de camera het bord in, en er weer uit
+    if (s.verhaal && i > 0 && vorigThuis) s.in = 'bord';
+    if (nuThuis && i > 0 && lijst[i - 1].verhaal) s.in = 'uitbord';
+    if (s.verhaal && i > 0 && !vorigThuis && !s.in) s.in = 'flits';
     if (nuThuis && s.shot !== 'dichtbij') {
       if (s.bron) s.bronY = 580;   // tussen het memoblok en het schilderij, vrij van de vitrines
       s.camera = { ...(s.camera || {}), zoom: s.camera && s.camera.zoom && s.camera.zoom[0] > s.camera.zoom[1] ? [1.07, 1.0] : [1.0, 1.07], midden: [540, 840] };
