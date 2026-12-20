@@ -378,6 +378,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- zo 20 dec 2026 ±09:48 (sessie, knop): "Beide OK alle zeven". Pakket OK en bijschrift OK voor YS65, YS61, YS60, YS73, YS74, YS75 en YS76 (gevraagd za 19 dec 21:44, met de zeven codes en video's erbij; YS65 en YS60 met gewijzigd script).
+
 - za 19 dec 2026 ±19:55 (sessie, knop): "Ja, weekvoorraad". Weekvoorraad in de nieuwe stijl vanaf ma 28 dec.
 
 - za 19 dec 2026 19:47 (sessie, knop): "stijl OK, Beide OK YS63". Stijl OK voor de nieuwe duo-stijl (museum als thuisbasis en reizen naar de plek, mond 2, memoblok B, bronbalk in inkt, vitrines per scène, outfit per video, betere voorwerpen); geldt voor alle volgende pakketten in deze stijl. Pakket OK en bijschrift OK voor YS63. MANON-7 gesloten.
