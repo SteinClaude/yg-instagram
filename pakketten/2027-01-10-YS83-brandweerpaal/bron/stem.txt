@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] One of the first fire poles stood in a hayloft!
+2. [vraag, Laura] Hay? In a fire station?
+3. [antwoord, Liam] Yes! Chicago, the 1870s. Engine Company 21 had three floors, and up top: hay for the horses.
+4. [antwoord, Liam] When the bell rang, everyone ran down the stairs. Too slow!
+5. [antwoord, Liam] Then firefighter George Reid slid down a pole from the hayloft. Fast!
+6. [vraag, Laura] And the captain saw that?
+7. [antwoord, Liam] He did! Captain David Kenyon wanted a permanent pole. In 1878, his chief let him cut the hole.
+8. [antwoord, Liam] It worked so well that the chief soon ordered poles for every Chicago station.
+9. [antwoord, Liam] And in 1880, the first shiny brass pole went up, in Worcester.
+10. [vraag, Laura] So it all started with hay!
+11. [antwoord, Liam] Hay, horses, and one fast slide. That is how the fire pole began!

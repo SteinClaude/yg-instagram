@@ -1,13 +1,14 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-20T20:05:00+01:00",
+  "tijd": "2026-12-20T20:33:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-05T09:58:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    "2026-12-20T20:33:00+01:00 Voorraad 5–10 jan 2027 klaar in de nieuwe uitleg, ter keuring: YS78 postzegels (di 5), YS79 muntranden (wo 6), YS80 vork (do 7), YS81 24 uur (vr 8), YS82 mijl (za 9), YS83 brandweerpaal (zo 10), elk 20:00; video, upload onder 10 MB, studio.txt, bronnen, reel, omslag, bijschriften Instagram/TikTok/Snapchat; controlestroken nagekeken (YS78, YS81, YS82 opnieuw met vette letters, YS79 met grotere stapel, YS83 met labels lager). Kaarten vragen pakket OK en bijschrift OK. Niets ingepland.",
     "2026-12-20T20:05:00+01:00 Voorraad 5–10 jan in de nieuwe uitleg: scripts YS78 postzegels, YS79 muntranden, YS80 vork, YS81 24 uur, YS82 mijl, YS83 brandweerpaal (bronnen nagelezen via hulpagent, docs/bronnen-voorraad.md; gedeelde tekenhulp teksten/shorts/verhaal-dingen.cjs); YS78 gerenderd en ingepakt; bijschriften Instagram voor alle zes. Renders YS79–YS83 lopen.",
     "2026-12-20T19:21:00+01:00 YS77 afgemaakt in de nieuwe uitleg: studio.txt, bronnen, upload, reel, omslag, bijschriften; kaart vraagt pakket OK en bijschrift OK.",
     "2026-12-20T12:35:00+01:00 Proef YS77 versie 2: rijkere tekeningen (licht en schaduw, zon, kust met vuurtoren die voorbijschuift, kielzog, zeil met naden, vlag, lantaarn, tonnen, touw, zeelui met gezicht en baard, officier in jas, matroos met zwabber), het duo staat zelf aan dek in elke verhaalscène, meer beweging (camera schuift en draait, houtje drijft weg, lopende matroos). Ter beoordeling; niets ingepland.",
@@ -153,16 +154,35 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": [
-    "Renders en pakketten YS79–YS83 (nieuwe uitleg); daarna kaarten met vraagt en de keuring bij Andries."
-  ],
+  "bezig": [],
   "volgende": [
-    "YouTube Studio: YS63 (27 dec) en YS65, YS61, YS60, YS73–YS76 (28 dec – 3 jan) inplannen zodra Andries Chrome op kanaal 1 zet (om 19:35 stond een ander kanaal open; ik wissel niet zelf).",
-    "YS77–YS83 ter keuring voorleggen (Beide OK per code).",
+    "Keuring YS77–YS83 (Beide OK per code), daarna Instagram via de automaat en YouTube Studio.",
+    "YouTube Studio: YS63 (27 dec) en YS65, YS61, YS60, YS73–YS76 (28 dec – 3 jan) inplannen zodra Chrome op kanaal 1 staat (Andries wisselt zelf).",
     "Weekanalyse zodra Eva de cijfers heeft."
   ],
   "kanNietVerder": null,
-  "vragen": [],
+  "vragen": [
+    {
+      "vraag": "Mag YS77–YS83 (4–10 jan, nieuwe uitleg) op YouTube en Instagram? Antwoord per code: Beide OK <code>.",
+      "aan": "andries",
+      "keuzes": [
+        "Beide OK alle zeven",
+        "Eerst bekijken"
+      ],
+      "advies": "Bekijk ze; daarna Beide OK per code.",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Wil je Chrome op kanaal 1 zetten, zodat ik YS63 en de week 28 dec – 3 jan in YouTube Studio kan inplannen?",
+      "aan": "andries",
+      "keuzes": [
+        "Gewisseld",
+        "Later"
+      ],
+      "advies": "Vóór 27 dec; vanavond of morgen.",
+      "blokkeert": true
+    }
+  ],
   "buitenGit": [
     "2026-12-20T19:35:00+01:00 YouTube Studio geopend in de Chrome van Andries: er stond een ander kanaal actief, niet kanaal 1; niets gewijzigd, niets geüpload. Tijdvak 17:00–17:45 gemist (sessie liep op dat moment niet in Studio).",
     "2026-12-20 ±12:45 Andries (sessie, knop) op proef YS77 versie 2: \"Goed, maak af\".",
@@ -602,11 +622,6 @@
     "eva-ronde-30nov"
   ],
   "raakt": [
-    "planning.json",
-    "youtube-studio-kanaal-1",
-    "elevenlabs-tegoed",
-    "paneel-kaarten",
-    "flow-punten (abonnement Andries)",
-    "automaat-code (alleen inplannen.cjs)"
+    "planning.json (niet aangeraakt)"
   ]
 }

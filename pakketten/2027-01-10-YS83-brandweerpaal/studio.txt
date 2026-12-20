@@ -1,0 +1,49 @@
+STUDIO.TXT — YS83 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS83" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 48,4 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, 1438kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (37/100 tekens):
+Why do firefighters slide down poles?
+
+Beschrijving:
+In the 1870s, Captain David B. Kenyon of Chicago's Engine Company No. 21, the city's first African-American engine company, worked in a three-story fire station. The top floor was the hayloft for the hay of the fire engine horses. Stairs were not particularly fast. One day firefighter George Reid slid down a pole from the hayloft to answer a call, which inspired Kenyon to create a permanent pole. In 1878 he convinced his chief to cut the hole and install it, and the chief soon ordered poles in all Chicago fire stations. In 1880 the first brass pole was installed, in Worcester. Other cities also claim early poles.
+
+What the sources say:
+- "Captain David B. Kenyon of Chicago's all-black Engine Company No. 21 worked in a three-story fire station." (Hartsdale Fire District, 2021)
+- "the top floor was the hayloft to store the winter supply of hay for the fire engines' horses" (Hartsdale Fire District)
+- Stairs and chutes were "not particularly fast in getting the firefighters down to the apparatus" (Hartsdale Fire District)
+- "Firefighter George Reid slid down the pole to respond to a call for help once"; "which inspired Kenyon to create a permanent pole" (Hartsdale Fire District)
+- "In 1878 Kenyon convinced his chief to make the necessary hole in the building and install the pole"; "the chief of the department ordered the poles to be installed in all Chicago fire stations" (Hartsdale Fire District)
+- "In 1880 the first brass pole was installed in the Worcester Fire Department" (Hartsdale Fire District)
+- Engine 21 was "Chicago's first African-American engine company" (CBS News Chicago, 2019)
+
+Sources:
+Hartsdale Fire District, "Celebrating Black History Month – Inventor of the Fire Pole" (February 4, 2021): https://www.hartsdalefire.gov/2021-02-04-celebrating-black-history-month-inventor-of-the-fire-pole
+CBS News Chicago, "History Of The Fire Pole Started With Black Chicago Firehouse In 1870s" (February 25, 2019): https://www.cbsnews.com/chicago/news/fire-pole-black-history-month-chicago-fire-department
+
+#Shorts #firefighters #history #chicago
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+fire pole, firefighters, fire station, firehouse, chicago, david kenyon, engine company 21, brass pole, history, why things are the way they are, everyday history, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: zondag 10 januari 2027, 20:00 (Amsterdam)
