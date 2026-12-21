@@ -15,7 +15,7 @@ const GRAS = '#8DBF7A', GRASD = '#74A866', AARDE = '#9A6A3E', AARDED = '#7A4E2A'
 
 // ---------------------------------------------------------------- onderdelen
 const land = (t, { weg = true } = {}) => { let g = lucht(t, { boven: '#8CC8E8', onder: '#EEF4D8' });
-  g += `<path d="M -200 1150 Q 300 1080 700 1150 Q 1000 1200 1300 1130 L 1300 2100 L -200 2100 Z" fill="${GRAS}"/><path d="M -200 1300 Q 500 1240 1300 1320 L 1300 2100 L -200 2100 Z" fill="${GRASD}"/>`;
+  g += `<path d="M -200 1150 Q 300 1080 700 1150 Q 1000 1200 1300 1130 L 1300 2100 L -200 2100 Z" fill="${GRAS}"/><path d="M -200 1300 Q 500 1240 1300 1320 L 1300 2100 L -200 2100 Z" fill="${GRASD}"/>` + V.gras(t, 1170, 1580, { zaad: 3 });
   if (weg) { g += `<path d="M -200 1700 L 1300 1600 L 1300 1760 L -200 1880 Z" fill="${STEEN}"/>`;
     for (let k = 0; k < 14; k++) { const x = -200 + k * 120; g += `<path d="M ${x} ${f1(1700 - k * 8)} L ${x} ${f1(1880 - k * 10)}" stroke="${STEEND}" stroke-width="5"/>`; }
     g += `<path d="M -200 1700 L 1300 1600 M -200 1880 L 1300 1760" stroke="${I}" stroke-width="7"/>`; }

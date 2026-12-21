@@ -8,6 +8,7 @@
 // Chicago palen kreeg ("soon"); dat Kenyon het onderhoud betaalde; dat de paal een hooibinderspaal was.
 const DS = require('./duostijl.cjs');
 const V = require('./verhaal-dingen.cjs');
+const donkerK = c => DS.donker(c, 0.7);
 const { cel, glans, I, GEEL, f1, klem, tag, band, pop, zicht, sch, ellD } = DS;
 const { lucht, nacht, kamer, mens, ballon, bord, glinster, ROOD, WIT, HOUT, HOUTD, HOUTL, HUID3 } = V;
 const HFD = 'Hartsdale Fire District', CBS = 'CBS News Chicago';
@@ -34,6 +35,10 @@ const kazerne = (t, { open = 0, messing = false, alarm = 0 } = {}) => { let g = 
   g += `<rect x="-200" y="400" width="1480" height="400" fill="#C9A06A"/>` + hooi(220, 780, 1.0, t) + hooi(560, 780, 0.8, t) + hooi(860, 780, 1.1, t);
   g += vloer(800) + `<rect x="-200" y="840" width="1480" height="420" fill="#E8DCC0"/>`;
   for (const x of [140, 420]) g += cel(`M ${x - 90} 1220 L ${x + 90} 1220 L ${x + 90} 1170 L ${x - 90} 1170 Z`, x, 1195, WIT, '#C9C6BC', 8) + `<path d="M ${x - 90} 1220 L ${x - 90} 1250 M ${x + 90} 1220 L ${x + 90} 1250" stroke="${I}" stroke-width="10"/>`;
+  for (let k = 0; k < 4; k++) g += `<path d="M ${-200 + k * 380} 400 L ${-200 + k * 380} 800" stroke="${HOUTD}" stroke-width="26"/>`;
+  for (const [hx, k] of [[640, '#2E3A5A'], [700, '#3A4A6A']]) g += `<circle cx="${hx}" cy="880" r="7" fill="${I}"/>` + cel(`M ${hx - 26} 884 L ${hx + 26} 884 L ${hx + 34} 1010 L ${hx - 34} 1010 Z`, hx, 950, k, donkerK(k), 8) + cel(`M ${hx - 34} 872 Q ${hx} 836 ${hx + 34} 872 Z`, hx, 860, ROOD, '#A8301E', 6);
+  g += `<g transform="translate(1000 1120)">` + [44, 32, 20].map(r => `<circle r="${r}" fill="none" stroke="${I}" stroke-width="16"/><circle r="${r}" fill="none" stroke="#C9A04A" stroke-width="8"/>`).join('') + `</g>`;
+  g += `<g transform="translate(560 1090) rotate(-20)"><path d="M 0 -70 L 0 70" stroke="${I}" stroke-width="16" stroke-linecap="round"/><path d="M 0 -70 L 0 70" stroke="${HOUTL}" stroke-width="8" stroke-linecap="round"/>` + cel('M 0 -70 L 40 -80 Q 50 -56 40 -36 L 0 -46 Z', 24, -58, '#C9CED6', '#8E949E', 6) + `</g>`;
   g += vloer(1260) + `<rect x="-200" y="1300" width="1480" height="800" fill="#9A8A74"/>`;
   if (open > 0) g += `<rect x="${f1(740 - 70 * open)}" y="800" width="${f1(140 * open)}" height="40" fill="${I}"/><rect x="${f1(740 - 70 * open)}" y="1260" width="${f1(140 * open)}" height="40" fill="${I}"/>`;
   if (open > 0.5) g += paal(740, 420, 1820, messing);
@@ -71,7 +76,7 @@ const reid = h => { const s = h.op('slid', 0.8), u = h.zacht(klem((h.t - s) / 0.
 const idee = h => { const q = klem((h.t - h.op('permanent', 0.6)) / 0.4);
   let g = kazerne(h.t, { open: q });
   g += brandweer(400, 1250, 0.95, h.t, { hoofd: 'pet', hoofdKleur: '#1E2638', armL: 20, armR: 150, kijk: 1, baard: '#1E1A16' });
-  g += glinster(400, 690, 40, klem((h.t - 0.2) / 0.8)) + `<circle cx="400" cy="720" r="${f1(40 * klem((h.t - 0.2) / 0.4))}" fill="#FFF4C8" stroke="${I}" stroke-width="6"/>`;
+  { const q = klem((h.t - 0.2) / 0.4); if (q > 0) g += `<g transform="translate(400 700) scale(${(0.4 + 0.6 * V.veer(q)).toFixed(3)})"><circle r="70" fill="#FFE08A" fill-opacity="0.35"/>` + cel('M -34 10 Q -46 -20 -30 -42 Q 0 -70 30 -42 Q 46 -20 34 10 Q 20 22 18 34 L -18 34 Q -20 22 -34 10 Z', 0, -10, '#FFF4C8', '#F2C230', 8) + `<rect x="-18" y="34" width="36" height="24" rx="4" fill="#B8BEC8" stroke="${I}" stroke-width="6"/><path d="M -10 0 q 10 -16 20 0" fill="none" stroke="#E8A020" stroke-width="5"/>` + [0, 1, 2, 3, 4].map(k => { const an = (-150 + k * 30) * Math.PI / 180; return `<path d="M ${f1(Math.cos(an) * 62)} ${f1(Math.sin(an) * 62 - 10)} L ${f1(Math.cos(an) * 84)} ${f1(Math.sin(an) * 84 - 10)}" stroke="${I}" stroke-width="7" stroke-linecap="round"/>`; }).join('') + '</g>'; }
   return g + tag(620, 1120, 'CAPT. DAVID B. KENYON', I, zicht(h, h.op('Kenyon', 0.4), 0.2), 36) + bord(800, 1000, '1878', 'A HOLE + A POLE', klem((h.t - h.op('1878', 1.4)) / 0.3), { g: 100 }); };
 // 5 · iedereen glijdt naar beneden; Chicago neemt het over
 const glijden = h => { let g = kazerne(h.t, { open: 1, alarm: 1 });

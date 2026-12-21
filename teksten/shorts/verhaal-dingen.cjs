@@ -3,6 +3,7 @@
 // binnenruimtes (muur, vloer, raam, lamp), tafels en kleine dingen. Alles in de inktstijl van het duo (cel, glans).
 'use strict';
 const { cel, glans, I, GEEL, f1, klem, band, ellD, tag } = require('./duostijl.cjs');
+const donker = (c, f = 0.72) => '#' + [1, 3, 5].map(i => Math.round(parseInt(c.slice(i, i + 2), 16) * f).toString(16).padStart(2, '0')).join('');
 const W = 1080, H = 1920;
 const ROOD = '#D9432B', BLAUW = '#4E8FB8', WIT = '#FFFDF7', HOUT = '#9A6A3E', HOUTD = '#6E4627', HOUTL = '#C28C55', ZON = '#FFE08A';
 const HUID = ['#F2C29B', '#D99C72'], HUID2 = ['#C68A5E', '#A06A42'], HUID3 = ['#8D5A3B', '#6E4329'];
@@ -29,18 +30,43 @@ const nacht = (t, { boven = '#141B3A', onder = '#3B3F78', maan = [820, 640] } = 
   if (maan) g += `<circle cx="${maan[0]}" cy="${maan[1]}" r="130" fill="#FFF4C8" fill-opacity="0.12"/><circle cx="${maan[0]}" cy="${maan[1]}" r="58" fill="#FFF4C8" stroke="#E8D79A" stroke-width="6"/>`;
   return g; };
 // binnenmuur met lambrisering, vloer met planken en een raam met lichtbundel
-const kamer = (t, { muur = '#E9D8B8', muurD = '#D6C29C', vloer = HOUT, vloerY = 1560, raam = [180, 620, 240, 340], lucht: buiten = '#9CCDEA' } = {}) => {
+const kamer = (t, { muur = '#E9D8B8', muurD = '#D6C29C', vloer = HOUT, vloerY = 1560, raam = [180, 620, 240, 340], lucht: buiten = '#9CCDEA', deco = true } = {}) => {
   let g = `<rect x="-200" y="-200" width="${W + 400}" height="${vloerY + 200}" fill="${muur}"/>`;
+  for (let r = 0; r < 16; r++) for (let c = 0; c < 10; c++) g += `<path d="M ${c * 120 + (r % 2) * 60} ${400 + r * 70} l 8 -10 l 8 10 l -8 10 Z" fill="${muurD}" fill-opacity="0.55"/>`;
   for (let x = -40; x < W + 80; x += 120) g += `<path d="M ${x} 380 L ${x} ${vloerY - 220}" stroke="${muurD}" stroke-width="5" stroke-opacity="0.5"/>`;
   g += `<rect x="-200" y="${vloerY - 220}" width="${W + 400}" height="220" fill="${muurD}"/><path d="M -200 ${vloerY - 220} L ${W + 200} ${vloerY - 220}" stroke="${I}" stroke-width="8"/>`;
   for (let x = -20; x < W + 80; x += 180) g += `<rect x="${x + 20}" y="${vloerY - 190}" width="140" height="150" rx="6" fill="none" stroke="${I}" stroke-width="4" stroke-opacity="0.3"/>`;
   if (raam) { const [rx, ry, rw, rh] = raam;
     g += `<path d="M ${rx} ${ry} L ${rx + rw} ${ry} L ${rx + rw + 260} ${vloerY + 200} L ${rx + 60} ${vloerY + 200} Z" fill="#FFF4C8" fill-opacity="0.22"/>`;
     g += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" fill="${buiten}" stroke="${I}" stroke-width="10"/><path d="M ${rx + rw / 2} ${ry} L ${rx + rw / 2} ${ry + rh} M ${rx} ${ry + rh / 2} L ${rx + rw} ${ry + rh / 2}" stroke="${HOUTD}" stroke-width="12"/>`
-      + `<rect x="${rx - 16}" y="${ry + rh}" width="${rw + 32}" height="20" fill="${HOUTL}" stroke="${I}" stroke-width="6"/>` + glans(`M ${rx + 24} ${ry + 30} L ${rx + 60} ${ry + 70}`, 8, 0.7); }
+      + `<rect x="${rx - 16}" y="${ry + rh}" width="${rw + 32}" height="20" fill="${HOUTL}" stroke="${I}" stroke-width="6"/>` + glans(`M ${rx + 24} ${ry + 30} L ${rx + 60} ${ry + 70}`, 8, 0.7);
+    // gordijnen en stofjes in de lichtbundel
+    g += cel(`M ${rx - 40} ${ry - 30} L ${rx + 14} ${ry - 30} Q ${rx + 4} ${ry + rh / 2} ${rx + 20 + Math.sin(t * 1.3) * 4} ${ry + rh + 30} L ${rx - 40} ${ry + rh + 30} Z`, rx - 14, ry + rh / 2, '#B8564A', '#8E3E34', 8)
+      + cel(`M ${rx + rw + 40} ${ry - 30} L ${rx + rw - 14} ${ry - 30} Q ${rx + rw - 4} ${ry + rh / 2} ${rx + rw - 20 + Math.sin(t * 1.3 + 1) * 4} ${ry + rh + 30} L ${rx + rw + 40} ${ry + rh + 30} Z`, rx + rw + 14, ry + rh / 2, '#B8564A', '#8E3E34', 8)
+      + `<path d="M ${rx - 60} ${ry - 34} L ${rx + rw + 60} ${ry - 34}" stroke="${I}" stroke-width="14" stroke-linecap="round"/><path d="M ${rx - 60} ${ry - 34} L ${rx + rw + 60} ${ry - 34}" stroke="${HOUTL}" stroke-width="6" stroke-linecap="round"/>`;
+    for (let k = 0; k < 14; k++) { const u = ((t * 0.08 + k * 0.071) % 1), px = rx + 30 + ((k * 97) % (rw + 160)) + u * 120, py = ry + rh + 40 + ((k * 173) % 600) - u * 160;
+      g += `<circle cx="${f1(px)}" cy="${f1(py)}" r="${k % 3 + 2}" fill="#FFF8DC" fill-opacity="${(0.35 + 0.35 * Math.sin(t * 2 + k)).toFixed(2)}"/>`; } }
+  if (deco) { const dx = raam && raam[0] < 540 ? 820 : 250;
+    // schilderijtje met landschap
+    g += `<g transform="translate(${dx} 640) rotate(${f1(Math.sin(t * 0.7) * 0.6)})"><path d="M -30 -110 L 0 -150 L 30 -110" fill="none" stroke="${I}" stroke-width="4"/><circle cx="0" cy="-150" r="6" fill="${GEEL}" stroke="${I}" stroke-width="3"/>`
+      + cel('M -110 -100 L 110 -100 L 110 70 L -110 70 Z', 0, -15, '#C9A04A', '#9A7A2E', 10) + `<rect x="-88" y="-80" width="176" height="130" fill="#9CCDEA"/><path d="M -88 10 Q -30 -40 20 0 Q 60 -30 88 -6 L 88 50 L -88 50 Z" fill="#7AAE68"/><path d="M -88 30 Q 0 0 88 30 L 88 50 L -88 50 Z" fill="#5E9454"/><circle cx="50" cy="-50" r="14" fill="#FFE08A"/>`
+      + `<rect x="-88" y="-80" width="176" height="130" fill="none" stroke="${I}" stroke-width="5"/></g>`;
+    // plank met boeken, pot en plantje
+    g += `<g transform="translate(${dx} 930)">` + cel('M -140 0 L 140 0 L 140 22 L -140 22 Z', 0, 11, HOUTL, HOUTD, 8) + `<path d="M -110 22 L -100 60 M 110 22 L 100 60" stroke="${I}" stroke-width="10" stroke-linecap="round"/>`
+      + [['#7A2E22', -120, 96], ['#2E4A7A', -92, 110], ['#3F7A4E', -66, 88], ['#C9A04A', -42, 100]].map(([k, bx, h]) => cel(`M ${bx} 0 L ${bx + 24} 0 L ${bx + 24} ${-h} L ${bx} ${-h} Z`, bx + 12, -h / 2, k, donker(k, 0.7), 6) + `<path d="M ${bx + 4} ${-h + 14} L ${bx + 20} ${-h + 14}" stroke="${GEEL}" stroke-width="4"/>`).join('')
+      + cel('M 0 0 Q -10 -50 10 -60 L 50 -60 Q 70 -50 60 0 Z', 30, -30, '#D9E4E8', '#A9BAC2', 8) + `<path d="M 6 -60 L 54 -60" stroke="${I}" stroke-width="10"/>` + glans('M 14 -44 L 14 -14', 5, 0.7)
+      + cel('M 84 0 L 124 0 L 118 -40 L 90 -40 Z', 104, -20, '#C96A4E', '#9A4A34', 6)
+      + [[-24, -80], [0, -96], [24, -78], [-10, -70], [12, -66]].map(([lx, ly], i) => `<path d="M 104 -40 Q ${104 + lx * 0.4} ${ly * 0.6} ${104 + lx + Math.sin(t * 1.6 + i) * 3} ${ly}" fill="none" stroke="#3F7A4E" stroke-width="7" stroke-linecap="round"/><ellipse cx="${f1(104 + lx + Math.sin(t * 1.6 + i) * 3)}" cy="${ly}" rx="10" ry="6" fill="#5E9454" stroke="${I}" stroke-width="3"/>`).join('') + '</g>'; }
   g += `<rect x="-200" y="${vloerY}" width="${W + 400}" height="${H - vloerY + 200}" fill="${vloer}"/>`;
   for (let k = 0; k < 6; k++) { const yy = vloerY + 20 + k * k * 14; g += `<path d="M -200 ${yy} L ${W + 200} ${yy}" stroke="${HOUTD}" stroke-width="${3 + k}" stroke-opacity="0.6"/>`; }
   return g + `<path d="M -200 ${vloerY} L ${W + 200} ${vloerY}" stroke="${I}" stroke-width="8"/>`; };
+// graspollen en bloemetjes die wiegen, op een strook van y0 tot y1
+const gras = (t, y0, y1, { n = 26, kleur = '#5E9454', bloem = true, zaad = 7 } = {}) => { let g = '';
+  for (let k = 0; k < n; k++) { const x = ((k * 263 + zaad * 97) % 1280) - 100, y = y0 + ((k * 131 + zaad * 31) % Math.max(1, y1 - y0)), w = Math.sin(t * 1.8 + k) * 6, sc = 0.7 + (y - y0) / Math.max(1, y1 - y0) * 0.6;
+    g += `<g transform="translate(${x} ${y}) scale(${sc.toFixed(2)})">` + [-14, -4, 6, 16].map((dx, i) => `<path d="M ${dx * 0.5} 0 Q ${dx} -20 ${f1(dx * 1.4 + w)} ${-34 - (i % 2) * 10}" fill="none" stroke="${I}" stroke-width="9" stroke-linecap="round"/><path d="M ${dx * 0.5} 0 Q ${dx} -20 ${f1(dx * 1.4 + w)} ${-34 - (i % 2) * 10}" fill="none" stroke="${kleur}" stroke-width="4" stroke-linecap="round"/>`).join('');
+    if (bloem && k % 3 === 0) { const kl = ['#F2F2F2', '#F2C230', '#E87A9A', '#9A7AD9'][k % 4]; g += `<g transform="translate(${f1(18 + w)} -52)">` + [0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-9" rx="6" ry="9" fill="${kl}" stroke="${I}" stroke-width="2.5" transform="rotate(${a})"/>`).join('') + `<circle r="5" fill="${GEEL}" stroke="${I}" stroke-width="2.5"/></g>`; }
+    g += '</g>'; }
+  return g; };
 // een tafel met kleed (bovenblad op y)
 const tafel = (x, y, w, { kleed = '#F7F2E6', rand = '#C9A0A0' } = {}) => cel(`M ${x - w / 2} ${y} L ${x + w / 2} ${y} L ${x + w / 2 + 20} ${y + 40} L ${x - w / 2 - 20} ${y + 40} Z`, x, y + 20, HOUTL, HOUTD, 10)
   + `<path d="M ${x - w / 2 + 30} ${y + 40} L ${x - w / 2 + 40} ${y + 260} M ${x + w / 2 - 30} ${y + 40} L ${x + w / 2 - 40} ${y + 260}" stroke="${I}" stroke-width="26" stroke-linecap="round"/><path d="M ${x - w / 2 + 30} ${y + 40} L ${x - w / 2 + 40} ${y + 256} M ${x + w / 2 - 30} ${y + 40} L ${x + w / 2 - 40} ${y + 256}" stroke="${HOUT}" stroke-width="14" stroke-linecap="round"/>`
@@ -55,35 +81,87 @@ const kaars = (x, y, t, s = 1) => { const f = 1 + Math.sin(t * 13) * 0.08 + Math
 // | 'hoofddoek' (Egyptisch) | 'kroon' | 'hogehoed' | 'brandweer' | 'muts' | 'pruik' | 'geen'; haar, baard, huid, lopen 0..1
 const mens = (x, y, s, o = {}) => {
   const { armL = 10, armR = -10, t = 0, kijk = 1, mond = 'lach', lopen = 0, baard = false, hoofd = 'pet', huid = HUID, haar = '#6B4226', hoofdKleur = '#24304A',
-    romp = WIT, rompD = '#D9D6E2', been = '#2D4A7A', streep = null, jurk = false, knopen = false, kraag = false, cape = null, mouw = null, inHand = null } = o;
-  const ademen = Math.sin(t * 3 + x) * 3, zw = Math.sin(t * 7) * 22 * lopen, hop = Math.abs(Math.sin(t * 7)) * 8 * lopen;
-  const arm = (sx, a, kant) => { const r = (a + (kant < 0 ? zw : -zw) * 0.6) * Math.PI / 180, ex = sx + Math.sin(r) * 120 * kant, ey = -250 + Math.cos(r) * 120;
-    return band(`M ${sx} -250 L ${f1(ex)} ${f1(ey)}`, 36, I) + band(`M ${sx} -250 L ${f1(ex)} ${f1(ey)}`, 24, mouw || romp) + `<circle cx="${f1(ex)}" cy="${f1(ey)}" r="20" fill="${huid[0]}" stroke="${I}" stroke-width="6"/>`
-      + (inHand && kant > 0 ? `<g transform="translate(${f1(ex)} ${f1(ey)})">${inHand}</g>` : ''); };
-  let g = `<g transform="translate(${f1(x)} ${f1(y - hop)}) scale(${s})"><ellipse cx="0" cy="${f1(4 + hop)}" rx="96" ry="18" fill="${I}" fill-opacity="0.22"/>`;
-  if (cape) g += cel(`M -70 ${-270 + ademen} Q -120 -100 -96 -20 L 96 -20 Q 120 -100 70 ${-270 + ademen} Z`, 0, -140, cape, '#00000033', 10);
-  const beenS = (bx, a) => { const r = a * Math.PI / 180, ex = bx + Math.sin(r) * 150, ey = -150 + Math.cos(r) * 150;
-    return band(`M ${bx} -150 L ${f1(ex)} ${f1(ey)}`, 38, I) + band(`M ${bx} -150 L ${f1(ex)} ${f1(ey)}`, 26, been) + cel(`M ${f1(ex - 22)} ${f1(ey - 8)} L ${f1(ex + 24)} ${f1(ey - 8)} L ${f1(ex + 28)} ${f1(ey + 8)} L ${f1(ex - 22)} ${f1(ey + 8)} Z`, ex, ey, '#3A2A1E', '#2A1E14', 8); };
-  if (!jurk) g += beenS(-28, -6 + zw) + beenS(28, 6 - zw);
-  else g += beenS(-24, -3 + zw * 0.4) + beenS(24, 3 - zw * 0.4) + cel(`M -60 ${-160 + ademen} L 60 ${-160 + ademen} L 96 -16 Q 0 4 -96 -16 Z`, 0, -90, romp, rompD, 12);
-  const rp = `M -64 ${-140 + ademen} Q -74 ${-272 + ademen} 0 ${-282 + ademen} Q 74 ${-272 + ademen} 64 ${-140 + ademen} Z`;
-  g += cel(rp, 0, -210, romp, rompD, 12);
-  if (streep) for (let k = 0; k < 4; k++) g += `<path d="M -66 ${-250 + k * 30 + ademen} L 66 ${-250 + k * 30 + ademen}" stroke="${streep}" stroke-width="11"/>`;
-  if (knopen) g += [0, 1, 2].map(k => `<circle cx="0" cy="${-240 + k * 34 + ademen}" r="7" fill="${GEEL}" stroke="${I}" stroke-width="3"/>`).join('');
-  if (kraag) g += `<path d="M -36 ${-280 + ademen} Q 0 ${-246 + ademen} 36 ${-280 + ademen} Q 0 ${-262 + ademen} -36 ${-280 + ademen} Z" fill="${WIT}" stroke="${I}" stroke-width="5"/>`;
-  g += `<path d="M -40 ${-150 + ademen} Q 0 ${-166 + ademen} 40 ${-150 + ademen}" fill="none" stroke="#000000" stroke-opacity="0.15" stroke-width="18"/>`;
-  g += arm(-58, armL, -1) + arm(58, armR, 1);
-  const hy = -342 + ademen;
-  g += cel(ellD(0, hy, 66, 68), 0, hy, huid[0], huid[1], 12) + `<ellipse cx="-66" cy="${hy + 4}" rx="14" ry="20" fill="${huid[0]}" stroke="${I}" stroke-width="6"/><ellipse cx="66" cy="${hy + 4}" rx="14" ry="20" fill="${huid[0]}" stroke="${I}" stroke-width="6"/>`;
-  if (haar && hoofd !== 'hoofddoek' && hoofd !== 'pruik') g += `<path d="M -58 ${hy - 30} Q -40 ${hy - 52} -20 ${hy - 40} Q 0 ${hy - 56} 24 ${hy - 40} Q 44 ${hy - 52} 60 ${hy - 28}" fill="${haar}" stroke="${I}" stroke-width="5"/>`;
-  g += `<path d="M ${-34 + kijk * 6} ${hy - 24} l 22 -4 M ${12 + kijk * 6} ${hy - 28} l 22 4" stroke="${I}" stroke-width="6" stroke-linecap="round"/>`;
-  g += `<circle cx="${-22 + kijk * 8}" cy="${hy - 6}" r="8" fill="${I}"/><circle cx="${22 + kijk * 8}" cy="${hy - 6}" r="8" fill="${I}"/><circle cx="${-19 + kijk * 8}" cy="${hy - 9}" r="3" fill="#FFFFFF"/><circle cx="${25 + kijk * 8}" cy="${hy - 9}" r="3" fill="#FFFFFF"/>`;
-  g += `<path d="M ${kijk * 6} ${hy - 2} q 10 14 -2 18" fill="none" stroke="${huid[1]}" stroke-width="6" stroke-linecap="round"/>`;
-  g += `<circle cx="-42" cy="${hy + 18}" r="12" fill="#E88A7A" fill-opacity="0.5"/><circle cx="42" cy="${hy + 18}" r="12" fill="#E88A7A" fill-opacity="0.5"/>`;
-  if (baard) g += cel(`M -58 ${hy + 6} Q -50 ${hy + 76} 0 ${hy + 82} Q 50 ${hy + 76} 58 ${hy + 6} Q 30 ${hy + 34} 0 ${hy + 30} Q -30 ${hy + 34} -58 ${hy + 6} Z`, 0, hy + 44, baard === true ? '#8A5A34' : baard, '#00000033', 8);
-  g += mond === 'roep' ? `<ellipse cx="${kijk * 6}" cy="${hy + 34}" rx="18" ry="22" fill="${I}"/><ellipse cx="${kijk * 6}" cy="${hy + 42}" rx="10" ry="8" fill="${ROOD}"/>`
-    : mond === 'o' ? `<ellipse cx="${kijk * 6}" cy="${hy + 34}" rx="11" ry="14" fill="${I}"/>`
-    : `<path d="M -18 ${hy + 30} Q ${kijk * 4} ${hy + 48} 18 ${hy + 30}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/>`;
+    romp = WIT, rompD = null, been = '#2D4A7A', streep = null, jurk = false, knopen = false, kraag = false, cape = null, mouw = null, inHand = null,
+    haarStijl = 'kort', riem = !jurk, schort = null, buigL = null, buigR = null, praat = false, schoen = '#3A2A1E' } = o;
+  const fase = x * 0.013 + y * 0.007, ademen = Math.sin(t * 3 + fase) * 3, stap = t * 7 + fase;
+  const zw = Math.sin(stap) * 24 * lopen, hop = Math.abs(Math.sin(stap)) * 9 * lopen, kant = kijk >= 0 ? 1 : -1;
+  const rD = rompD || donker(romp, 0.8), mw = mouw || romp, mD = donker(mw, 0.8);
+  const knik = Math.sin(t * 2.1 + fase) * 2.5 + (mond === 'roep' ? Math.sin(t * 9) * 2 : 0);
+  // arm met elleboog: bovenarm 68, onderarm 64; a = hoek vanaf omlaag (graden), buig = extra hoek in de elleboog
+  const arm = (sx, a, kant2, buig) => { const aa = a + (kant2 < 0 ? zw : -zw) * 0.7, b = buig ?? (aa > 60 ? 26 : 12 + Math.sin(t * 2 + sx) * 4);
+    const r1 = aa * Math.PI / 180, r2 = (aa + b) * Math.PI / 180, sy = -252 + ademen;
+    const ex = sx + Math.sin(r1) * 68 * kant2, ey = sy + Math.cos(r1) * 68, hx = ex + Math.sin(r2) * 62 * kant2, hy2 = ey + Math.cos(r2) * 62;
+    const p1 = `M ${sx} ${f1(sy)} L ${f1(ex)} ${f1(ey)}`, p2 = `M ${f1(ex)} ${f1(ey)} L ${f1(hx)} ${f1(hy2)}`;
+    const cx2 = ex + (hx - ex) * 0.72, cy2 = ey + (hy2 - ey) * 0.72;
+    let g = band(p1, 40, I) + band(p2, 36, I) + band(p1, 28, mw) + band(p2, 24, mw) + band(`M ${f1(sx + 4 * kant2)} ${f1(sy + 6)} L ${f1(ex + 4 * kant2)} ${f1(ey)}`, 8, mD);
+    g += band(`M ${f1(cx2)} ${f1(cy2)} L ${f1(hx)} ${f1(hy2)}`, 26, huid[0]) + band(`M ${f1(cx2 - 6)} ${f1(cy2 - 2)} L ${f1(cx2 + 6)} ${f1(cy2 + 2)}`, 30, I) + band(`M ${f1(cx2 - 6)} ${f1(cy2 - 2)} L ${f1(cx2 + 6)} ${f1(cy2 + 2)}`, 22, mD);
+    const dx = (hx - ex) / 62, dy = (hy2 - ey) / 62;
+    g += `<ellipse cx="${f1(hx + dx * 6)}" cy="${f1(hy2 + dy * 6)}" rx="19" ry="21" fill="${huid[0]}" stroke="${I}" stroke-width="6" transform="rotate(${f1(-Math.atan2(dx, dy) * 180 / Math.PI)} ${f1(hx + dx * 6)} ${f1(hy2 + dy * 6)})"/>`
+      + `<ellipse cx="${f1(hx - dy * 15 * kant2)}" cy="${f1(hy2 + dx * 15 * kant2)}" rx="7" ry="11" fill="${huid[0]}" stroke="${I}" stroke-width="5" transform="rotate(${f1(-Math.atan2(dx, dy) * 180 / Math.PI + 30 * kant2)} ${f1(hx - dy * 15 * kant2)} ${f1(hy2 + dx * 15 * kant2)})"/>`
+      + `<path d="M ${f1(hx + dx * 14 - 6)} ${f1(hy2 + dy * 14)} q 6 4 12 0" fill="none" stroke="${huid[1]}" stroke-width="3" stroke-linecap="round"/>`;
+    if (inHand && kant2 > 0) g += `<g transform="translate(${f1(hx + dx * 6)} ${f1(hy2 + dy * 6)})">${inHand}</g>`;
+    return g; };
+  // been met knie: dij 78, scheen 74; schoen wijst in de kijkrichting
+  const beenS = (bx, a, ph) => { const kn = lopen ? Math.max(0, Math.sin(stap + ph)) * 34 * lopen : 4, r1 = a * Math.PI / 180, r2 = (a - kn) * Math.PI / 180;
+    const kx = bx + Math.sin(r1) * 78, ky = -150 + Math.cos(r1) * 78, vx = kx + Math.sin(r2) * 74, vy = ky + Math.cos(r2) * 74;
+    const p = `M ${bx} -150 L ${f1(kx)} ${f1(ky)} L ${f1(vx)} ${f1(vy)}`;
+    let g = `<path d="${p}" fill="none" stroke="${I}" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><path d="${p}" fill="none" stroke="${been}" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>`
+      + `<path d="M ${f1(bx - 6)} -142 L ${f1(kx - 6)} ${f1(ky)}" stroke="${donker(been, 0.78)}" stroke-width="8" stroke-linecap="round"/>`;
+    const sx2 = vx + 4 * kant;
+    g += cel(`M ${f1(sx2 - 24 * kant)} ${f1(vy - 14)} Q ${f1(sx2 + 6 * kant)} ${f1(vy - 20)} ${f1(sx2 + 34 * kant)} ${f1(vy - 2)} Q ${f1(sx2 + 40 * kant)} ${f1(vy + 12)} ${f1(sx2 + 26 * kant)} ${f1(vy + 14)} L ${f1(sx2 - 26 * kant)} ${f1(vy + 14)} Z`, sx2 + 6 * kant, vy, schoen, donker(schoen, 0.7), 8)
+      + `<path d="M ${f1(sx2 - 26 * kant)} ${f1(vy + 12)} L ${f1(sx2 + 30 * kant)} ${f1(vy + 12)}" stroke="${I}" stroke-width="6"/>` + glans(`M ${f1(sx2 + 6 * kant)} ${f1(vy - 10)} q ${10 * kant} 0 ${16 * kant} 6`, 4, 0.6);
+    return g; };
+  let g = `<g transform="translate(${f1(x)} ${f1(y - hop)}) scale(${s})"><ellipse cx="0" cy="${f1(6 + hop)}" rx="${f1(98 - hop * 2)}" ry="16" fill="${I}" fill-opacity="0.22"/>`;
+  const hy = -346 + ademen;
+  // lang haar achter het hoofd
+  if (haarStijl === 'lang' && hoofd !== 'hoofddoek' && hoofd !== 'pruik') g += cel(`M -74 ${hy - 20} Q -96 ${hy + 90} -70 ${hy + 120} L 70 ${hy + 120} Q 96 ${hy + 90} 74 ${hy - 20} Z`, 0, hy + 50, haar, donker(haar, 0.75), 10);
+  if (cape) g += cel(`M -72 ${-272 + ademen} Q -130 -100 -104 -16 Q 0 ${-4 + Math.sin(t * 3) * 6} 104 -16 Q 130 -100 72 ${-272 + ademen} Z`, 0, -140, cape, donker(cape, 0.7), 10);
+  if (!jurk) g += beenS(-26, -4 + zw, 0) + beenS(26, 4 - zw, Math.PI);
+  else { g += beenS(-22, -2 + zw * 0.4, 0) + beenS(22, 2 - zw * 0.4, Math.PI);
+    const z = Math.sin(t * 3 + fase) * 4;
+    g += cel(`M -58 ${-168 + ademen} L 58 ${-168 + ademen} Q 84 -80 ${100 + z} -14 Q 50 0 0 -6 Q -50 0 ${-100 + z} -14 Q -84 -80 -58 ${-168 + ademen} Z`, 0, -90, romp, rD, 12);
+    g += [-50, -16, 18, 52].map(k => `<path d="M ${k * 0.5} ${-150 + ademen} Q ${k * 0.9 + z} -80 ${k * 1.5 + z} -16" fill="none" stroke="${rD}" stroke-width="6" stroke-linecap="round"/>`).join('')
+      + `<path d="M ${-98 + z} -18 Q 0 4 ${98 + z} -18" fill="none" stroke="${GEEL}" stroke-width="8" stroke-opacity="0.8"/>`; }
+  // romp met taille, plooien, kraag en riem
+  const rp = `M -62 ${-150 + ademen} Q -70 ${-210 + ademen} -76 ${-262 + ademen} Q -40 ${-292 + ademen} 0 ${-290 + ademen} Q 40 ${-292 + ademen} 76 ${-262 + ademen} Q 70 ${-210 + ademen} 62 ${-150 + ademen} Q 0 ${-140 + ademen} -62 ${-150 + ademen} Z`;
+  g += cel(rp, 0, -215, romp, rD, 12);
+  if (streep) for (let k = 0; k < 4; k++) g += `<path d="M ${-70 + k * 2} ${-254 + k * 28 + ademen} Q 0 ${-246 + k * 28 + ademen} ${70 - k * 2} ${-254 + k * 28 + ademen}" fill="none" stroke="${streep}" stroke-width="11"/>`;
+  if (schort) g += cel(`M -44 ${-230 + ademen} L 44 ${-230 + ademen} L 54 -40 L -54 -40 Z`, 0, -140, schort, donker(schort, 0.8), 8);
+  g += `<path d="M ${-30 * kant} ${-200 + ademen} q ${12 * kant} 14 ${4 * kant} 30 M ${36 * kant} ${-236 + ademen} q ${-8 * kant} 12 ${2 * kant} 24" fill="none" stroke="${rD}" stroke-width="5" stroke-linecap="round"/>`;
+  if (knopen) g += [0, 1, 2, 3].map(k => `<circle cx="0" cy="${-252 + k * 28 + ademen}" r="6.5" fill="${GEEL}" stroke="${I}" stroke-width="3"/>`).join('') + `<path d="M 0 ${-280 + ademen} L 0 ${-156 + ademen}" stroke="${rD}" stroke-width="4"/>`;
+  if (riem) g += `<path d="M -64 ${-162 + ademen} Q 0 ${-152 + ademen} 64 ${-162 + ademen}" fill="none" stroke="${I}" stroke-width="20"/><path d="M -62 ${-162 + ademen} Q 0 ${-152 + ademen} 62 ${-162 + ademen}" fill="none" stroke="#5A3A22" stroke-width="12"/>`
+    + `<rect x="-12" y="${f1(-168 + ademen)}" width="24" height="18" rx="3" fill="none" stroke="${GEEL}" stroke-width="5"/>`;
+  // hals en kraag
+  g += `<rect x="-18" y="${f1(hy + 50)}" width="36" height="30" fill="${huid[1]}" stroke="${I}" stroke-width="6"/>`;
+  g += kraag ? `<path d="M -40 ${-286 + ademen} L -4 ${-252 + ademen} L -8 ${-288 + ademen} Z M 40 ${-286 + ademen} L 4 ${-252 + ademen} L 8 ${-288 + ademen} Z" fill="${WIT}" stroke="${I}" stroke-width="5" stroke-linejoin="round"/>`
+    : `<path d="M -30 ${-288 + ademen} Q 0 ${-262 + ademen} 30 ${-288 + ademen}" fill="none" stroke="${rD}" stroke-width="7" stroke-linecap="round"/>`;
+  g += arm(-62, armL, -1, buigL) + arm(62, armR, 1, buigR);
+  // hoofd (knikt licht mee)
+  g += `<g transform="rotate(${f1(knik)} 0 ${f1(hy + 60)})">`;
+  g += `<ellipse cx="-68" cy="${f1(hy + 6)}" rx="15" ry="21" fill="${huid[0]}" stroke="${I}" stroke-width="6"/><ellipse cx="68" cy="${f1(hy + 6)}" rx="15" ry="21" fill="${huid[0]}" stroke="${I}" stroke-width="6"/>`
+    + `<path d="M -70 ${f1(hy)} q -6 8 0 14 M 70 ${f1(hy)} q 6 8 0 14" fill="none" stroke="${huid[1]}" stroke-width="4" stroke-linecap="round"/>`;
+  g += cel(`M 0 ${f1(hy - 70)} Q 66 ${f1(hy - 70)} 68 ${f1(hy - 4)} Q 66 ${f1(hy + 62)} 0 ${f1(hy + 66)} Q -66 ${f1(hy + 62)} -68 ${f1(hy - 4)} Q -66 ${f1(hy - 70)} 0 ${f1(hy - 70)} Z`, 0, hy, huid[0], huid[1], 12);
+  const bedekt = ['hoofddoek', 'pruik', 'helm', 'brandweer', 'muts', 'pet', 'jas', 'hogehoed'].includes(hoofd);
+  if (haar && hoofd !== 'hoofddoek' && hoofd !== 'pruik' && haarStijl !== 'kaal') {
+    if (haarStijl === 'krul' && !bedekt) g += [-52, -30, -8, 14, 36, 56].map((cx, i) => `<circle cx="${cx}" cy="${f1(hy - 52 + Math.abs(cx) * 0.18 - (i % 2) * 6)}" r="20" fill="${haar}" stroke="${I}" stroke-width="5"/>`).join('');
+    else if (haarStijl === 'knot' && !bedekt) g += `<circle cx="0" cy="${f1(hy - 80)}" r="26" fill="${haar}" stroke="${I}" stroke-width="6"/>` + cel(`M -66 ${f1(hy - 10)} Q -70 ${f1(hy - 74)} 0 ${f1(hy - 72)} Q 70 ${f1(hy - 74)} 66 ${f1(hy - 10)} Q 40 ${f1(hy - 46)} 0 ${f1(hy - 44)} Q -40 ${f1(hy - 46)} -66 ${f1(hy - 10)} Z`, 0, hy - 50, haar, donker(haar, 0.75), 8);
+    else g += cel(`M -66 ${f1(hy - 6)} Q -72 ${f1(hy - 76)} 0 ${f1(hy - 74)} Q 72 ${f1(hy - 76)} 66 ${f1(hy - 6)} Q 56 ${f1(hy - 36)} 30 ${f1(hy - 42)} Q 12 ${f1(hy - 30)} -4 ${f1(hy - 44)} Q -30 ${f1(hy - 34)} -50 ${f1(hy - 40)} Q -60 ${f1(hy - 26)} -66 ${f1(hy - 6)} Z`, 0, hy - 44, haar, donker(haar, 0.75), 8)
+      + glans(`M -30 ${f1(hy - 64)} Q -6 ${f1(hy - 72)} 18 ${f1(hy - 66)}`, 5, 0.35); }
+  // ogen met oogwit, pupil en knipperen
+  const knip = ((t + fase * 7) % 3.4) < 0.11, ox = kijk * 7, wenk = mond === 'o' || mond === 'roep' ? -6 : 0;
+  for (const ex of [-24, 24]) {
+    if (knip) g += `<path d="M ${ex - 13 + ox * 0.4} ${f1(hy - 4)} q 13 7 26 0" fill="none" stroke="${I}" stroke-width="6" stroke-linecap="round"/>`;
+    else g += `<ellipse cx="${f1(ex + ox * 0.4)}" cy="${f1(hy - 6)}" rx="13" ry="16" fill="#FFFFFF" stroke="${I}" stroke-width="5"/><circle cx="${f1(ex + ox)}" cy="${f1(hy - 4)}" r="8" fill="${I}"/><circle cx="${f1(ex + ox + 3)}" cy="${f1(hy - 8)}" r="3" fill="#FFFFFF"/>`;
+    g += `<path d="M ${f1(ex - 15 + ox * 0.3)} ${f1(hy - 30 + wenk + (ex < 0 ? 2 : -2) * (mond === 'roep' ? -1 : 0))} q 15 -8 30 0" fill="none" stroke="${haar && haarStijl !== 'kaal' ? donker(haar, 0.6) : I}" stroke-width="7" stroke-linecap="round"/>`; }
+  g += `<path d="M ${f1(ox - 2)} ${f1(hy + 2)} q ${f1(12 * kant)} 16 ${f1(-2 * kant)} 20 q -6 1 -10 -2" fill="${huid[0]}" stroke="${I}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>` + glans(`M ${f1(ox + 3 * kant)} ${f1(hy + 8)} l ${f1(2 * kant)} 5`, 3, 0.7);
+  g += `<ellipse cx="-44" cy="${f1(hy + 22)}" rx="13" ry="9" fill="#E88A7A" fill-opacity="0.5"/><ellipse cx="44" cy="${f1(hy + 22)}" rx="13" ry="9" fill="#E88A7A" fill-opacity="0.5"/>`;
+  if (baard) { const bk = baard === true ? '#8A5A34' : baard; g += cel(`M -60 ${f1(hy + 4)} Q -56 ${f1(hy + 80)} 0 ${f1(hy + 90)} Q 56 ${f1(hy + 80)} 60 ${f1(hy + 4)} Q 34 ${f1(hy + 30)} 0 ${f1(hy + 28)} Q -34 ${f1(hy + 30)} -60 ${f1(hy + 4)} Z`, 0, hy + 46, bk, donker(bk, 0.72), 8)
+    + [-30, -10, 10, 30].map(k => `<path d="M ${k} ${f1(hy + 46)} q ${k * 0.1} 16 ${k * 0.05} 28" fill="none" stroke="${donker(bk, 0.7)}" stroke-width="4" stroke-linecap="round"/>`).join(''); }
+  const mo = praat ? Math.abs(Math.sin(t * 11)) : 0, mx = ox * 0.6, my = hy + 36;
+  g += mond === 'roep' ? `<path d="M ${f1(mx - 20)} ${f1(my - 8)} Q ${f1(mx)} ${f1(my - 14)} ${f1(mx + 20)} ${f1(my - 8)} Q ${f1(mx + 18)} ${f1(my + 26)} ${f1(mx)} ${f1(my + 28)} Q ${f1(mx - 18)} ${f1(my + 26)} ${f1(mx - 20)} ${f1(my - 8)} Z" fill="${I}"/><ellipse cx="${f1(mx)}" cy="${f1(my + 16)}" rx="11" ry="8" fill="${ROOD}"/><path d="M ${f1(mx - 14)} ${f1(my - 6)} L ${f1(mx + 14)} ${f1(my - 6)}" stroke="#FFFFFF" stroke-width="6"/>`
+    : mond === 'o' ? `<ellipse cx="${f1(mx)}" cy="${f1(my + 2)}" rx="11" ry="15" fill="${I}"/><ellipse cx="${f1(mx)}" cy="${f1(my + 9)}" rx="6" ry="5" fill="${ROOD}"/>`
+    : mo > 0.15 ? `<path d="M ${f1(mx - 18)} ${f1(my - 4)} Q ${f1(mx)} ${f1(my - 6)} ${f1(mx + 18)} ${f1(my - 4)} Q ${f1(mx)} ${f1(my + 6 + 16 * mo)} ${f1(mx - 18)} ${f1(my - 4)} Z" fill="${I}"/><ellipse cx="${f1(mx)}" cy="${f1(my + 2 + 8 * mo)}" rx="8" ry="${f1(3 + 3 * mo)}" fill="${ROOD}"/>`
+    : `<path d="M ${f1(mx - 20)} ${f1(my - 6)} Q ${f1(mx)} ${f1(my + 14)} ${f1(mx + 20)} ${f1(my - 6)}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/><path d="M ${f1(mx - 23)} ${f1(my - 8)} l 5 4 M ${f1(mx + 23)} ${f1(my - 8)} l -5 4" stroke="${I}" stroke-width="5" stroke-linecap="round"/>`;
   const hk = hoofdKleur;
   if (hoofd === 'pet') g += cel(`M -68 ${hy - 34} Q -62 ${hy - 94} 0 ${hy - 98} Q 62 ${hy - 94} 68 ${hy - 34} Z`, 0, hy - 60, hk, '#151C2E', 10) + `<path d="M -72 ${hy - 34} L 78 ${hy - 34}" stroke="${I}" stroke-width="14" stroke-linecap="round"/>`;
   if (hoofd === 'jas') g += cel(`M -96 ${hy - 40} Q 0 ${hy - 150} 96 ${hy - 40} Q 0 ${hy - 70} -96 ${hy - 40} Z`, 0, hy - 70, '#1E2638', '#11161F', 10) + `<circle cx="0" cy="${hy - 86}" r="11" fill="${GEEL}" stroke="${I}" stroke-width="4"/>`;
@@ -98,7 +176,7 @@ const mens = (x, y, s, o = {}) => {
   if (hoofd === 'muts') g += cel(`M -66 ${hy - 36} Q -60 ${hy - 110} 0 ${hy - 112} Q 60 ${hy - 110} 66 ${hy - 36} Z`, 0, hy - 70, hk, '#00000033', 10) + `<circle cx="0" cy="${hy - 118}" r="18" fill="${WIT}" stroke="${I}" stroke-width="6"/>`;
   if (hoofd === 'pruik') g += cel(`M -84 ${hy + 60} Q -96 ${hy - 110} 0 ${hy - 104} Q 96 ${hy - 110} 84 ${hy + 60} Q 70 ${hy + 20} 58 ${hy - 30} Q 0 ${hy - 70} -58 ${hy - 30} Q -70 ${hy + 20} -84 ${hy + 60} Z`, 0, hy - 30, '#EDE7DA', '#CFC6B4', 10)
     + [-74, 74].map(cx => [0, 1, 2].map(k => `<circle cx="${cx}" cy="${hy + 0 + k * 26}" r="13" fill="#EDE7DA" stroke="${I}" stroke-width="4"/>`).join('')).join('');
-  return g + '</g>'; };
+  return g + '</g></g>'; };
 // tekstballon met een kort woord
 const ballon = (x, y, tekst, q, punt = [-60, 90], kleur = ROOD) => { if (q <= 0) return ''; const s = (0.5 + 0.5 * Math.min(1, q * 1.4)).toFixed(3), w = tekst.length * 46 + 80;
   return `<g transform="translate(${x} ${y}) scale(${s})" opacity="${Math.min(1, q * 3).toFixed(3)}"><path d="M ${-w / 2} -60 L ${w / 2} -60 L ${w / 2} 50 L 20 50 L ${punt[0]} ${punt[1]} L -30 50 L ${-w / 2} 50 Z" fill="${WIT}" stroke="${I}" stroke-width="8" stroke-linejoin="round"/>`
@@ -113,4 +191,4 @@ const bord = (x, y, tekst, onder, q, { g: grootte = 120, w = null } = {}) => { i
 const glinster = (x, y, r, q) => { if (q <= 0 || q >= 1) return ''; const k = r * Math.sin(q * Math.PI);
   return `<path d="M ${f1(x)} ${f1(y - k)} Q ${f1(x + k * 0.18)} ${f1(y - k * 0.18)} ${f1(x + k)} ${f1(y)} Q ${f1(x + k * 0.18)} ${f1(y + k * 0.18)} ${f1(x)} ${f1(y + k)} Q ${f1(x - k * 0.18)} ${f1(y + k * 0.18)} ${f1(x - k)} ${f1(y)} Q ${f1(x - k * 0.18)} ${f1(y - k * 0.18)} ${f1(x)} ${f1(y - k)} Z" fill="${GEEL}" stroke="${I}" stroke-width="4"/>`; };
 
-module.exports = { W, H, ROOD, BLAUW, WIT, HOUT, HOUTD, HOUTL, ZON, HUID, HUID2, HUID3, lucht, nacht, kamer, tafel, kaars, mens, ballon, bord, veer, glinster };
+module.exports = { W, H, ROOD, BLAUW, WIT, HOUT, HOUTD, HOUTL, ZON, HUID, HUID2, HUID3, lucht, nacht, kamer, gras, tafel, kaars, mens, ballon, bord, veer, glinster };

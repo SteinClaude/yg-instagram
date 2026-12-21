@@ -58,7 +58,7 @@ const deur = h => { const o = h.zacht(klem((h.t - 0.5) / 0.6)), b = h.op('collec
   return g + tag(540, 680, 'RECEIVER PAYS', ROOD, zicht(h, h.op('person', b + 0.5), 0.2), 36); };
 // 2 · de prijs groeit met het aantal vellen en de afstand
 const prijs = h => { const e = h.zacht(klem((h.t - h.op('far', 1.2)) / 1.4)), n = Math.min(3, 1 + Math.floor(klem((h.t - h.op('sheets', 0.6)) / 1.2) * 3));
-  let g = lucht(h.t, { boven: '#9CCDEA', onder: '#EAF2D6' }) + `<path d="M -200 1100 Q 300 1040 600 1110 Q 900 1170 1300 1090 L 1300 2100 L -200 2100 Z" fill="#8DBF7A"/><path d="M -200 1250 Q 400 1200 1300 1270 L 1300 2100 L -200 2100 Z" fill="#74A866"/>`;
+  let g = lucht(h.t, { boven: '#9CCDEA', onder: '#EAF2D6' }) + `<path d="M -200 1100 Q 300 1040 600 1110 Q 900 1170 1300 1090 L 1300 2100 L -200 2100 Z" fill="#8DBF7A"/><path d="M -200 1250 Q 400 1200 1300 1270 L 1300 2100 L -200 2100 Z" fill="#74A866"/>` + V.gras(h.t, 1140, 1800, { zaad: 5 });
   g += `<path d="M 120 1700 Q 300 1400 520 1380 Q 760 1360 960 1150" fill="none" stroke="#C9B48A" stroke-width="60" stroke-linecap="round"/><path d="M 120 1700 Q 300 1400 520 1380 Q 760 1360 960 1150" fill="none" stroke="${I}" stroke-width="6" stroke-dasharray="30 26"/>`;
   for (const [x, y, m] of [[250, 1540, 1], [520, 1380, 2], [800, 1300, 3]]) g += `<g transform="translate(${x} ${y})"><path d="M -24 0 L 24 0 L 18 -70 Q 0 -86 -18 -70 Z" fill="#E4DCC8" stroke="${I}" stroke-width="5"/><text x="0" y="-26" text-anchor="middle" font-family="IBM Plex Mono" font-weight="700" font-size="28">${m}</text></g>`;
   const t = e, kx = 120 + 840 * t, ky = 1700 - 550 * t;
