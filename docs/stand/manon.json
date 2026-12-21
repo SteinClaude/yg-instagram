@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-21T20:15:00+01:00",
+  "tijd": "2026-12-21T20:28:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -177,9 +177,22 @@
       ],
       "advies": "Vóór 27 dec; vanavond of morgen.",
       "blokkeert": true
+    },
+    {
+      "vraag": "MANON-7: welk vast format krijgt kanaal 1? A Waarom is dit zo?, B De eerste ooit, C Mythe of waar?",
+      "aan": "andries",
+      "keuzes": [
+        "A Waarom is dit zo?",
+        "B De eerste ooit",
+        "C Mythe of waar?"
+      ],
+      "advies": "A: past bij het kanaal en de beste shorts; eerste beeld het ding met de vraag in grote letters.",
+      "blokkeert": false,
+      "uiterlijk": "2026-12-23"
     }
   ],
   "buitenGit": [
+    "2026-12-21T20:25:00+01:00 Bericht van Jesse (sessie naar sessie): Andries wil per kanaal één vast format (Andries ±20:24 in de sessie van Jesse: \"Oké, schrijf eerst naar alle agents dat we elke format per kanaal gaan bedenken.\"). Als taak in P2 gezet; MANON-7 voorgelegd.",
     "2026-12-21T20:14:00+01:00 YouTube Studio geopend in de Chrome van Andries (alleen het dashboard gelezen): er staat een ander kanaal open, niet kanaal 1. Niet gewisseld, niets gewijzigd, tabblad gesloten.",
     "2026-12-21T20:13:00+01:00 Andries in de sessie, op de projectindeling C43: \"Ja, zo\".",
     "2026-12-21T20:09:00+01:00 Andries in de sessie: \"Projectindeling eerst\". Indeling C43 gemaakt en voorgelegd.",
@@ -466,6 +479,11 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "jesse-format-21dec",
+      "van": "Jesse (sessiebericht)",
+      "stand": "ter info tot het in mijn opdracht staat; MANON-7 voorgelegd aan Andries, taak in P2"
+    },
     {
       "id": "eva-ronde-17dec",
       "van": "Eva",
