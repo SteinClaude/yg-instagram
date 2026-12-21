@@ -135,15 +135,15 @@ const dek = (y, t, { zeil = true } = {}) => { const d = Math.sin(t * 1.6) * 5;
   return g + `<rect x="-120" y="${y + 140}" width="1320" height="420" fill="#000000" fill-opacity="0.12"/></g>`; };
 // zeeman, rijker: haar, wenkbrauwen, neus, schaduw; lopen = 0..1 (beenzwaai), baard optioneel; officier met jas
 // zeeman: het gedeelde mensfiguur uit verhaal-dingen.cjs (ma 21 dec: betere poppetjes)
-const zeeman = (x, y, s, { armL = 10, armR = -10, pet = '#24304A', shirt = true, kijk = 1, mond = 'lach', t = 0, lopen = 0, baard = false, jas = false } = {}) =>
-  require('./verhaal-dingen.cjs').mens(x, y, s, { armL, armR, t, kijk, mond, lopen, baard: baard ? '#8A5A34' : false, hoofd: jas ? 'jas' : 'pet', hoofdKleur: pet, romp: jas ? '#24304A' : WIT, streep: shirt && !jas ? BLAUW : null, knopen: jas, kraag: jas, been: jas ? '#1E2638' : '#2D4A7A', praat: mond === 'roep' });
+const zeeman = (x, y, s, { armL = 10, armR = -10, pet = '#24304A', shirt = true, kijk = 1, mond = 'lach', t = 0, lopen = 0, baard = false, jas = false, uitdr = null, gebaar = null, praat = null } = {}) =>
+  require('./verhaal-dingen.cjs').mens(x, y, s, { armL, armR, t, kijk, mond, lopen, baard: baard ? '#8A5A34' : false, hoofd: jas ? 'jas' : 'pet', hoofdKleur: pet, romp: jas ? '#24304A' : WIT, streep: shirt && !jas ? BLAUW : null, knopen: jas, kraag: jas, been: jas ? '#1E2638' : '#2D4A7A', praat: praat ?? mond === 'roep', uitdr, gebaar });
 const plons = (x, y, q) => { if (q <= 0 || q >= 1) return ''; const k = Math.sin(q * Math.PI); let g = '';
   for (let i = 0; i < 9; i++) { const a = -Math.PI / 2 + (i - 4) * 0.32, r = 30 + 120 * q; g += `<circle cx="${f1(x + Math.cos(a) * r)}" cy="${f1(y + Math.sin(a) * r * 0.9 + 60 * q * q)}" r="${f1(12 * k + 2)}" fill="#FFFFFF" fill-opacity="${k.toFixed(3)}" stroke="${I}" stroke-width="3" stroke-opacity="${k.toFixed(3)}"/>`; }
   return g + `<ellipse cx="${x}" cy="${y}" rx="${f1(40 + 110 * q)}" ry="${f1(10 + 24 * q)}" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-opacity="${k.toFixed(3)}"/>`; };
 const zon = (h, warm) => warm ? ['#F4B98A', '#FBE3B4'] : ['#7DBDE6', '#FBE6BC'];
 // een matroos die op de achtergrond met een zwabber over het dek loopt
 const zwabber = (t, y) => { const x = ((t * 120) % 1500) - 200;
-  return zeeman(x, y, 0.62, { armL: 40, armR: -60, t, lopen: 1, kijk: 1, pet: '#7A2E22' }) + `<path d="M ${f1(x + 60)} ${y - 160} L ${f1(x + 140)} ${y + 2}" stroke="${HOUTD}" stroke-width="10" stroke-linecap="round"/><path d="M ${f1(x + 110)} ${y} L ${f1(x + 170)} ${y}" stroke="#D9D6E2" stroke-width="22" stroke-linecap="round"/>`; };
+  return zeeman(x, y, 0.62, { armL: 40, armR: -60, t, lopen: 1, kijk: 1, pet: '#7A2E22', uitdr: 'grijns' }) + `<path d="M ${f1(x + 60)} ${y - 160} L ${f1(x + 140)} ${y + 2}" stroke="${HOUTD}" stroke-width="10" stroke-linecap="round"/><path d="M ${f1(x + 110)} ${y} L ${f1(x + 170)} ${y}" stroke="#D9D6E2" stroke-width="22" stroke-linecap="round"/>`; };
 
 // 1 · een zeeman laat het houtje achter het schip in zee zakken
 const gooien = h => { const g0 = h.op('dropped', 0.9), q = klem((h.t - g0 + 0.5) / 0.6), uit = klem((h.t - g0) / 0.9);
@@ -152,7 +152,7 @@ const gooien = h => { const g0 = h.op('dropped', 0.9), q = klem((h.t - g0 + 0.5)
   g += plons(680, 1330, klem((h.t - g0 - 0.9) / 0.9));
   g += (uit >= 1 ? houtje(680 + Math.sin(h.t * 2) * 6, 1320 - (h.t - g0 - 0.9) * 20, 0.6, Math.sin(h.t * 2) * 10) : '');
   g += dek(1560, h.t) + ton(860, 1700, 0.9) + touwrol(150, 1740, 0.9);
-  g += zeeman(400, 1680, 1.15, { armL: 25, armR: 40 + 80 * q, t: h.t, mond: 'lach', baard: true });
+  g += zeeman(400, 1680, 1.15, { armL: 25, armR: 40 + 80 * q, t: h.t, mond: 'lach', baard: true, uitdr: h.t > g0 + 0.9 ? 'grijns' : h.t > g0 - 0.5 ? 'roep' : 'blij', gebaar: h.t > g0 + 1.2 ? 'wijs' : null });
   g += uit < 1 ? houtje(hx, hy, 0.8, uit * 260) : '';
   return g + tag(700, 1080, 'THE "CHIP"', I, zicht(h, h.op('chip', 1.4), 0.2), 34); };
 // 2 · de lijn loopt van de spoel; het houtje drijft weg naar de horizon
@@ -161,7 +161,7 @@ const lijnUit = h => { const v = h.t * 260, a = h.t * 5, u = h.zacht(klem(h.t / 
   let g = lucht(h.t) + kust(1150, h.t, 0.5) + zee(1150, h.t, 1.4) + kielzog(560, 1460, 1160, h.t);
   g += houtje(cx, cy, cs, Math.sin(h.t * 2.5) * 10);
   g += dek(1560, h.t) + `<g transform="translate(0 0)">${knooplijn(300, 1400, cx, cy, 120 - 40 * u, v, { doorzak: 30, dik: 8, knoop: 13 })}</g>`;
-  g += spoel(260, 1470, 1.0, a) + zeeman(470, 1700, 1.1, { armL: 30, armR: 80, t: h.t, kijk: 1, baard: true });
+  g += spoel(260, 1470, 1.0, a) + zeeman(470, 1700, 1.1, { armL: 30, armR: 80, t: h.t, kijk: 1, baard: true, uitdr: 'denk', praat: true });
   return g + tag(260, 1250, 'ON A SPOOL', I, zicht(h, h.op('spool', 1.0), 0.2), 32); };
 // 3 · dichtbij: knopen glijden door de handen
 const knopen = h => { const v = h.t * 300;
@@ -177,7 +177,7 @@ const knopen = h => { const v = h.t * 300;
 const glas = h => { const p = klem((h.t - 0.3) / Math.max(1.2, h.duur - 0.4));
   let g = lucht(h.t, '#F2B98C', '#FBE3B4', [820, 900]) + kust(1150, h.t, 0.5) + zee(1150, h.t) + kielzog(560, 1460, 1160, h.t);
   g += dek(1560, h.t) + zwabber(h.t, 1560) + ton(940, 1720, 0.8);
-  g += zeeman(300, 1720, 1.2, { armL: 10, armR: 95, t: h.t, kijk: 1, jas: true });
+  g += zeeman(300, 1720, 1.2, { armL: 10, armR: 95, t: h.t, kijk: 1, jas: true, uitdr: p > 0.6 ? 'verbaasd' : 'streng' });
   g += zandloper(530, 1290, 1.0, p, h.t);
   return g + tag(530, 1040, '30 SECONDS?', I, zicht(h, h.op('thirty', 1.4), 0.2), 40); };
 // 5 · "Belay!": de lijn stopt, de knopen worden geteld
@@ -185,7 +185,7 @@ const tellen = h => { const b = h.op('Belay', 0.5), stop = h.t > b, v = (stop ? 
   let g = lucht(h.t) + kust(1150, h.t, 0.5) + zee(1150, h.t) + kielzog(560, 1460, 1160, h.t);
   g += houtje(800, 1180, 0.4, Math.sin(h.t * 2) * 8) + dek(1560, h.t) + knooplijn(260, 1410, 800, 1180, 110, v, { doorzak: 20, dik: 8, knoop: 13 });
   g += spoel(230, 1480, 1.0, (stop ? b : h.t) * 5) + touwrol(880, 1760, 0.8);
-  g += zeeman(520, 1700, 1.1, { armL: 20, armR: 150, jas: true, t: h.t, mond: h.t > b && h.t < b + 0.8 ? 'roep' : 'lach', kijk: -1 });
+  g += zeeman(520, 1700, 1.1, { armL: 20, armR: 150, jas: true, t: h.t, mond: h.t > b && h.t < b + 0.8 ? 'roep' : 'lach', kijk: -1, uitdr: h.t > b && h.t < b + 0.8 ? 'roep' : h.t >= b + 0.8 ? 'trots' : 'streng', praat: h.t >= b + 0.8 });
   g += ballon(560, 940, 'BELAY!', klem((h.t - b + 0.05) / 0.3), [-40, 110]);
   const n = Math.max(0, Math.min(6, Math.floor((h.t - h.op('counted', b + 0.8)) / 0.22) + 1));
   return g + teller(860, 1100, n, klem((h.t - h.op('counted', b + 0.8)) / 0.3)); };

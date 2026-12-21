@@ -48,12 +48,12 @@ const slot = h => `<rect x="140" y="670" width="800" height="330" fill="#EEF0DC"
 const mars = h => { const u = h.t * 0.9;
   let g = land(h.t) + mijlpaal(900, 1640, 1.0, 'M', 1);
   for (let k = 0; k < 10; k++) g += voet(-60 + k * 70 + ((u * 70) % 70) * 0, 1790 - k * 6, 0.9, 80, klem((h.t * 4 - k) / 2));
-  for (let i = 0; i < 3; i++) g += romein(160 + i * 210 + ((h.t * 40) % 40), 1760 - i * 30, 0.85, h.t + i * 0.3, { lopen: 1, kijk: 1, armL: 20, armR: 40 });
+  for (let i = 0; i < 3; i++) g += romein(160 + i * 210 + ((h.t * 40) % 40), 1760 - i * 30, 0.85, h.t + i * 0.3, { lopen: 1, kijk: 1, armL: 20, armR: 40, uitdr: i === 0 ? 'streng' : 'grijns', praat: i === 1 });
   return g + tag(540, 780, 'ROMAN MILE', I, zicht(h, h.op('Roman', 0.4), 0.2), 48); };
 // 2 · één dubbele pas = 5 voet; 1.000 × = 5.000
 const pas = h => { const q = klem((h.t - 0.3) / 1.2);
   let g = land(h.t, { weg: false }) + `<rect x="-200" y="1500" width="1480" height="600" fill="${STEEN}"/>`;
-  g += romein(540, 1700, 1.15, h.t, { lopen: Math.sin(h.t * 4) > 0 ? 1 : 0.3, kijk: 1 });
+  g += romein(540, 1700, 1.15, h.t, { lopen: Math.sin(h.t * 4) > 0 ? 1 : 0.3, kijk: 1, praat: h.t < h.op('thousand', 1.6), uitdr: h.t > h.op('thousand', 1.6) ? 'trots' : 'grijns', gebaar: h.t > h.op('thousand', 1.6) ? 'wijs' : null });
   for (let k = 0; k < 5; k++) g += `<rect x="${f1(200 + k * 136)}" y="1780" width="130" height="60" rx="8" fill="${k < q * 5 ? GEEL : '#FFFFFF88'}" stroke="${I}" stroke-width="6"/><text x="${f1(265 + k * 136)}" y="1826" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="40" fill="${I}">${k + 1}</text>`;
   return g + bord(540, 800, '× 1,000', '= 5,000 FEET', klem((h.t - h.op('thousand', 1.6)) / 0.3), { g: 110 }) + tag(540, 1000, '1 DOUBLE STEP = 5 FEET', I, zicht(h, h.op('five', 0.8), 0.2), 34); };
 // 3 · de Romeinen brengen de mijl naar Engeland
@@ -63,14 +63,14 @@ const engeland = h => { const u = h.zacht(klem((h.t - 0.2) / 1.6));
   g += `<path d="${d} L 1280 2200 Z" fill="#4E8FB8"/>` + `<path d="M 600 1300 Q 800 1180 1300 1210 L 1300 1320 L 600 1320 Z" fill="${GRAS}" stroke="${I}" stroke-width="8"/><path d="M 760 1230 L 780 1180 L 820 1240 Z" fill="${WIT}"/>`;
   const bx = -100 + 620 * u; g += `<g transform="translate(${f1(bx)} ${f1(1310 + Math.sin(h.t * 2) * 8)})"><path d="M -200 0 L 200 0 L 160 70 L -160 70 Z" fill="${HOUT}" stroke="${I}" stroke-width="8"/>`
     + `<path d="M 0 0 L 0 -300" stroke="${I}" stroke-width="12"/>` + cel('M 0 -290 Q 120 -200 0 -60 Z', 40, -170, WIT, '#D9D6E2', 8) + `<path d="M 30 -230 L 70 -170 L 30 -110" stroke="${ROOD}" stroke-width="14" fill="none"/>`
-    + romein(-90, 0, 0.5, h.t, { armR: 60 }) + romein(110, 0, 0.5, h.t + 1, { armR: -20 }) + '</g>';
+    + romein(-90, 0, 0.5, h.t, { armR: 60, uitdr: 'grijns', gebaar: 'zwaai' }) + romein(110, 0, 0.5, h.t + 1, { armR: -20, uitdr: u > 0.6 ? 'roep' : 'blij', gebaar: u > 0.6 ? 'wijs' : null }) + '</g>';
   return g + tag(540, 760, 'TO ENGLAND', I, zicht(h, h.op('England', 0.6), 0.2), 48); };
 // 4 · een os ploegt een vore: een furlong
 const ploeg = h => { const u = klem((h.t - 0.2) / Math.max(1.6, h.duur - 0.6));
   let g = lucht(h.t, { boven: '#9CCDEA', onder: '#F4EED6' }) + `<rect x="-200" y="1150" width="1480" height="1000" fill="${AARDE}"/>`;
   for (let k = 0; k < 7; k++) { const y = 1200 + k * k * 18, l = k === 3 ? -100 + 1200 * u : 1300; g += `<path d="M -200 ${y} L ${f1(l)} ${y}" stroke="${AARDED}" stroke-width="${6 + k * 2}" stroke-linecap="round"/>`; }
   g += os(-100 + 1200 * u + 360, 1440, 0.9, h.t);
-  g += mens(-100 + 1200 * u, 1640, 0.8, { t: h.t, lopen: 1, hoofd: 'muts', hoofdKleur: '#5A3A28', romp: '#C9B48A', rompD: '#A8987A', armL: 90, armR: 90, kijk: 1 });
+  g += mens(-100 + 1200 * u, 1640, 0.8, { t: h.t, lopen: 1, hoofd: 'muts', hoofdKleur: '#5A3A28', romp: '#C9B48A', rompD: '#A8987A', armL: 90, armR: 90, kijk: 1, uitdr: Math.sin(h.t * 1.5) > 0 ? 'streng' : 'grijns', baard: '#5A3A28' });
   return g + tag(540, 780, '"A FURROW LONG"', I, zicht(h, h.op('furrow', 0.6), 0.2), 44); };
 // 5 · 1590s: Elizabeth I's wet; 5.000 wordt 5.280 = 8 furlongs
 const wet = h => { const q = klem((h.t - h.op('eight', 1.6)) / 1.2);
@@ -80,7 +80,7 @@ const wet = h => { const q = klem((h.t - h.op('eight', 1.6)) / 1.2);
   g += `<text x="540" y="740" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="${f1(140)}" fill="${q > 0.3 ? ROOD : I}">${q > 0.3 ? '5,280' : '5,000'}</text>`;
   g += balk(200, 880, 680, 8, q, '#F2A03A', '8 FURLONGS');
   g += `<circle cx="860" cy="980" r="46" fill="${ROOD}" stroke="${I}" stroke-width="6"/>`;
-  g += mens(250, 1860, 1.05, { t: h.t, hoofd: 'kroon', romp: '#7A2E22', rompD: '#5A2018', jurk: true, kraag: true, cape: '#C9A04A', armL: 20, armR: 130, kijk: 1, haar: '#C96A2E' });
+  g += mens(250, 1860, 1.05, { t: h.t, hoofd: 'kroon', romp: '#7A2E22', rompD: '#5A2018', jurk: true, kraag: true, cape: '#C9A04A', armL: 20, armR: 130, kijk: 1, haar: '#C96A2E', haarStijl: 'lang', uitdr: q > 0.3 ? 'trots' : 'denk', gebaar: q > 0.3 ? 'toon' : 'denk', praat: q > 0.3 });
   return g + tag(780, 1200, '1590s', I, zicht(h, h.op('1590s', 0.4), 0.2), 52); };
 
 const VR = { paal: () => mijlpaal(0, 80, 0.5, 'M'), voet: () => voet(-20, 30, 1, 10, 1) + voet(20, -10, 1, -6, 1), os: () => os(0, 60, 0.28, 0), rol: () => `<rect x="-60" y="-40" width="120" height="80" rx="10" fill="#F7EFD8" stroke="${I}" stroke-width="6"/><circle cx="-60" cy="0" r="40" fill="#F7EFD8" stroke="${I}" stroke-width="6"/>` };

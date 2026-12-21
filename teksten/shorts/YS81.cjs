@@ -51,13 +51,13 @@ const slot = h => `<rect x="140" y="670" width="800" height="330" fill="#F3E3C0"
 // 1 · een stok in de grond; de schaduw draait
 const stok = h => { const u = klem(h.t / Math.max(1.5, h.duur));
   let g = woestijn(h.t) + paal(540, 1520, u, 1.6);
-  g += mens(250, 1860, 1.0, { t: h.t, hoofd: 'hoofddoek', romp: WIT, rompD: '#D9D6E2', huid: HUID2, armL: 20, armR: 90, kijk: 1 });
+  g += mens(250, 1860, 1.0, { t: h.t, hoofd: 'hoofddoek', romp: WIT, rompD: '#D9D6E2', huid: HUID2, armL: 20, armR: 90, kijk: 1, uitdr: h.t > 1.1 ? 'grijns' : 'denk', gebaar: h.t > 1.1 ? 'toon' : 'denk', praat: h.t > 1.1 });
   return g + tag(540, 760, 'A STICK', I, zicht(h, h.op('stake', 0.4), 0.2), 48); };
 // 2 · de T-klok van 1500 v.Chr.: de dag in 12 delen
 const tbalk = h => { const u = klem((h.t - 0.2) / Math.max(1.6, h.duur - 0.4)), n = Math.min(12, Math.floor(klem((h.t - h.op('twelve', 1.2)) / 0.8) * 12));
   let g = woestijn(h.t) + tklok(540, 1500, u, 1.1);
   for (let k = 0; k < n; k++) g += `<text x="${f1(540 + (-380 + k * 63 + 31) * 1.1)}" y="1420" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="34" fill="${ROOD}">${k + 1}</text>`;
-  g += mens(900, 1860, 1.0, { t: h.t, hoofd: 'hoofddoek', romp: WIT, rompD: '#D9D6E2', huid: HUID2, armL: 20, armR: 120, kijk: -1 });
+  g += mens(900, 1860, 1.0, { t: h.t, hoofd: 'hoofddoek', romp: WIT, rompD: '#D9D6E2', huid: HUID2, armL: 20, armR: 120, kijk: -1, uitdr: n >= 12 ? 'trots' : n > 0 ? 'grijns' : 'denk', gebaar: n > 0 && n < 12 ? 'wijs' : n >= 12 ? 'juich' : null, praat: n > 0 && n < 12 });
   return g + tag(540, 760, '1500 BC', I, zicht(h, h.op('1500', 0.4), 0.2), 52) + bord(540, 1000, '12', 'DAY PARTS', klem((h.t - h.op('twelve', 1.2)) / 0.3), { g: 110 }); };
 // 3 · 's nachts: geen schaduw, dus sterren tellen
 const sterren = h => { const q = klem((h.t - h.op('stars', 0.6)) / 1.6);
@@ -65,7 +65,7 @@ const sterren = h => { const q = klem((h.t - h.op('stars', 0.6)) / 1.6);
   for (let k = 0; k < 12; k++) { const x = 140 + k * 72, y = 820 + Math.sin(k * 1.3) * 90, on = k < q * 12;
     g += `<circle cx="${x}" cy="${y}" r="${on ? 40 : 0}" fill="${GEEL}" fill-opacity="0.25"/>` + `<path d="M ${x} ${y - 22} l 7 15 l 16 2 l -12 11 l 4 16 l -15 -9 l -15 9 l 4 -16 l -12 -11 l 16 -2 Z" fill="${on ? GEEL : '#8A8AA8'}" stroke="${I}" stroke-width="4"/>`;
     if (on) g += `<text x="${x}" y="${f1(y + 64)}" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="30" fill="${WIT}">${k + 1}</text>`; }
-  g += mens(540, 1860, 1.05, { t: h.t, hoofd: 'hoofddoek', romp: '#3B3F78', rompD: '#2A2E5A', huid: HUID2, armL: 20, armR: 160, kijk: 1, mond: 'o' });
+  g += mens(540, 1860, 1.05, { t: h.t, hoofd: 'hoofddoek', romp: '#3B3F78', rompD: '#2A2E5A', huid: HUID2, armL: 20, armR: 160, kijk: 1, uitdr: q >= 1 ? 'grijns' : q > 0 ? 'verbaasd' : 'denk', praat: q > 0 && q < 1, haarStijl: 'kort' });
   return g + bord(540, 1180, '12', 'NIGHT STARS', klem((h.t - h.op('twelve', 1.6)) / 0.3), { g: 110 }); };
 // 4 · sterrentabel binnen in een kistdeksel
 const tabel = h => { let g = kamer(h.t, { muur: '#C9A87A', muurD: '#B3905E', vloer: '#8A6A44', raam: null });
@@ -87,7 +87,7 @@ const toren = h => { let g = lucht(h.t, { boven: '#9CB8D8', onder: '#E8EEF2', zo
   for (let k = 0; k < 12; k++) { const a = k / 12 * Math.PI * 2; g += `<path d="M ${f1(Math.sin(a) * 120)} ${f1(-Math.cos(a) * 120)} L ${f1(Math.sin(a) * 140)} ${f1(-Math.cos(a) * 140)}" stroke="${I}" stroke-width="8"/>`; }
   const a = h.t * 1.6; g += `<path d="M 0 0 L ${f1(Math.sin(a) * 100)} ${f1(-Math.cos(a) * 100)}" stroke="${I}" stroke-width="12" stroke-linecap="round"/><path d="M 0 0 L ${f1(Math.sin(a / 12) * 64)} ${f1(-Math.cos(a / 12) * 64)}" stroke="${I}" stroke-width="16" stroke-linecap="round"/><circle r="14" fill="${ROOD}"/></g>`;
   g += cel('M 470 1560 L 470 1400 Q 540 1340 610 1400 L 610 1560 Z', 540, 1470, HOUT, HOUTD, 10);
-  g += mens(180, 1860, 0.95, { t: h.t, hoofd: 'muts', hoofdKleur: '#7A2E22', romp: '#3F7A4E', rompD: '#2C5A38', armL: 20, armR: 150, kijk: 1 });
+  g += mens(180, 1860, 0.95, { t: h.t, hoofd: 'muts', hoofdKleur: '#7A2E22', romp: '#3F7A4E', rompD: '#2C5A38', armL: 20, armR: 150, kijk: 1, uitdr: 'grijns', gebaar: 'zwaai', sproet: true });
   return g + tag(540, 1260, '1300s', I, zicht(h, h.op('1300s', 0.4), 0.2), 48); };
 
 const VR = { zon: () => `<circle r="44" fill="#FFF4C8" stroke="#F2C230" stroke-width="6"/>`, paal: () => paal(0, 60, 0.3, 0.5), ster: () => `<path d="M 0 -40 l 12 26 l 28 4 l -20 20 l 6 28 l -26 -14 l -26 14 l 6 -28 l -20 -20 l 28 -4 Z" fill="${GEEL}" stroke="${I}" stroke-width="5"/>`, klok: () => klok24(0, 0, 50, 1, 0) };

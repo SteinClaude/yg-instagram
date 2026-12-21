@@ -52,40 +52,40 @@ const vingers = h => { let g = kamer(h.t, { muur: '#B89A70', muurD: '#9A7E58', v
   g += tafel(540, 1380, 960, { kleed: '#F2E6C8', rand: '#C9B48A' });
   g += kip(420, 1360, 1.1) + brood(640, 1364, 1) + druiven(800, 1366, 0.9) + bord2(250, 1370, 0.9) + kaars(940, 1374, h.t, 0.9);
   [[180, '#7A5CC9', 'kroon', 1], [540, '#3F7A4E', 'muts', -1], [880, '#C96A4E', 'geen', -1]].forEach(([x, k, hd, kij], i) => { const hap = Math.max(0, Math.sin(h.t * 3 + i * 2));
-    g += mens(x, 1800, 1.0, { t: h.t + i, hoofd: hd, hoofdKleur: '#7A2E22', romp: k, rompD: '#00000044', armL: 20, armR: 100 + 60 * hap, kijk: kij, mond: hap > 0.7 ? 'o' : 'lach', baard: i === 1, inHand: i === 0 ? kip(0, 0, 0.35) : brood(0, 0, 0.35) }); });
+    g += mens(x, 1800, 1.0, { t: h.t + i, hoofd: hd, hoofdKleur: '#7A2E22', romp: k, rompD: '#00000044', armL: 20, armR: 100 + 60 * hap, kijk: kij, uitdr: hap > 0.7 ? 'lach' : ['blij', 'grijns', 'blij'][i], praat: i === 2 && hap < 0.3, haarStijl: i === 2 ? 'krul' : 'kort', baard: i === 1, inHand: i === 0 ? kip(0, 0, 0.35) : brood(0, 0, 0.35) }); });
   return g + tag(540, 760, 'FINGERS!', ROOD, zicht(h, h.op('fingers', 0.6), 0.2), 48); };
 // 2 · koninklijke hoven in het Midden-Oosten, 600s: kleine vorkjes aan tafel
 const hof = h => { let g = lucht(h.t, { boven: '#F4C98A', onder: '#FBE9C8', zon: [880, 520] }) + bogen(560);
   g += tafel(540, 1440, 820, { kleed: '#2E5A7A', rand: '#20435C' }) + bord2(380, 1430, 0.9) + bord2(700, 1430, 0.9) + druiven(540, 1432, 0.9);
-  g += mens(260, 1800, 1.05, { t: h.t, hoofd: 'kroon', romp: '#C9A04A', rompD: '#9A7A2E', cape: '#7A2E22', armL: 20, armR: 110 + 20 * Math.sin(h.t * 3), kijk: 1, baard: '#3A2A1E', huid: HUID2, inHand: vork(0, 0, 0.35, 160) });
-  g += mens(820, 1800, 1.0, { t: h.t + 1, hoofd: 'hoofddoek', romp: '#E8E0CC', rompD: '#C9BEA0', jurk: true, armL: 20, armR: 100 + 20 * Math.sin(h.t * 3 + 1), kijk: -1, huid: HUID2, inHand: vork(0, 0, 0.35, 160) });
+  g += mens(260, 1800, 1.05, { t: h.t, hoofd: 'kroon', romp: '#C9A04A', rompD: '#9A7A2E', cape: '#7A2E22', armL: 20, armR: 110 + 20 * Math.sin(h.t * 3), kijk: 1, baard: '#3A2A1E', huid: HUID2, uitdr: 'trots', inHand: vork(0, 0, 0.35, 160) });
+  g += mens(820, 1800, 1.0, { t: h.t + 1, hoofd: 'hoofddoek', romp: '#E8E0CC', rompD: '#C9BEA0', jurk: true, armL: 20, armR: 100 + 20 * Math.sin(h.t * 3 + 1), kijk: -1, huid: HUID2, uitdr: 'grijns', praat: true, inHand: vork(0, 0, 0.35, 160) });
   return g + tag(540, 760, '600s', I, zicht(h, h.op('600s', 0.3), 0.2), 56); };
 // 3 · Venetië, 1000s: de Byzantijnse bruid eet met een gouden vorkje; de gasten kijken
 const bruid = h => { const v = h.op('golden', 1.6), q = klem((h.t - v) / 0.4);
   let g = venetie(h.t) + `<rect x="-200" y="1360" width="1480" height="700" fill="#B89A70"/>`;
   g += tafel(540, 1460, 860, { kleed: '#F7F2E6', rand: '#C9B48A' }) + bord2(540, 1450, 1) + brood(300, 1448, 0.8) + kaars(820, 1454, h.t, 0.9);
-  g += mens(540, 1840, 1.12, { t: h.t, hoofd: 'kroon', romp: '#7A5CC9', rompD: '#5A3F9A', jurk: true, cape: '#C9A04A', armL: 20, armR: 60 + 90 * q, kijk: 1, inHand: vork(0, 0, 0.45 + 0.1 * q, 170) });
+  g += mens(540, 1840, 1.12, { t: h.t, hoofd: 'kroon', romp: '#7A5CC9', rompD: '#5A3F9A', jurk: true, cape: '#C9A04A', armL: 20, armR: 60 + 90 * q, kijk: 1, haarStijl: 'lang', uitdr: q > 0.5 ? 'trots' : 'blij', inHand: vork(0, 0, 0.45 + 0.1 * q, 170) });
   for (let j = 0; j < 4; j++) g += glinster(620 + j * 30, 1340 - j * 20, 24, klem((h.t - v - j * 0.12) / 0.5));
-  g += mens(180, 1860, 0.95, { t: h.t + 1, hoofd: 'muts', hoofdKleur: ROOD, romp: '#3F7A4E', rompD: '#2C5A38', armL: 20, armR: 40, kijk: 1, mond: q > 0.5 ? 'o' : 'lach' });
+  g += mens(180, 1860, 0.95, { t: h.t + 1, hoofd: 'muts', hoofdKleur: ROOD, romp: '#3F7A4E', rompD: '#2C5A38', armL: 20, armR: 40, kijk: 1, uitdr: q > 0.5 ? 'schrik' : 'denk', gebaar: q > 0.5 ? 'handenzij' : 'denk' });
   return g + tag(540, 780, 'VENICE, 1000s', I, zicht(h, h.op('Venice', 0.6), 0.2), 44); };
 // 4 · de geestelijke: "natuurlijke vorken": vingers
-const pastoor = h => { const z = Math.sin(h.t * 6);
+const pastoor = h => { const z = Math.sin(h.t * 6), fq = h.op('fingers', 1.2);
   let g = venetie(h.t) + `<rect x="-200" y="1360" width="1480" height="700" fill="#B89A70"/>`;
-  g += mens(380, 1840, 1.2, { t: h.t, hoofd: 'muts', hoofdKleur: '#5A2E6A', romp: '#2E2A3A', rompD: '#1E1A28', jurk: true, armL: 30, armR: 140 + 14 * z, kijk: 1, mond: 'roep', kraag: true });
-  return g + ballon(700, 900, 'FINGERS!', klem((h.t - h.op('fingers', 1.2)) / 0.3), [-120, 110]) + tag(700, 1100, '"NATURAL FORKS"', I, zicht(h, h.op('natural', 1.0), 0.2), 36); };
+  g += mens(380, 1840, 1.2, { t: h.t, hoofd: 'muts', hoofdKleur: '#5A2E6A', romp: '#2E2A3A', rompD: '#1E1A28', jurk: true, armL: 30, armR: 140 + 14 * z, kijk: 1, uitdr: h.t > fq ? 'roep' : 'streng', praat: true, kraag: true });
+  return g + ballon(700, 900, 'FINGERS!', klem((h.t - fq) / 0.3), [-120, 110]) + tag(700, 1100, '"NATURAL FORKS"', I, zicht(h, h.op('natural', 1.0), 0.2), 36); };
 // 5 · Thomas Coryate reist van Italië naar Engeland, met een vork in zijn bagage
 const reis = h => { const u = h.zacht(klem((h.t - 0.3) / Math.max(1.4, h.duur - 0.6)));
   let g = lucht(h.t, { boven: '#7DBDE6', onder: '#EAF2D6' }) + `<path d="M -200 1250 Q 300 1180 700 1260 Q 1000 1320 1300 1240 L 1300 2100 L -200 2100 Z" fill="#8DBF7A"/><path d="M -200 1450 Q 500 1380 1300 1470 L 1300 2100 L -200 2100 Z" fill="#74A866"/>` + V.gras(h.t, 1260, 1900, { zaad: 9 });
   g += `<path d="M -100 1620 Q 540 1500 1200 1620" fill="none" stroke="#C9B48A" stroke-width="90" stroke-linecap="round"/>`;
   for (const [x, txt, dir] of [[200, 'ITALY', -1], [880, 'ENGLAND', 1]]) g += `<g transform="translate(${x} 1520)"><path d="M 0 0 L 0 -220" stroke="${I}" stroke-width="16"/><path d="M 0 0 L 0 -220" stroke="${HOUT}" stroke-width="8"/>` + cel(`M ${dir * -100} -230 L ${dir * 90} -230 L ${dir * 120} -195 L ${dir * 90} -160 L ${dir * -100} -160 Z`, 0, -195, HOUTL, HOUTD, 8) + `<text x="${dir * 5}" y="-182" text-anchor="middle" font-family="IBM Plex Mono" font-weight="700" font-size="34">${txt}</text></g>`;
-  g += mens(260 + 560 * u, 1640, 1.0, { t: h.t, lopen: 1, hoofd: 'hogehoed', hoofdKleur: '#3A2A1E', romp: '#5A3A28', rompD: '#3E2618', cape: '#2E2A3A', armL: 30, armR: 110, kijk: 1, inHand: vork(0, 0, 0.45, 170) });
+  g += mens(260 + 560 * u, 1640, 1.0, { t: h.t, lopen: 1, hoofd: 'hogehoed', hoofdKleur: '#3A2A1E', romp: '#5A3A28', rompD: '#3E2618', cape: '#2E2A3A', armL: 30, armR: 110, kijk: 1, uitdr: 'grijns', inHand: vork(0, 0, 0.45, 170) });
   return g + tag(540, 760, '1608', I, zicht(h, h.op('1608', 0.4), 0.2), 56); };
 // 6 · Engeland: eerst lachen ze, later eet iedereen met een vork
 const engeland = h => { const m = h.op('fashionable', 2.0), q = klem((h.t - m) / 0.5);
   let g = kamer(h.t, { muur: '#C9D3B8', muurD: '#AEBA9A', vloer: '#7A5A3E', raam: [800, 540, 200, 300] }) + tafel(540, 1400, 900, { kleed: '#F7F2E6', rand: '#C9B48A' });
   g += bord2(280, 1390, 0.9) + bord2(540, 1390, 0.9) + bord2(800, 1390, 0.9) + kip(540, 1376, 0.6) + kaars(940, 1394, h.t, 0.9);
   [[200, '#7A2E22', 'pruik'], [540, '#2E4A7A', 'hogehoed'], [880, '#3F7A4E', 'geen']].forEach(([x, k, hd], i) => { const lach = q < 0.5 && Math.sin(h.t * 9 + i) > 0;
-    g += mens(x, 1820, 1.0, { t: h.t + i, hoofd: hd, hoofdKleur: '#1E1E24', romp: k, rompD: '#00000044', kraag: true, armL: 20, armR: q > 0.5 ? 100 : 60, kijk: i === 2 ? -1 : 1, mond: lach ? 'roep' : 'lach', jurk: i === 2, inHand: q > 0.5 ? vork(0, 0, 0.4, 170, { tanden: 4, kleur: '#D9DCE2', donker: '#A9AEB8' }) : '' }); });
+    g += mens(x, 1820, 1.0, { t: h.t + i, hoofd: hd, hoofdKleur: '#1E1E24', romp: k, rompD: '#00000044', kraag: true, armL: 20, armR: q > 0.5 ? 100 : 60, kijk: i === 2 ? -1 : 1, uitdr: q < 0.5 ? (lach ? 'lach' : 'grijns') : (i === 1 ? 'grijns' : 'trots'), gebaar: q < 0.5 && i === 0 ? 'wijs' : null, haarStijl: i === 2 ? 'knot' : 'kort', jurk: i === 2, inHand: q > 0.5 ? vork(0, 0, 0.4, 170, { tanden: 4, kleur: '#D9DCE2', donker: '#A9AEB8' }) : '' }); });
   return g + (q < 0.5 ? ballon(540, 880, 'HA HA!', klem((h.t - h.op('laughed', 0.4)) / 0.3), [0, 110]) : bord(540, 880, '1650s', 'FASHIONABLE', q, { g: 100 })); };
 
 const VR = { vork: () => vork(0, 10, 0.55, -20), kip: () => kip(0, 40, 0.55), druiven: () => druiven(0, 60, 0.7), bord: () => bord2(0, 40, 0.6) + vork(10, 20, 0.35, 30, { tanden: 4, kleur: '#D9DCE2', donker: '#A9AEB8' }) };

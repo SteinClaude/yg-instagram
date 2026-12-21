@@ -57,36 +57,36 @@ const slot = h => `<rect x="140" y="670" width="800" height="330" fill="#F3E3C8"
 // 1 · Chicago, 1870s: drie verdiepingen; boven het hooi voor de paarden
 const station = h => { let g = kazerne(h.t);
   g += paard(220, 1820, 0.9, h.t) + wagen(760, 1800, 1.0, 0);
-  g += brandweer(140, 1250, 0.7, h.t, { armL: 10, armR: 40 }) + brandweer(420, 1250, 0.7, h.t + 1, { armL: 10, armR: 30, kijk: -1 });
+  g += brandweer(140, 1250, 0.7, h.t, { armL: 10, armR: 40, uitdr: 'grijns', praat: true }) + brandweer(420, 1250, 0.7, h.t + 1, { armL: 10, armR: 30, kijk: -1, uitdr: 'lach' });
   return g + tag(540, 600, 'HAY FOR THE HORSES', I, zicht(h, h.op('hay', 0.6), 0.2), 40) + tag(800, 1000, 'COMPANY 21', ROOD, zicht(h, h.op('21', 0.6), 0.2), 34); };
 // 2 · de bel gaat; trappen zijn te traag
 const traag = h => { const u = klem((h.t - 0.4) / 1.6);
   let g = kazerne(h.t, { alarm: klem(h.t / 0.3) }) + trap(80, 1240, 1780, 10);
-  g += brandweer(120 + 300 * u, 1240 + 540 * u, 0.75, h.t, { lopen: 1, armL: 40, armR: 60 });
-  g += brandweer(60 + 200 * klem(u - 0.2), 1240 + 360 * klem(u - 0.2), 0.75, h.t + 1, { lopen: 1, armL: 40, armR: 60, mond: 'o' });
+  g += brandweer(120 + 300 * u, 1240 + 540 * u, 0.75, h.t, { lopen: 1, armL: 40, armR: 60, uitdr: 'roep' });
+  g += brandweer(60 + 200 * klem(u - 0.2), 1240 + 360 * klem(u - 0.2), 0.75, h.t + 1, { lopen: 1, armL: 40, armR: 60, uitdr: 'schrik' });
   g += paard(800, 1820, 0.85, h.t);
   return g + ballon(560, 1000, 'SLOW!', klem((h.t - h.op('slow', 1.2)) / 0.3), [-80, 100]); };
 // 3 · George Reid glijdt langs de hooipaal naar beneden
 const reid = h => { const s = h.op('slid', 0.8), u = h.zacht(klem((h.t - s) / 0.6));
   let g = kazerne(h.t, { open: 1 });
-  g += brandweer(740, 760 + 1060 * u, 0.75, h.t, { armL: 170, armR: 170, mond: u > 0 && u < 1 ? 'o' : 'lach' });
+  g += brandweer(740, 760 + 1060 * u, 0.75, h.t, { armL: 170, armR: 170, uitdr: u > 0 && u < 1 ? 'lach' : u >= 1 ? 'trots' : 'verbaasd', gebaar: u >= 1 ? 'juich' : null });
   if (u > 0 && u < 1) for (let k = 0; k < 4; k++) g += `<path d="M ${700 + k * 26} ${f1(560 + 1060 * u - 80 - k * 30)} l 0 -60" stroke="${WIT}" stroke-width="8" stroke-linecap="round" opacity="0.7"/>`;
   return g + paard(220, 1820, 0.85, h.t) + tag(400, 1120, 'WHOOSH!', ROOD, zicht(h, s + 0.2, 0.2), 52); };
 // 4 · kapitein Kenyon heeft een idee: een vaste paal
 const idee = h => { const q = klem((h.t - h.op('permanent', 0.6)) / 0.4);
   let g = kazerne(h.t, { open: q });
-  g += brandweer(400, 1250, 0.95, h.t, { hoofd: 'pet', hoofdKleur: '#1E2638', armL: 20, armR: 150, kijk: 1, baard: '#1E1A16' });
+  g += brandweer(400, 1250, 0.95, h.t, { hoofd: 'pet', hoofdKleur: '#1E2638', armL: 20, armR: 150, kijk: 1, baard: '#1E1A16', uitdr: q > 0 ? 'grijns' : h.t > 0.35 ? 'verbaasd' : 'denk', gebaar: q > 0 ? 'wijs' : h.t > 0.35 ? null : 'denk', praat: q > 0 });
   { const q = klem((h.t - 0.2) / 0.4); if (q > 0) g += `<g transform="translate(400 700) scale(${(0.4 + 0.6 * V.veer(q)).toFixed(3)})"><circle r="70" fill="#FFE08A" fill-opacity="0.35"/>` + cel('M -34 10 Q -46 -20 -30 -42 Q 0 -70 30 -42 Q 46 -20 34 10 Q 20 22 18 34 L -18 34 Q -20 22 -34 10 Z', 0, -10, '#FFF4C8', '#F2C230', 8) + `<rect x="-18" y="34" width="36" height="24" rx="4" fill="#B8BEC8" stroke="${I}" stroke-width="6"/><path d="M -10 0 q 10 -16 20 0" fill="none" stroke="#E8A020" stroke-width="5"/>` + [0, 1, 2, 3, 4].map(k => { const an = (-150 + k * 30) * Math.PI / 180; return `<path d="M ${f1(Math.cos(an) * 62)} ${f1(Math.sin(an) * 62 - 10)} L ${f1(Math.cos(an) * 84)} ${f1(Math.sin(an) * 84 - 10)}" stroke="${I}" stroke-width="7" stroke-linecap="round"/>`; }).join('') + '</g>'; }
   return g + tag(620, 1120, 'CAPT. DAVID B. KENYON', I, zicht(h, h.op('Kenyon', 0.4), 0.2), 36) + bord(800, 1000, '1878', 'A HOLE + A POLE', klem((h.t - h.op('1878', 1.4)) / 0.3), { g: 100 }); };
 // 5 · iedereen glijdt naar beneden; Chicago neemt het over
 const glijden = h => { let g = kazerne(h.t, { open: 1, alarm: 1 });
-  for (let i = 0; i < 3; i++) { const u = klem((h.t - 0.2 - i * 0.45) / 0.6); if (u > 0) g += brandweer(740, 900 + 900 * h.zacht(u), 0.7, h.t + i, { armL: 170, armR: 170 }); }
+  for (let i = 0; i < 3; i++) { const u = klem((h.t - 0.2 - i * 0.45) / 0.6); if (u > 0) g += brandweer(740, 900 + 900 * h.zacht(u), 0.7, h.t + i, { armL: 170, armR: 170, uitdr: u < 1 ? 'lach' : 'grijns' }); }
   g += wagen(330, 1800, 1.0, h.t * klem(h.t - 1.6)) + paard(-40, 1820, 0.85, h.t);
   return g + tag(540, 600, 'CHICAGO', I, zicht(h, h.op('Chicago', 0.4), 0.2), 52); };
 // 6 · 1880: een glanzende koperen paal
 const messing = h => { let g = kazerne(h.t, { open: 1, messing: true });
   for (let k = 0; k < 4; k++) g += glinster(740 + (k % 2 ? 24 : -24), 600 + k * 280, 36, ((h.t * 0.8 + k * 0.25) % 1));
-  g += brandweer(400, 1820, 1.0, h.t, { armL: 20, armR: 120, kijk: 1 }) + wagen(900, 1800, 0.9, 0);
+  g += brandweer(400, 1820, 1.0, h.t, { armL: 20, armR: 120, kijk: 1, uitdr: 'trots', gebaar: 'toon', praat: true }) + wagen(900, 1800, 0.9, 0);
   return g + bord(540, 1000, '1880', 'BRASS', klem((h.t - h.op('1880', 0.6)) / 0.3), { g: 110 }); };
 
 const VR = { helm: () => `<g transform="translate(0 40)">` + cel('M -60 0 Q -50 -70 0 -74 Q 50 -70 60 0 Q 20 -10 0 -10 Q -20 -10 -60 0 Z', 0, -40, ROOD, '#A8301E', 8) + '</g>', hooi: () => hooi(0, 60, 0.35, 0), wagen: () => wagen(0, 60, 0.3, 0), bel: () => `<path d="M -40 40 Q -40 -30 0 -40 Q 40 -30 40 40 Z" fill="${MESSING}" stroke="${I}" stroke-width="7"/>` };

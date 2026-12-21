@@ -56,13 +56,14 @@ const knippen = h => { const k = Math.floor(h.t / 0.6), u = (h.t % 0.6) / 0.6, o
   for (let i = 0; i < 4; i++) g += munt(330 + i * 70, 1390 - (i % 2) * 6, 34, { hap: i < k ? 0.5 : 0 });
   g += hoop(640, 1400, Math.min(40, 4 + k * 5));
   g += munt(560, 1250, 70, { hap: open < 0.2 ? 0.5 : 0 }) + schaar(470, 1250, 0.9, open);
-  g += mens(260, 1780, 1.12, { t: h.t, hoofd: 'muts', hoofdKleur: '#3A2A1E', romp: '#4A3C32', rompD: '#2E241C', armL: 30, armR: 90, kijk: 1, baard: '#3A2A1E' });
+  g += mens(260, 1780, 1.12, { t: h.t, hoofd: 'muts', hoofdKleur: '#3A2A1E', romp: '#4A3C32', rompD: '#2E241C', armL: 30, armR: 90, kijk: 1, baard: '#3A2A1E', uitdr: open < 0.3 ? 'grijns' : 'streng' });
   return g + tag(560, 1100, 'SHAVED!', ROOD, zicht(h, h.op('clipped', 0.8), 0.2), 44); };
 // 2 · beetje bij beetje groeit de hoop zilver
 const stapel = h => { const n = Math.floor(8 + h.t * 26);
   let g = kamer(h.t, { muur: '#5A4A3E', muurD: '#4A3C32', vloer: '#4A3A2A', raam: null }) + `<rect x="-200" y="-200" width="1480" height="2400" fill="#0A0A1A" fill-opacity="0.35"/>` + tafel(540, 1420, 760, { kleed: null }) + kaars(200, 1414, h.t, 1.1);
   g += `<g transform="translate(560 1400) scale(2.6) translate(-560 -1400)">${hoop(560, 1400, Math.min(120, n))}</g>`;
   for (let i = 0; i < 3; i++) { const q = ((h.t * 0.8 + i / 3) % 1); g += `<path d="M ${f1(500 + i * 50)} ${f1(900 + 480 * q)} q 14 -10 28 0" fill="none" stroke="${ZILVER}" stroke-width="8" stroke-linecap="round" opacity="${(1 - q * 0.3).toFixed(2)}"/>`; }
+  g += mens(150, 1800, 0.95, { t: h.t, hoofd: 'muts', hoofdKleur: '#3A2A1E', romp: '#4A3C32', rompD: '#2E241C', kijk: 1, baard: '#3A2A1E', uitdr: h.t > 1.2 ? 'lach' : 'grijns', gebaar: 'klap' });
   return g + glinster(700, 1200, 34, (h.t % 1.2) / 1.2) + glinster(440, 1260, 26, ((h.t + 0.5) % 1.2) / 1.2); };
 // 3 · 1662: de schroefpers in de munt slaat nieuwe munten
 const munthuis = h => { const p = Math.max(0, Math.sin(h.t * 3.2)) ** 3;
@@ -70,8 +71,8 @@ const munthuis = h => { const p = Math.max(0, Math.sin(h.t * 3.2)) ** 3;
   g += pers(520, 1560, p, h.t);
   for (let i = 0; i < 6; i++) { const q = ((h.t * 0.7 + i / 6) % 1); g += munt(800 + i * 6, 1560 - 30 * q + i * 4, 36, { ribbel: true }); }
   g += munt(520, 1540 - 6 * (1 - p), 50, { ribbel: p > 0.6 || h.t > 1 });
-  g += mens(150, 1800, 1.0, { t: h.t, hoofd: 'geen', haar: '#8A5A34', romp: '#E8DFC8', rompD: '#C9BEA0', armL: 150, armR: 150, kijk: 1 });
-  g += mens(900, 1800, 1.0, { t: h.t + 1, hoofd: 'geen', haar: '#3A2A1E', romp: '#E8DFC8', rompD: '#C9BEA0', armL: 150, armR: 150, kijk: -1 });
+  g += mens(150, 1800, 1.0, { t: h.t, hoofd: 'geen', haar: '#8A5A34', romp: '#E8DFC8', rompD: '#C9BEA0', armL: 150, armR: 150, kijk: 1, uitdr: p > 0.5 ? 'streng' : 'grijns' });
+  g += mens(900, 1800, 1.0, { t: h.t + 1, hoofd: 'geen', haar: '#3A2A1E', romp: '#E8DFC8', rompD: '#C9BEA0', armL: 150, armR: 150, kijk: -1, haarStijl: 'krul', uitdr: p > 0.5 ? 'streng' : 'lach' });
   return g + tag(520, 760, '1662', I, zicht(h, h.op('1662', 0.4), 0.2), 56); };
 // 4 · de nieuwe rand: een geknipte munt valt meteen op
 const ribbels = h => { const r = h.op('see', 1.6);
@@ -88,13 +89,13 @@ const letters = h => { let g = kamer(h.t, { muur: '#E9D8B8', raam: null }) + `<r
   g += munt(540, 1450, 170, { ribbel: true, draai: h.t * 0.4 });
   return g + tag(540, 760, '"AN ORNAMENT AND A SAFEGUARD"', I, zicht(h, h.op('ornament', 1.2), 0.2), 30); };
 // 6 · Newton (pruik) ondervraagt bij lamplicht een verdachte; aantekeningen
-const newton = h => { const s = klem((h.t - 0.4) / 2);
+const newton = h => { const s = klem((h.t - 0.4) / 2), vq = h.op('questioned', 1.6);
   let g = kamer(h.t, { muur: '#B8A07C', muurD: '#A08864', vloer: '#6E5A44', raam: [790, 540, 200, 300], lucht: '#3B3F78' }) + tafel(540, 1440, 640, { kleed: '#7A2E22', rand: '#5A2018' }) + kaars(540, 1434, h.t, 1.0);
   for (let k = 0; k < 3; k++) g += `<g transform="translate(${400 + k * 8} ${1420 - k * 5}) rotate(${-6 + k * 4})">` + cel('M -80 -16 L 80 -16 L 80 16 L -80 16 Z', 0, 0, '#F7EFD8', '#E2D3A8', 6) + '</g>';
   g += `<path d="M 340 1404 L ${f1(340 + 130 * s)} 1404" stroke="${I}" stroke-width="4"/>`;
-  g += mens(250, 1800, 1.12, { t: h.t, hoofd: 'pruik', romp: '#3A2A4A', rompD: '#2A1E36', kraag: true, armL: 20, armR: 100 + Math.sin(h.t * 12) * 5, kijk: 1 });
-  g += mens(830, 1800, 1.0, { t: h.t + 2, hoofd: 'muts', hoofdKleur: '#3A2A1E', romp: '#4A3C32', rompD: '#2E241C', armL: 40, armR: 40, kijk: -1, mond: 'o', baard: '#3A2A1E' });
-  return g + tag(540, 760, '1696', I, zicht(h, h.op('1696', 0.4), 0.2), 56) + ballon(800, 1000, '?', klem((h.t - h.op('questioned', 1.6)) / 0.3), [-30, 100]); };
+  g += mens(250, 1800, 1.12, { t: h.t, hoofd: 'pruik', romp: '#3A2A4A', rompD: '#2A1E36', kraag: true, armL: 20, armR: 100 + (h.t < vq ? Math.sin(h.t * 12) * 5 : 0), kijk: 1, uitdr: 'streng', praat: h.t > vq - 0.2, gebaar: h.t > vq ? 'wijs' : null });
+  g += mens(830, 1800, 1.0, { t: h.t + 2, hoofd: 'muts', hoofdKleur: '#3A2A1E', romp: '#4A3C32', rompD: '#2E241C', armL: 40, armR: 40, kijk: -1, baard: '#3A2A1E', uitdr: h.t > vq ? 'schrik' : 'verbaasd', gebaar: h.t > vq + 0.3 ? 'schouders' : null });
+  return g + tag(540, 760, '1696', I, zicht(h, h.op('1696', 0.4), 0.2), 56) + ballon(800, 1000, '?', klem((h.t - vq) / 0.3), [-30, 100]); };
 
 const VR = { munt: () => munt(0, 0, 54, { ribbel: true }), schaar: () => schaar(0, 0, 0.42, 0.4), geknipt: () => munt(0, 0, 54, { hap: 0.6 }), hoop: () => hoop(0, 40, 30) };
 

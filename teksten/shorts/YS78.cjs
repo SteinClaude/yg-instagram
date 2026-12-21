@@ -52,8 +52,8 @@ const slot = h => { const r = klem((h.t - h.op('red', 0.6)) / 0.3);
 // 1 · de postbode belt aan; de vrouw betaalt aan de deur
 const deur = h => { const o = h.zacht(klem((h.t - 0.5) / 0.6)), b = h.op('collected', 1.2);
   let g = lucht(h.t, { zon: [900, 480] }) + gevel(h.t, o);
-  g += mens(830, 1720, 1.05, { t: h.t, hoofd: 'pet', hoofdKleur: ROOD, romp: ROOD, rompD: '#A8301E', knopen: true, armL: 10, armR: 80, kijk: -1, inHand: brief(40, 0, 0.45, -10) });
-  if (o > 0.05) g += mens(520, 1600, o, { t: h.t, hoofd: 'geen', haar: '#8A5A34', romp: '#7A5CC9', rompD: '#5A3F9A', jurk: true, armL: 10, armR: 70, kijk: 1, mond: h.t > b ? 'o' : 'lach' });
+  g += mens(830, 1720, 1.05, { t: h.t, hoofd: 'pet', hoofdKleur: ROOD, romp: ROOD, rompD: '#A8301E', knopen: true, armL: 10, armR: 80, kijk: -1, praat: h.t > 0.6 && h.t < b, uitdr: h.t > b + 0.4 ? 'grijns' : null, inHand: brief(40, 0, 0.45, -10) });
+  if (o > 0.05) g += mens(520, 1600, o, { t: h.t, hoofd: 'geen', haar: '#8A5A34', romp: '#7A5CC9', rompD: '#5A3F9A', jurk: true, haarStijl: 'knot', armL: 10, armR: 70, kijk: 1, uitdr: h.t > b ? 'verbaasd' : 'blij', gebaar: h.t > b + 0.5 ? 'schouders' : null });
   for (let k = 0; k < 3; k++) { const q = klem((h.t - b - k * 0.25) / 0.5); if (q > 0) g += munt(600 + 70 * q + k * 10, 1320 - 120 * Math.sin(q * Math.PI) + 60 * q, 0.7); }
   return g + tag(540, 680, 'RECEIVER PAYS', ROOD, zicht(h, h.op('person', b + 0.5), 0.2), 36); };
 // 2 · de prijs groeit met het aantal vellen en de afstand
@@ -71,7 +71,7 @@ const acht = h => { const s = h.op('eight', 0.8), n = Math.max(0, Math.min(8, Ma
   let g = kamer(h.t, { raam: [700, 600, 240, 340] }) + tafel(540, 1440, 640);
   for (let k = 0; k < n; k++) g += munt(380 + (k % 2) * 22, 1410 - k * 22, 0.9);
   g += brief(700, 1390, 0.9, 8) + kaars(860, 1434, h.t, 0.9);
-  g += mens(240, 1780, 1.1, { t: h.t, hoofd: 'geen', haar: '#3A2A1E', romp: '#7A5CC9', rompD: '#5A3F9A', jurk: true, armL: 60, armR: 120, kijk: 1, mond: n >= 8 ? 'o' : 'lach' });
+  g += mens(240, 1780, 1.1, { t: h.t, hoofd: 'geen', haar: '#3A2A1E', romp: '#7A5CC9', rompD: '#5A3F9A', jurk: true, haarStijl: 'knot', armL: 60, armR: 120, kijk: 1, uitdr: n >= 8 ? 'schrik' : n >= 3 ? 'verbaasd' : 'denk', gebaar: n >= 8 ? 'handenzij' : n >= 3 ? null : 'denk' });
   return g + bord(540, 760, '8d', 'ONE LETTER', klem((h.t - s) / 0.3), { g: 130 }); };
 // 4 · Rowland Hill schrijft zijn plan bij kaarslicht
 const plan = h => { const p = h.op('penny', 1.5);
@@ -80,7 +80,7 @@ const plan = h => { const p = h.op('penny', 1.5);
   for (let k = 0; k < 4; k++) g += `<g transform="translate(${430 + k * 6} ${1380 - k * 5}) rotate(${-4 + k * 3})">` + cel('M -100 -20 L 100 -20 L 100 20 L -100 20 Z', 0, 0, PAPIER, PAPIERD, 6) + '</g>';
   const schrijf = klem((h.t - 0.3) / 1.6);
   g += `<path d="M 360 1340 L ${f1(360 + 180 * schrijf)} 1340" stroke="${I}" stroke-width="5" stroke-linecap="round"/>`;
-  g += mens(300, 1780, 1.12, { t: h.t, hoofd: 'geen', haar: '#6B4226', romp: '#2D2D36', rompD: '#1E1E24', kraag: true, armL: 20, armR: 100 + Math.sin(h.t * 14) * 6, kijk: 1, baard: false });
+  g += mens(300, 1780, 1.12, { t: h.t, hoofd: 'geen', haar: '#6B4226', romp: '#2D2D36', rompD: '#1E1E24', kraag: true, armL: 20, armR: 100 + (h.t < p ? Math.sin(h.t * 14) * 6 : 0), kijk: 1, baard: false, uitdr: h.t < p ? 'denk' : 'idee', gebaar: h.t < p ? null : 'wijs' });
   return g + tag(560, 1100, '1837', I, zicht(h, h.op('1837', 0.3), 0.2), 44) + bord(540, 760, '1d', 'FLAT PRICE', klem((h.t - p) / 0.3), { g: 140 }); };
 // 5 · de Penny Black klapt op de brief
 const zegel = h => { const k = h.op('Penny', 1.0), q = klem((h.t - k) / 0.35);
@@ -95,7 +95,7 @@ const druk = h => { let g = kamer(h.t, { muur: '#E4D2AE', raam: [760, 560, 220, 
   g += cel('M -120 1300 L 1200 1300 L 1200 1420 L -120 1420 Z', 540, 1360, HOUT, HOUTD, 12) + `<rect x="-120" y="1290" width="1320" height="24" fill="${HOUTL}" stroke="${I}" stroke-width="6"/>`;
   g += `<rect x="140" y="560" width="420" height="120" rx="10" fill="${ROOD}" stroke="${I}" stroke-width="8"/><text x="350" y="640" text-anchor="middle" font-family="Archivo Black, Inter" font-weight="900" font-size="62" fill="${WIT}">POST</text>`;
   for (let k = 0; k < 9; k++) { const u = ((h.t * 0.6 + k / 9) % 1), x = 100 + ((k * 211) % 900), y = 1260 - 520 * u; g += brief(x + Math.sin(u * 6 + k) * 30, y, 0.5, Math.sin(h.t * 3 + k) * 20, 1); }
-  [[150, '#7A5CC9', true], [330, '#3F7A4E', false], [510, '#2D2D36', false]].forEach(([x, k, j], i) => { g += mens(x + Math.sin(h.t * 2 + i) * 6, 1700, 0.95, { t: h.t + i, hoofd: i === 2 ? 'hogehoed' : 'geen', romp: k, rompD: '#00000044', jurk: j, armL: 20, armR: 60, inHand: brief(30, 0, 0.35, 0, 1), kijk: 1 }); });
+  [[150, '#7A5CC9', true], [330, '#3F7A4E', false], [510, '#2D2D36', false]].forEach(([x, k, j], i) => { g += mens(x + Math.sin(h.t * 2 + i) * 6, 1700, 0.95, { t: h.t + i, hoofd: i === 2 ? 'hogehoed' : 'geen', romp: k, rompD: '#00000044', jurk: j, haarStijl: j ? 'lang' : 'kort', armL: 20, armR: 60, inHand: brief(30, 0, 0.35, 0, 1), kijk: 1, uitdr: ['grijns', 'lach', 'trots'][i], praat: i === 1, gebaar: i === 1 ? 'zwaai' : null }); });
   return g + bord(800, 800, '×2', 'BY 1841', klem((h.t - h.op('twice', 0.8)) / 0.3), { g: 130 }); };
 
 const VR = { brief: () => brief(0, 10, 0.55, -8, 1), munt: () => munt(-14, 20, 0.9) + munt(18, -6, 0.8), zegel: () => pennyBlack(0, 0, 0.42), pen: () => `<path d="M -40 60 L 40 -60" stroke="${I}" stroke-width="14" stroke-linecap="round"/><path d="M 30 -50 Q 70 -110 20 -100 Q 0 -70 30 -50 Z" fill="${WIT}" stroke="${I}" stroke-width="6"/>` };
