@@ -104,12 +104,12 @@ const GEBAAR = {
   handenzij: (t) => ({ armL: 28, armR: 28, buigL: 150, buigR: 150 }),
   toon: (t) => ({ armR: 112 + Math.sin(t * 3) * 6, buigR: -30, armL: 18 }),
 };
-const mens = (x, y, s, o = {}) => {
+const mens = (x, y, s0, o = {}) => { const s = s0 * 1.14;
   const { t = 0, kijk = 1, mond = 'lach', lopen = 0, baard = false, hoofd = 'pet', huid = HUID, haar = '#6B4226', hoofdKleur = '#24304A',
     romp = WIT, rompD = null, been = '#2D4A7A', streep = null, jurk = false, knopen = false, kraag = false, cape = null, mouw = null, inHand = null,
     haarStijl = 'kort', riem = !jurk, schort = null, praat = false, schoen = '#3A2A1E', gebaar = null, leven = true, wimpers = null, sproet = false } = o;
   let { armL = 10, armR = -10, buigL = null, buigR = null } = o;
-  const fase = x * 0.013 + y * 0.007, stap = t * 7 + fase;
+  const fase = x * 0.013 + y * 0.007, stap = t * 7 + fase, iris = o.iris || ["#6B4226", "#3F6E9A", "#4E7A3E", "#5A3A22"][Math.abs(Math.round(x * 7 + y * 3)) % 4];
   // uitdrukking: gegeven, of afgeleid van de mond; 'blij' krijgt af en toe een brede grijns en opgetrokken wenkbrauwen
   let u = o.uitdr || (mond === 'o' ? 'verbaasd' : mond === 'roep' ? 'roep' : 'blij');
   const cyc = ((t + fase * 5) % 5.6 + 5.6) % 5.6;
@@ -121,13 +121,14 @@ const mens = (x, y, s, o = {}) => {
   if (gb.buigL !== undefined) buigL = gb.buigL; if (gb.buigR !== undefined) buigR = gb.buigR;
   // levendigheid: armen wiegen zacht mee, praten = handgebaar, gewicht verplaatsen, hoofd kantelt
   if (leven && !lopen) { if (gebaar === null) { armL += Math.sin(t * 1.7 + fase) * 4; armR += Math.sin(t * 1.9 + fase + 1) * 4; }
-    if (praat && !gebaar && armR < 125) { armR += 10 + Math.sin(t * 3.4 + fase) * 14; buigR = (buigR ?? 20) + 16 + Math.sin(t * 3.4 + fase) * 10; } }
+    if (praat && !gebaar && armR < 125) { armR += 10 + Math.sin(t * 3.4 + fase) * 16; buigR = (buigR ?? 20) + 18 + Math.sin(t * 3.4 + fase) * 14; }
+    if (praat && !gebaar && armL < 80) { armL += 14 + Math.sin(t * 2.9 + fase + 2) * 12; buigL = (buigL ?? 20) + 30 + Math.sin(t * 2.9 + fase + 2) * 14; } }
   const ademen = Math.sin(t * 3 + fase) * 3, zw = Math.sin(stap) * 24 * lopen;
   const hop = Math.abs(Math.sin(stap)) * 9 * lopen + (gb.hop || 0) + (U.schud ? Math.abs(Math.sin(t * 12)) * 4 : 0), kant = kijk >= 0 ? 1 : -1;
-  const wieg = leven && !lopen ? Math.sin(t * 1.25 + fase) * 4 : 0;
+  const wieg = leven && !lopen ? Math.sin(t * 1.25 + fase) * 6 : 0;
   const leun = (lopen ? 6 * lopen : 0) + (U.leun || 0) + (leven ? Math.sin(t * 0.9 + fase) * 1.4 : 0);
   const rD = rompD || donker(romp, 0.8), mw = mouw || romp, mD = donker(mw, 0.8), sch = gb.schouder || 0;
-  const knik = Math.sin(t * 2.1 + fase) * 2.5 + (u === 'roep' ? Math.sin(t * 9) * 2 : 0) + (U.scheef ? 7 * kant : 0) + (u === 'lach' ? Math.sin(t * 12) * 2 : 0) + (leven ? Math.sin(t * 0.7 + fase) * 2.5 : 0);
+  const knik = Math.sin(t * 2.1 + fase) * 2.5 + (u === 'roep' ? Math.sin(t * 9) * 2 : 0) + (U.scheef ? 7 * kant : 0) + (u === 'lach' ? Math.sin(t * 12) * 2 : 0) + (leven ? Math.sin(t * 0.7 + fase) * 3 : 0) + (praat ? Math.sin(t * 5.5 + fase) * 3 : 0);
   // arm met elleboog: bovenarm 68, onderarm 62; a = hoek vanaf omlaag (graden), buig = extra hoek in de elleboog
   const arm = (sx, a, kant2, buig, lang = 62) => { const aa = a + (kant2 < 0 ? zw : -zw) * 0.7, b = buig ?? (aa > 60 ? 26 : 12 + Math.sin(t * 2 + sx) * 4);
     const r1 = aa * Math.PI / 180, r2 = (aa + b) * Math.PI / 180, sy = -252 + ademen - sch;
@@ -167,7 +168,7 @@ const mens = (x, y, s, o = {}) => {
   // bovenlijf leunt en verplaatst zijn gewicht (draait om de heup)
   g += `<g transform="translate(${f1(wieg)} 0) rotate(${f1(leun * kant)} 0 -150)">`;
   // lang haar achter het hoofd
-  if (haarStijl === 'lang' && hoofd !== 'hoofddoek' && hoofd !== 'pruik') g += cel(`M -74 ${hy - 20} Q -96 ${hy + 90} -70 ${hy + 120} L 70 ${hy + 120} Q 96 ${hy + 90} 74 ${hy - 20} Z`, 0, hy + 50, haar, donker(haar, 0.75), 10);
+  { const hz = Math.sin(t * 2.2 + fase) * 6; if (haarStijl === 'lang' && hoofd !== 'hoofddoek' && hoofd !== 'pruik') g += cel(`M -74 ${hy - 20} Q ${-98 + hz} ${hy + 90} ${-70 + hz} ${hy + 124} Q 0 ${hy + 136} ${70 + hz} ${hy + 124} Q ${98 + hz} ${hy + 90} 74 ${hy - 20} Z`, 0, hy + 50, haar, donker(haar, 0.75), 10); }
   // romp met taille, plooien, kraag en riem
   const rp = `M -62 ${-150 + ademen} Q -70 ${-210 + ademen} -76 ${-262 + ademen - sch} Q -40 ${-292 + ademen - sch} 0 ${-290 + ademen} Q 40 ${-292 + ademen - sch} 76 ${-262 + ademen - sch} Q 70 ${-210 + ademen} 62 ${-150 + ademen} Q 0 ${-140 + ademen} -62 ${-150 + ademen} Z`;
   g += cel(rp, 0, -215, romp, rD, 12);
@@ -182,7 +183,7 @@ const mens = (x, y, s, o = {}) => {
   if (riem) g += `<path d="M -64 ${-162 + ademen} Q 0 ${-152 + ademen} 64 ${-162 + ademen}" fill="none" stroke="${I}" stroke-width="20"/><path d="M -62 ${-162 + ademen} Q 0 ${-152 + ademen} 62 ${-162 + ademen}" fill="none" stroke="#5A3A22" stroke-width="12"/>`
     + `<rect x="-12" y="${f1(-168 + ademen)}" width="24" height="18" rx="3" fill="none" stroke="${GEEL}" stroke-width="5"/>`;
   // hals en kraag
-  g += `<rect x="-18" y="${f1(hy + 50)}" width="36" height="30" fill="${huid[1]}" stroke="${I}" stroke-width="6"/>`;
+  g += `<rect x="-18" y="${f1(hy + 50)}" width="36" height="30" fill="${huid[1]}" stroke="${I}" stroke-width="6"/><rect x="-15" y="${f1(hy + 53)}" width="30" height="10" fill="${donker(huid[1], 0.85)}"/>`;
   g += kraag ? `<path d="M -40 ${-286 + ademen} L -4 ${-252 + ademen} L -8 ${-288 + ademen} Z M 40 ${-286 + ademen} L 4 ${-252 + ademen} L 8 ${-288 + ademen} Z" fill="${WIT}" stroke="${I}" stroke-width="5" stroke-linejoin="round"/>`
     : `<path d="M -30 ${-288 + ademen} Q 0 ${-262 + ademen} 30 ${-288 + ademen}" fill="none" stroke="${rD}" stroke-width="7" stroke-linecap="round"/>`;
   g += arm(-62, armL, -1, buigL) + (gebaar === 'denk' ? '' : arm(62, armR, 1, buigR));
@@ -191,13 +192,15 @@ const mens = (x, y, s, o = {}) => {
   g += `<ellipse cx="-68" cy="${f1(hy + 6)}" rx="15" ry="21" fill="${huid[0]}" stroke="${I}" stroke-width="6"/><ellipse cx="68" cy="${f1(hy + 6)}" rx="15" ry="21" fill="${huid[0]}" stroke="${I}" stroke-width="6"/>`
     + `<path d="M -70 ${f1(hy)} q -6 8 0 14 M 70 ${f1(hy)} q 6 8 0 14" fill="none" stroke="${huid[1]}" stroke-width="4" stroke-linecap="round"/>`;
   g += cel(`M 0 ${f1(hy - 70)} Q 66 ${f1(hy - 70)} 68 ${f1(hy - 4)} Q 66 ${f1(hy + 62)} 0 ${f1(hy + 66)} Q -66 ${f1(hy + 62)} -68 ${f1(hy - 4)} Q -66 ${f1(hy - 70)} 0 ${f1(hy - 70)} Z`, 0, hy, huid[0], huid[1], 12);
+  g += glans(`M -36 ${f1(hy - 40)} Q -20 ${f1(hy - 52)} 0 ${f1(hy - 50)}`, 6, 0.35) + `<path d="M -10 ${f1(hy + 58)} q 10 5 20 0" fill="none" stroke="${huid[1]}" stroke-width="4" stroke-linecap="round"/>`;
   const bedekt = ['hoofddoek', 'pruik', 'helm', 'brandweer', 'muts', 'pet', 'jas', 'hogehoed'].includes(hoofd);
   if (haar && hoofd !== 'hoofddoek' && hoofd !== 'pruik' && haarStijl !== 'kaal') {
     if (haarStijl === 'krul' && !bedekt) g += [-52, -30, -8, 14, 36, 56].map((cx, i) => `<circle cx="${cx}" cy="${f1(hy - 52 + Math.abs(cx) * 0.18 - (i % 2) * 6)}" r="20" fill="${haar}" stroke="${I}" stroke-width="5"/>`).join('');
     else if (haarStijl === 'knot' && !bedekt) g += `<circle cx="0" cy="${f1(hy - 80)}" r="26" fill="${haar}" stroke="${I}" stroke-width="6"/>` + cel(`M -66 ${f1(hy - 10)} Q -70 ${f1(hy - 74)} 0 ${f1(hy - 72)} Q 70 ${f1(hy - 74)} 66 ${f1(hy - 10)} Q 40 ${f1(hy - 46)} 0 ${f1(hy - 44)} Q -40 ${f1(hy - 46)} -66 ${f1(hy - 10)} Z`, 0, hy - 50, haar, donker(haar, 0.75), 8);
     else g += cel(`M -66 ${f1(hy - 6)} Q -72 ${f1(hy - 76)} 0 ${f1(hy - 74)} Q 72 ${f1(hy - 76)} 66 ${f1(hy - 6)} Q 56 ${f1(hy - 36)} 30 ${f1(hy - 42)} Q 12 ${f1(hy - 30)} -4 ${f1(hy - 44)} Q -30 ${f1(hy - 34)} -50 ${f1(hy - 40)} Q -60 ${f1(hy - 26)} -66 ${f1(hy - 6)} Z`, 0, hy - 44, haar, donker(haar, 0.75), 8)
       + glans(`M -30 ${f1(hy - 64)} Q -6 ${f1(hy - 72)} 18 ${f1(hy - 66)}`, 5, 0.35)
-      + `<path d="M -40 ${f1(hy - 58)} q 14 4 22 14 M 6 ${f1(hy - 62)} q 12 6 18 18" fill="none" stroke="${donker(haar, 0.6)}" stroke-width="4" stroke-linecap="round"/>`; }
+      + `<path d="M -40 ${f1(hy - 58)} q 14 4 22 14 M 6 ${f1(hy - 62)} q 12 6 18 18 M 36 ${f1(hy - 56)} q 8 6 10 16" fill="none" stroke="${donker(haar, 0.6)}" stroke-width="4" stroke-linecap="round"/>`
+      + (bedekt ? `<path d="M -64 ${f1(hy - 20)} L -62 ${f1(hy + 8)} M 64 ${f1(hy - 20)} L 62 ${f1(hy + 8)}" stroke="${haar}" stroke-width="10" stroke-linecap="round"/>` : ''); }
   // ogen: knipperen, rondkijken, en de vorm van de uitdrukking
   const knip = ((t + fase * 7) % 3.4) < 0.11 && U.oog !== 'blij';
   const blik = leven && (((t + fase * 3) % 4.6 + 4.6) % 4.6) > 2.9 && (((t + fase * 3) % 4.6 + 4.6) % 4.6) < 3.6;
@@ -207,14 +210,15 @@ const mens = (x, y, s, o = {}) => {
     if (knip) g += `<path d="M ${ex - 13 + ox * 0.4} ${f1(hy - 4)} q 13 7 26 0" fill="none" stroke="${I}" stroke-width="6" stroke-linecap="round"/>`;
     else if (U.oog === 'blij') g += `<path d="M ${f1(ex - 13)} ${f1(cy + 4)} Q ${f1(ex)} ${f1(cy - 14)} ${f1(ex + 13)} ${f1(cy + 4)}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/>`;
     else { const w = U.oog === 'wijd', rx = w ? 15 : 13, ry = w ? 19 : 16, pr = w ? 6.5 : 8;
-      g += `<ellipse cx="${f1(ex + ox * 0.4)}" cy="${f1(cy)}" rx="${rx}" ry="${ry}" fill="#FFFFFF" stroke="${I}" stroke-width="5"/><circle cx="${f1(ex + ox)}" cy="${f1(cy + 2 + oy)}" r="${pr}" fill="${I}"/><circle cx="${f1(ex + ox + 3)}" cy="${f1(cy - 2 + oy)}" r="3" fill="#FFFFFF"/>`;
+      g += `<ellipse cx="${f1(ex + ox * 0.4)}" cy="${f1(cy)}" rx="${rx}" ry="${ry}" fill="#FFFFFF" stroke="${I}" stroke-width="5"/><circle cx="${f1(ex + ox)}" cy="${f1(cy + 2 + oy)}" r="${f1(pr + 3)}" fill="${iris}"/><circle cx="${f1(ex + ox)}" cy="${f1(cy + 2 + oy)}" r="${f1(pr - 2)}" fill="${I}"/><circle cx="${f1(ex + ox + 3)}" cy="${f1(cy - 2 + oy)}" r="3" fill="#FFFFFF"/><circle cx="${f1(ex + ox - 3)}" cy="${f1(cy + 6 + oy)}" r="1.6" fill="#FFFFFF"/>`
+        + `<path d="M ${f1(ex - rx + ox * 0.4)} ${f1(cy - 3)} Q ${f1(ex + ox * 0.4)} ${f1(cy - ry - 4)} ${f1(ex + rx + ox * 0.4)} ${f1(cy - 3)}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/>`;
       if (U.oog === 'half') g += `<path d="M ${f1(ex - 16 + ox * 0.4)} ${f1(cy)} Q ${f1(ex + ox * 0.4)} ${f1(cy - 34)} ${f1(ex + 16 + ox * 0.4)} ${f1(cy)} L ${f1(ex + 16 + ox * 0.4)} ${f1(cy - 24)} L ${f1(ex - 16 + ox * 0.4)} ${f1(cy - 24)} Z" fill="${huid[0]}"/>`
         + `<path d="M ${f1(ex - 15 + ox * 0.4)} ${f1(cy - 1)} Q ${f1(ex + ox * 0.4)} ${f1(cy - 6)} ${f1(ex + 15 + ox * 0.4)} ${f1(cy - 1)}" fill="none" stroke="${I}" stroke-width="5" stroke-linecap="round"/>`; }
     if (vrouw && !knip) { const bu = ex < 0 ? -1 : 1; g += `<path d="M ${f1(ex + bu * 12 + ox * 0.4)} ${f1(cy - 10)} l ${bu * 8} -6 M ${f1(ex + bu * 14 + ox * 0.4)} ${f1(cy - 3)} l ${bu * 9} -2" stroke="${I}" stroke-width="4" stroke-linecap="round"/>`; }
     // wenkbrauw: hoogte, scheefstand (boos/bezorgd) en één hoger bij denken
-    const bin = ex < 0 ? 1 : -1, by = hy - 30 + U.brauw + (U.scheef && ex * kant < 0 ? -9 : 0) + (blik ? -3 : 0);
+    const bin = ex < 0 ? 1 : -1, by = hy - 30 - (praat ? Math.max(0, Math.sin(t * 4 + fase)) * 4 : 0) + U.brauw + (U.scheef && ex * kant < 0 ? -9 : 0) + (blik ? -3 : 0);
     const xi = ex + bin * 15 + ox * 0.3, xo = ex - bin * 15 + ox * 0.3;
-    g += `<path d="M ${f1(xo)} ${f1(by - U.tilt * 0.3)} Q ${f1(ex + ox * 0.3)} ${f1(by - 9)} ${f1(xi)} ${f1(by + U.tilt)}" fill="none" stroke="${haar && haarStijl !== 'kaal' ? donker(haar, 0.6) : I}" stroke-width="7" stroke-linecap="round"/>`; }
+    g += `<path d="M ${f1(xo)} ${f1(by - U.tilt * 0.3)} Q ${f1(ex + ox * 0.3)} ${f1(by - 9)} ${f1(xi)} ${f1(by + U.tilt)}" fill="none" stroke="${haar && haarStijl !== 'kaal' ? donker(haar, 0.6) : I}" stroke-width="9" stroke-linecap="round"/>`; }
   g += `<path d="M ${f1(ox - 2)} ${f1(hy + 2)} q ${f1(12 * kant)} 16 ${f1(-2 * kant)} 20 q -6 1 -10 -2" fill="${huid[0]}" stroke="${I}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>` + glans(`M ${f1(ox + 3 * kant)} ${f1(hy + 8)} l ${f1(2 * kant)} 5`, 3, 0.7);
   const bl = U.oog === 'blij' ? 0.75 : 0.5;
   g += `<ellipse cx="-44" cy="${f1(hy + 22)}" rx="14" ry="9" fill="#E88A7A" fill-opacity="${bl}"/><ellipse cx="44" cy="${f1(hy + 22)}" rx="14" ry="9" fill="#E88A7A" fill-opacity="${bl}"/>`;
@@ -232,7 +236,7 @@ const mens = (x, y, s, o = {}) => {
       + `<ellipse cx="${f1(mx)}" cy="${f1(my + 15 + o2 * 0.6)}" rx="11" ry="${f1(5 + o2 * 0.3)}" fill="${ROOD}"/>`; }
   else if (md === 'hmm') g += `<path d="M ${f1(mx - 16)} ${f1(my + 4)} Q ${f1(mx)} ${f1(my + 2)} ${f1(mx + 16)} ${f1(my - 6)}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/>`;
   else if (md === 'plat') g += `<path d="M ${f1(mx - 18)} ${f1(my + 6)} Q ${f1(mx)} ${f1(my - 2)} ${f1(mx + 18)} ${f1(my + 6)}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/>`;
-  else g += `<path d="M ${f1(mx - 20)} ${f1(my - 6)} Q ${f1(mx)} ${f1(my + 14)} ${f1(mx + 20)} ${f1(my - 6)}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/><path d="M ${f1(mx - 23)} ${f1(my - 8)} l 5 4 M ${f1(mx + 23)} ${f1(my - 8)} l -5 4" stroke="${I}" stroke-width="5" stroke-linecap="round"/>`;
+  else g += `<path d="M ${f1(mx - 8)} ${f1(my + 14)} Q ${f1(mx)} ${f1(my + 18)} ${f1(mx + 8)} ${f1(my + 14)}" fill="none" stroke="${huid[1]}" stroke-width="4" stroke-linecap="round"/><path d="M ${f1(mx - 20)} ${f1(my - 6)} Q ${f1(mx)} ${f1(my + 14)} ${f1(mx + 20)} ${f1(my - 6)}" fill="none" stroke="${I}" stroke-width="7" stroke-linecap="round"/><path d="M ${f1(mx - 23)} ${f1(my - 8)} l 5 4 M ${f1(mx + 23)} ${f1(my - 8)} l -5 4" stroke="${I}" stroke-width="5" stroke-linecap="round"/>`;
   const hk = hoofdKleur;
   if (hoofd === 'pet') g += cel(`M -68 ${hy - 34} Q -62 ${hy - 94} 0 ${hy - 98} Q 62 ${hy - 94} 68 ${hy - 34} Z`, 0, hy - 60, hk, '#151C2E', 10) + `<path d="M -72 ${hy - 34} L 78 ${hy - 34}" stroke="${I}" stroke-width="14" stroke-linecap="round"/>`;
   if (hoofd === 'jas') g += cel(`M -96 ${hy - 40} Q 0 ${hy - 150} 96 ${hy - 40} Q 0 ${hy - 70} -96 ${hy - 40} Z`, 0, hy - 70, '#1E2638', '#11161F', 10) + `<circle cx="0" cy="${hy - 86}" r="11" fill="${GEEL}" stroke="${I}" stroke-width="4"/>`;
