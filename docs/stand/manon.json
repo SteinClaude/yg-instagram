@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-21T23:01:00+01:00",
+  "tijd": "2026-12-21T23:03:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -161,13 +161,14 @@
   ],
   "bezig": [],
   "volgende": [
-    "P2 weekvoorraad 11–17 jan in format A \"Waarom is dit zo?\" (morgen, één project per dag).",
+    "P2 weekvoorraad 11–17 jan in format A \"Waarom is dit zo?\": start di 22 dec (Andries ma 21 dec ±23:02).",
     "P3 weekanalyse zodra Eva de cijfers heeft.",
     "P4 vertalen en AI-label."
   ],
   "kanNietVerder": null,
   "vragen": [],
   "buitenGit": [
+    "2026-12-21T23:02:00+01:00 Andries in de sessie: \"Ja, morgen P2\".",
     "2026-12-21T21:04:00+01:00 YouTube Studio in de Chrome van Andries (kanaal 1): 15 shorts geüpload en gepland, elk 20:00, 27 dec 2026 – 10 jan 2027; Studio meldde telkens \"Video gepland\"; lijst nagekeken. Niets anders gewijzigd; tabblad gesloten.",
     "2026-12-21T20:43:00+01:00 Andries in de sessie: \"Gewisseld\" (Chrome op kanaal 1).",
     "2026-12-21T20:35:00+01:00 Andries in de sessie, op MANON-7: \"A Waarom is dit zo? (Recommended)\".",
