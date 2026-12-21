@@ -1,3 +1,4 @@
+KLAAR: YS77–YS83 gekeurd ("Beide OK alle zeven", ma 21 dec ±20:04) en op Instagram ingepland, elk 20:00: YS77 4 jan, YS78 5 jan, YS79 6 jan, YS80 7 jan, YS81 8 jan, YS82 9 jan, YS83 10 jan 2027 (b05eb90–d911c52); YouTube Studio wacht op kanaal 1 in Chrome · stand
 KLAAR: YS77–YS83 versie 4 (alles geoptimaliseerd: grotere poppetjes, rijkere gezichten, meer beweging) opnieuw gerenderd, ter keuring · 4f42742
 KLAAR: YS77–YS83 versie 3 (baard YS77 vast; personen met uitdrukkingen en gebaren) opnieuw gerenderd, ter keuring · e9f5237
 KLAAR: YS77–YS83 versie 2 (betere poppetjes, meer details in de verhaalscènes) opnieuw gerenderd, ter keuring; Studio-inplannen YS63 en 28 dec – 3 jan wacht op kanaal 1 in Chrome · stand
