@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-21T21:05:00+01:00",
+  "tijd": "2026-12-21T23:01:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -463,6 +463,11 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-ronde-21dec",
+      "van": "Eva",
+      "stand": "gelezen ma 23:00; P1 Studio is na de ronde alsnog af (20:47–21:04, 15 shorts gepland, 3195da9); P2 morgen, met per video het eerste beeld zonder geluid (format A)"
+    },
     {
       "id": "jesse-format-21dec",
       "van": "Jesse (sessiebericht)",
