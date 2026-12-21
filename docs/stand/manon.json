@@ -1,10 +1,10 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-21T20:10:00+01:00",
+  "tijd": "2026-12-21T20:12:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
-    "sinds": "2026-12-21T15:37:00+01:00"
+    "sinds": "2026-12-21T09:40:00+01:00"
   },
   "status": "wacht",
   "af": [
@@ -178,6 +178,7 @@
     }
   ],
   "buitenGit": [
+    "2026-12-21T20:10:00+01:00 Andries in de sessie: \"doen we zo eerst meer videos maken,\" en \"of zijn er nog andere taken of dingen die we moesten doen\". Geen besluit; open punten voorgelegd, C43 herinnerd.",
     "2026-12-21T20:04:00+01:00 Andries in de sessie, op YS77–YS83 versie 4: \"Beide OK alle zeven\". Pakket OK en bijschrift OK voor YS77–YS83.",
     "2026-12-21T15:37:00+01:00 Andries in de sessie (±15:36), op YS77–YS83 versie 3: \"Nog aanpassen\"; op de vraag wat: \"alles optimaliseren\". Geen keuring.",
     "2026-12-21T12:44:00+01:00 Andries in de sessie (±12:40), op YS77–YS83 versie 2: \"bij de 1e video is de baard opeens weg van de persoon, bij video de rest van de videos wil ik betere animatie van de personen die erin zijn dus betere uitdruking betere beweging meer details\". Geen keuring.",
@@ -428,6 +429,11 @@
   ],
   "voorEva": [
     {
+      "id": "V-manon-c43-21dec",
+      "aan": "eva",
+      "wat": "Andries vroeg ma 21 dec ±20:08 om meer video's of andere taken. Herinnerd aan C43 (eva-c43-2): projectindeling eerst; voorstel P1–P4 voorgelegd in de sessie."
+    },
+    {
       "id": "V-manon-besluiten-3dec",
       "aan": "eva, jesse",
       "wat": "Andries do 3 dec ±20:27 in mijn sessie: Flow \"YC overslaan tot 24 dec (Recommended)\" (#229 afgesloten; di 15, vr 18 en di 22 dec een duo-short) en ritme na 14 dec \"Laten vervallen (Recommended)\" (#252 afgesloten; kanaal 1 blijft 1 per dag om 20:00). Voor Jesse (jesse-40): week 13–19 dec \"Mix, 3 kerst + 4 (Recommended)\", zie docs/schema-kanaal-1.md."
@@ -455,6 +461,56 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-ronde-17dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-check-17dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-jesse-map-2",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-vertalen-1",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-vertalen-2",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-vertalen-3",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-ronde-18dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-ronde-20dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-c43-1",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-c43-2",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
     {
       "id": "eva-vraagnummer-1",
       "tijd": "2026-12-05T20:35:00+01:00",

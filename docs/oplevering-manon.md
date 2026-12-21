@@ -387,6 +387,9 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+- **ma 21 dec 2026 ±20:08–20:10** (sessie), na het inplannen van YS77–YS83: *"doen we zo eerst meer videos maken,"* en *"of zijn er nog andere taken of dingen die we moesten doen"*. Geen besluit; ik leg hem de open punten voor en herinner hem aan C43 (projectindeling eerst).
+- *Toelichting (op verzoek van Eva, eva-ronde-20dec):* "Stil, eerst nieuwe stijl" (MANON-6, za 19 dec 18:11) is ingehaald door *"Ja, weekvoorraad"* en *"Beide OK alle zeven"* (zo 20 dec) en door *"Beide OK alle zeven"* (ma 21 dec ±20:04): kanaal 1 gaat na 26 dec gewoon door, elke dag 20:00, t/m zo 10 jan 2027.
+
 - **ma 21 dec 2026 ±20:04** (sessie, knop) op de keurvraag YS77–YS83 versie 4: *"Beide OK alle zeven"*. Pakket OK en bijschrift OK voor YS77, YS78, YS79, YS80, YS81, YS82 en YS83 (versie 4). Ik plan ze op Instagram in (4–10 jan 2027, elk 20:00) en in YouTube Studio zodra Chrome op kanaal 1 staat.
 
 - **ma 21 dec 2026 ±15:36** (sessie, knop) op de keurvraag YS77–YS83 versie 3: *"Nog aanpassen"*; op mijn vraag wat (grotere poppetjes, meer bewegen, mooiere gezichten, iets specifieks): *"alles optimaliseren"*. Geen keuring. Ik maak de poppetjes groter, laat ze meer bewegen en geef ze rijkere gezichten; daarna opnieuw ter keuring.
