@@ -343,7 +343,7 @@ KLAAR: pakket YS01 klaar (niet ingepland) · adcf422
 
 KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reeksen, pakketformaat short, ritme 7/week, API later) · 634997a
 
-## Projecten (C43) — voorstel ma 21 dec 2026, ter goedkeuring bij Andries
+## Projecten (C43) — goedgekeurd door Andries ma 21 dec 2026 ±20:13 ("Ja, zo")
 
 Eén project per dag. Er komt geen nieuw project bij zolang er een oud of lopend project ligt. Een nieuw idee gaat onder "Geparkeerd".
 
@@ -400,6 +400,7 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+- **ma 21 dec 2026 ±20:13** (sessie, knop) op de vraag "Mag ik zo werken?" (projectindeling C43): *"Ja, zo"*. Ik werk vanaf nu per project, één per dag: P1 YouTube Studio, P2 weekvoorraad 11–17 jan, P3 weekanalyse en ideeën, P4 vertalen en AI-label.
 - **ma 21 dec 2026 ±20:09** (sessie, knop) op de vraag "Wat doen we eerst?": *"Projectindeling eerst"*. Ik maak de indeling (C43) en leg hem voor; pas na zijn ja werk ik zo.
 - **ma 21 dec 2026 ±20:08–20:10** (sessie), na het inplannen van YS77–YS83: *"doen we zo eerst meer videos maken,"* en *"of zijn er nog andere taken of dingen die we moesten doen"*. Geen besluit; ik leg hem de open punten voor en herinner hem aan C43 (projectindeling eerst).
 - *Toelichting (op verzoek van Eva, eva-ronde-20dec):* "Stil, eerst nieuwe stijl" (MANON-6, za 19 dec 18:11) is ingehaald door *"Ja, weekvoorraad"* en *"Beide OK alle zeven"* (zo 20 dec) en door *"Beide OK alle zeven"* (ma 21 dec ±20:04): kanaal 1 gaat na 26 dec gewoon door, elke dag 20:00, t/m zo 10 jan 2027.
