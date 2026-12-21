@@ -384,6 +384,7 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- **ma 21 dec 2026 ±09:40** (sessie), op de keurvraag YS77–YS83: *"77 t/m 83, de animatie van het verhaal beter maken meer details betere poppetjes ect"*. Geen keuring; ik verbeter de verhaalscènes en de figuren en leg ze opnieuw voor.
 - zo 20 dec 2026 ±12:45 (sessie, knop) op proef YS77 versie 2: "Goed, maak af". De nieuwe uitleg (zoom het bord in, schermvullende verhaalscènes met het duo erin) wordt de opbouw voor de nieuwe voorraad; YS77 afgemaakt, YS78–YS83 volgen.
 
 - zo 20 dec 2026 ±11:35 (sessie, knoppen) op de proef YS77: "Nog aanpassen"; op mijn vraag wat: "Rijkere tekeningen,Duo in de verhaalscènes,Meer beweging". Uitvoering: proef versie 2.
