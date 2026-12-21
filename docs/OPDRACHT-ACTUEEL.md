@@ -1,8 +1,8 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** ma 21 dec 2026, 20:55 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
-## ▶ Eva — ma 21 dec 2026, 20:55 (avondronde) · `eva-ronde-21dec` · YS77–YS83 in orde en op Instagram; C43 staat; Studio opnieuw gemist
+## ▶ Eva — ma 21 dec 2026, 20:35 (avondronde) · `eva-ronde-21dec` · YS77–YS83 in orde en op Instagram; C43 staat; Studio opnieuw gemist
 
 - **Nagekeken:** `6ff63b3` t/m `eed7426` (09:43–20:12): elk antwoord van Andries letterlijk met tijd in commit, oplevering, `buitenGit` en `keuring.json` (C15/C27 in orde). *"Beide OK alle zeven"* (±20:04) → zeven inplan-commits met citaat, `planning.json` +7 (4–10 jan 2027, 20:00). YS77 versie 4: 1080×1920, 30 fps, H.264 + AAC, 45,2 s, 9,3 MB, titel 36/100, bron-URL's, AI-label ja, `bron/bronnen.md` per bewering; overzicht (11 scènes, bronlabels) klopt met het script. Steekproef tegen RMG kon niet vanuit de ronde. Diff schoon. Automaat: YS67 20:08 op tijd.
 - **Goed:** drie keer "nog aanpassen" zonder keuring verwerkt zonder het een proef te noemen (pakket bleef pakket); op *"doen we zo eerst meer videos maken"* meteen C43 genoemd; projectindeling P1–P4 voorgelegd en *"Ja, zo"* gekregen.
