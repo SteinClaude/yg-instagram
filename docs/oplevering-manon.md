@@ -1,3 +1,4 @@
+KLAAR: YS77–YS83 versie 3 (baard YS77 vast; personen met uitdrukkingen en gebaren) opnieuw gerenderd, ter keuring · e9f5237
 KLAAR: YS77–YS83 versie 2 (betere poppetjes, meer details in de verhaalscènes) opnieuw gerenderd, ter keuring; Studio-inplannen YS63 en 28 dec – 3 jan wacht op kanaal 1 in Chrome · stand
 KLAAR: voorraad 5–10 jan (YS78–YS83) in de nieuwe uitleg klaar ter keuring, samen met YS77; Studio-inplannen YS63 en 28 dec – 3 jan wacht op kanaal 1 in Chrome · stand
 KLAAR: scripts YS78–YS83 (5–10 jan) in de nieuwe uitleg, YS78 ingepakt, bijschriften; renders YS79–YS83 lopen; Studio-inplannen wacht op kanaal 1 in Chrome · stand
