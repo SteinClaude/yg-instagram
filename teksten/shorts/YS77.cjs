@@ -161,7 +161,7 @@ const lijnUit = h => { const v = h.t * 260, a = h.t * 5, u = h.zacht(klem(h.t / 
   let g = lucht(h.t) + kust(1150, h.t, 0.5) + zee(1150, h.t, 1.4) + kielzog(560, 1460, 1160, h.t);
   g += houtje(cx, cy, cs, Math.sin(h.t * 2.5) * 10);
   g += dek(1560, h.t) + `<g transform="translate(0 0)">${knooplijn(300, 1400, cx, cy, 120 - 40 * u, v, { doorzak: 30, dik: 8, knoop: 13 })}</g>`;
-  g += spoel(260, 1470, 1.0, a) + zeeman(470, 1700, 1.1, { armL: 30, armR: 80, t: h.t, kijk: 1 });
+  g += spoel(260, 1470, 1.0, a) + zeeman(470, 1700, 1.1, { armL: 30, armR: 80, t: h.t, kijk: 1, baard: true });
   return g + tag(260, 1250, 'ON A SPOOL', I, zicht(h, h.op('spool', 1.0), 0.2), 32); };
 // 3 · dichtbij: knopen glijden door de handen
 const knopen = h => { const v = h.t * 300;

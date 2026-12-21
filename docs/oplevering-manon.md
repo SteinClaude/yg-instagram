@@ -385,6 +385,7 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- **ma 21 dec 2026 ±12:40** (sessie), op de keurvraag YS77–YS83 versie 2: *"bij de 1e video is de baard opeens weg van de persoon, bij video de rest van de videos wil ik betere animatie van de personen die erin zijn dus betere uitdruking betere beweging meer details"*. Geen keuring. Ik zet de baard van de matroos in YS77 vast en geef de personen in alle verhaalscènes betere uitdrukkingen, gebaren en meer details; daarna opnieuw ter keuring.
 - **ma 21 dec 2026 ±09:40** (sessie), op de keurvraag YS77–YS83: *"77 t/m 83, de animatie van het verhaal beter maken meer details betere poppetjes ect"*. Geen keuring; ik verbeter de verhaalscènes en de figuren en leg ze opnieuw voor.
 - zo 20 dec 2026 ±12:45 (sessie, knop) op proef YS77 versie 2: "Goed, maak af". De nieuwe uitleg (zoom het bord in, schermvullende verhaalscènes met het duo erin) wordt de opbouw voor de nieuwe voorraad; YS77 afgemaakt, YS78–YS83 volgen.
 
