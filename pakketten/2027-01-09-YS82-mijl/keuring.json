@@ -1,0 +1,23 @@
+{
+  "code": "YS82",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "Beide OK alle zeven",
+      "tijd": "2026-12-21T20:04:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-21T16:15:00+01:00"
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "Beide OK alle zeven",
+      "tijd": "2026-12-21T20:04:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-21T16:15:00+01:00"
+    }
+  ]
+}

@@ -386,6 +386,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+- **ma 21 dec 2026 ±20:04** (sessie, knop) op de keurvraag YS77–YS83 versie 4: *"Beide OK alle zeven"*. Pakket OK en bijschrift OK voor YS77, YS78, YS79, YS80, YS81, YS82 en YS83 (versie 4). Ik plan ze op Instagram in (4–10 jan 2027, elk 20:00) en in YouTube Studio zodra Chrome op kanaal 1 staat.
+
 - **ma 21 dec 2026 ±15:36** (sessie, knop) op de keurvraag YS77–YS83 versie 3: *"Nog aanpassen"*; op mijn vraag wat (grotere poppetjes, meer bewegen, mooiere gezichten, iets specifieks): *"alles optimaliseren"*. Geen keuring. Ik maak de poppetjes groter, laat ze meer bewegen en geef ze rijkere gezichten; daarna opnieuw ter keuring.
 
 - **ma 21 dec 2026 ±12:40** (sessie), op de keurvraag YS77–YS83 versie 2: *"bij de 1e video is de baard opeens weg van de persoon, bij video de rest van de videos wil ik betere animatie van de personen die erin zijn dus betere uitdruking betere beweging meer details"*. Geen keuring. Ik zet de baard van de matroos in YS77 vast en geef de personen in alle verhaalscènes betere uitdrukkingen, gebaren en meer details; daarna opnieuw ter keuring.

@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-21T16:15:00+01:00",
+  "tijd": "2026-12-21T20:05:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-21T15:37:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742).",
     "2026-12-21T13:26:00+01:00 YS77–YS83 versie 3 na de opmerking van Andries (ma 21 dec ±12:40): baard matroos YS77 vast in beide scènes; personen met uitdrukkingen (blij, grijns, lachen, verbaasd, schrik, denken, trots, streng, roepen, idee) en gebaren (zwaaien, wijzen, juichen, denken, schouders, klappen, tonen), gewicht verplaatsen, leunen, rondkijken, meer details; per scène afgestemd op het verhaal. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (5b16733, e9f5237).",
@@ -157,7 +157,9 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": [],
+  "bezig": [
+    "YS77–YS83 op Instagram inplannen (4–10 jan 2027, 20:00)"
+  ],
   "volgende": [
     "Keuring YS77–YS83 (Beide OK per code), daarna Instagram via de automaat en YouTube Studio.",
     "YouTube Studio: YS63 (27 dec) en YS65, YS61, YS60, YS73–YS76 (28 dec – 3 jan) inplannen zodra Chrome op kanaal 1 staat (Andries wisselt zelf).",
@@ -187,6 +189,7 @@
     }
   ],
   "buitenGit": [
+    "2026-12-21T20:04:00+01:00 Andries in de sessie, op YS77–YS83 versie 4: \"Beide OK alle zeven\". Pakket OK en bijschrift OK voor YS77–YS83.",
     "2026-12-21T15:37:00+01:00 Andries in de sessie (±15:36), op YS77–YS83 versie 3: \"Nog aanpassen\"; op de vraag wat: \"alles optimaliseren\". Geen keuring.",
     "2026-12-21T12:44:00+01:00 Andries in de sessie (±12:40), op YS77–YS83 versie 2: \"bij de 1e video is de baard opeens weg van de persoon, bij video de rest van de videos wil ik betere animatie van de personen die erin zijn dus betere uitdruking betere beweging meer details\". Geen keuring.",
     "2026-12-21T09:40:00+01:00 Andries in de sessie, op de keurvraag YS77–YS83: \"77 t/m 83, de animatie van het verhaal beter maken meer details betere poppetjes ect\". Geen keuring; YS77–YS83 worden verbeterd en opnieuw voorgelegd.",
