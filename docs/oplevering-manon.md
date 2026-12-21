@@ -343,6 +343,19 @@ KLAAR: pakket YS01 klaar (niet ingepland) · adcf422
 
 KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reeksen, pakketformaat short, ritme 7/week, API later) · 634997a
 
+## Projecten (C43) — voorstel ma 21 dec 2026, ter goedkeuring bij Andries
+
+Eén project per dag. Er komt geen nieuw project bij zolang er een oud of lopend project ligt. Een nieuw idee gaat onder "Geparkeerd".
+
+| Volgorde | Project | Taken | Taken per dag | Wacht op Andries |
+|---|---|---|---|---|
+| 1 | **P1 YouTube Studio bij** | (a) YS63 (27 dec); (b) YS65, YS61, YS60, YS73–YS76 (28 dec – 3 jan); (c) YS77–YS83 (4–10 jan); (d) `plaatsen` op de kaarten | alles in één zitting (±45 min) | Chrome op kanaal 1; uiterlijk za 26 dec |
+| 2 | **P2 Weekvoorraad 11–17 jan** | (a) 7 onderwerpen met bron; (b) 7 scripts; (c) renderen en controleren; (d) inpakken (studio, reel, bijschrift, kaart); (e) ter keuring | 2–3 per dag, 2–3 dagen | Pakket OK en bijschrift OK per code |
+| 3 | **P3 Weekanalyse en ideeën** | (a) top 3, flop 3 en 1 proef; (b) één groot idee; (c) zelfevaluatie | alles op één dag (maandag) | Cijfers van Eva; keuze voor het idee |
+| 4 | **P4 Vertalen en AI-label** | (a) voorstel vertalen (YouTube automatisch nasynchroniseren, Instagram waarschijnlijk niet); (b) controle in Studio; (c) AI-label Instagram (koen-61) | 1–2 per dag | Ja of nee op het voorstel; go voor koen-61 |
+
+**Geparkeerd:** nieuwe reeksen of formats. Die komen pas na P1–P4.
+
 ## Meedenken
 
 PLAN KWALITEIT DUO wo 16 dec 2026 (naar het antwoord van Andries; de poppetjes blijven): (1) **script:** haak in 2 seconden, één kernbewering per scène, een sterker slot, en bronnen zichtbaar in beeld; (2) **informatief deel:** grotere, duidelijkere uitlegvlakken met doorsneden, tijdlijnen en getallen als geanimeerde grafiek in plaats van losse plaatjes; (3) **graphics en weergave:** één vaste stijl voor labels, bronbalk en teller, rustigere beweging, beter leesbare ondertitels; (4) **Peertje:** kleine extra afwerking (licht, uitdrukking) zonder het ontwerp te veranderen. Eerste stap: één proefversie van een bestaand onderwerp (bijv. YS59 Santa), naast de oude versie gelegd. Hoogstens 2 proefversies (eva-antw-1).
@@ -387,6 +400,7 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+- **ma 21 dec 2026 ±20:09** (sessie, knop) op de vraag "Wat doen we eerst?": *"Projectindeling eerst"*. Ik maak de indeling (C43) en leg hem voor; pas na zijn ja werk ik zo.
 - **ma 21 dec 2026 ±20:08–20:10** (sessie), na het inplannen van YS77–YS83: *"doen we zo eerst meer videos maken,"* en *"of zijn er nog andere taken of dingen die we moesten doen"*. Geen besluit; ik leg hem de open punten voor en herinner hem aan C43 (projectindeling eerst).
 - *Toelichting (op verzoek van Eva, eva-ronde-20dec):* "Stil, eerst nieuwe stijl" (MANON-6, za 19 dec 18:11) is ingehaald door *"Ja, weekvoorraad"* en *"Beide OK alle zeven"* (zo 20 dec) en door *"Beide OK alle zeven"* (ma 21 dec ±20:04): kanaal 1 gaat na 26 dec gewoon door, elke dag 20:00, t/m zo 10 jan 2027.
 
