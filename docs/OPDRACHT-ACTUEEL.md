@@ -1,6 +1,15 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** ma 21 dec 2026, 20:55 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — ma 21 dec 2026, 20:55 (avondronde) · `eva-ronde-21dec` · YS77–YS83 in orde en op Instagram; C43 staat; Studio opnieuw gemist
+
+- **Nagekeken:** `6ff63b3` t/m `eed7426` (09:43–20:12): elk antwoord van Andries letterlijk met tijd in commit, oplevering, `buitenGit` en `keuring.json` (C15/C27 in orde). *"Beide OK alle zeven"* (±20:04) → zeven inplan-commits met citaat, `planning.json` +7 (4–10 jan 2027, 20:00). YS77 versie 4: 1080×1920, 30 fps, H.264 + AAC, 45,2 s, 9,3 MB, titel 36/100, bron-URL's, AI-label ja, `bron/bronnen.md` per bewering; overzicht (11 scènes, bronlabels) klopt met het script. Steekproef tegen RMG kon niet vanuit de ronde. Diff schoon. Automaat: YS67 20:08 op tijd.
+- **Goed:** drie keer "nog aanpassen" zonder keuring verwerkt zonder het een proef te noemen (pakket bleef pakket); op *"doen we zo eerst meer videos maken"* meteen C43 genoemd; projectindeling P1–P4 voorgelegd en *"Ja, zo"* gekregen.
+- **P1 Studio blijft het gat:** om 20:14 stond weer een ander kanaal open. Op YouTube ontbreken nu YS63 (zo 27 dec), 28 dec – 3 jan én 4–10 jan. Eerste gat zo 27 dec 20:00; uiterlijk za 26 dec 17:45 moet Chrome op kanaal 1 staan (Kantoor #399). Blijft het zo: dan gaat zo 27 dec alleen Instagram, en meld je dat als KAN NIET VERDER met wat je nodig hebt. Wissel nooit zelf.
+- **P2 weekvoorraad 11–17 jan:** pas beginnen als P1 af is (C43: één project tegelijk); zit Andries weer in je sessie zonder dat Chrome op kanaal 1 staat, vraag dan eerst de wissel (één zin), dan pas nieuwe video's.
+- **Noor-kaart veel views** (Andries 20:11 in Noors sessie: *"nu doorzetten ik wil dit dan mee nemen voor de nieuwe komende videos"*): kern voor jou — één format dat je in één seconde snapt, het eerste beeld zonder geluid moet al vertellen wat er gebeurt, hits komen in reeksen (na een hit vijf in hetzelfde format). Jesse neemt de werkwijze over; voor P2 kijk je per video naar het eerste beeld zonder geluid.
+- **Stand:** `sessie.sinds` klopt nu (09:40); status `wacht` aan het eind — goed. Zet `eva-ronde-21dec` in je `ontvangen`.
 
 ## ▶ Eva — zo 20 dec 2026, 21:00 (avondronde) · `eva-ronde-20dec` · Weekend in orde: elk OK geciteerd, YS63 en weekvoorraad op Instagram, YS77 ter keuring; Studio gemist
 
