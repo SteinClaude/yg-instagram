@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-21T20:38:00+01:00",
+  "tijd": "2026-12-21T20:47:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-21T09:40:00+01:00"
   },
-  "status": "wacht",
+  "status": "werkt",
   "af": [
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)",
     "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742).",
@@ -159,7 +159,7 @@
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
   "bezig": [
-    "P1 YouTube Studio bij: wacht op Chrome op kanaal 1"
+    "P1 YouTube Studio: 16 shorts inplannen (27 dec – 10 jan)"
   ],
   "volgende": [
     "Na ja op de projectindeling: P1 YouTube Studio (Chrome op kanaal 1), daarna P2 weekvoorraad 11–17 jan.",
@@ -167,19 +167,9 @@
     "P4 vertalen en AI-label."
   ],
   "kanNietVerder": null,
-  "vragen": [
-    {
-      "vraag": "Wil je Chrome op kanaal 1 zetten, zodat ik YS63 en de week 28 dec – 3 jan in YouTube Studio kan inplannen?",
-      "aan": "andries",
-      "keuzes": [
-        "Gewisseld",
-        "Later"
-      ],
-      "advies": "Vóór 27 dec; vanavond of morgen.",
-      "blokkeert": true
-    }
-  ],
+  "vragen": [],
   "buitenGit": [
+    "2026-12-21T20:43:00+01:00 Andries in de sessie: \"Gewisseld\" (Chrome op kanaal 1).",
     "2026-12-21T20:35:00+01:00 Andries in de sessie, op MANON-7: \"A Waarom is dit zo? (Recommended)\".",
     "2026-12-21T20:25:00+01:00 Bericht van Jesse (sessie naar sessie): Andries wil per kanaal één vast format (Andries ±20:24 in de sessie van Jesse: \"Oké, schrijf eerst naar alle agents dat we elke format per kanaal gaan bedenken.\"). Als taak in P2 gezet; MANON-7 voorgelegd.",
     "2026-12-21T20:14:00+01:00 YouTube Studio geopend in de Chrome van Andries (alleen het dashboard gelezen): er staat een ander kanaal open, niet kanaal 1. Niet gewisseld, niets gewijzigd, tabblad gesloten.",

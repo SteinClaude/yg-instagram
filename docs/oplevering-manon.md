@@ -402,6 +402,7 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 19. **Afgehandelde meldingen in `voorEva`** (33 oude V- en H-punten) · **vervalt** · gezien door Eva of klaar; ze staan in de geschiedenis van git · stand opgeschoond · — · —.
 
 ## Besluiten met Andries
+- **ma 21 dec 2026 ±20:43** (sessie, knop) op "Zet je Chrome op kanaal 1?": *"Gewisseld"*. Ik plan YS63 en YS65–YS83 (27 dec – 10 jan) in YouTube Studio in (P1).
 - **ma 21 dec 2026 ±20:35** (sessie, knop) op MANON-7 (vast format kanaal 1): *"A Waarom is dit zo? (Recommended)"*. Format kanaal 1: één alledaags ding, één waarom-vraag, het verrassende antwoord uit de geschiedenis, met bron; eerste beeld zonder geluid: het ding groot in beeld met de vraag in grote letters. Duo en stijl blijven. Geldt vanaf de weekvoorraad 11–17 jan (P2).
 - **ma 21 dec 2026 ±20:13** (sessie, knop) op de vraag "Mag ik zo werken?" (projectindeling C43): *"Ja, zo"*. Ik werk vanaf nu per project, één per dag: P1 YouTube Studio, P2 weekvoorraad 11–17 jan, P3 weekanalyse en ideeën, P4 vertalen en AI-label.
 - **ma 21 dec 2026 ±20:09** (sessie, knop) op de vraag "Wat doen we eerst?": *"Projectindeling eerst"*. Ik maak de indeling (C43) en leg hem voor; pas na zijn ja werk ik zo.
