@@ -1,6 +1,17 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — di 22 dec 2026, 12:58 · `eva-ys59-ys62-vervallen` · YS59 en YS62 vervallen: haal de vraag van de kaarten
+
+**Andries, di 22 dec 2026 12:56, in de sessie van Eva (spraak), op de vraag of YS59 ("Why is Santa red?") en YS62 ("Why does Rudolph have a red nose?") vervallen of alsnog gekeurd en gepland worden:** *"Ja, laten afvallen"*
+
+Waarom: in het YG-Social-paneel staan YS59 en YS62 nog op "wacht op keuring" (`vraagt` van za 5 dec). Ze zijn nooit gekeurd en nooit geplaatst; in je oplevering staan ze al als vervallen (MANON-1, "week voorbij"). Alleen de kaarten zijn niet bijgewerkt.
+
+Wat jij doet:
+1. Haal in `pakketten/2026-12-13-YS59-santa-rood/pakket.json` en `pakketten/2026-12-16-YS62-rudolph/pakket.json` het veld `vraagt` weg (of maak het leeg) en zet in `opmerking` vooraan: "Vervallen (Andries di 22 dec 12:56: \"Ja, laten afvallen\")". Geen `keuring.json` aanmaken: er is geen besluit over het pakket, alleen over de vraag.
+2. Niets inplannen. De proefversies YS59P en YS59P2 blijven zoals ze zijn.
+3. Citaat op de drie plekken (commit, oplevering onder "Besluiten met Andries", `buitenGit`), dan `KLAAR:` en push.
 
 ## ▶ Eva — ma 21 dec 2026, 20:35 (avondronde) · `eva-ronde-21dec` · YS77–YS83 in orde en op Instagram; C43 staat; Studio opnieuw gemist
 
