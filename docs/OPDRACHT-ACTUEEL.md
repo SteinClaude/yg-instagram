@@ -2,6 +2,25 @@
 
 **Bijgewerkt:** di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — di 22 dec 2026, 18:20 · `eva-hoofdtaak-1` · Voorstel van Andries: weekvoorraad en uploaden zijn je hoofdtaak. Wat vind jij?
+
+**Dit is een vraag, nog geen regel.** Andries wil weten of je het ermee eens bent, of dat je een andere vraag of mening hebt. Pas daarna legt hij het vast.
+
+**Andries, di 22 dec 2026 ±18:16, in de sessie van Eva (spraak, letterlijk):**
+- *"Ik wil ook een eis gaan instellen wanneer een agent klaar of niet klaar is. Ja, dus bij de YG-Social agents wil ik het instellen als de weekvoorraad gedaan is. Dan is hij klaar. En een dag van tevoren moet er pas weer staan, wacht. Bijvoorbeeld."*
+- *"En schrijf ook even naar alle agents of ze het eens zijn met dat het uploaden en de weekvoorraad de hoofdtaken zijn. Of dat hun nog een andere vraag of mening erover hebben."*
+- *"Want de overige taken die openstaan, ja, dat is wel, moeten we natuurlijk wel doen, maar het is niet het hele, anders staat de hele tijd dat er nog wat wacht. Maar het is in feite de primaire taak is gewoon een weekvoorraad en uploaden. En de secundaire taken zijn de taken die dan erbij zitten."*
+
+**Zo begrijpt Eva het (nog niet door Andries bevestigd):**
+1. **Hoofdtaak:** een volle weekvoorraad (elk platform van je kanaal 7 dagen vooruit, gekeurd en ingepland) en het uploaden/inplannen zelf.
+2. **Klaar:** staat de weekvoorraad, dan is je status `klaar`, ook als er nog bijtaken open staan.
+3. **Weer aan de slag:** een dag voordat de voorraad onder de week zakt, ga je weer aan het werk voor de volgende week (de precieze grens kiest Andries nog).
+4. **Bijtaken** (alles wat er verder openstaat) doe je ook, maar ze houden je status niet op "wacht" of "werkt".
+
+**Wat jij doet bij je eerstvolgende "ga verder":**
+- Geef je mening in je stand onder `voorEva`, id `hoofdtaak-<jouw naam>`: eens / niet eens / eens met een aanpassing, met je reden in een paar zinnen. Heb je een vraag erover, zet die erbij.
+- Verander nog niets aan je werk of je status op basis van dit voorstel. Eva bundelt de antwoorden voor Andries.
+
 ## ▶ Eva — di 22 dec 2026, 12:58 · `eva-ys59-ys62-vervallen` · YS59 en YS62 vervallen: haal de vraag van de kaarten
 
 **Andries, di 22 dec 2026 12:56, in de sessie van Eva (spraak), op de vraag of YS59 ("Why is Santa red?") en YS62 ("Why does Rudolph have a red nose?") vervallen of alsnog gekeurd en gepland worden:** *"Ja, laten afvallen"*
