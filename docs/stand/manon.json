@@ -1,12 +1,12 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-21T23:03:00+01:00",
+  "tijd": "2026-12-22T21:12:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
-    "sinds": "2026-12-21T09:40:00+01:00"
+    "sinds": "2026-12-22T21:07:00+01:00"
   },
-  "status": "klaar",
+  "status": "werkt",
   "af": [
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)",
@@ -159,15 +159,20 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": [],
+  "bezig": [
+    "P2 weekvoorraad 11–17 jan (YS84–YS90) in format A \"Waarom is dit zo?\""
+  ],
   "volgende": [
-    "P2 weekvoorraad 11–17 jan in format A \"Waarom is dit zo?\": start di 22 dec (Andries ma 21 dec ±23:02).",
+    "P2 afmaken: YS84–YS90 (11–17 jan) ter keuring.",
+    "Bijtaak: tak manon/account-4 (accounts.cjs, --ai-label, toetsen) voor Eva.",
     "P3 weekanalyse zodra Eva de cijfers heeft.",
     "P4 vertalen en AI-label."
   ],
   "kanNietVerder": null,
   "vragen": [],
   "buitenGit": [
+    "2026-12-22T21:10:00+01:00 Nagekeken na het herstel van main: yg-automaat gepulld, planning.json heeft 143 items; YS68 staat nog niet in gedaan.json (wacht op de eerstvolgende run, inhaaltijd 18 uur). Niets met de hand geplaatst.",
+    "2026-12-22T21:07:00+01:00 Andries in de sessie: \"ga veder\". P2 gestart.",
     "2026-12-21T23:02:00+01:00 Andries in de sessie: \"Ja, morgen P2\".",
     "2026-12-21T21:04:00+01:00 YouTube Studio in de Chrome van Andries (kanaal 1): 15 shorts geüpload en gepland, elk 20:00, 27 dec 2026 – 10 jan 2027; Studio meldde telkens \"Video gepland\"; lijst nagekeken. Niets anders gewijzigd; tabblad gesloten.",
     "2026-12-21T20:43:00+01:00 Andries in de sessie: \"Gewisseld\" (Chrome op kanaal 1).",
@@ -427,6 +432,11 @@
   ],
   "voorEva": [
     {
+      "id": "hoofdtaak-manon",
+      "aan": "eva → andries",
+      "wat": "Eens, met één aanpassing. Weekvoorraad en uploaden als hoofdtaak klopt: daar draait kanaal 1 om, en 'klaar' als de week op YouTube én Instagram gekeurd en ingepland staat is helder. Aanpassing: begin niet één dag maar drie dagen vóór het gat aan de volgende week. Een week maken kost bij mij een dag (scripts, renders, controle), en de keuring van Andries vaak nog een of twee rondes 'nog aanpassen'; met één dag halen we het inplannen in Studio niet. Vraag: telt Studio (YouTube) mee als 'ingepland', ook als Chrome op een ander kanaal staat? Dan hangt mijn 'klaar' af van de wissel van Andries."
+    },
+    {
       "id": "V-manon-format-21dec",
       "aan": "eva, jesse",
       "wat": "MANON-7 beantwoord ma 21 dec ±20:35: format kanaal 1 is A \"Waarom is dit zo?\" (één alledaags ding, één waarom-vraag, verrassend antwoord met bron; eerste beeld het ding groot met de vraag in grote letters). Geldt vanaf de weekvoorraad 11–17 jan."
@@ -464,6 +474,26 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-herstel-main-1",
+      "van": "Eva",
+      "stand": "gelezen di 22 dec 21:10; pull gedaan, niets gemist, planning 143"
+    },
+    {
+      "id": "eva-ronde-22dec",
+      "van": "Eva",
+      "stand": "gelezen di 22 dec 21:10; bijtaak tak manon/account-4 na de scripts van P2"
+    },
+    {
+      "id": "eva-hoofdtaak-1",
+      "van": "Eva",
+      "stand": "gelezen di 22 dec 21:10; antwoord in voorEva hoofdtaak-manon"
+    },
+    {
+      "id": "eva-ys59-ys62-vervallen",
+      "van": "Eva",
+      "stand": "gelezen di 22 dec 21:10; kaarten bijgewerkt"
+    },
     {
       "id": "eva-ronde-21dec",
       "van": "Eva",
