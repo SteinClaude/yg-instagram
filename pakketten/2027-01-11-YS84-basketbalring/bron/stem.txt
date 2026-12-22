@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is a basketball hoop exactly ten feet high?
+2. [antwoord, Liam] Because of a balcony! The very first hoops were nailed to one.
+3. [vraag, Laura] A balcony? Who did that?
+4. [antwoord, Liam] Springfield, 1891. James Naismith, at a YMCA training school, had just invented a new game.
+5. [antwoord, Liam] For goals, he asked the janitor for two boxes.
+6. [antwoord, Liam] But the janitor came back with two peach baskets!
+7. [antwoord, Liam] So Naismith nailed them to the lower rail of the gym balcony, one at each end.
+8. [vraag, Laura] And how high was that rail?
+9. [antwoord, Liam] It just happened to be ten feet!
+10. [antwoord, Liam] And on December 21, 1891, the very first game was played.
+11. [vraag, Laura] So ten feet was an accident!
+12. [antwoord, Liam] A lucky one! One balcony rail, and the hoop has been ten feet high ever since.

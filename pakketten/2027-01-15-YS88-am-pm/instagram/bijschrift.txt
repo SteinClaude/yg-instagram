@@ -1,0 +1,11 @@
+Why do we say AM and PM?
+
+Here's the twist: twelve noon is neither AM nor PM! AM is Latin, ante meridiem: before midday. PM is post meridiem: after midday.
+
+Splitting the day is old. The earliest known sundial was found in Egypt, about 3,500 years ago, and the day was split into 12 parts: longer in summer, shorter in winter.
+
+Noon is not before midday and not after it. Midnight is twelve hours before noon and twelve hours after. That's why NIST says 12 AM and 12 PM are ambiguous. Just say noon or midnight!
+
+Sources: NIST; Royal Museums Greenwich.
+
+#time #history #latin #todayilearned

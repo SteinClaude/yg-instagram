@@ -1,0 +1,48 @@
+STUDIO.TXT — YS89 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS89" van Andries.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 46,4 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,8 MB; H.264 twee passen, 1505kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (44/100 tekens):
+Why are hockey pucks frozen before the game?
+
+Beschrijving:
+Hockey pucks are made of rubber, and natural rubber is one of the most elastic substances known: a puck that stores more energy bounces higher. To take some of the bounce out, pucks are frozen before a game. The NHL protocol is to keep pucks frozen between 14 and 20 degrees Fahrenheit in a cooler at ice level, and referees and linesmen swap out pucks during breaks in the action. A typical NHL game uses 15 to 20 pucks. The cold also reduces friction on the ice and makes the puck easier to control.
+
+What the sources say:
+- "To take some of the bounce out of a puck for a game, it's frozen beforehand, and even kept frozen between periods." (Exploratorium)
+- "Natural rubber is one of the most elastic substances known." "if the puck is storing more energy, it will bounce higher." (Exploratorium)
+- "The NHL protocol is to keep pucks frozen between 14 and 20 degrees Fahrenheit in a cooler stored and available ice level." (NHL.com, 2019)
+- "NHL referees and linesmen will swap out pucks during breaks in the action to keep the puck movement at a maximum." (NHL.com)
+- "The typical NHL game requires 15 to 20 pucks" (NHL.com)
+- "The freeze treatment reduces the level of friction the puck encounters on the ice surface"; pucks "easier to keep on the stick or control when receiving a pass." (NHL.com)
+
+Sources:
+NHL.com, "Professor of the Puck", Bob Condor (August 11, 2019): https://www.nhl.com/kraken/news/professor-of-the-puck-308491498
+Exploratorium, "Science of Hockey: Sticks and Pucks": https://annex.exploratorium.edu/hockey/gear2.html
+
+#Shorts #hockey #nhl #science
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stemmen zijn realistische AI-stemmen (ElevenLabs). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+hockey, hockey puck, frozen puck, nhl, ice hockey, rubber, bounce, friction, freezer, sports science, science, why things are the way they are, everyday history, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: zaterdag 16 januari 2027, 20:00 (Amsterdam)

@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why do NHL pucks go in a freezer before the game?
+2. [antwoord, Liam] Because a warm puck bounces way too much!
+3. [vraag, Laura] Bounce? It's just a lump of rubber!
+4. [antwoord, Liam] Exactly. Natural rubber is one of the most elastic things we know.
+5. [antwoord, Liam] And a warmer puck stores more energy, so it bounces higher.
+6. [antwoord, Liam] So before the game, the pucks go into a cooler. NHL rule: frozen between 14 and 20 degrees Fahrenheit.
+7. [vraag, Laura] And when they warm up during the game?
+8. [antwoord, Liam] The referees swap in fresh cold ones during breaks. A game can use 15 to 20 pucks!
+9. [antwoord, Liam] And a cold puck has less friction on the ice, and stays on the stick more easily.
+10. [vraag, Laura] So hockey is played with a giant ice cube!
+11. [antwoord, Liam] Pretty much! Frozen rubber on frozen water. Less bounce, more speed.

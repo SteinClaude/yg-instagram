@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why do we say AM and PM?
+2. [antwoord, Liam] Here's the twist: twelve noon is neither AM nor PM!
+3. [vraag, Laura] Neither? Then what do AM and PM even mean?
+4. [antwoord, Liam] It's Latin! AM is ante meridiem: before midday. PM is post meridiem: after midday.
+5. [antwoord, Liam] Splitting the day is old. The earliest known sundial was found in Egypt, about 3,500 years ago.
+6. [antwoord, Liam] The day was split into 12 parts. Longer in summer, shorter in winter!
+7. [vraag, Laura] So what about twelve o'clock?
+8. [antwoord, Liam] Noon is not before midday, and not after it. So it's neither!
+9. [antwoord, Liam] And midnight is twelve hours before noon and twelve hours after. That's why experts say: don't write 12 AM or 12 PM.
+10. [vraag, Laura] So just say noon or midnight!
+11. [antwoord, Liam] Exactly! Before midday, after midday, and noon right in the middle.

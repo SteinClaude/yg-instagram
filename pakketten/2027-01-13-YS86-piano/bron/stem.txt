@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why does a piano have exactly eighty-eight keys?
+2. [antwoord, Liam] Fun fact: the first piano had only 54 keys!
+3. [vraag, Laura] Only 54? So who added the rest?
+4. [antwoord, Liam] It started in Italy. Bartolomeo Cristofori invented the piano, with just 54 keys.
+5. [antwoord, Liam] But composers kept asking for more. Higher notes! Lower notes!
+6. [antwoord, Liam] So piano makers kept adding keys, bit by bit.
+7. [vraag, Laura] So why did they stop at 88?
+8. [antwoord, Liam] By the 1890s, 88 keys was the standard: over seven octaves.
+9. [antwoord, Liam] Above the top key, our brains can barely tell notes apart. And lower notes would just sound like a rumble.
+10. [vraag, Laura] So 88 is all about our ears!
+11. [antwoord, Liam] Composers wanted more, and our ears said enough. Eighty-eight keys!

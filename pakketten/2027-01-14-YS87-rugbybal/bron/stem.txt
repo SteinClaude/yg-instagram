@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is a rugby ball shaped like an egg?
+2. [antwoord, Liam] It all started with a pig bladder!
+3. [vraag, Laura] Ew! A pig bladder? Inside a ball?
+4. [antwoord, Liam] Yes! In the town of Rugby, William Gilbert had a bootmaker's shop, right next to Rugby School.
+5. [antwoord, Liam] Inside each ball: a pig's bladder, blown up by mouth.
+6. [antwoord, Liam] So every ball was different. Its size depended on the pig. And the first ones were more like a plum!
+7. [antwoord, Liam] Then Richard Lindon used a rubber bladder instead.
+8. [vraag, Laura] And then the shape could change?
+9. [antwoord, Liam] Exactly! With rubber, the shape could be controlled. And for the schoolboys, the balls became more egg-shaped.
+10. [antwoord, Liam] And in 1892, the rules made it official: an oval ball.
+11. [vraag, Laura] So the egg shape came later!
+12. [antwoord, Liam] First a pig, then rubber, then the rules. That's your oval ball!

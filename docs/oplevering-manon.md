@@ -1,3 +1,4 @@
+KLAAR: P2 weekvoorraad 11–17 jan in format A "Waarom is dit zo?": YS84 basketbalring, YS85 golfgat, YS86 piano, YS87 rugbybal, YS88 AM en PM, YS89 bevroren puck, YS90 pooltafel; nieuw openingsbeeld (ding groot + vraag in grote letters); bronnen gelezen; video, studio.txt, upload, reel, omslag, bijschrift en kaart klaar; vraagt pakket OK en bijschrift OK per code · stand
 KLAAR: YS59 en YS62 vervallen op de kaarten (vraagt weg; Andries di 22 dec 12:56 via Eva: "Ja, laten afvallen"); eva-herstel-main-1, eva-ronde-22dec en eva-hoofdtaak-1 ontvangen; P2 gestart · stand
 KLAAR: P1 YouTube Studio af: 15 shorts ingepland op kanaal 1, elk 20:00, van zo 27 dec 2026 t/m zo 10 jan 2027 (YS63, YS65, YS61, YS60, YS73–YS83); Studio-lijst nagekeken, alle 15 "Gepland" · stand
 KLAAR: MANON-7 beantwoord: format kanaal 1 is A "Waarom is dit zo?" (ma 21 dec ±20:35); geldt vanaf P2 · stand
@@ -346,6 +347,14 @@ KLAAR: pakket YS02 klaar (niet ingepland) · d6fa5fd
 KLAAR: pakket YS01 klaar (niet ingepland) · adcf422
 
 KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reeksen, pakketformaat short, ritme 7/week, API later) · 634997a
+
+## P2 weekvoorraad 11–17 jan (di 22 dec 2026, 21:07–22:12)
+
+- Openingsbeeld format A: `teksten/shorts/opener-a.cjs` (e698fa9). Het eerste beeld toont het ding groot en de vraag in grote letters, ook zonder geluid te lezen.
+- Bronnen gelezen via twee hulpagenten (letterlijke citaten in elk `bron/bronnen.md`). Voorzichtig verwoord: YS85 afvoerpijp ("the story goes"), YS87 eerste ballen pruimvormig, YS90 groen = gras als "the usual answer".
+- Renderfout: de zweep-overgang liet resvg crashen op YS84 en YS85 (bekend, zie `gereedschap/short/beweging.cjs`). In YS84–YS90 vervangen door flits (3780580); daarna alle zeven goed gerenderd.
+- YS86: het label bij het groeiende klavier telde eerst alleen de witte toetsen (52); nu telt het alle toetsen, van 54 tot 88.
+- Keuring: per code "Beide OK YSxx" (pakket en bijschrift). Daarna plan ik Instagram in via de automaat en YouTube in Studio (11–17 jan, elk 20:00).
 
 ## Projecten (C43) — goedgekeurd door Andries ma 21 dec 2026 ±20:13 ("Ja, zo")
 

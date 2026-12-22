@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is a golf hole exactly four and a quarter inches wide?
+2. [antwoord, Liam] The story goes: because of an old drainpipe!
+3. [vraag, Laura] A drainpipe? On a golf course?
+4. [antwoord, Liam] Long ago, every club picked its own size. Royal Aberdeen had six inch holes, Royal Musselburgh four and a quarter.
+5. [antwoord, Liam] In 1829, Musselburgh paid a local blacksmith for a tool to cut the holes.
+6. [antwoord, Liam] The story goes he used a piece of old drainpipe, four and a quarter inches across.
+7. [vraag, Laura] And then everyone copied it?
+8. [antwoord, Liam] Pretty much! It worked so well, the size spread across Scotland.
+9. [antwoord, Liam] Then in 1891, the R and A wrote the first national rules of golf, and made four and a quarter inches the size.
+10. [vraag, Laura] So golf runs on plumbing!
+11. [antwoord, Liam] Maybe! One old pipe, and every hole since is four and a quarter inches wide.

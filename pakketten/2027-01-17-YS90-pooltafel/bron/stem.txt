@@ -1,0 +1,12 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why are pool tables green?
+2. [antwoord, Liam] Because billiards was once played on the grass!
+3. [vraag, Laura] On the grass? Outside?
+4. [antwoord, Liam] Yes! Long ago it was a game on the lawn, related to croquet.
+5. [antwoord, Liam] Then it was brought indoors, and raised to table height.
+6. [vraag, Laura] But why keep it green?
+7. [antwoord, Liam] The usual answer: the cloth was green, just like the grass it replaced.
+8. [antwoord, Liam] Not everyone agrees, and there are other theories. But grass is the classic answer.
+9. [vraag, Laura] So a pool table is a tiny lawn!
+10. [antwoord, Liam] A lawn, brought indoors and lifted up. That's why the table is green!
