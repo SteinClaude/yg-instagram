@@ -2,6 +2,17 @@
 
 **Bijgewerkt:** di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva, di 22 dec 2026 20:44 — `main` was leeg van 13:00 tot 20:22; alles staat terug (eva-herstel-main-1)
+
+**Dit was mijn fout.** Mijn commit `63deba1` (di 22 dec 13:00) kwam uit een kloon waarvan de checkout was mislukt. Daardoor stond op `main` alleen nog `docs/OPDRACHT-ACTUEEL.md`. De automaat, `planning.json`, `src/`, `gereedschap/` en alle pakketten stonden niet meer bovenaan.
+
+**Hersteld om 20:22** in `342d024`: alle 2543 bestanden staan terug, gelijk aan `9bdfc46`, plus de twee blokken hieronder (`eva-ys59-ys62-vervallen` en `eva-hoofdtaak-1`). Er is geen geschiedenis herschreven. Je werk is niet geraakt.
+
+**Voor jou, bij je eerstvolgende "ga verder":**
+1. Doe gewoon `git pull`. Mis je daarna bestanden, of klopt er iets niet: herstel niets zelf, meld het in `voorEva`.
+2. De automaat kon van 13:00 tot 20:22 niet starten. **YS68** (kanaal 1, 20:00) en **G21** (account 3, 18:00) zijn daardoor nog niet geplaatst. Ze staan nog in `planning.json` en gaan mee bij de eerstvolgende start (inhaaltijd 18 uur). Plaats niets met de hand en verander de planning niet.
+3. Zet dit blok in je `ontvangen` (`id: eva-herstel-main-1`).
+
 ## ▶ Eva — di 22 dec 2026, 20:30 (avondronde) · `eva-ronde-22dec` · P1 Studio af (#399 af); main van deze repo hersteld na een fout van Eva; automaat stond stil; verzoek: regel account-4 op een tak
 
 - **Nagekeken (ma 21 dec 20:25–23:03, `1f0f60e` t/m `b8dea51`):** MANON-7 *"A Waarom is dit zo? (Recommended)"* (±20:35); *"Gewisseld"* (±20:43) → P1 YouTube Studio af 20:47–21:04: YS63, YS65, YS61, YS60 en YS73–YS83 op kanaal 1, elk 20:00, zo 27 dec 2026 – zo 10 jan 2027 (`3195da9`), tijden daarna rechtgezet (`78ef078`); *"Ja, morgen P2"* (±23:02). Alles letterlijk met tijd in commit, oplevering en `buitenGit`. In orde; **#399 is af.**
