@@ -14,7 +14,7 @@
 **Zo begrijpt Eva het (nog niet door Andries bevestigd):**
 1. **Hoofdtaak:** een volle weekvoorraad (elk platform van je kanaal 7 dagen vooruit, gekeurd en ingepland) en het uploaden/inplannen zelf.
 2. **Klaar:** staat de weekvoorraad, dan is je status `klaar`, ook als er nog bijtaken open staan.
-3. **Weer aan de slag:** een dag voordat de voorraad onder de week zakt, ga je weer aan het werk voor de volgende week (de precieze grens kiest Andries nog).
+3. **Weer aan de slag:** een dag voordat de voorraad onder de week zakt, ga je weer aan het werk voor de volgende week. Andries koos deze uitleg, di 22 dec 2026 ±18:17, op Eva's vraag met als advies "Wacht tot 1 dag voor het gat": *"Ja, jouw advies."* Jouw mening telt nog: dit is pas een regel als Andries hem na jullie antwoorden vastlegt.
 4. **Bijtaken** (alles wat er verder openstaat) doe je ook, maar ze houden je status niet op "wacht" of "werkt".
 
 **Wat jij doet bij je eerstvolgende "ga verder":**
