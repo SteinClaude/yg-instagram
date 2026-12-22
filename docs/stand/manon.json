@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-22T21:12:00+01:00",
+  "tijd": "2026-12-22T21:24:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -159,9 +159,7 @@
     "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
     "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
   ],
-  "bezig": [
-    "P2 weekvoorraad 11–17 jan (YS84–YS90) in format A \"Waarom is dit zo?\""
-  ],
+  "bezig": "P2 weekvoorraad 11-17 jan: zeven scripts YS84-YS90 in format A af (openingsbeeld e698fa9, scripts 3eceb85 en e324926); de video's worden nu gerenderd. Daarna nakijken, inpakken (reel, bijschrift, kaart) en ter keuring.",
   "volgende": [
     "P2 afmaken: YS84–YS90 (11–17 jan) ter keuring.",
     "Bijtaak: tak manon/account-4 (accounts.cjs, --ai-label, toetsen) voor Eva.",
