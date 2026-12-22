@@ -52,7 +52,7 @@ const meer = h => { let g = zaal(h.t) + vleugel(540, 1500, 1.25, 32, h.t);
 const groei = h => { const u = h.zacht(klem((h.t - 0.2) / 2.0)), n = Math.round(32 + 20 * u), w = 600 + 340 * u;
   let g = zaal(h.t) + `<g transform="translate(540 1300)">` + cel(`M ${f1(-w / 2 - 30)} -120 L ${f1(w / 2 + 30)} -120 L ${f1(w / 2 + 30)} 40 L ${f1(-w / 2 - 30)} 40 Z`, 0, -40, LAK, LAKD, 12) + klavier(-w / 2, -60, n, w, 140) + '</g>';
   g += bouwer(160, 1640, 0.85, h.t, { kijk: 1, armL: 20, armR: 150, uitdr: 'denk' }) + bouwer(920, 1640, 0.85, h.t + 1, { kijk: -1, armL: 150, armR: 20, uitdr: 'grijns' });
-  return g + tag(540, 1060, `${n} KEYS`, ROOD, 1, 44); };
+  return g + tag(540, 1060, `${Math.round(54 + 34 * u)} KEYS`, ROOD, 1, 44); };
 // 4 · rond 1890: 88 toetsen, meer dan zeven octaven
 const acht = h => zaal(h.t, { muur: '#E2D8C0' }) + `<g transform="translate(540 1320)">` + cel('M -500 -140 L 500 -140 L 500 40 L -500 40 Z', 0, -50, LAK, LAKD, 12) + klavier(-490, -70, 52, 980, 150, -1, k => (h.t * 20) > k ? null : null) + '</g>'
   + bord(540, 1000, '88', '7 1/4 OCTAVES', klem((h.t - h.op('88', 0.6)) / 0.3), { g: 150 }) + glinster(880, 1120, 40, (h.t % 1.2) / 1.2) + tag(540, 720, 'BY THE 1890s', I, zicht(h, h.op('1890s', 0.3), 0.2), 44);
@@ -110,13 +110,13 @@ module.exports = DS.zetOm({
       teken: eerste, tekst: h => h.kin('The *first* piano', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
     { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'But composers kept asking for more. Higher notes! Lower notes!', in: 'flits', bron: YAM, bronStart: 'composers', duoPlek: { x: 540, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.06], midden: [540, 1300], schud: [1.0] }, geluid: [['composers', 'tik', 0.4], ['Higher', 'pop', 0.5], ['Lower', 'boem', 0.5]],
       teken: meer, tekst: h => h.kin('More *notes*!', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'So piano makers kept adding keys, bit by bit.', in: 'zweep', bron: YAM, bronStart: 'adding', duoPlek: { x: 540, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.05], midden: [540, 1300] }, geluid: [['adding', 'pop', 0.4], ['bit', 'tik', 0.4], [-0.6, 'stijg', 0.4]],
+    { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'So piano makers kept adding keys, bit by bit.', in: 'flits', bron: YAM, bronStart: 'adding', duoPlek: { x: 540, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.05], midden: [540, 1300] }, geluid: [['adding', 'pop', 0.4], ['bit', 'tik', 0.4], [-0.6, 'stijg', 0.4]],
       teken: groei, tekst: h => h.kin('*More* keys', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
     { wie: 'vraag', verhaal: true, kaartH: 240, duur: 1.0, stem: 'So why did they stop at 88?', in: 'flits', duoPlek: { x: 300, y: 1900, s: 0.5 }, camera: { zoom: [1.06, 1.1], midden: [540, 1200] }, geluid: [[0.02, 'klap', 0.4]],
       teken: h => groei({ ...h, t: 9, op: () => 0 }), tekst: h => h.kin('Why *stop* at 88?', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
     { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'By the 1890s, 88 keys was the standard: over seven octaves.', bron: YAM, bronStart: '1890s', duoPlek: { x: 880, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.06], midden: [540, 1200], stoot: ['88'] }, geluid: [['1890s', 'tik', 0.4], ['88', 'boem', 0.55], ['octaves', 'ding', 0.5]],
       teken: acht, tekst: h => h.kin('The *standard*', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'Above the top key, our brains can barely tell notes apart. And lower notes would just sound like a rumble.', in: 'zweep', bron: YAM, bronStart: 'brains', duoPlek: { x: 880, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.05], midden: [540, 1100], stoot: ['rumble'] }, geluid: [['brains', 'tik', 0.4], ['apart', 'pop', 0.4], ['rumble', 'boem', 0.6]],
+    { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'Above the top key, our brains can barely tell notes apart. And lower notes would just sound like a rumble.', in: 'flits', bron: YAM, bronStart: 'brains', duoPlek: { x: 880, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.05], midden: [540, 1100], stoot: ['rumble'] }, geluid: [['brains', 'tik', 0.4], ['apart', 'pop', 0.4], ['rumble', 'boem', 0.6]],
       teken: oren, tekst: h => h.kin('Your *ears* decide', { y: 300, g: 108, t: h.t, start: 0.05 }).svg },
     { wie: 'vraag', decor: 'museum', duur: 1.0, stem: 'So 88 is all about our ears!', camera: { zoom: [1, 1.04] }, geluid: [[0.02, 'klap', 0.4]],
       teken: h => slot(h) + h.kin('All about our *ears*!', { y: 300, g: 104, t: h.t, start: 0.05 }).svg },

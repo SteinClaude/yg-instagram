@@ -108,7 +108,7 @@ module.exports = DS.zetOm({
       teken: h => schilderij(h) + h.kin('*Outside*?', { y: 300, g: 120, t: h.t, start: 0.05 }).svg },
     { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'Yes! Long ago it was a game on the lawn, related to croquet.', bron: BSHC, bronStart: 'lawn', duoPlek: { x: 540, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.05], midden: [540, 1400] }, geluid: [['lawn', 'tik', 0.4], ['croquet', 'pop', 0.5]],
       teken: buiten, tekst: h => h.kin('A *lawn* game', { y: 300, g: 112, t: h.t, start: 0.05 }).svg },
-    { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'Then it was brought indoors, and raised to table height.', in: 'zweep', bron: BSHC, bronStart: 'indoors', duoPlek: { x: 540, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.06], midden: [540, 1250] }, geluid: [['indoors', 'whoosh', 0.5], ['table', 'stijg', 0.5]],
+    { wie: 'antwoord', verhaal: true, kaartH: 240, duur: 1.0, stem: 'Then it was brought indoors, and raised to table height.', in: 'flits', bron: BSHC, bronStart: 'indoors', duoPlek: { x: 540, y: 1900, s: 0.5 }, camera: { zoom: [1.0, 1.06], midden: [540, 1250] }, geluid: [['indoors', 'whoosh', 0.5], ['table', 'stijg', 0.5]],
       teken: binnen, tekst: h => h.kin('*Indoors*!', { y: 300, g: 120, t: h.t, start: 0.05 }).svg },
     { wie: 'vraag', verhaal: true, kaartH: 240, duur: 1.0, stem: 'But why keep it green?', in: 'flits', duoPlek: { x: 880, y: 1900, s: 0.5 }, camera: { zoom: [1.06, 1.1], midden: [540, 1250] }, geluid: [[0.02, 'klap', 0.4]],
       teken: h => binnen({ ...h, t: 3, op: () => 0 }), tekst: h => h.kin('Why keep it *green*?', { y: 300, g: 104, t: h.t, start: 0.05 }).svg },
