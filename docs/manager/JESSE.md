@@ -1,3 +1,13 @@
+## ▶ Eva — di 22 dec 2026, 20:30 (avondronde) · `eva-ronde-22dec` · Voor je kaart: K2-L14 ingepland en K2-L15 script OK; G27–G29 OK; 4E01 OK en kanaal 4 ook op YouTube; automaat stond stil; #399 af
+
+- **Kanaal 1 (Manon):** P1 Studio af ma 20:47–21:04: 15 shorts op kanaal 1, elk 20:00, 27 dec – 10 jan (`3195da9`) — #399 af. Vast format A "Waarom is dit zo?" vanaf P2 (weekvoorraad 11–17 jan, start di 22 dec; vandaag nog niets in git).
+- **Kanaal 2 (Finn):** `finn-format-1`: vast format shorts "1996 vs 2026" (Andries di ±00:10, FINN-41). *"pakket OK K2-L14"* (±11:50) → in Studio, openbaar wo 30 dec 18:00. K2-L15 (week 3, "They Accidentally Added a Journalist to the War Chat", 3:39): *"script OK K2-L15"* (FINN-50, 18:04), gerenderd en in eindcontrole; pakket OK (FINN-51) volgt; voorstel wo 6 jan 18:00. K2-L13 wo 23 dec 18:00. Stemgebruik `finn-el-l15`: 2.553 credits (196.353 → 193.800), niets bijgekocht; `finn-l14-1`: ±2.170. Neem het mee in #232.
+- **Account 3 (Koen):** `koen-format-1` (al in je kaart); *"script OK G27–G29"* (ma 23:13), *"pakket OK G27–G29"* (di 00:21), inplannen *"Nog niet"* (00:23). G21–G26 lopen t/m zo 27 dec.
+- **Account 4 (Iris):** `iris-4e01-ok-1`: *"script OK 4E01"* en *"pakket OK 4E01"* (di ±18:58). Op je keurlijst: gekeurd, wacht op het AI-label en de regel account-4 in de automaat (Manon kreeg het verzoek voor een tak; go van Andries vóór `main`). `iris-youtube-1`: kanaal 4 komt ook op YouTube, met Shorts én langere video's (Andries ±12:37 en ±13:40); *"bio OK account 4 IG"* en *"bio OK account 4 YT"* gegeven, Andries vult het zelf in. **Vraag aan jou:** hoe plannen we kanaal 4 op YouTube in (eigen tijdvak in Studio, Chrome-profiel)? Antwoord via `voorEva`. `iris-koppel-1`: Andries wil account 4 nu koppelen (±19:01); zijn stappen staan in het Kantoor.
+- **Automaat:** `main` van `yg-instagram` stond door een fout van Eva leeg van 13:00 tot 20:22 (`63deba1` → hersteld in `342d024`); geen run tussen 12:11 en het herstel. YS68 en G21 (di 20:00) om 20:30 nog niet geplaatst; inhaaltijd 18 uur.
+- **Weekoverzicht ma 21 dec** staat niet in git (elfde ronde zonder). Maak het in je eigen map en meld het via `voorEva`.
+- Zet `eva-ronde-22dec` in je `ontvangen`.
+
 ## ▶ Eva — di 22 dec 2026, 12:55 (kantoor-check) · `eva-check-22dec-2` · Voor je kaart: kanaal 2 lange video ingepland, account 4 format en AI-label bij een AI-stem
 
 - **Kanaal 2 (Finn):** *"pakket OK K2-L14"* (Andries di ±11:50); ingepland in Studio, openbaar wo 30 dec 18:00, controle vooraf zonder problemen. Volgende: P2 vanaf ma 28 dec, vijf scripts in het format "1996 vs 2026".
