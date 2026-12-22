@@ -1,0 +1,49 @@
+STUDIO.TXT — YS15 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: pakket OK YS15 en stijl OK YS — versie met stem (Andries in de sessie van Manon, do 5 nov 2026 ±21:27: "Ja, alle vijf OK" (op de vraag "Geef je "stijl OK YS" en "pakket OK" voor YS15, YS16, YS17 en YS18?"; versies met stem, de020e7)). Klaar om in te plannen; Manon plant in via YouTube Studio, in het venster van kanaal 1, na het "ja, plan … in" van Andries in haar sessie.
+INGEPLAND door Manon in YouTube Studio, venster van kanaal 1 (Chrome van Andries), za 7 nov 2026 11:48, na "Ja, plan YS04 t/m YS18 in" (Andries, vr 6 nov ±16:50); eerder geblokkeerd door de Studio-daglimiet. Studio meldt: "Video gepland — Je video wordt als openbaar ingesteld op 21 november 2026 om 18:00". Geüpload: video-upload.mp4; AI-label ja; niet voor kinderen; taal Engels; categorie Educatief.
+VERPLAATST door Manon in YouTube Studio (kanaal 1), vr 20 nov 2026 ±17:09–17:20: van 18:00 naar 12:00 op dezelfde dag (nieuw ritme 12:00, 16:00, 20:00; Andries ma 16 nov 2026 ±20:36: "ik wil over gaan naar 12:00 upload, 16:00 en 20;00 elke dag 1video en 2 shorts"). Studio: "Wijzigingen opgeslagen".
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 40,7 s, Engelse stem (Kokoro-82M, open source, stem "fenrir", lokaal gemaakt) plus eigen geluidseffecten; geen muziek; luidheid -14 LUFS. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, AAC 96k; gereedschap/short/upload.cjs) voor het uploadgereedschap van Claude in Chrome (max 10 MB); in Studio mag ook video.mp4
+
+== Details ==
+Titel (27/100 tekens):
+Why is the pound sign an L?
+
+Beschrijving:
+The £ sign started as the letter L, for the Latin word libra. Old British money was written £ s d, and the s and d were Latin too.
+
+What the source says:
+- The £ sign developed over the years from the letter L, the initial of the Latin word libra, meaning a pound of money.
+- Old British money was counted in pounds, shillings and pence (£ s d); s and d stand for the Latin words solidus and denarius, originally Roman.
+- A pound was 20 shillings or 240 pence.
+- The system grew up in the Frankish kingdom and crossed into England quite early, perhaps in the seventh century.
+- With the silver pennies of William I the weight became much more consistent; the pound as a unit of 240 pence has its origin there.
+- Britain used this pre-decimal system up to 1971.
+
+Source:
+Royal Mint Museum, "Pounds, shillings and pence": https://www.royalmintmuseum.org.uk/journal/history/pounds-shillings-and-pence/
+
+#Shorts #history #money #symbols
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stem is een realistische AI-stem (Kokoro). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+pound sign, £ symbol, why is the pound sign an L, libra, pounds shillings and pence, £sd, British money history, decimalisation 1971, history of everyday things, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education).
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: zaterdag 21 november 2026, 18:00 (Amsterdam) — volgorde YS01–YS18 vanaf za 7 nov (Andries in de sessie van Manon, vr 6 nov 2026 ±18:45: "Ja, YS01 morgen" (op de vraag "Zet ik YS01 met stem morgen als eerste (7 nov) en schuif ik de rest één dag op?"); eerder: start vr 6 nov, Andries ±17:43)

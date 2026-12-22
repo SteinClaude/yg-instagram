@@ -1,0 +1,50 @@
+STUDIO.TXT — YS34 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: pakket OK YS34 (Andries in de sessie van Manon, ma 9 nov 2026 ±21:36: "Alles OK"); stijl OK stijl 2 (ma 9 nov 2026).
+GEPUBLICEERD wo 25 nov 2026 ±19:44 (Amsterdam): in YouTube Studio openbaar gezet door Manon, venster van kanaal 1 (Chrome van Andries), op besluit van Andries ("Toch alles vandaag"). Studio meldt: Openbaar, 25 nov 2026, Gepubliceerd.
+INGEPLAND door Manon in YouTube Studio, venster van kanaal 1 (Chrome van Andries), za 14 nov 2026 ±21:58. Studio meldt: "Video gepland — Je video wordt als openbaar ingesteld op 10 december 2026 om 18:00". Geüpload: video-upload.mp4; AI-label ja; niet voor kinderen; taal Engels; categorie Educatief; alle tags uit dit bestand.
+VERPLAATST door Manon in YouTube Studio (kanaal 1), vr 20 nov 2026 ±17:09–17:20: van 18:00 naar 12:00 op dezelfde dag (nieuw ritme 12:00, 16:00, 20:00; Andries ma 16 nov 2026 ±20:36: "ik wil over gaan naar 12:00 upload, 16:00 en 20;00 elke dag 1video en 2 shorts"). Studio: "Wijzigingen opgeslagen".
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 30,5 s, Engelse stem (Kokoro-82M, open source, stem "fenrir", lokaal gemaakt) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (7,7 MB; H.264 twee passen, 2000kbit/s, AAC 96k); deze upload je via Chrome
+
+== Details ==
+Titel (52/100 tekens):
+The first :-) was invented because of a fake warning
+
+Beschrijving:
+In September 1982, a joke on a Carnegie Mellon message board was taken seriously. Three days later, Scott Fahlman proposed a joke marker: :-)
+
+What the sources say:
+- 16 September 1982: on a Carnegie Mellon message board, a joke post warned that the leftmost elevator "has been contaminated with mercury" (original thread).
+- The next day: "Many people seem to have taken the notice about the physics department seriously." Others proposed joke markers such as *, % and & (original thread).
+- 19 September 1982, 11:44: Scott Fahlman wrote "I propose that the following character sequence for joke markers: :-) Read it sideways." For things that are not jokes, he suggested :-( (original thread; "Smiley Lore").
+- The post was retrieved from a 1982 backup tape on September 10, 2002 (original thread; The Register).
+
+Sources:
+Original bboard thread in which :-) was proposed (Scott E. Fahlman, Carnegie Mellon University): https://www.cs.cmu.edu/~sef/Orig-Smiley.htm
+Scott E. Fahlman, "Smiley Lore :-)" (Carnegie Mellon University): https://www.cs.cmu.edu/~sef/sefSmiley.htm
+The Register, on the recovery of the first smiley post (September 13, 2002): https://www.theregister.com/2002/09/13/first_ever_smiley_found_preserved/
+
+#Shorts #history #internet #smiley
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stem is een realistische AI-stem (Kokoro). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+smiley, first smiley, emoticon history, :-), Scott Fahlman, Carnegie Mellon 1982, joke marker, internet history, history of everyday things, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education) — in Studio heet die "Educatief".
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: donderdag 10 december 2026, 18:00 (Amsterdam)

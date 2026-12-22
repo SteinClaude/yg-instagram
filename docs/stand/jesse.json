@@ -1,0 +1,698 @@
+{
+  "wie": "jesse",
+  "rol": "manager YG-Social",
+  "tijd": "2026-12-09T19:51:00+01:00",
+  "sessie": {
+    "plek": "pc",
+    "sinds": "2026-12-09T19:51:00+01:00"
+  },
+  "status": "wacht",
+  "af": [
+    "2026-12-09T19:51:00+01:00 Bericht van Andries aan Manon, Finn en Koen doorgezet (jesse-42 t/m jesse-44): weer actief, voorraad weer uitbreiden (minstens 7 dagen), eerst eva-vier-kanalen-1 lezen voor de aanpassingen aan de video's. Hun sessies stonden niet open, dus via Eva",
+    "2026-12-05T18:30:00+01:00 Antwoord op eva-agenda-1 (meedenken over de Agenda) in docs/manager/antwoord-eva-agenda-1-jesse.md",
+    "2026-12-05T18:05:00+01:00 Voorstel nieuw ritme YG-Social (eva-ritme-3dec) in docs/manager/ritme-yg-social.md; de vier keuzes aan Andries voorgelegd",
+    "2026-12-02T17:11:00+01:00 Weekoverzicht ma 30 nov (te laat) in docs/oplevering-jesse.md: voorraad per kanaal, cijfers en doel, proef account 3 (niet geslaagd), stemtegoed (#232), tijd van Andries. Beveiligingscheck H-noor-15: 0 hoog, 4 midden, 4 laag (volledige geschiedenis van GitHub gescand: 0 sleutels). Drie hulpen per deel en een tegenlezer (alleen lezen)",
+    "2026-12-02T15:46:00+01:00 Opruimronde (C37, eva-c37-2): 16 open punten nagelopen: 2 nu (weekoverzicht, beveiligingscheck), 10 later, 4 vervalt; in docs/oplevering-jesse.md",
+    "2026-11-29T19:44:00+01:00 Account 4 GESTART (Andries ±19:35: \"Start\"). Reeksnamen nagekeken: Bloom, Coral, Trace en Weave botsten met bestaand werk; nieuw naar het vak: Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B). Planning tot de eerste post op ma 14 dec in opdracht-account-4-artworks.md (punt 0); jesse-37",
+    "2026-11-29T18:48:00+01:00 Antwoorden van Andries op de 6 vragen van account 4 vastgelegd en de uitwerking aangepast: vier reeksen, één per vak van YG Digital (Coral: websites en webshops; Trace: software en apps; Rule: AI en automatisering; Weave: huisstijl en social), 4 per week om 19:00, eerste post ma 14 dec, eigen tonen, open schuilnaam, nieuw crewlid; jesse-36",
+    "2026-11-29T18:11:00+01:00 Uitwerking account 4 (Instagram, digitale artworks uit eigen code, portfolio) ter beslissing: docs/manager/opdracht-account-4-artworks.md, met drie reeksen (Coral, Pendulum, Weave), plaatsen via de automaat, keuren, proef van 2 weken en 6 vragen. Workflow van 7 hulpen (onderzoek, twee opzetten, synthese, tegenlezer); de 15 punten van de tegenlezer verwerkt",
+    "2026-11-29T17:18:00+01:00 Brainstorm account 4 met Andries: 15 opzetten (workflow, 9 hulpen) en 3 sterkste voorgelegd; Andries koos iets anders: een Instagram-profiel met digitale artworks uit eigen code, verzonnen kunstenaar, als portfolio; het profiel bestaat al. opdracht-account-4-drie-themas.md vervallen",
+    "2026-11-29T16:28:00+01:00 Besluitvragen A–F van de meeting beantwoord door Andries en vastgelegd in docs/manager/meeting-2026-11-29.md (letterlijk, met de knopteksten, en wat het per kanaal betekent); keurlijst en account 4 bijgewerkt; jesse-32 t/m jesse-35; twee nieuwe vragen (YL en F, lat account 3). Vooraf tegengelezen door twee hulpen (alleen lezen); hun 17 punten verwerkt",
+    "2026-11-29T15:57:00+01:00 Meeting YG-Social (eva-meeting-social-1): docs/manager/meeting-2026-11-29.md met cijfers per kanaal, ronde 1 en 2, verbeterpunten en besluitvragen A–F (f90f813, uit een meetingsessie van Jesse in de cloud); in de pc-sessie aan Andries voorgelegd",
+    "2026-11-29T02:14:00+01:00 Account 4 met 3 thema's uitgewerkt in docs/manager/opdracht-account-4-drie-themas.md: een scheidsrechter met Replay Booth, The Standings en Match Report; geld via kijkuren met lange video's; 4 vragen voor Andries. Twee workflowrondes (onderzoek, 4 opzetten, toetsing, synthese, tegenlezer, nieuw thema 2, herstel, eindcontrole)",
+    "2026-11-20T16:54:00+01:00 Nieuw Instagram-account voor account 3 bestaat (door Andries zelf aangemaakt; niet door mij nagekeken): vervolgstappen en afspraken in docs/manager/instagram-account-3-nieuw.md; jesse-31",
+    "2026-11-20T16:53:00+01:00 Instagram account 3: definitief uitgeschakeld (Andries). Advies in docs/manager/instagram-account-3-nieuw.md: nu geen nieuw account, eerst kanaal 1 en 2 stabiel, na zo 29 nov opnieuw beslissen; keuze ligt bij Andries",
+    "2026-11-20T16:43:00+01:00 Nieuw Instagram-account voor account 3: stappen voor Andries, wat Koen klaarzet en de gevolgen in docs/manager/instagram-account-3-nieuw.md; keurlijst en status aangevuld met de stand van Instagram op vr 20 nov",
+    "2026-11-19T20:19:00+01:00 Keurlijst van de week (vr 20 nov) klaargezet in docs/keurlijst-week.md: 2 keuringen in het paneel, 8 handelingen, 7 wat-vragen met advies (Instagram op tijd, stemtegoed, tijdvakken Chrome, bijschrift bij pakket, Instagram 12:00, TikTok/Snapchat, lat proef account 3), geld, gekeurd deze week",
+    "2026-11-19T20:08:00+01:00 Status van de kanalen aangevuld met de stand van Finn (do 19 nov 20:08): kanaal 2 gevuld t/m za 21 nov, geen keuring open, 3x vast door verkeerd account in de gedeelde Chrome, gebruikt het stemtegoed ook",
+    "2026-11-19T20:06:00+01:00 Status van de kanalen: docs/manager/status-kanalen-2026-11-19.md (kanaal 1 uit de repo, account 3 van Koen vanavond, kanaal 2 stand ma 16 nov via Eva; actuele stand aan Finn gevraagd)",
+    "2026-11-19T20:01:00+01:00 Koen bevestigt: clip-account vervallen en voorbereiding gestopt; beleid van de uitgever door hem op de pagina zelf nagelezen, komt overeen (opdracht-clippen.md bijgewerkt)",
+    "2026-11-19T19:59:00+01:00 Clip- en GTA 6-fanaccount vervallen (besluit Andries): beide opdrachten gemarkeerd als vervallen, Koen ingelicht, jesse-26",
+    "2026-11-19T19:57:00+01:00 Overleg met Koen (2 rondes) vastgelegd in opdracht-clippen.md: zitting 19:00 voorgesteld, dag 1 zonder campagne, check commercieel gebruik op rood, YouTube-waarschuwingen kunnen andere kanalen raken",
+    "2026-11-19T19:47:00+01:00 Takenverdeling clippen met Koen afgestemd (opdracht-clippen.md); risico commercieel gebruik gamebeeld als harde startvoorwaarde",
+    "2026-11-19T19:34:00+01:00 Besluiten Andries: één account voor clippen en fan/nieuws; beeld van campagnes en trailercitaten; Koen erbij (jesse-24)",
+    "2026-11-19T19:32:00+01:00 Besluiten Andries clippen 3a-3c en maker vastgelegd in opdracht-clippen.md en opdracht-gta6-account.md",
+    "2026-11-19T19:30:00+01:00 docs/manager/opdracht-clippen.md (proef 2 weken, 4 beslispunten) en docs/manager/opdracht-gta6-account.md (8 punten, ter beslissing)",
+    "2026-11-16T21:04:00+01:00 Bericht aan Manon, Finn en Koen: TikTok- en Snapchat-account voor hun kanaal gemaakt (jesse-20/21/22, via Eva)",
+    "2026-11-16T18:31:00+01:00 Weekoverzicht YG-Social ma 16 nov in docs/oplevering-jesse.md (cijfers nog niet via Eva; uitvoer, tijden, voorraad, profielen; proef 2 voorgesteld). Bedrag van het potje overal uit mijn bestanden gehaald (verzoek Eva). Keurlijst: YS11-YS32 eraf (eva-paneel-2).",
+    "2026-11-16T12:39:00+01:00 Klaarmaken TikTok en Snapchat (3+3 accounts): stappen voor Andries en opdracht aan makers in docs/manager/tiktok-snapchat.md; jesse-18",
+    "2026-11-16T12:33:00+01:00 Kanaal 1 maakt eigen TikTok-video's van meer dan 1 minuut (besluit Andries); docs/manager/tiktok-snapchat.md; jesse-17",
+    "2026-11-16T12:30:00+01:00 TikTok en Snapchat voor kanaal 1, 2 en account 3: docs/manager/tiktok-snapchat.md (zelfde video's; eerst een automaat; TikTok-audit en Snap-toegang nagezocht)",
+    "2026-11-16T12:12:00+01:00 Account 4: uitgangspunt Andries vastgelegd (korte fragmenten als voorbeeld in eigen content, geen risico volgens Andries); spelregels heten nu werkwijze",
+    "2026-11-15T18:24:00+01:00 Keuzes account 4 vastgelegd in docs/manager/opdracht-account-4.md (vorm A met spelregels; na proef account 3; nieuw crewlid; YT+Insta+TikTok, Engels, stem uit potje); nog steeds niet uitvoeren",
+    "2026-11-15T17:44:00+01:00 Opdracht account 4 (voice-over bij grappige/virale filmpjes) klaargezet, NIET uitvoeren: docs/manager/opdracht-account-4.md; toets aan de lat (beeld van anderen botst), vier beeldvormen, advies B (nagespeeld als cartoon) + later C",
+    "2026-11-15T11:32:00+01:00 Bedoeling per kanaal vastgelegd: docs/manager/bedoeling-per-kanaal.md (kanaal 1 educatief + leuk, kanaal 2 leuk/humor, account 3 informatief + hype; via jesse-14)",
+    "2026-11-15T11:25:00+01:00 Stand per kanaal aan Andries gegeven (uploadtijden, voorraad, profielen). Kanaal 1: oude reeks 18:00 YouTube t/m 15 dec, Instagram t/m 23 nov; nieuwe reeks stijl 3 om 20:00 t/m 17 nov (2 dagen, onder de lat van 1 week)",
+    "2026-11-14T10:57:00+01:00 Animatiekoers YG-Social vastgelegd: docs/manager/animatie-koers.md (besluit Andries; uitwerking via jesse-10 Manon, jesse-11 Finn)",
+    "2026-11-13T15:22:00+01:00 Stop-hook herkende deze sessie als Manon: .claude/crew.json kreeg mapLid (map yg-social-jesse = jesse); Manons eigen map blijft manon",
+    "2026-11-13T15:18:00+01:00 Verzoek aan Eva: nieuw crewlid voor account 3 eerst opzetten in een eigen sessie (jesse-8)",
+    "2026-11-13T12:55:00+01:00 Naam account 3 gekozen door Andries (niet in de repo; via jesse-6)",
+    "2026-11-13T12:40:00+01:00 Naamvoorstellen account 3 in de sessie aan Andries, met controle of de handle vrij lijkt op YouTube en TikTok (namen niet in de repo)",
+    "2026-11-13T12:20:00+01:00 Intake account 3 (GTA 6, uitgelegd) in docs/manager/nieuwe-accounts.md; advies start",
+    "2026-11-13T12:20:00+01:00 Eerste keurlijst van de week: docs/keurlijst-week.md",
+    "2026-11-09T19:45:00+01:00 Voorstel Weekritme YG-Social (op 13 nov akkoord)"
+  ],
+  "bezig": null,
+  "volgende": "Eerst mijn achterstand (eva-ronde-8dec, tweede keer): de keurlijst van vr 4 dec (FINN-7, MANON-1, de vijf vragen van Iris, #201, #232, #255) en het weekoverzicht van ma 7 dec. Daarna de stand van de voorraad per kanaal zodra Manon, Finn en Koen melden (jesse-42 t/m 44)",
+  "kanNietVerder": null,
+  "vragen": [
+    {
+      "vraag": "Vaste tijdvakken in YouTube Studio voor de drie makers? Het Chrome-profiel per kanaal is al besloten bij A (zo 29 nov ±16:12; account 3 probeert het eerst), en het meetblok op ma en do valt in deze tijdvakken.",
+      "aan": "andries",
+      "keuzes": [
+        "Manon 17:00, Finn 17:45, Koen 18:30",
+        "Zo laten"
+      ],
+      "advies": "De drie tijdvakken: Koen plant nu elke dag in Studio en heeft nog geen vast tijdvak",
+      "blokkeert": false
+    },
+    {
+      "vraag": "TikTok en Snapchat: er is nog niets geplaatst, en de koppeling moet jij aanvragen. Wat doen we tot die tijd?",
+      "aan": "andries",
+      "keuzes": [
+        "Wachten op de automaat",
+        "Met de hand plaatsen",
+        "Voorlopig parkeren"
+      ],
+      "advies": "Wachten, en de aanvraag pas doen als Instagram op tijd loopt",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Telt de video van 16:00 op kanaal 1 (reeks YL, 65–90 s) mee voor F, hoogstens 1 short per dag per platform?",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, YL telt mee: op een dag met een YL geen short om 20:00",
+        "Nee, YL mag naast de short van 20:00"
+      ],
+      "advies": "Ja: een YL van 65–90 s is op YouTube ook een Short, en de les uit de meeting is één per dag. Het haast niet: er staat nu geen YL ingepland",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Welke lat geldt voor account 3 nu het meteen elke dag een short maakt, zonder stopregel?",
+      "aan": "andries",
+      "keuzes": [
+        "De lat van Koen: 200 weergaven in 72 uur, 60 % weergegeven, 3 abonnees per 1.000",
+        "De lat van de kaart: minstens 1 short met 5.000 weergaven",
+        "Geen lat; beoordelen op ma 4 jan"
+      ],
+      "advies": "De lat van Koen, gemeten in het meetblok, met een eerste oordeel op ma 7 dec: die is in Studio te meten en zegt per short iets",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Beveiliging yg-instagram: geen sleutel gevonden, wel 4 punten \"midden\" (.gitignore aanvullen, alleen de nodige rechten op de Instagram-sleutels, wijzigingen aan de workflow alleen met jouw goedkeuring, sleutels nooit meer als argument of op het scherm). Mogen die worden opgelost?",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, alle vier volgens de voorstellen",
+        "Per punt beslissen",
+        "Later"
+      ],
+      "advies": "Ja, alle vier: .gitignore en de hulpjes doet Manon of Eva, de rechten en de bescherming van main kijk jij zelf na (±15 min)",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Stemtegoed (ElevenLabs): verdeling per maand vanaf de nieuwe periode op di 22 dec: kanaal 1 25.000, kanaal 2 25.000, account 3 40.000 en 31.000 reserve, met per maker een telling per code? (Meer tegoed kopen blijft een geldvraag in de sessie.)",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, deze verdeling",
+        "Andere verdeling",
+        "Geen vaste verdeling"
+      ],
+      "advies": "Ja: drie makers gebruiken nu hetzelfde tegoed zonder overzicht (#232); vóór 22 dec de teller aflezen",
+      "blokkeert": false
+    },
+    {
+      "vraag": "Je besteedt ±4,5–7 uur per week aan keuren en kiezen voor YG-Social, vooral aan proefversies van kanaal 1 (YC04 had er 6). Hoogstens 2 proefversies per short, daarna beslist de maker?",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, hoogstens 2 proefversies",
+        "Zo laten",
+        "Eén vast keurmoment per dag"
+      ],
+      "advies": "Hoogstens 2 proefversies: het pakket OK per code blijft altijd bij jou",
+      "blokkeert": false
+    }
+  ],
+  "buitenGit": [
+    {
+      "tijd": "2026-11-13T11:57:00+01:00",
+      "wat": "Op verzoek van Andries WhatsApp geopend op zijn pc, groep Yg-social gelezen (niets verstuurd)"
+    },
+    {
+      "tijd": "2026-11-13T11:58:00+01:00",
+      "wat": "Andries: \"ja we gaan ook een eigen gta-acount met een eigen invalshoek maken, ik heb al een google acount hier voor alee nog geen youtube kanaal\""
+    },
+    {
+      "tijd": "2026-11-13T12:10:00+01:00",
+      "wat": "Andries (vragenknoppen): Weekritme \"Akkoord\"; account 3: \"Ja, dit is account 3\", \"3 shorts/week, uitleg\", \"Nieuw crewlid\", \"youtube, instagram, tiktok\", \"Engels, AI-stem\", \"Bereik nu, geld later\", \"±1 uur\""
+    },
+    {
+      "tijd": "2026-11-13T12:35:00+01:00",
+      "wat": "Openbare profielpagina's van YouTube, TikTok en Instagram opgevraagd om te zien of naamvoorstellen voor account 3 vrij lijken (niet ingelogd, niets aangemaakt)"
+    },
+    {
+      "tijd": "2026-11-13T12:30:00+01:00",
+      "wat": "Andries: \"nederlands en we gaan veder\""
+    },
+    {
+      "tijd": "2026-11-13T12:55:00+01:00",
+      "wat": "Andries kiest de naam van account 3: \"[weggelaten]\" (naam via jesse-6)"
+    },
+    {
+      "tijd": "2026-11-13T15:18:00+01:00",
+      "wat": "Andries: \"zullen we eerst de agent maken in een nieuwe sessie zodat we dit veder kunnen doen in die sessie,  schrijf dit naar eva dan maak ik met haar de nieuwe agent\""
+    },
+    {
+      "tijd": "2026-11-14T10:50:00+01:00",
+      "wat": "Andries: \"ik wil de content en video kwaliteit voor finn en manon vereteren, ik wil meer naar animaties/cartoons gaan, manon houdt wel de zelfde inhoudelijk stof aleen andere weergave, finn krijgt een hele nieuwe ingeving voor nieuwe content/animaties\""
+    },
+    {
+      "tijd": "2026-11-14T10:55:00+01:00",
+      "wat": "Andries (vragenknoppen): stijl Manon \"Vaste figuur\"; \"Vanaf YS40\"; Finn: \"ik wil finn in de whatsapp groep yg-social laten kijken ik heb hier vandaag wat voorbeelden gestuurd\"; geld: \"Potje [weggelaten] mag\""
+    },
+    {
+      "tijd": "2026-11-15T11:17:00+01:00",
+      "wat": "Andries: \"wat is de status van de kanalen wat uploaden ze om welke tijden en welke vooraad hebben ze nu, en welke kanalen moet het proefiel nog van afgemaakt worden\" (eerder: bio en pagina van een account van kanaal 2 nog niet ingesteld; naam [weggelaten])"
+    },
+    {
+      "tijd": "2026-11-15T11:26:00+01:00",
+      "wat": "Andries (knop): \"Ja, morgen\" — stand per kanaal komt in het weekoverzicht van ma 16 nov"
+    },
+    {
+      "tijd": "2026-11-15T11:32:00+01:00",
+      "wat": "Andries: \"ik wil ook de bedoeling per agent en hun achterliggende gedachte opschroeven, zodat ze alle 3  de videos maken, met de benoemde/verzonnen doelen ervan, zo als bijvoorbeeld educatief/motivatie, leuk ect\"; knoppen: \"Educatief + leuk\", \"Leuk / humor\", \"Informatief + hype\"; blad: \"Bedoeling en gedachte\", \"Kijker en gevoel\", \"Doel per video\""
+    },
+    {
+      "tijd": "2026-11-15T17:40:00+01:00",
+      "wat": "Andries: \"we gaan ook een nieuw kanaal maken waar een voice over komt over grappige videos en andere leuke filmpjes of viral videos\""
+    },
+    {
+      "tijd": "2026-11-15T17:43:00+01:00",
+      "wat": "Andries: \"ik wil hier een opdracht voor klaar maken maar nog niet uitvoeren, dus alles wel door nemen ect\""
+    },
+    {
+      "tijd": "2026-11-15T18:24:00+01:00",
+      "wat": "Andries (knoppen, account 4): \"A: fragment + commentaar\" · \"Na proef account 3\" · \"Nieuw crewlid\" · \"YT+Insta+TikTok, Engels, stem uit potje\""
+    },
+    {
+      "tijd": "2026-11-16T12:12:00+01:00",
+      "wat": "Andries: \"oke maar we gebruiken kort beelden van andere als voorbeeld en is voor onze eigen content en videos, ik vindt dat geen risico\""
+    },
+    {
+      "tijd": "2026-11-16T12:30:00+01:00",
+      "wat": "Andries: \"ik heb voor alle 3 de kanalen ook een snapchat acount, en heb nu ook 3 tiktok acounts\"; knoppen: \"Zelfde video's, nu\" · \"Eerst een automaat\""
+    },
+    {
+      "tijd": "2026-11-16T12:30:00+01:00",
+      "wat": "Openbare documentatie van TikTok (Content Posting API) en een gids over de Snapchat-API gelezen (niet ingelogd)"
+    },
+    {
+      "tijd": "2026-11-16T12:33:00+01:00",
+      "wat": "Andries: \"voor kanaal 1 maken we nieuwe videos die langer dan 1min zijn voor de tiktok,\""
+    },
+    {
+      "tijd": "2026-11-16T12:39:00+01:00",
+      "wat": "Andries: \"oke ik wil nu voor alle 3 de snapchat en tiktok klaarmaken, en hun moeten ook weten dat dit er is en erop geplaats kan worden\""
+    },
+    {
+      "tijd": "2026-11-16T18:31:00+01:00",
+      "wat": "Werkmap verhuisd door Eva naar C:\\Users\\gijsm\\yg-social-jesse (Andries ma 16 nov 14:59: \"verhuizen\"); deze sessie werkt daar verder"
+    },
+    {
+      "tijd": "2026-11-16T21:04:00+01:00",
+      "wat": "Andries: \"ik wil dat je nu schrijft voor manon fin en koen dat er een snapchat acount en tiktok acount voor ze is gemaakt\""
+    },
+    {
+      "tijd": "2026-11-19T19:30:00+01:00",
+      "wat": "Beleidspagina van de uitgever (support.rockstargames.com) twee keer geprobeerd: time-out; nog na te lezen. yg-kennis staat niet op deze pc: opdracht en onderzoek van Noor niet gelezen"
+    },
+    {
+      "tijd": "2026-11-19T19:32:00+01:00",
+      "wat": "Andries (acc): \"appart clip-acount. wel met het thema ect van kanaal 3\""
+    },
+    {
+      "tijd": "2026-11-19T19:32:00+01:00",
+      "wat": "Andries (keur): \"Dagelijkse zitting 15 min (Recommended)\""
+    },
+    {
+      "tijd": "2026-11-19T19:32:00+01:00",
+      "wat": "Andries (uitz): \"Ja, deze zin geldt (Recommended)\""
+    },
+    {
+      "tijd": "2026-11-19T19:32:00+01:00",
+      "wat": "Andries (maker): \"Koen erbij (Recommended)\""
+    },
+    {
+      "tijd": "2026-11-19T19:34:00+01:00",
+      "wat": "Andries: \"Eén account voor beide (Recommended)\"; \"Campagne + kort trailerbeeld (Recommended)\""
+    },
+    {
+      "tijd": "2026-11-19T19:34:00+01:00",
+      "wat": "Naamvoorstellen voor het GTA 6-clip/fanaccount alleen in de sessie gegeven (niet in de repo); beschikbaarheid niet nagekeken"
+    },
+    {
+      "tijd": "2026-11-19T19:45:00+01:00",
+      "wat": "Andries: \"koppel dit eerst samen moet koen ga even in overleg en verdeel de taken,\""
+    },
+    {
+      "tijd": "2026-11-19T19:45:00+01:00",
+      "wat": "Bericht aan de sessie van Koen (cross-session, op deze pc): voorstel takenverdeling (Andries: account, Whop, zitting · Koen: test, campagnes, 2 clips/dag, plaatsen/insturen, meten privé, bio · Jesse: regels, criteria, weekoverzicht, eindvoorstel) en 4 vragen; wacht op antwoord"
+    },
+    {
+      "tijd": "2026-11-19T19:47:00+01:00",
+      "wat": "Antwoord Koen (cross-session): akkoord met verdeling; Andries kiest campagnes (Whop-voorwaarden), Koen meet in browser Andries zonder inloggen; zitting 20-25 min; risico commercieel gebruik; geen stem tot 14 dec; Chrome open laten"
+    },
+    {
+      "tijd": "2026-11-19T19:49:00+01:00",
+      "wat": "Andries: \"tikok laten we, we gaan samen met koen zitten voor instagram en youtube, schrijf dit naar hem dan kan ik hem zeggen lees zitting, en daarna wil ik dat julie samen gaan overleggen, jij kan in de sessie van koen schrijven, zo kunnen julie gesprek maken en voeren\""
+    },
+    {
+      "tijd": "2026-11-19T19:57:00+01:00",
+      "wat": "Twee berichten aan en één antwoord van de sessie van Koen (cross-session): antwoord per punt, afspraken dag 1, sjabloon, 59 s, campagnekaart, labels; Koen meldde koen-44 aan Eva (zijn CLAUDE.md noemt nog TikTok)"
+    },
+    {
+      "tijd": "2026-11-19T19:57:00+01:00",
+      "wat": "Gelezen: support.google.com/youtube/answer/2814000 (waarschuwingen). Beleidspagina van de uitgever opnieuw time-out (4x in totaal); tekst via zoekresultaten die de pagina citeren; een nieuwsartikel over het beleid gelezen"
+    },
+    {
+      "tijd": "2026-11-19T19:59:00+01:00",
+      "wat": "Andries: \"we gaan dit toch laten, er komt geen extra kanaal\""
+    },
+    {
+      "tijd": "2026-11-19T19:59:00+01:00",
+      "wat": "Bericht aan de sessie van Koen (cross-session): het extra kanaal vervalt, stop met de voorbereiding"
+    },
+    {
+      "tijd": "2026-11-19T20:01:00+01:00",
+      "wat": "Antwoord Koen (cross-session): gestopt met de voorbereiding, vastgelegd in zijn repo en gemeld als koen-45; beleidspagina van de uitgever zelf gelezen, tekst komt overeen; aandachtspunt account 3: het watermerk van YG Digital op een video met beeld van de uitgever kan als reclame gelezen worden (legt hij Andries voor)"
+    },
+    {
+      "tijd": "2026-11-19T20:06:00+01:00",
+      "wat": "Andries: \"Ja, maak de status\""
+    },
+    {
+      "tijd": "2026-11-19T20:06:00+01:00",
+      "wat": "Statusvraag aan de sessies van Finn en Koen (cross-session). Koen antwoordde 20:05 (stand account 3, o.a. stemtegoed account 3 sinds 14 nov ±13.700 tekens, Instagram-achterstand G02/G10/G11, gat 26 nov-14 dec). Finn: nog geen antwoord"
+    },
+    {
+      "tijd": "2026-11-19T20:08:00+01:00",
+      "wat": "Antwoord Finn (cross-session, 20:08): stand kanaal 2; hij noemde namen van andere accounts, die staan niet in de repo"
+    },
+    {
+      "tijd": "2026-11-19T20:19:00+01:00",
+      "wat": "Andries: \"Ja, zet klaar\" (de keurlijst voor vr 20 nov)"
+    },
+    {
+      "tijd": "2026-11-20T16:43:00+01:00",
+      "wat": "Andries: \"we moeten koen even een nieuwe insta geven omdat [weggelaten] weg is\""
+    },
+    {
+      "tijd": "2026-11-20T16:43:00+01:00",
+      "wat": "Andries via het Ploegoverzicht, do 19 nov 2026 20:21, op \"Naam kiezen en het nieuwe GTA 6-account aanmaken\": \"Gedaan\" — toelichting: \"was niet meer nodig\" (het account komt er niet; klopt met zijn besluit van ±19:59)"
+    },
+    {
+      "tijd": "2026-11-20T16:43:00+01:00",
+      "wat": "Andries via het Ploegoverzicht, do 19 nov 2026 20:21, op \"Bedrag van het stemabonnement bevestigen\": \"Al gedaan\". Dit is geen bedrag en geen OK per bedrag (Eva, eva-plaat-1); het bedrag vraag ik in een sessie"
+    },
+    {
+      "tijd": "2026-11-20T16:43:00+01:00",
+      "wat": "Vraag aan en antwoord van de sessie van Koen (cross-session, 16:50): voorgeschiedenis van het oude Instagram-account (ouder account, 110 overgenomen Reels, op 15 nov hernoemd en 109 Reels in één keer verwijderd), wat klaarligt, bio van 127 tekens ter keuring, G07 nog niet in Studio (ander kanaal actief)"
+    },
+    {
+      "tijd": "2026-11-20T16:43:00+01:00",
+      "wat": "Gezocht naar de gebruiksvoorwaarden van Instagram over een nieuw account na een uitgeschakeld account (zoekresultaten; help.instagram.com/581066165581870). Handles voor het nieuwe account alleen in de sessie genoemd, niet nagekeken of ze vrij zijn"
+    },
+    {
+      "tijd": "2026-11-20T16:53:00+01:00",
+      "wat": "Andries: \"Ja, het is uitgeschakeld\"; op de reden: \"Geen reden genoemd\"; op bezwaar: \"Nee, het is definitief\""
+    },
+    {
+      "tijd": "2026-11-20T16:53:00+01:00",
+      "wat": "Bericht aan de sessie van Koen (cross-session): het oude account is definitief uitgeschakeld; nieuw account wacht op de keuze van Andries; voorbereiden mag, niets voorleggen of plaatsen"
+    },
+    {
+      "tijd": "2026-11-20T16:54:00+01:00",
+      "wat": "Andries, op de vraag nu aanmaken of wachten tot na 29 nov: \"is al gemaakt\" (het nieuwe Instagram-account voor account 3 heeft hij zelf aangemaakt; niet nagekeken)"
+    },
+    {
+      "tijd": "2026-11-20T16:54:00+01:00",
+      "wat": "Bericht aan de sessie van Koen (cross-session): het nieuwe account bestaat; handle komt van Andries; bio voorleggen; afspraken voor het account"
+    },
+    {
+      "tijd": "2026-11-29T01:00:00+01:00",
+      "wat": "Andries: \"ik wil nog eeen instagram kanaal en youtube kanaal maken/bedenken, ik wil het met 3themas maken, net zo als bij  [weggelaten], aleen 3 themas(verschilende soort filmpjes)\""
+    },
+    {
+      "tijd": "2026-11-29T01:00:00+01:00",
+      "wat": "Andries (vragenknoppen): \"wat was het voice over idee\"; thema's: geen voorkeur; doel: \"Geld via YouTube\"; na uitleg: \"Account 4 met 3 thema's\""
+    },
+    {
+      "tijd": "2026-11-29T01:00:00+01:00",
+      "wat": "Workflow gestart (onderzoek met webbronnen, 4 opzetten, toetsing, synthese, tegenlezer) voor account 4 met 3 thema's; alleen lezen, niets aangemaakt"
+    },
+    {
+      "tijd": "2026-11-29T02:14:00+01:00",
+      "wat": "Workflows (20 hulpagenten, alleen lezen en webbronnen): ronde 1 gaf een advies met 14 fouten en 9 gaten (tegenlezer); ronde 2 herstelde die en verving thema 2; de eindcontrole vond nog 13 punten, die Jesse zelf in het stuk heeft verwerkt. Verouderde feiten nagekeken: stemabonnement op het hogere plan sinds 25 nov (nieuwe periode 22 dec) en de rechercheurs op kanaal 1 (25 nov ±17:12)"
+    },
+    {
+      "tijd": "2026-11-29T02:14:00+01:00",
+      "wat": "Namen voor account 4 en de figuur alleen in de sessie voorgesteld, niet nagekeken"
+    },
+    {
+      "tijd": "2026-11-29T11:57:00+01:00",
+      "wat": "Andries op de 4 vragen over account 4: opzet \"laten we hier over brainstormen over de mogelijkheden\"; fragmenten \"Ja, vanaf de start\"; momenten vinden en stemtegoed: geen voorkeur. Daarna: \"we gaan eerst meeting doen daarna veder schrijven\""
+    },
+    {
+      "tijd": "2026-11-29T15:57:00+01:00",
+      "wat": "Meetingsessie van Jesse in de cloud (f90f813, zo 29 nov ±12:39) schreef docs/manager/meeting-2026-11-29.md op basis van de cijfers en de rondes van Eva; in de pc-sessie gelezen en aan Andries samengevat op zijn vraag \"wat is de uitslag van de meeting vammidag\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Andries (vragenknoppen, zo 29 nov ±16:12): A \"Vast blok ma en do (Recommended)\"; B \"Strikte scheiding (Recommended)\"; C \"Doel blijft zoals het is\"; F \"Vaste regel (Recommended)\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Andries (vragenknoppen, zo 29 nov ±16:13): D \"OK voor de proef (Recommended)\"; E \"Eerst 1 per dag\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Andries (vragenknoppen, zo 29 nov ±16:16), op de vraag wat we doen met 12:00 op Instagram van kanaal 1 van ma 30 nov t/m za 5 dec (botsing met F): \"Inhaal mag nog t/m 5 dec\""
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Uit mijn vragen gehaald, achterhaald: \"Instagram van kanaal 1 komt te laat\" (vaste starttijden, eva-automaat-8), \"Het stemtegoed is op tot 14 dec\" (hoger plan sinds 25 nov; account 3 elke dag door E; nieuwe som ma 30 nov), \"YS11–YS32 om 12:00\" (F: na za 5 dec geen tweede Reel per dag). \"Proef account 3: alleen YouTube tellen?\" is ook weg: Andries beantwoordde die vraag niet; de meeting beoordeelde de proef alleen op YouTube, en met E verandert de uitkomst niets meer aan wat account 3 doet. De vraag over de tijdvakken is herschreven (het profiel is besloten bij A)"
+    },
+    {
+      "tijd": "2026-11-29T16:28:00+01:00",
+      "wat": "Tegenlezing van de vastlegging door twee hulpen (workflow, alleen lezen in deze repo): 17 punten, waaronder de startdatum van F, knopteksten letterlijk, de bio van kanaal 1, de bedoeling van account 3 en achterhaalde vragen; alles verwerkt"
+    },
+    {
+      "tijd": "2026-11-29T17:18:00+01:00",
+      "wat": "Andries (vragenknoppen, brainstorm account 4): \"het 4e kanaal word aleen op instrgram, en dit word ditgital artworks, de naam van het profiel heeft  [weggelaten], we gaan dus digitale art work maken\"; stem en wat het zwaarst weegt: \"iets anders\", zonder toelichting"
+    },
+    {
+      "tijd": "2026-11-29T17:18:00+01:00",
+      "wat": "Andries (vragenknoppen): wie is de naam achter het profiel \"Een verzonnen kunstenaar\"; soort \"Gemaakt met code (Recommended)\"; doel \"Portfolio\"; bestaat het al \"Ja, het bestaat al\". De naam en de handle staan alleen in de sessie"
+    },
+    {
+      "tijd": "2026-11-29T17:18:00+01:00",
+      "wat": "Workflow brainstorm account 4 (9 hulpen, alleen lezen en webbronnen): kroniekschrijver, audiogids en makelaar van het heelal als sterkste; tegenlezer vond o.a. gelijkenis van een knikkerrace-opzet met een groot bestaand kanaal. Niet gekozen; uitkomst alleen in de sessie"
+    },
+    {
+      "tijd": "2026-11-29T18:11:00+01:00",
+      "wat": "Workflow uitwerking account 4 (7 hulpen, alleen lezen en webbronnen; proefscripts van de hulpen in de scratchpad, niet in de repo). Tegenlezer: 15 punten, o.a. startdatum (account 3 via de automaat sinds 28 nov), band met YG Digital in elke uiting (RSM 2022), eigen tonen zijn muziek (uitzondering nodig), reeksnaam Bloom botst met een bekend werk, 18:00 botst met account 3; alles verwerkt"
+    },
+    {
+      "tijd": "2026-11-29T18:48:00+01:00",
+      "wat": "Andries (vragenknoppen, zo 29 nov ±17:35–18:48), account 4: reeksen \"passend biji yg digital\" · \"yg digital doet veel meer als aleen websites voor ondernemers.\" · vakken \"Websites en webshops,Software en apps,AI en automatisering,Huisstijl en social\" · band \"Bio én elk bijschrift (Recommended)\" · klank \"Eigen tonen (Recommended)\" · start \"Ma 14 dec (Recommended)\" · kunstenaar \"Open schuilnaam (Recommended)\" · maker \"Nieuw crewlid (Recommended)\" · naamcheck \"Nee, niet nodig\""
+    },
+    {
+      "tijd": "2026-11-29T19:44:00+01:00",
+      "wat": "Andries (knop in de sessie van Jesse, zo 29 nov ±19:35), op \"Zeg je start voor account 4?\": \"Start\""
+    },
+    {
+      "tijd": "2026-11-29T19:44:00+01:00",
+      "wat": "Reeksnamen account 4 op internet nagekeken (alleen de gewone woorden, niet de naam van het profiel): botsingen voor Coral, Trace en Weave (o.a. \"Coral Moss\" van Marcin Ignac, \"TRACE\" van Samuel Yan, \"Truchet Weave\" van The Art of Code); Rule geen botsing. Andries (vragenknoppen ±19:44): \"Naar het vak (Recommended)\""
+    },
+    {
+      "tijd": "2026-12-01T11:19:00+01:00",
+      "wat": "Andries vroeg in de sessie de stand van kanaal 4 (\"oke wat hebben we nu voor kanaal 4\"); stand gegeven: uitwerking en planning klaar, nieuw crewlid wacht op Kantoor #199 (naam en repo, bij Andries); nog niets gemaakt of gekoppeld"
+    },
+    {
+      "tijd": "2026-12-02T15:46:00+01:00",
+      "wat": "Opruimronde C37: vraag over het bijschrift bij het pakket (kanaal 2 en account 3) uit mijn vragen gehaald: al geregeld in de automaat (keuringen \"pakket\"). Open vraag over de repo van Finn, V-manon-nieuw-account en H-noor-14 als vervallen gemeld"
+    },
+    {
+      "tijd": "2026-12-02T17:11:00+01:00",
+      "wat": "Beveiligingscheck: volledige kopie van de eigen repo (git clone --mirror, grote bestanden overgeslagen) in de scratchpad gemaakt en gescand: 1042 commits, 10 takken, 2997 tekstbestanden en alle commitberichten, 0 treffers. Het plan van Noor (alleen docs/klaargezet/beveiliging-hele-crew.md) gelezen via een kale kopie van yg-kennis in de scratchpad. Lezen van docs/notities/beveiligingscheck-14-punten.md werd door het systeem geweigerd"
+    },
+    {
+      "tijd": "2026-12-05T18:30:00+01:00",
+      "wat": "Andries in de sessie: \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\" (eerder \"antwoord\")"
+    },
+    {
+      "tijd": "2026-12-09T19:51:00+01:00",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\""
+    },
+    {
+      "tijd": "2026-12-09T19:51:00+01:00",
+      "wat": "Geen open sessie van Manon, Finn of Koen gevonden (ListAgents: alleen Bram, Iris en Lotte); bericht daarom via voorEva. eva-vier-kanalen-1 (OPDRACHT-ACTUEEL.md, 6890ba4) en eva-ronde-8dec gelezen. docs/manager/kerst-2026.md als achterhaald vastgelegd (kanaal 1 maakte de kerstweek zelf, kanaal 2 heeft een eigen kerstreeks)"
+    }
+  ],
+  "voorEva": [
+    {
+      "id": "jesse-5",
+      "aan": "Eva",
+      "wat": "Nieuw crewlid + eigen privé-repo voor account 3 (GTA 6, uitgelegd; besluit Andries vr 13 nov ±12:10 \"Nieuw crewlid\"). Kaart en lat: docs/manager/nieuwe-accounts.md. Script OK vóór maken."
+    },
+    {
+      "id": "jesse-6",
+      "aan": "Eva",
+      "wat": "Naam account 3 is gekozen door Andries (vr 13 nov ±12:55): Jesse geeft naam en handle in de sessie aan Eva door voor het Project; niet in deze repo. Handle leek vrij op YouTube en TikTok (13 nov 12:50), Instagram niet te controleren."
+    },
+    {
+      "id": "jesse-7",
+      "aan": "Eva",
+      "wat": "Weekritme YG-Social is akkoord (Andries vr 13 nov ±12:10): maandag cijfers (jesse-2) ook voor account 3 zodra die loopt; keurlijst van de week elke vrijdag in docs/keurlijst-week.md."
+    },
+    {
+      "id": "jesse-8",
+      "aan": "Eva",
+      "wat": "Besluit Andries vr 13 nov 15:18: eerst het nieuwe crewlid voor account 3 maken, in een eigen sessie; Andries doet dat met Eva. Daarna loopt account 3 (kanaal aanmaken, stijlproef, 3 scripts, proef van 2 weken) in die sessie, niet bij Jesse. Uitgangspunt voor de kaart: docs/manager/nieuwe-accounts.md (lat, vorm 61-90 s, script OK voor maken, proefcriteria). Naam en handle (jesse-6) geeft Andries in die sessie of aan Eva; niet in een openbare repo. Jesse blijft manager: weekoverzicht, keurlijst en proefuitkomst ook voor account 3."
+    },
+    {
+      "id": "jesse-9",
+      "aan": "Eva",
+      "wat": "Ter info: .claude/crew.json kreeg mapLid {\"yg-social-jesse\":\"jesse\"}, zodat de stop-hook in de Jesse-map docs/stand/jesse.json bewaakt in plaats van manon.json. Standaard blijft lid manon; voor Manon verandert niets. Graag nakijken."
+    },
+    {
+      "id": "jesse-10",
+      "aan": "Manon (via Eva)",
+      "wat": "Nieuwe weergave kanaal 1 vanaf YS40: zelfde onderwerp en bronnen, maar met een vaste eigen cartoonfiguur (besluit Andries za 14 nov ±10:55). Eerst drie ontwerpen van de figuur, dan stijlproef YS40 en \"stijl OK\" in haar sessie; YS01-YS39 blijven. Betaald hulpmiddel alleen uit het potje na OK per bedrag. Zie docs/manager/animatie-koers.md."
+    },
+    {
+      "id": "jesse-11",
+      "aan": "Finn (via Eva)",
+      "wat": "Andries wil een hele nieuwe ingeving voor kanaal 2, meer animatie/cartoon: Finn bekijkt de voorbeelden die Andries za 14 nov in de WhatsApp-groep Yg-social stuurde en stelt in zijn sessie een nieuwe richting voor (wat, vorm, lengte, proefbeeld); Andries kiest. Betaald hulpmiddel alleen uit het potje na OK per bedrag. Zie docs/manager/animatie-koers.md."
+    },
+    {
+      "id": "jesse-12",
+      "aan": "Manon (via Eva)",
+      "wat": "Voorraad nieuwe reeks stijl 3 (20:00) loopt t/m di 17 nov: maak YS43-YS47 voor 1 week voorraad, ter keuring. Bijschriften YS11-YS32 nog open (Instagram slaat ze nu over)."
+    },
+    {
+      "id": "jesse-13",
+      "aan": "Finn en Koen (via Eva)",
+      "wat": "Graag stand: wat staat gepland (datum, tijd, platform) en hoeveel voorraad; welke profielen (bio, profielfoto, banner) nog niet af zijn. Andries meldt dat bio en pagina van YouTube en Instagram van kanaal 2 nog ingesteld moeten worden: Finn maakt die ter keuring in de nieuwe sketchrichting. Account 3: bestaan de accounts al?"
+    },
+    {
+      "id": "jesse-14",
+      "aan": "Manon, Finn en Koen (via Eva)",
+      "wat": "Bedoeling per kanaal (besluit Andries zo 15 nov): docs/manager/bedoeling-per-kanaal.md. Lees het vóór elk script; elke video past bij bedoeling, kijker en gevoel en mikt op het doel per video. Kanaal 1 educatief + leuk (delen/opslaan), kanaal 2 leuk/humor (delen/taggen), account 3 informatief + hype (volgen). Finn en Koen krijgen de tekst van hun deel via Eva (hun repo is privé)."
+    },
+    {
+      "id": "jesse-15",
+      "aan": "Eva",
+      "wat": "Ter info, niet uitvoeren: opdracht account 4 (voice-over bij grappige/virale filmpjes) in docs/manager/opdracht-account-4.md. Keuzes Andries zo 15 nov: vorm A (kort fragment + eigen commentaar, met spelregels), start na de proef van account 3, nieuw crewlid, YT+Insta+TikTok, Engels, stem uit potje na OK per bedrag. Niets opzetten tot Andries letterlijk start zegt."
+    },
+    {
+      "id": "jesse-16",
+      "aan": "Eva (Manon, Finn, Koen)",
+      "wat": "Andries heeft per kanaal (1, 2, account 3) een TikTok- en een Snapchat-account (namen via Andries, niet in de repo). Besluit: zelfde video's erop, maar eerst een automaat; tot dan niets plaatsen. Makers leveren per pakket een versie en bijschrift voor TikTok/Snapchat. Automaat bouwt Manon na de koppeling (Andries: TikTok-app + audit, Snap-toegang). Zie docs/manager/tiktok-snapchat.md."
+    },
+    {
+      "id": "jesse-17",
+      "aan": "Manon (via Eva)",
+      "wat": "Besluit Andries ma 16 nov: kanaal 1 maakt nieuwe video's van meer dan 1 minuut (richtlijn 65-90 s) voor TikTok; zelfde onderwerp, bronnen en stijl 3; per code pakket OK; elke 10-15 s een nieuw feit of wending. Code, ritme en opbouw beslist Manon; ritme in haar weekverslag. Plaatsen pas via de automaat. Zie docs/manager/tiktok-snapchat.md."
+    },
+    {
+      "id": "jesse-18",
+      "aan": "Manon, Finn en Koen (via Eva)",
+      "wat": "Er zijn nu per kanaal (1, 2, account 3) een TikTok- en een Snapchat-account; je video's mogen er straks op. Lever profielfoto en bio per platform ter keuring (\"bio OK <kanaal> TikTok/Snapchat\") en vanaf nu per pakket een TikTok/Snapchat-versie met bijschrift. Plaatsen pas via de automaat. Zie docs/manager/tiktok-snapchat.md. Andries geeft de handles zelf (niet in de repo)."
+    },
+    {
+      "id": "jesse-19",
+      "aan": "Eva",
+      "wat": "Weekcijfers week 9-15 nov (jesse-2) heb ik nog niet: graag in vaste vorm (code · platform · weergaven · bleef kijken % · kijkpercentage · nieuwe abonnees), dan volgen top 3/flop 3 en proef 2 (stijl 3 tegen oud). Bedrag potje is uit mijn bestanden."
+    },
+    {
+      "id": "jesse-20",
+      "aan": "Manon (via Eva)",
+      "wat": "Kanaal 1. Andries heeft voor jouw kanaal een TikTok-account en een Snapchat-account gemaakt. Die zijn van jou: je video's komen daar ook op. Wat je nu doet: (1) profielfoto en bio per platform in het Engels, passend bij de bedoeling van je kanaal, ter keuring als \"bio OK <kanaal> TikTok\" en \"bio OK <kanaal> Snapchat\"; (2) bij elk nieuw pakket ook een TikTok/Snapchat-versie en een bijschrift met hashtags per platform. Plaatsen gaat pas via de automaat (Andries regelt de koppeling); tot dan zelf niets plaatsen en nergens inloggen. De naam en handle krijg je van Andries, niet via de repo. Zie docs/manager/tiktok-snapchat.md. Voor kanaal 1 komen er daarnaast eigen TikTok-video's van meer dan 1 minuut (jesse-17)."
+    },
+    {
+      "id": "jesse-21",
+      "aan": "Finn (via Eva)",
+      "wat": "Kanaal 2. Andries heeft voor jouw kanaal een TikTok-account en een Snapchat-account gemaakt. Die zijn van jou: je video's komen daar ook op. Wat je nu doet: (1) profielfoto en bio per platform in het Engels, passend bij de bedoeling van je kanaal, ter keuring als \"bio OK <kanaal> TikTok\" en \"bio OK <kanaal> Snapchat\"; (2) bij elk nieuw pakket ook een TikTok/Snapchat-versie en een bijschrift met hashtags per platform. Plaatsen gaat pas via de automaat (Andries regelt de koppeling); tot dan zelf niets plaatsen en nergens inloggen. De naam en handle krijg je van Andries, niet via de repo. Zie docs/manager/tiktok-snapchat.md. Houd rekening met TikTok: video's van meer dan 1 minuut tellen mee voor uitbetaling."
+    },
+    {
+      "id": "jesse-22",
+      "aan": "Koen (via Eva)",
+      "wat": "Account 3. Andries heeft voor jouw kanaal een TikTok-account en een Snapchat-account gemaakt. Die zijn van jou: je video's komen daar ook op. Wat je nu doet: (1) profielfoto en bio per platform in het Engels, passend bij de bedoeling van je kanaal, ter keuring als \"bio OK <kanaal> TikTok\" en \"bio OK <kanaal> Snapchat\"; (2) bij elk nieuw pakket ook een TikTok/Snapchat-versie en een bijschrift met hashtags per platform. Plaatsen gaat pas via de automaat (Andries regelt de koppeling); tot dan zelf niets plaatsen en nergens inloggen. De naam en handle krijg je van Andries, niet via de repo. Zie docs/manager/tiktok-snapchat.md. Je video's van 61-90 s passen daar al goed bij."
+    },
+    {
+      "id": "jesse-23",
+      "aan": "Eva",
+      "wat": "yg-kennis staat niet op deze pc, dus opdracht-clipping-jesse.md en onderzoek-clipping.md kon ik niet lezen. Graag de meetlat (goedgekeurde views per maand waarbij het iets oplevert) en het tarief privé aan Andries/mij, niet in deze repo. opdracht-clippen.md en opdracht-gta6-account.md staan klaar; de keuzes leg ik Andries nu voor in de sessie."
+    },
+    {
+      "id": "jesse-24",
+      "aan": "Koen (via Eva)",
+      "wat": "Besluit Andries do 19 nov: jij maakt in een proef van 2 weken GTA 6-clips voor een NIEUW account (fan/nieuws + betaalde campagneclips; niet op account 3, niet op YouTube). 2 clips per dag: één opvallend detail + een vraag aan de kijker; beeld alleen van campagnes die het beeld noemen en betalen (met reclamevermelding) en korte trailercitaten met eigen uitleg; geen einde/spoilers/cutscenes/muziek/radio/cheats/leaks. Uitzondering op \"nooit werk van andere makers\" geldt ALLEEN voor dit account (Andries: \"Ja, deze zin geldt\"). Keuring: dagelijkse zitting van 15 min met Andries (clip OK <code>), dan plaatsen met de hand in zijn browser en binnen 30 min insturen. Meten per clip in je privé-repo (met opbrengst); zonder bedragen naar mij. Start pas als Andries het account en Content Rewards heeft. Test eerst Clips Kitty op één video. Zie docs/manager/opdracht-clippen.md en opdracht-gta6-account.md."
+    },
+    {
+      "id": "jesse-25",
+      "aan": "Eva (en Koen)",
+      "wat": "Correctie op jesse-24 en op de aanname in H-noor-11: Andries besliste do 19 nov ±19:55 \"tikok laten we, we gaan samen met koen zitten voor instagram en youtube\": het clip-/fanaccount komt op Instagram en YouTube, geen TikTok. Verder: de check op commercieel gebruik staat op rood (beleid uitgever: niet-commercieel = geen geld verdienen met het gamebeeld, geen promotie), en 3 YouTube-waarschuwingen kunnen ook \"associated channels\" raken. Keuze A/B/C ligt bij Andries in mijn sessie. Alles in docs/manager/opdracht-clippen.md, \"Uitkomst overleg Jesse en Koen\"."
+    },
+    {
+      "id": "jesse-26",
+      "aan": "Eva (Koen, Noor)",
+      "wat": "Besluit Andries do 19 nov in mijn sessie: \"we gaan dit toch laten, er komt geen extra kanaal\". Het clip-/GTA 6-fanaccount vervalt; jesse-24 en jesse-25 vervallen daarmee, en de vragen hierover kunnen van het Ploegoverzicht (clip-account, trailerdownload, Clips Kitty). Ik lees het zo dat ook de proef met betaalde clips niet start; of clippen op account 3 nog speelt, heeft Andries niet gezegd. Naslag blijft in docs/manager/opdracht-clippen.md (o.a. beleid uitgever dekt betaalde clips met gamebeeld niet; YouTube-waarschuwingen kunnen gekoppelde kanalen raken)."
+    },
+    {
+      "id": "jesse-27",
+      "aan": "Eva",
+      "wat": "eva-status-1 is af: docs/manager/status-kanalen-2026-11-19.md (datum van vandaag in de naam, niet 17 nov). Kanaal 2 staat erin met jouw stand van ma 16 nov; ik heb Finn rechtstreeks om zijn actuele stand gevraagd (cross-session, nog geen antwoord) en Koen ook (antwoord verwerkt). V-sven-6: het nieuwe account is vervallen (jesse-26), dus de fan-regel speelt alleen nog bij account 3, bij Koen. V-manon-elevenlabs-gedeeld: account 3 gebruikte sinds 14 nov ±13.700 tekens (opgave Koen); de verdeling per kanaal komt op de keurlijst van vr 20 nov. Punt voor de keurlijst uit eva-automaat-2 (bijschrift hoort bij het pakket voor kanaal 2 en account 3) neem ik mee."
+    },
+    {
+      "id": "jesse-28",
+      "aan": "Eva (Manon, Finn, Koen)",
+      "wat": "Keurlijst vr 20 nov staat klaar: docs/keurlijst-week.md. Zeven wat-vragen staan ook in mijn stand onder vragen (voor het Ploegoverzicht); meer stemtegoed is geld en gaat alleen in een sessie. Voorstel tijdvakken in de gedeelde Chrome: Manon 17:00-17:45, Finn 17:45-18:30, Koen 18:30-19:15 (geldt pas na een ja van Andries). Voor Manon: do 19 nov om 20:16 stonden YL01 (16:00) en YS44 (20:00) nog niet op Instagram; als Andries voor de wekker van buiten kiest, werkt zij haar tweede voorstel uit."
+    },
+    {
+      "id": "jesse-29",
+      "aan": "Eva (Koen, Manon)",
+      "wat": "Andries vr 20 nov ±16:40 in mijn sessie: \"we moeten koen even een nieuwe insta geven omdat [weggelaten] weg is\". Stappen in docs/manager/instagram-account-3-nieuw.md: Andries leest eerst de melding op het oude account (bezwaar?), maakt het nieuwe account zelf op zijn telefoon, professioneel account, daarna koppelen aan de automaat. Nodig van jou: de precieze vorm van het bijschrift voor de automaat voor Koen (zijn huidige bijschriften bevatten de kanaalnaam en bronlinks) en de koppelstappen voor het nieuwe account. Koen: bio (127 tekens, met de fan-regel) ter keuring, omslagen vandaag; G11 overslaan op Instagram als het account er za 21 nov niet is; G07 heeft pakket OK maar staat nog niet in Studio (ander kanaal actief). eva-ig-stop-1 blijft gelden. Ploegoverzicht: \"Gedaan / was niet meer nodig\" en \"Al gedaan\" vastgelegd; het bedrag van het stemabonnement reken ik niet als bevestigd."
+    },
+    {
+      "id": "jesse-30",
+      "aan": "Eva (Koen, Manon, Finn)",
+      "wat": "Andries vr 20 nov in mijn sessie over het oude Instagram-account van account 3: \"Ja, het is uitgeschakeld\", reden \"Geen reden genoemd\", bezwaar \"Nee, het is definitief\". Mijn advies aan hem (docs/manager/instagram-account-3-nieuw.md): nu geen nieuw Instagram-account voor account 3, eerst kanaal 1 (nieuwe sleutel) en kanaal 2 stabiel via de automaat, na zo 29 nov opnieuw beslissen. Hij heeft nog niet gekozen; de vraag staat in mijn stand. Koppel account 3 dus nog niet. Voor iedereen: de voorwaarden van Instagram staan een nieuw account na een uitgeschakeld account wegens overtreding niet toe; dat weegt mee."
+    },
+    {
+      "id": "jesse-31",
+      "aan": "Eva (Koen, Manon)",
+      "wat": "Vervangt het advies in jesse-30: Andries vr 20 nov in mijn sessie: \"is al gemaakt\". Het nieuwe Instagram-account voor account 3 bestaat (door hem zelf aangemaakt; niemand van de crew heeft het nagekeken). Nodig: (1) de koppelstappen voor dit account zodra hij ja zegt voor main; nakijken dat het een professioneel account is; (2) de vorm van het bijschrift voor de automaat voor Koen; (3) Koen krijgt de handle van Andries in zijn sessie en legt de bio voor. Afspraken voor het account (alleen via de automaat, hoogstens 1 Reel per dag, geen bulk, naam niet meer wijzigen, niets met de hand in Chrome) staan in docs/manager/instagram-account-3-nieuw.md. eva-ig-stop-1 blijft gelden."
+    },
+    {
+      "id": "jesse-32",
+      "aan": "Eva (Manon)",
+      "wat": "Besluiten van Andries uit de meeting YG-Social (zo 29 nov ±16:12–16:16, sessie Jesse; letterlijk, met de knopteksten, in docs/manager/meeting-2026-11-29.md). (1) A \"Vast blok ma en do (Recommended)\": meetblok op ma en do met Studio, eerste keer do 3 dec; Andries zet Studio om, Manon leest 15 min, alleen lezen. Hoe (Jesse): in de eerste 15 min van haar tijdvak, vanaf 17:00. (2) B \"Strikte scheiding (Recommended)\", knop: \"Kanaal 1: waarom-uitleg met bron.\" Het duo en de rechercheurs blijven, volgens de besluiten van 24 en 25 nov. (3) F \"Vaste regel (Recommended)\": hoogstens 1 short per dag per platform en nooit een reeks in één keer, meteen; alleen de inhaal om 12:00 op Instagram mag nog t/m za 5 dec (\"Inhaal mag nog t/m 5 dec\"). Het schema met één short om 20:00 past. (4) Gevolg (Jesse, geen besluit): de bio's van kanaal 1 (Instagram, en v2 voor TikTok en Snapchat) noemen 12:00, 16:00 en 20:00 en kloppen na za 5 dec niet meer; een nieuwe tekst voorleggen voor \"bio OK\" in haar sessie. Of de YL van 16:00 meetelt voor F, vraagt Jesse aan Andries. (5) Antwoord op V-manon-ypp-2027: \"Doel blijft zoals het is\": 1.000 abonnees vóór 31 mrt 2027 en geld uit Shorts blijven het doel."
+    },
+    {
+      "id": "jesse-33",
+      "aan": "Eva (Finn)",
+      "wat": "Besluiten van Andries uit de meeting YG-Social (zo 29 nov ±16:12–16:16, sessie Jesse; letterlijk, met de knopteksten, in docs/manager/meeting-2026-11-29.md). (1) A \"Vast blok ma en do (Recommended)\": meetblok op ma en do met Studio, eerste keer do 3 dec; Andries zet Studio op kanaal 2, Finn leest 15 min, alleen lezen. Hoe (Jesse): in de eerste 15 min van zijn tijdvak, vanaf 17:45. Werkafspraak (Jesse, geen besluit): W08 en de niet-zichtbare shorts in het eerste meetblok nakijken. (2) B \"Strikte scheiding (Recommended)\", knop: \"Kanaal 2: alledaagse sketches zonder GTA.\" (3) D \"OK voor de proef (Recommended)\", knop: \"W16–W18 met zijn lat, YouTube en Instagram apart gemeten. De dialoog blijft, de vertelde vorm stopt. Elk pakket keur je nog per code in de sessie van Finn.\" Voor Eva: de Instagram-cijfers van de proef mag niemand in de Chrome van Andries aflezen (eva-ig-stop-1); komen ze via jou (zoals W08) of via de automaat? Anders meet de proef op Instagram niets. (4) F \"Vaste regel (Recommended)\": geldt meteen. (5) C \"Doel blijft zoals het is\"."
+    },
+    {
+      "id": "jesse-34",
+      "aan": "Eva (Koen)",
+      "wat": "Besluiten van Andries uit de meeting YG-Social (zo 29 nov ±16:12–16:16, sessie Jesse; letterlijk, met de knopteksten, in docs/manager/meeting-2026-11-29.md). (1) A \"Vast blok ma en do (Recommended)\": meetblok op ma en do met Studio, eerste keer do 3 dec; Andries zet Studio op account 3, Koen leest 15 min, alleen lezen. Hoe (Jesse): in zijn Studio-tijdvak (nog open, voorstel 18:30); account 3 probeert als eerste een eigen Chrome-profiel. (2) B \"Strikte scheiding (Recommended)\", knop: \"Account 3: alles over GTA, met eigen figuren.\" De bedoeling blijft \"informatief + hype\" (bedoeling-per-kanaal.md): \"ook grappig\" stond op een andere knop, die Andries niet koos. Grappig worden is eerst een vraag aan Andries, vóór de scripts. (3) E \"Eerst 1 per dag\", knop: \"Zoals Koen voorstelt: meteen elke dag een short (de afspraak van 13 nov was 3 per week).\" De vraag ging over YouTube. De stopregel hoorde bij een andere knop en geldt niet. Welke lat geldt, is niet beslist; Jesse vraagt het aan Andries. Script OK en pakket OK per code blijven in zijn sessie; bijschrift OK voor Instagram staat open (keurlijst 3.4). (4) F \"Vaste regel (Recommended)\": geldt meteen. (5) C \"Doel blijft zoals het is\". Jesse rekent ma 30 nov na of het stemtegoed elke dag een short op account 3 aankan."
+    },
+    {
+      "id": "jesse-35",
+      "aan": "Eva",
+      "wat": "Na de meeting (zie jesse-32 t/m jesse-34) heb ik uit mijn vragen gehaald wat achterhaald is: Instagram te laat (vaste starttijden, eva-automaat-8), het stemtegoed tot 14 dec, YS11–YS32 om 12:00 (botst met F) en de proef van account 3 (niet beantwoord, nu zonder gevolg). De vraag over de tijdvakken is herschreven. Nieuw op de plaat: telt de YL van 16:00 mee voor F, en welke lat geldt voor account 3. Keurlijst bijgewerkt (blok \"Bijgewerkt zo 29 nov\")."
+    },
+    {
+      "id": "jesse-36",
+      "aan": "Eva",
+      "wat": "Account 4 wordt een Instagram-profiel met digitale artworks uit eigen code (besluiten van Andries zo 29 nov, letterlijk in docs/manager/opdracht-account-4.md en opdracht-account-4-artworks.md). Nog NIET uitvoeren: alles wacht op zijn letterlijke \"start\". Voor jou, zodra hij start zegt: (1) een nieuw crewlid als maker opzetten (\"Nieuw crewlid (Recommended)\"; eigen repo, regels, de map in het paneel); (2) de koppeling van het bestaande profiel met de stappen uit LEESMIJ.md \"Meer accounts\" (Andries zelf); (3) in de automaat een volledige regel account-4 (codes /^4[CTRW]d{2}$/), hoogstens 5 inhaaluren, en toets-automaat.cjs vóór main; (4) nakijken of de sleutel cijfers per post mag lezen. Uitzondering op de muziekregel, alleen voor account 4: eigen tonen uit code (\"Eigen tonen (Recommended)\"). Eerste post ma 14 dec 19:00 (\"Ma 14 dec (Recommended)\"). Ritme 4 per week (ma, wo, vr, zo 19:00), hoogstens 1 per dag. De naam en de handle staan alleen in de sessie."
+    },
+    {
+      "id": "jesse-37",
+      "aan": "Eva",
+      "wat": "START account 4: Andries, zo 29 nov 2026 ±19:35, in mijn sessie: \"Start\". Vervangt de wacht in jesse-36; alles uit jesse-36 geldt nu. Reeksen hernoemd naar het vak (\"Naar het vak (Recommended)\"): Web Study (4W), App Study (4A), Agent Study (4G), Brand Study (4B); codes in de automaat dus /^4[WAGB]\\d{2}$/ (niet 4[CTRW]). Planning (opdracht-account-4-artworks.md, punt 0): ma 30 nov – wo 2 dec het nieuwe crewlid opzetten (naam: Andries kiest; de opdracht is dat stuk); tot vr 4 dec vier generatoren en proefwerken; za 5 – zo 6 dec stijl OK per reeks en bio OK; ma 7 – wo 9 dec koppeling en de tak van de automaat (5 inhaaluren, toets-automaat.cjs, ja voor main); uiterlijk vr 11 dec de keurlijst van week 1; za 12 dec controle account 3; ma 14 dec 19:00 de eerste post. Eigen tonen uit code zijn toegestaan voor account 4. Naam en handle van het profiel alleen in de sessie."
+    },
+    {
+      "id": "jesse-38",
+      "aan": "Eva (Finn)",
+      "wat": "Voorraad kanaal 2 (weekoverzicht ma 30 nov): op Instagram aaneengesloten t/m za 5 dec, daarna gaten op zo 6, di 8 en do 10 dec en niets vanaf za 12 dec; 7 dagen (eva-voorraad-7) dus niet gehaald. Graag de gaten vullen, hoogstens 1 per dag per platform (besluit F), en melden als de 7 dagen er staan. YouTube van kanaal 2 kan ik niet zien: klopt het dat die gelijk loopt met Instagram?"
+    },
+    {
+      "id": "jesse-39",
+      "aan": "Eva (Koen)",
+      "wat": "Voorraad account 3 (weekoverzicht ma 30 nov): op Instagram aaneengesloten t/m vr 11 dec (7 dagen gehaald), daarna gaten op za 12, zo 13 en di 15 dec en niets vanaf do 17 dec. Let op: de posts van 18:00 kwamen op ma 30 nov en di 1 dec pas ±20:08 online (gedaan.json:501, :529); de vaste starttijden van de automaat (12:05, 16:05, 20:05) hebben geen ronde rond 18:00. Voor Eva: 18:00 als tijd laten, of account 3 naar een vaste starttijd?"
+    },
+    {
+      "id": "jesse-40",
+      "aan": "Eva (Manon)",
+      "wat": "Voorraad kanaal 1 (weekoverzicht ma 30 nov): YouTube en Instagram t/m za 12 dec ingepland (10 dagen, gehaald). Vanaf zo 13 dec staat er niets; de week zo 13 – za 19 dec plannen met Andries. De YC hangt af van het Flow-tegoed (op tot 24 dec)."
+    },
+    {
+      "id": "jesse-41",
+      "aan": "Eva",
+      "wat": "Beveiligingscheck H-noor-15 voor yg-instagram (alleen lezen): BEVEILIGINGSCHECK 0 hoog · 4 midden · 4 laag, tabel bovenaan docs/oplevering-jesse.md. De volledige geschiedenis van GitHub (1042 commits, 10 takken) bevat geen sleutel. Midden: .gitignore mist de C35-patronen; rechten van de Instagram-sleutels niet vastgelegd (waarschijnlijk meer dan nodig); wie naar main pusht kan bij alle vier sleutels; de sleutel gaat als argument mee in controleer.cjs en vernieuw-token.cjs (en index.html:553 zegt \"samen met Claude\"). Herstellen is per geval een besluit van Andries; de vraag staat in mijn stand. Niet gelezen: de 14-puntenlijst van Noor (het systeem weigerde de actie)."
+    },
+    {
+      "id": "jesse-agenda-1",
+      "aan": "eva",
+      "wat": "antwoord op eva-agenda-1",
+      "pad": "docs/manager/antwoord-eva-agenda-1-jesse.md"
+    },
+    {
+      "id": "jesse-42",
+      "aan": "Eva (Manon)",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\". Wat dat voor jou betekent: (1) Je bent weer actief. De stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55, in de sessie van Eva: \"Ja, dan gaan we de alle vier kanalen gewoon verder hoor.\"). (2) Bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (eva-voorraad-7 geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag. (3) Lees eerst eva-vier-kanalen-1 in je opdracht (Eva, wo 9 dec 16:10): daar staan de aanpassingen voor de video's. (4) Zoals altijd: niets inplannen zonder pakket OK per code, hoogstens 1 per dag per platform, elke vraag aan Andries met een nummer en een uiterste dag (C39), en voor een nieuwe beeldaanpak eerst \"MODEL OMHOOG\" (eva-model-1). (5) Over het nieuwe ritme (weekvoorraad, docs/manager/ritme-yg-social.md) heeft Andries nog niet gekozen; tot dan blijft je huidige ritme. Voor kanaal 1 betekent eva-vier-kanalen-1: kanaal 1 blijft lopen, zonder einddatum; de voorraad van de rechercheurs (YC) en van Peertje om en om plaatsen; de kerstweek 20–26 dec blijft zoals besloten. Open bij jou: MANON-1 (Beide OK YS59–YS65, uiterlijk vr 11 dec) en YS66–YS72 in YouTube Studio (gemist ma 7 dec)."
+    },
+    {
+      "id": "jesse-43",
+      "aan": "Eva (Finn)",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\". Wat dat voor jou betekent: (1) Je bent weer actief. De stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55, in de sessie van Eva: \"Ja, dan gaan we de alle vier kanalen gewoon verder hoor.\"). (2) Bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (eva-voorraad-7 geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag. (3) Lees eerst eva-vier-kanalen-1 in je opdracht (Eva, wo 9 dec 16:10): daar staan de aanpassingen voor de video's. (4) Zoals altijd: niets inplannen zonder pakket OK per code, hoogstens 1 per dag per platform, elke vraag aan Andries met een nummer en een uiterste dag (C39), en voor een nieuwe beeldaanpak eerst \"MODEL OMHOOG\" (eva-model-1). (5) Over het nieuwe ritme (weekvoorraad, docs/manager/ritme-yg-social.md) heeft Andries nog niet gekozen; tot dan blijft je huidige ritme. Voor kanaal 2 (zoals Eva het in eva-vier-kanalen-1 uitwerkte): de stijl blijft, maar betere animaties; algemene sketches in plaats van gaming-sketches; en extra's volgens de werkwijze van kanaal 4 (animatie, een \"slagveld\"-scène, een stripmoment). Open bij jou: FINN-7 (pakket OK K2-W20, uiterlijk do 10 dec)."
+    },
+    {
+      "id": "jesse-44",
+      "aan": "Eva (Koen)",
+      "wat": "Andries, wo 9 dec 2026 ±19:51, in de sessie van Jesse (gesproken): \"Schrijf even naar Koen, Finn en Manon dat we de voorraad gaan uitbreiden weer en ze weer actief gaan stellen. Ook als het goed is, heeft Eva naar hun of andere agents dingen naar hun geschreven voor aanpassingen, etc. voor de video's.\". Wat dat voor jou betekent: (1) Je bent weer actief. De stilstand van zo 6 dec vervalt (Andries wo 9 dec ±15:55, in de sessie van Eva: \"Ja, dan gaan we de alle vier kanalen gewoon verder hoor.\"). (2) Bouw je voorraad weer op naar minstens 7 dagen van je eigen ritme (eva-voorraad-7 geldt weer) en meld de stand: per code gekeurd, ingepland of in de maak, en tot welke dag. (3) Lees eerst eva-vier-kanalen-1 in je opdracht (Eva, wo 9 dec 16:10): daar staan de aanpassingen voor de video's. (4) Zoals altijd: niets inplannen zonder pakket OK per code, hoogstens 1 per dag per platform, elke vraag aan Andries met een nummer en een uiterste dag (C39), en voor een nieuwe beeldaanpak eerst \"MODEL OMHOOG\" (eva-model-1). (5) Over het nieuwe ritme (weekvoorraad, docs/manager/ritme-yg-social.md) heeft Andries nog niet gekozen; tot dan blijft je huidige ritme. Voor account 3 (zoals Eva het in eva-vier-kanalen-1 uitwerkte): uitbreiden, verbeteren, betere animaties, en volgens Andries \"niet alleen GTA, ook algemeen\"; vraag dat na met een nummer, want het botst met besluit B van zo 29 nov (account 3 = alles over GTA; kanaal 2 maakt nu ook algemene sketches). De stilstand na wo 16 dec vervalt: bouw de voorraad op voorbij 16 dec. Werkwijze van kanaal 4 waar die past."
+    }
+  ],
+  "ontvangen": [
+    "jesse-1",
+    "jesse-2",
+    "jesse-3",
+    "jesse-4",
+    "eva-paneel-2",
+    "eva-status-1",
+    "H-noor-8",
+    "H-noor-10",
+    "eva-gta6-1",
+    "eva-gta6-2",
+    "H-noor-11",
+    "V-sven-6",
+    "eva-clip-1",
+    "eva-automaat-2",
+    "V-manon-elevenlabs-gedeeld",
+    "eva-ig-sleutel-1",
+    "eva-ig-stop-1",
+    "eva-automaat-5",
+    "plaat-jesse-clip-account",
+    "eva-plaat-1",
+    "plaat-jesse-elevenlabs",
+    "eva-voorraad-7",
+    "V-manon-nieuw-account",
+    "eva-ronde-20nov",
+    "V-manon-ypp-2027",
+    "eva-meeting-social-1",
+    "eva-ronde-30nov",
+    "H-noor-14",
+    "H-noor-15",
+    "eva-iris-1",
+    "eva-ronde-1dec",
+    "eva-c35",
+    "eva-c37",
+    "eva-c37-2",
+    "eva-ronde-2dec",
+    "eva-ronde-3dec",
+    "eva-ronde-4dec",
+    "eva-meedenken-1",
+    "eva-ritme-3dec",
+    "eva-c37-3",
+    "H-finn-16",
+    "V-manon-besluiten-3dec",
+    "eva-agenda-1",
+    "eva-ronde-8dec"
+  ],
+  "raakt": [
+    ".claude/crew.json (stop-hook, gedeeld met Manon)"
+  ]
+}

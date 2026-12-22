@@ -1,0 +1,25 @@
+{
+  "code": "YS56",
+  "titel": "Why is a baker's dozen 13?",
+  "soort": "short",
+  "video": "pakketten/2026-12-09-YS56-bakkersdozijn/video.mp4",
+  "vraagt": {
+    "pakket": "2026-11-30T21:59:00+01:00",
+    "bijschrift": "2026-11-30T21:59:00+01:00"
+  },
+  "opmerking": "Duo-short in stijl 3 met watermerk, 36,6 s, na één proefversie met Andries (ma 30 nov). Haak A: \"In medieval England, a baker could end up in the pillory for a loaf that was too light!\" Slot: \"So a baker's dozen? Probably the baker's insurance!\" Nieuwe decors markt en bakkerij; tekeningen in de stijl van het duo. Bronnen: de broodwet (Statutes of the Realm, via Fordham University) en Wordorigins (2020); het verband is waarschijnlijk, niet bewezen, daarom \"probably\". Stemmen 535 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor wo 9 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "ingepland",
+      "wanneer": "2026-12-09T20:00:00+01:00",
+      "noot": "In YouTube Studio ingepland op kanaal 1 (di 1 dec 2026 21:31); Studio meldde \"Video gepland\" en openbaar op deze datum en tijd. Buiten het tijdvak op besluit van Andries (di 1 dec 20:30)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "ingepland",
+      "wanneer": "2026-12-09T20:00:00+01:00",
+      "noot": "Via de automaat (inplannen.cjs, commit 570b49a), ma 30 nov 2026 ±22:14, na --proef en de lijst met verboden woorden."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] Saturday, Sunday and Monday? Named after Saturn, the Sun and the Moon!
+2. [vraag, Laura] The sky? What does the sky have to do with the week?
+3. [antwoord, Liam] Come see! Long ago, people saw seven bodies moving across the sky.
+4. [antwoord, Liam] The Sun, the Moon, and five planets: Mercury, Venus, Mars, Jupiter and Saturn.
+5. [antwoord, Liam] The Babylonians split their months into weeks of seven days.
+6. [vraag, Laura] Only the Babylonians?
+7. [antwoord, Liam] No! The Jewish week also has seven days, ending with the Sabbath.
+8. [antwoord, Liam] In 321, Emperor Constantine made Sunday a day off, and the seven-day week became official.
+9. [vraag, Laura] So where do Tuesday to Friday come from?
+10. [antwoord, Liam] In English, gods took the planets' places: Tiw, Woden, Thor and Freya!
+11. [antwoord, Liam] So your week? It's the seven lights in the sky, one for every day!

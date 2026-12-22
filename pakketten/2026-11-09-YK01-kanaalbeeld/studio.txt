@@ -1,0 +1,32 @@
+STUDIO.TXT — YK01 kanaalbeeld (YouTube Studio > Aanpassing > Profiel)
+Status: pakket OK YK01 (Andries in de sessie van Manon, ma 2 nov 2026: "OK voor alle vijf", op de vraag "Geef je pakket OK voor YS04–YS07 en YK01?"). Klaar om te plaatsen; Manon zet het in het venster van kanaal 1 (de enige kanaalinstelling die ze mag wijzigen; opdracht Eva 4 nov, draaiboek K5). Naam en handle blijven ongemoeid. Gezet door Manon in het venster van kanaal 1 (Chrome van Andries), vr 6 nov 2026 16:56: banner, profielfoto (vervangt de vorige, Andries in de sessie van Manon, vr 6 nov 2026 ±16:50: "Vervangen door YK01" (op de vraag "Op kanaal 1 staat al een profielfoto: een zwart rondje met een wit vraagteken en een oranje punt. Het YK01-pakket heeft een rood rondje met een vraagteken op papier. De banner is nog leeg. Wat doe ik met de profielfoto?")) en watermerk (weergavetijd: volledige video); Publiceren geklikt, Studio toont de nieuwe banner en foto. Naam en handle ongemoeid.
+
+Wat: profielfoto, banner en watermerk voor het YouTube-kanaal, in de stijl van de shorts (papier, inkt, signaalrood).
+Bewust zonder kanaalnaam of handle: die horen niet in deze openbare repo, en YouTube toont de naam al naast de
+profielfoto. Het merkteken is een rood rondje met een vraagteken: elke short begint met een vraag.
+
+== Bestanden ==
+profielfoto.png   800x800 (YouTube toont hem rond; alles belangrijks staat in het midden)
+banner.png        2560x1440 (de tekst staat in de veilige zone van 1546x423, zie banner-zones.jpg)
+watermerk.png     150x150 (optioneel; verschijnt rechtsonder in elke video)
+banner-zones.jpg  controlebeeld: blauw = wat elke telefoon toont, roze = wat een computer toont
+overzicht.jpg     alles naast elkaar
+
+== In YouTube Studio ==
+1. Studio > Aanpassing (Customization) > Profiel (vroeger het tabblad Branding).
+2. Afbeelding (Picture): Uploaden > profielfoto.png > Gereed. (Tip van YouTube: 98x98 of groter, PNG, max 4 MB.)
+3. Bannerafbeelding (Banner image): Uploaden > banner.png > Gereed. Controleer in het voorbeeld dat de tekst op
+   "alle apparaten" volledig zichtbaar is.
+4. Videowatermerk (Video watermark), optioneel: Uploaden > watermerk.png, weergavetijd "Volledige video".
+5. Publiceren (rechtsboven).
+
+== Tekst op de banner ==
+Why everyday things are the way they are.
+ONE THING A DAY · ALWAYS WITH SOURCES
+
+(Komt overeen met de kanaalbeschrijving van Andries, 2 nov 18:50: elke aflevering neemt één alledaags ding en zoekt
+uit hoe het zo gekomen is, altijd met bronnen.)
+
+== Maken ==
+node pakketten/2026-11-09-YK01-kanaalbeeld/bron/maak-kanaalbeeld.cjs
+Letters: Instrument Sans en IBM Plex Mono (SIL Open Font License). Eigen tekenwerk, geen stock, geen AI-beeld.

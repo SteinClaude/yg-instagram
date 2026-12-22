@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] People once said: why forks? God already gave you fingers!
+2. [vraag, Laura] Wait. People ate with their fingers?
+3. [antwoord, Liam] For thousands of years, yes! Straight from the table to the mouth.
+4. [antwoord, Liam] By the 600s, royal courts in the Middle East used forks at the table.
+5. [antwoord, Liam] Then, in the 1000s, a Byzantine bride came to Venice. She ate with a little golden fork!
+6. [antwoord, Liam] A churchman was shocked. God gave us natural forks, he said. Our fingers!
+7. [vraag, Laura] So did forks catch on?
+8. [antwoord, Liam] Slowly! Even in Italy, it took until the 1500s. In 1608, Thomas Coryate brought them home to England.
+9. [antwoord, Liam] The English laughed at him. But by the 1650s, forks were fashionable!
+10. [vraag, Laura] And now?
+11. [antwoord, Liam] Now we hardly eat a meal without one. Sorry, fingers!

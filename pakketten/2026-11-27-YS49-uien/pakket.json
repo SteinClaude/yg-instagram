@@ -1,0 +1,25 @@
+{
+  "code": "YS49",
+  "titel": "Why do onions make you cry?",
+  "soort": "short",
+  "video": "pakketten/2026-11-27-YS49-uien/video.mp4",
+  "vraagt": {
+    "pakket": "2026-11-25T22:28:00+01:00",
+    "bijschrift": "2026-11-25T22:28:00+01:00"
+  },
+  "opmerking": "Duo-short in stijl 3 met watermerk, 41,8 s: het Vraagteken en Peertje. Haak: \"Why do onions make me cry? I'm not even sad!\" Slot: \"it's just self-defense!\" Eigen getekende ui, mes, cellen, oog, konijn en koelkast. Bronnen: Smithsonian Magazine (2017) en Poison Control. Gemaakt na \"Ja, nu al\" (wo 25 nov ±19:53); stemmen 590 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram (instagram/bijschrift.txt) en de bijschriften voor TikTok en Snapchat (tiktok-snapchat/). Bedoeld voor vr 27 nov 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "ingepland",
+      "wanneer": "2026-11-29T20:00:00+01:00",
+      "noot": "Ingepland in YouTube Studio op za 28 nov 2026 ±17:04; Studio meldt \"Video gepland\" en in de lijst \"Gepland, 29 november 2026\" (20:00, GMT+01:00)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "ingepland",
+      "wanneer": "2026-11-29T20:00:00+01:00",
+      "noot": "Via de automaat (inplannen.cjs, item 2026-11-29-k1-ys49, commit e71e2e5), za 28 nov 2026 17:08–17:11."
+    }
+  ]
+}

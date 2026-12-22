@@ -1,0 +1,21 @@
+{
+  "code": "YS58",
+  "titel": "Why do zebras have stripes?",
+  "soort": "short",
+  "video": "pakketten/2026-12-12-YS58-zebrastrepen/video.mp4",
+  "opmerking": "Duo-short in stijl 3 met watermerk, 39,4 s, na één proefversie met Andries (di 1 dec). Haak A: \"Why do zebras have stripes?\" / \"To make flies crash!\" Slot: \"Not for lions. Stripes make flies crash!\" Nieuw decor savanne; de proef in Engeland op de boerderij; zebra, vliegen, paard met gestreepte deken, gestreepte koe, idee-kaartjes en loep in de stijl van het duo. Bronnen: UC Davis over Caro e.a., Nature Communications (2014); Caro e.a., PLOS ONE (2019) en UC Davis daarover; Kojima e.a., PLOS ONE (2019). Stemmen 500 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor za 12 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "ingepland",
+      "wanneer": "2026-12-12T20:00:00+01:00",
+      "noot": "In YouTube Studio ingepland op kanaal 1 (di 1 dec 2026 22:29); Studio meldde \"Video gepland\" en openbaar op deze datum en tijd. Buiten het tijdvak, onder het besluit van Andries di 1 dec 20:30 (\"laten we de planing afmaken\")."
+    },
+    {
+      "platform": "instagram",
+      "stand": "ingepland",
+      "wanneer": "2026-12-12T20:00:00+01:00",
+      "noot": "Via de automaat (inplannen.cjs, commit 8e103e0), di 1 dec 2026 ±22:26, na --proef en de lijst met verboden woorden."
+    }
+  ]
+}

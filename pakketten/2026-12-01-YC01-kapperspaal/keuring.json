@@ -1,0 +1,25 @@
+{
+  "code": "YC01",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "Beide OK + stijl OK",
+      "tijd": "2026-11-28T21:57:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-11-25T18:53:00+01:00",
+      "opmerking": "Antwoord op de vraag \"Keur je YC01 en de stijl van de rechercheurs?\" (alleen YC01 gevraagd): \"Beide\" = pakket OK en bijschrift OK YC01; \"stijl OK\" = stijl OK YC."
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "Beide OK + stijl OK",
+      "tijd": "2026-11-28T21:57:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-11-25T18:53:00+01:00",
+      "opmerking": "Antwoord op de vraag \"Keur je YC01 en de stijl van de rechercheurs?\" (alleen YC01 gevraagd): \"Beide\" = pakket OK en bijschrift OK YC01; \"stijl OK\" = stijl OK YC."
+    }
+  ]
+}

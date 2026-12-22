@@ -1,0 +1,21 @@
+YK02 — nieuw kanaallogo kanaal 1 (voorstellen, nog niet gekozen)
+
+Vraag van Andries, zo 29 nov 2026 ±18:05, in de sessie: "logo van kanaal verbeteren ook straks"
+Nu op het kanaal: YK01 (2 nov), een kaal rood rondje met een wit vraagteken. Sinds stijl 3 (YS40) hebben
+de shorts het vaste duo; het logo sluit daar nog niet bij aan.
+
+Drie voorstellen (keuze.jpg: groot, zoals in Studio op 98 px en zoals naast een reactie op 40 px):
+  A  Vraagteken op geel  het rode vraagteken uit de shorts met zijn loep, op een gele zon.
+                         Blijft ook op 40 px herkenbaar; sluit aan op het oude rode vraagteken.
+  B  Het duo             vraagteken en Peertje samen. Mooi groot, maar op 40 px niet meer te lezen.
+  C  Aha-moment          het vraagteken verbaasd, met gloed en stralen op donkerblauw.
+                         Valt op in een lichte lijst; klein wat drukker dan A.
+
+Advies Manon: A. Herkenbaar op elk formaat, en het is het gezicht van elke short.
+
+Na de keuze: het gekozen logo als profielfoto.png (800 x 800) met studio.txt, ter "pakket OK YK02".
+Banner en watermerk passen daarna mee aan (zelfde figuur), in hetzelfde pakket.
+Plaatsen pas na "pakket OK YK02" (YouTube Studio, kanaal 1). De profielfoto op Instagram zet Andries zelf:
+makers doen niets op Instagram via de browser (eva-ig-stop-1).
+Maken: node pakketten/2026-11-29-YK02-kanaallogo/bron/maak-logo.cjs
+Eigen tekenwerk (gereedschap/figuur.cjs), geen stock, geen AI-beeld, geen kanaalnaam of handle.

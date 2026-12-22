@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] Xmas doesn't take Christ out of Christmas!
+2. [vraag, Laura] Then what's the X?
+3. [antwoord, Liam] It's the Greek letter chi.
+4. [antwoord, Liam] Chi is the first letter of Christ's name in Greek: Christos.
+5. [vraag, Laura] So X means Christ?
+6. [antwoord, Liam] Yes! In English, X has stood for Christ for about a thousand years.
+7. [antwoord, Liam] An old chronicle entry for 1021 spells Christmas with an X and a P!
+8. [antwoord, Liam] People also wrote X-tian for Christian.
+9. [vraag, Laura] Then why do people get upset?
+10. [antwoord, Liam] They think the X crosses Christ out. That's a misunderstanding!
+11. [vraag, Laura] So Xmas is fine?
+12. [antwoord, Liam] Totally! Xmas still has Christ in it. Just in Greek!

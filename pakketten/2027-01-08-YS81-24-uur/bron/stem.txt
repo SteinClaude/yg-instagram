@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] In ancient Egypt, an hour in summer was longer than an hour in winter!
+2. [vraag, Laura] Wait. How can an hour change length?
+3. [antwoord, Liam] The Egyptians were among the first to split up the day. It began with a stake in the ground, and its shadow.
+4. [antwoord, Liam] By 1500 BC, a T-shaped shadow clock split the daylight into twelve parts.
+5. [vraag, Laura] And at night, with no shadow?
+6. [antwoord, Liam] They watched the stars! Twelve stars marked the hours of the night.
+7. [antwoord, Liam] They even painted star tables inside coffin lids. Twelve for the day, twelve for the night: twenty-four!
+8. [antwoord, Liam] But summer days are long, so each summer hour was long too. Winter hours were shorter.
+9. [antwoord, Liam] Equal hours only caught on after mechanical clocks appeared in Europe, in the 1300s.
+10. [vraag, Laura] So our 24 hours come from Egypt?
+11. [antwoord, Liam] The twenty-four, yes! Only now, every hour is the same length.

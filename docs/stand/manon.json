@@ -1,0 +1,696 @@
+{
+  "lid": "manon",
+  "tijd": "2026-12-21T23:03:00+01:00",
+  "sessie": {
+    "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
+    "plek": "pc",
+    "sinds": "2026-12-21T09:40:00+01:00"
+  },
+  "status": "klaar",
+  "af": [
+    "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
+    "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)",
+    "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742).",
+    "2026-12-21T13:26:00+01:00 YS77–YS83 versie 3 na de opmerking van Andries (ma 21 dec ±12:40): baard matroos YS77 vast in beide scènes; personen met uitdrukkingen (blij, grijns, lachen, verbaasd, schrik, denken, trots, streng, roepen, idee) en gebaren (zwaaien, wijzen, juichen, denken, schouders, klappen, tonen), gewicht verplaatsen, leunen, rondkijken, meer details; per scène afgestemd op het verhaal. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (5b16733, e9f5237).",
+    "2026-12-21T10:19:00+01:00 YS77–YS83 versie 2 na de opmerking van Andries (ma 21 dec ±09:40): nieuw mensfiguur in verhaal-dingen.cjs (ellebogen, knieën, handen met duim, schoenen, hals, kraag, riem, plooien, kapsels, oogwit en knipperen, pratende mond, baard met strengen, jurk met plooien), ook voor de matrozen van YS77; kamers met behang, gordijnen, stofjes in het licht, schilderij en plank; wiegend gras met bloemen buiten; kazerne met jassen, slang, bijl en idee-lampje. Alle zeven opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (8380714).",
+    "2026-12-20T20:33:00+01:00 Voorraad 5–10 jan 2027 klaar in de nieuwe uitleg, ter keuring: YS78 postzegels (di 5), YS79 muntranden (wo 6), YS80 vork (do 7), YS81 24 uur (vr 8), YS82 mijl (za 9), YS83 brandweerpaal (zo 10), elk 20:00; video, upload onder 10 MB, studio.txt, bronnen, reel, omslag, bijschriften Instagram/TikTok/Snapchat; controlestroken nagekeken (YS78, YS81, YS82 opnieuw met vette letters, YS79 met grotere stapel, YS83 met labels lager). Kaarten vragen pakket OK en bijschrift OK. Niets ingepland.",
+    "2026-12-20T20:05:00+01:00 Voorraad 5–10 jan in de nieuwe uitleg: scripts YS78 postzegels, YS79 muntranden, YS80 vork, YS81 24 uur, YS82 mijl, YS83 brandweerpaal (bronnen nagelezen via hulpagent, docs/bronnen-voorraad.md; gedeelde tekenhulp teksten/shorts/verhaal-dingen.cjs); YS78 gerenderd en ingepakt; bijschriften Instagram voor alle zes. Renders YS79–YS83 lopen.",
+    "2026-12-20T19:21:00+01:00 YS77 afgemaakt in de nieuwe uitleg: studio.txt, bronnen, upload, reel, omslag, bijschriften; kaart vraagt pakket OK en bijschrift OK.",
+    "2026-12-20T12:35:00+01:00 Proef YS77 versie 2: rijkere tekeningen (licht en schaduw, zon, kust met vuurtoren die voorbijschuift, kielzog, zeil met naden, vlag, lantaarn, tonnen, touw, zeelui met gezicht en baard, officier in jas, matroos met zwabber), het duo staat zelf aan dek in elke verhaalscène, meer beweging (camera schuift en draait, houtje drijft weg, lopende matroos). Ter beoordeling; niets ingepland.",
+    "2026-12-20T11:25:00+01:00 Proef nieuwe uitleg (YS77, Why do ships measure speed in knots?, 45,2 s): duo begint in het museum, camera zoomt het schilderij in, verhaal in schermvullende getekende scènes (zeilschip, zeelui, houtje, lijn met knopen, zandloper, tellen), daarna terug naar het museum. Renderer: verhaalscènes en overgang bord/uitbord. Bronnen: Royal Museums Greenwich, MIT. Ter beoordeling; niets ingepland.",
+    "2026-12-20T09:55:00+01:00 Weekvoorraad gekeurd (\"Beide OK alle zeven\", zo 20 dec ±09:48; fd390f9) en op Instagram ingepland via de automaat, elk 20:00: YS65 ma 28 dec (562bf8d), YS61 di 29 dec (d2f4d6b), YS60 wo 30 dec (bf4d532), YS73 do 31 dec (7a18e12), YS74 vr 1 jan (80c98b2), YS75 za 2 jan (20011df), YS76 zo 3 jan (2b9d488). Kaarten en studio.txt bijgewerkt.",
+    "2026-12-19T21:48:00+01:00 Weekvoorraad 28 dec – 3 jan klaar in de nieuwe duo-stijl: YS65, YS61, YS60, YS73, YS74, YS75, YS76 gerenderd en nagekeken (controlebeelden), studio.txt, bronnen.md, video-upload.mp4, reel en omslag, bijschriften Instagram/TikTok/Snapchat; kaarten vragen pakket OK en bijschrift OK. Niets ingepland.",
+    "2026-12-19T20:20:00+01:00 Weekvoorraad 28 dec – 3 jan: scripts YS65, YS61, YS60 omgezet naar de nieuwe duo-stijl; nieuw YS73 (bal oud en nieuw), YS74 (1 januari), YS75 (schrikkeljaar), YS76 (zeven dagen), bronnen nagelezen; 12 nieuwe outfits (57c7518).",
+    "2026-12-19T19:50:00+01:00 YS63 gekeurd en op Instagram ingepland voor zo 27 dec 2026 20:00 (3bfe705); kaart en studio.txt bijgewerkt.",
+    "2026-12-19T18:50:00+01:00 YS63 \"Why is the sea salty?\" in de nieuwe duo-stijl gemaakt (43,7 s): museum als thuisbasis, reis naar de haven en terug, opening met verrassend feit (NOAA, nagelezen), mond 2, memoblok B, bronbalk in inkt, vitrines per scène, kapiteinspet en matrozenhalsdoek (figuur.cjs). studio.txt, bronnen.md, video-upload.mp4, reel en bijschriften bijgewerkt; pakketkaart vraagt pakket en bijschrift.",
+    "2026-12-19T18:11:00+01:00 MANON-6 beantwoord: \"Stil, eerst nieuwe stijl\"; vraag gesloten.",
+    "2026-12-19T17:12:00+01:00 YouTube Studio kanaal 1: YS64 (19 dec) en YS66–YS72 (20–26 dec) ingepland, elk 20:00; Studio meldt per video \"Video gepland\"; lijst nagekeken: alle acht Gepland. Kaarten (plaatsen youtube) en studio.txt bijgewerkt.",
+    "2026-12-19T12:40:00+01:00 Kerstversiering in de achtergrond (Andries za 19 dec): kerstlaag in decor.cjs (slinger met lichtjes, kransen, kerstboom; klas, museum, bureau, rome, winter), YS64, YS67 en YS71 opnieuw gerenderd met uploads, reels en omslagen (0fe3c4e); Instagram ingetrokken en opnieuw ingepland op dezelfde dag en tijd: YS64 za 19 dec (37a3a79), YS67 ma 21 dec (c7f2e10), YS71 vr 25 dec (6b5a34d), elk 20:00. YS66, YS68, YS69, YS70, YS72 spelen al in kerstdecors: ongewijzigd.",
+    "2026-12-19T10:45:00+01:00 Proef 2 (YS59P2, laatste versie) opnieuw getoond op verzoek van Andries (\"laat maar zien\"); wacht op zijn punten.",
+    "2026-12-18T21:20:00+01:00 YS64 gekeurd (\"Beide OK YS64\", Andries vr 18 dec 21:00, sessie; keuring.json 160b0b3) en op Instagram ingepland voor za 19 dec 20:00 via de automaat (6298046), na proef en verboden-woordencontrole. Verschoven van vr 18 dec 20:00: de keuring kwam om 21:00, na het tijdstip en na het Studio-tijdvak. YouTube volgt za 19 dec 17:00–17:45, samen met YS66–YS72.",
+    "2026-12-18T12:15:00+01:00 YS64 (Why do we write Xmas?) ter keuring getoond aan Andries op zijn verzoek (\"dan doen we die video even bekijken en keur ik hem\"); wacht op \"Beide OK YS64\" voor vr 18 dec 20:00.",
+    "2026-12-18T12:00:00+01:00 Vraag Andries \"vandaag stond een video ingepland toch?\" nagekeken: niets voor vr 18 dec op kanaal 1; YS64 (Xmas) is klaar maar heeft geen pakket OK (geen keuring.json), dus niet ingepland. Eerstvolgende: YS66 zo 20 dec 20:00 (Instagram via de automaat; YouTube Studio uiterlijk za 19 dec 17:45). Aangeboden: na \"Beide OK YS64\" alsnog vandaag inplannen.",
+    "2026-12-17T09:30:00+01:00 Proef 2 (YS59P2) na \"hogere kwaliteit van de objecten die bewegen\" en \"de pen die tekent op t bord beter\": een echte tekenpen (kroontjespen in duostijl) kleurt het pak van onder naar boven in met verse streken; de MYTH!-stempel valt neer, deukt in en spat; glinsters draaien en veren; de vitrinevoorwerpen in duostijl (inktrand, schaduwkant, glans) met lichte zweefbeweging en glinster bij binnenkomst. Opt-in (OPT.hoog in YS59.cjs); YS59 zelf nagekeken: gelijk. Opnieuw gerenderd (47,1 s).",
+    "2026-12-17T00:30:00+01:00 Proef 2 (YS59P2) bijgewerkt na \"intro beter maken, em moet beginnen met not coke\" (Andries wo 16 dec ±20:45): de stem opent met \"Not Coke! Santa was red long before their ads.\", het Vraagteken reageert met \"What? Everyone says Coke did it!\", de stempel MYTH! valt op \"Not\"; opnieuw gerenderd (47,1 s). Niets ingepland, geen stijl OK (1bbbd8b).",
+    "2026-12-16T20:30:00+01:00 Proef 2 (YS59P2) opnieuw gerenderd met het memoblok (keuze B); bewegingscontrole nagekeken.",
+    "2026-12-16T19:55:00+01:00 Proefversie 2 (YS59P2) met de 7 opmerkingen van Andries: mond volgt de stem (mond 2), bronbalk in inkt/geel, vitrines per scène gevuld, camera schuift in op het uitlegvlak, spiraalblok bovenin (opties A/B/C op bron/opties-blokje.jpg), kerstmuts voor Peertje en sjaal voor het Vraagteken (kleding per video, ontwerp zelf ongewijzigd). Gereedschap: figuur.cjs (KLEDING), short.cjs (mondVorm2, BRONKLEUR, KAARTEN), alles opt-in; oude shorts ongewijzigd.",
+    "2026-12-16T18:14:00+01:00 Proefversie 1 van de kwaliteitsupgrade: YS59P (Why is Santa red?, 45,8 s) met een meegroeiende tijdlijnband onder het uitlegvlak, vaste jaarbadges en twee vulscènes minder; poppetjes, stemmen en bronnen ongewijzigd (teksten/shorts/YS59P.cjs). Overzicht nagekeken; volledige render loopt. Geen pakket, niets ingepland.",
+    "2026-12-16T18:12:00+01:00 Antwoord Andries op \"wat moet er beter\": script, het informatieve deel en de graphics eromheen upgraden; de poppetjes blijven; Peertje zelf hoogstens een kleine upgrade zonder verandering. Vastgelegd; plan in de oplevering.",
+    "2026-12-16T18:11:00+01:00 Besluit Andries wo 16 dec (spraak): focus volledig op Peertje en het Vraagteken, kwaliteit verbeteren; de rechercheurs (YC) slaan niet aan en zijn te AI, het duo is educatiever en duidelijk getekend. Vastgelegd in oplevering, buitenGit en schema; MANON-5 afgesloten (richting gekozen), MANON-6 gesteld.",
+    "2026-12-08T21:33:00+01:00 Voorraadoverzicht kanaal 1 op di 8 dec nagekeken en aan Andries gemeld: t/m za 12 dec gekeurd en ingepland; YS59–YS65 (13–19 dec) zonder keuring (MANON-1, uiterlijk vr 11 dec); YS66–YS72 gekeurd en op Instagram ingepland maar nog niet in YouTube Studio (tijdvak ma 7 dec 17:00 gemist: sessie liep niet); weekanalyse ma 7 dec nog niet (cijfers Eva ontbreken).",
+    "2026-12-06T18:10:00+01:00 Andries keurde YS66 t/m YS72 (\"Beide OK YS66–YS72\", zo 6 dec 18:02, sessie): keuring.json in elke map (4ccb396); Instagram via de automaat voor zo 20 t/m za 26 dec 20:00, na proef en verboden-woordencontrole (bb340e6, a396966, 0966186, d03dca9, f590792, 14059f1, b75b3bd). YouTube Studio volgt.",
+    "2026-12-06T09:30:00+01:00 Kerstweek zo 20 t/m za 26 dec helemaal gemaakt en ter keuring (besluit Andries zo 6 dec ±00:13 \"Kerstweek 20–26 dec\", \"Alle zeven\"; opdracht ±08:32 \"alles voor deze kanaal afmaken\"): YS66 maretak (46,1 s), YS67 kerstkaarten (41,8 s), YS68 kerstboom (40,0 s), YS69 kerstlampjes (46,4 s), YS70 kousen (39,5 s), YS71 25 december (44,4 s), YS72 Boxing Day (37,7 s); elk pakket met studio.txt, bronnen, upload onder 10 MB, Instagram-reel en omslag, bijschriften Instagram, TikTok en Snapchat, en een kaart die om pakket OK en bijschrift OK vraagt. Drie nieuwe kerstdecors (kerstkamer, werkplaats, dorp) en gedeelde kersttekeningen (teksten/shorts/_kerst.cjs). Citaten nagelezen op 17 pagina's; Pepys weggelaten (niet zelf nagelezen). (commit 4cfbecf)",
+    "2026-12-06T09:15:00+01:00 Schema kanaal 1 bijgewerkt tot en met za 26 dec (week 13–19 en 20–26 dec ter keuring); weekidee (verzamelvideo \"7 Christmas questions in 3 minutes\"), ideeën voor oud en nieuw en zelfevaluatie in de oplevering (kop Meedenken); vragen MANON-3 en MANON-4.",
+    "2026-12-05T20:35:00+01:00 YS65 \"Why is the sky blue?\" (za 19 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 41,5 s, decor green, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS65\" gevraagd (5cb105c). Citaten van NASA Space Place, Scientific American (2003), NWS Flagstaff en Science News (2005) nagelezen.",
+    "2026-12-05T20:35:00+01:00 YS64 \"Why do we write Xmas?\" (vr 18 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 40,0 s, decor klas met krijttekeningen, pakket en kaart met vraagt; \"Beide OK YS64\" gevraagd (e9ee22c).",
+    "2026-12-05T20:29:00+01:00 YS63 \"Why is the sea salty?\" (do 17 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 43,3 s, decor haven, pakket en kaart met vraagt; \"Beide OK YS63\" gevraagd (3afeb2b). Verdamping nu met bron (Frontiers for Young Minds 2023).",
+    "2026-12-05T20:29:00+01:00 YS62 \"Why does Rudolph have a red nose?\" (wo 16 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 45,2 s, decors nacht en bureau, winkel zonder naam of logo in beeld, pakket en kaart met vraagt; \"Beide OK YS62\" gevraagd (982dc21).",
+    "2026-12-05T20:29:00+01:00 YS61 \"Why do your fingers wrinkle in water?\" (di 15 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 45,8 s, nieuw decor badkamer, pakket en kaart met vraagt; \"Beide OK YS61\" gevraagd (fc4073b).",
+    "2026-12-05T20:06:00+01:00 YS60 \"Why do snowflakes have six arms?\" (ma 14 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 43,0 s, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS60\" gevraagd (ce2be15). Vastlopen van resvg opgelost (knipmasker buiten beeld tijdens een zweep).",
+    "2026-12-05T19:53:00+01:00 YS59 \"Why is Santa red?\" (zo 13 dec 20:00) gemaakt onder het scriptakkoord van za 5 dec ±19:08: video 50,5 s, pakket (studio.txt, bronnen, upload, Instagram-reel, omslag, bijschriften TikTok en Snapchat), kaart met vraagt; \"Beide OK YS59\" gevraagd (b96390d).",
+    "2026-12-05T19:24:00+01:00 YS59 \"Why is Santa red?\": script in de video gezet (teksten/shorts/YS59.cjs, onder het scriptakkoord van za 5 dec ±19:08), citaten van de drie bronpagina's nagelezen, bijschriften Instagram, TikTok en Snapchat geschreven. Controlebeelden in orde; de video rendert.",
+    "2026-12-05T19:08:00+01:00 Scriptakkoord voor de week 13–19 dec vastgelegd (oplevering, buitenGit, commit).",
+    "2026-12-05T18:30:00+01:00 Antwoord op eva-agenda-1 (meedenken over de Agenda) in docs/antwoord-eva-agenda-1-manon.md, na \"antwoord\" van Andries.",
+    "2026-12-05T09:58:00+01:00 Meedenken (C38): MENING over do 3 dec en TERUGBLIK week 48 in de oplevering (kop Meedenken).",
+    "2026-12-03T20:30:00+01:00 koen-54 en koen-56 (via eva-ronde-2dec) nagekeken, alleen gelezen, niets gewijzigd: gemeld in voorEva V-manon-koen-61. AFGEMAAKT-regel bovenaan de oplevering (eva-c37-3): 7 af, 0 wacht op Andries, 1 open (de week 13–19 dec, in de maak).",
+    "2026-12-03T20:28:00+01:00 Afmaken (eva-c37-3): drie vragen aan Andries gebundeld en beantwoord (±20:27): week 13–19 dec \"Mix, 3 kerst + 4\", Flow \"YC overslaan tot 24 dec\", ritme \"Laten vervallen\". Schema kanaal 1 met de week 13–19 dec. studio.txt van YS54, YS55, YC03, YS56, YS57, YC04 en YS58 rechtgezet (stond nog \"NIET ingepland\"; eva-ronde-2dec).",
+    "2026-12-02T15:49:00+01:00 Opruimronde nu-punten 3–5: .gitignore houdt video.mp4 en instagram/reel.mp4 van nieuwe YS- en YC-pakketten buiten git (akkoord Eva di 1 dec), YS58 daaruit gehaald (blijft op de pc; de automaat gebruikt beeld/kanaal-1/YS58.mp4); .gitignore met .env, .env.*, *.pem, *.key (C35 regel 2); schema kanaal 1: automaat op vaste tijden en YC wacht op Flow-tegoed.",
+    "2026-12-02T15:48:00+01:00 Opruimronde (eva-c37, eva-c37-2): 19 open punten nagelopen: 5 nu, 7 later, 7 vervalt; per punt wat, waarom, hoe en wacht op in docs/oplevering-manon.md (\"Opruimronde wo 2 dec 2026\"). Stand opgeschoond: afgehandelde meldingen uit voorEva, af en buitenGit vanaf 28 nov (ouder staat in git).",
+    "2026-12-01T22:29:00+01:00 YS58 ingepland: Instagram via de automaat (8e103e0) en YouTube in Studio, beide za 12 dec 2026 20:00. De hele week zo 6 t/m za 12 dec staat nu op YouTube en Instagram, elke dag 20:00.",
+    "2026-12-01T22:24:00+01:00 Pakket YS58 (Why do zebras have stripes?, 39,4 s) af en ter keuring, voor za 12 dec 2026 20:00: video.mp4, video-upload.mp4 (8,9 MB), studio.txt, overzicht.jpg, bron/ (bronnen.md, stem.txt, controle-beweging.jpg), instagram/ (reel.mp4, omslag op 2,1 s, bijschrift.txt), tiktok-snapchat/, pakket.json met vraagt pakket en bijschrift.",
+    "2026-12-01T22:20:00+01:00 Proefversie YS58 (Why do zebras have stripes?, 39,4 s, haak A): 11 scènes, decor savanne en boerderij; zebra, vliegen, paard met gestreepte deken, gestreepte koe, vijf idee-kaartjes en een loep op het korte haar in de stijl van het duo; labels in de boerderijscènes onder het watermerk gezet.",
+    "2026-12-01T22:07:00+01:00 YS58 (Why do zebras have stripes?) in de maak: script teksten/shorts/YS58.cjs (11 scènes, 39,4 s, haak A), nieuw decor savanne in gereedschap/short/decor.cjs, camerastoot mag nu op een woord vallen (gereedschap/short.cjs), bronnen in docs/bronnen-voorraad.md; volledige render loopt.",
+    "2026-12-01T21:48:00+01:00 Studio nagekeken: YS54 t/m YC04 staan op \"Gepland\", zonder beperkingen (de controles bij YS55, YS57 en YC04 zijn af).",
+    "2026-12-01T21:36:00+01:00 YouTube Studio: YS54 t/m YC04 ingepland (zo 6 t/m vr 11 dec, 20:00), gelijk met Instagram; kaarten (plaatsen youtube: ingepland) en schema bijgewerkt. Commits 9c96dc0, 68be488, 7489ede, 70af890, bd3a8e9 en deze.",
+    "2026-12-01T20:27:00+01:00 YC04 op Instagram ingepland via de automaat: vr 11 dec 2026 20:00 (item 2026-12-11-k1-yc04, commit 9c64260), na --proef; verboden woorden nagekeken. YouTube volgt wo 2 dec in het Studio-tijdvak.",
+    "2026-12-01T19:10:00+01:00 Pakket YC04 (toren van Pisa, 38,8 s) af en ter keuring, voor vr 11 dec 2026 20:00: video.mp4, video-upload.mp4 (8,9 MB), studio.txt, overzicht.jpg, bron/ (bronnen.md, stem.txt), instagram/ (reel.mp4, omslag uit een schone clip met CASE #004 en de titel, bijschrift.txt), tiktok-snapchat/, pakket.json met vraagt pakket en bijschrift.",
+    "2026-12-01T18:54:00+01:00 Proefversie 6 van YC04 (38,8 s) na \"de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal\": de clips met de bouwers en de ingenieurs langer in beeld en rond normale snelheid (1,0–1,07×; de ingenieurs 0,9×); de rechercheurs kort ertussen (0,9–1,4 s per keer). Haak, camerabeweging en slot bij de toren blijven.",
+    "2026-12-01T18:51:00+01:00 Proefversie 5 van YC04 (38,8 s): haak met de bouwers in actie en een snelle knip naar de rechercheurs; clips rond 1,25× met de stilste stukken eruit; bij elk beeld een langzame camerabeweging (inzoomen of omhoog schuiven); meer korte beelden per scène (ring in de modder, bouwers boven op de toren, de verlaten toren in de wei); slot bij de toren van nu met de stempel over de toren, zonder bureau.",
+    "2026-12-01T18:42:00+01:00 Proefversie 4 van YC04 (38,8 s) na \"de achtergrond beweegt nu niet mee de 2 recheceurs en de bouwrers moeten bewegen\": elke clip rond normale snelheid (1,0–1,14×; was 0,55–0,85×), zodat de rechercheurs, bouwers en ingenieurs zichtbaar bewegen. Scènes die langer zijn dan hun stuk clip krijgen meer beelden achter elkaar (bouwers op de steigers, de rechercheurs in de wei). Slot: terug naar het beeld van de haak en naar het bureau met het schaalmodel.",
+    "2026-12-01T15:56:00+01:00 Proefversie 3 van YC04 (38,8 s): twee nieuwe getekende clips in Flow met de rechercheurs op de plek van het verhaal (A: op de bouwplaats in de jaren 1170, zij prikt in de modder bij de fundering, daarna rijst de onaffe scheve toren op; B: door de wei naar de stilgelegde scheve toren, de bouwers komen terug), elk met \"Goedkeuren\", samen 48 punten. Haak, fundering, tweede verdieping en oorlogen tonen nu de rechercheurs; de jaren 1990 houden de ingenieursclip (de derde clip kon niet: tegoed op). Haak stopt voor een vlaggetje bovenop de toren in beeld komt. Plaatslabel PISA · 1170s ook bij de fundering.",
+    "2026-12-01T15:34:00+01:00 Proefversie 2 van YC04 (38,8 s): nieuwe, unieke bureau-intro in Flow (getekend: de rechercheur en de collega aan hun bureau, zij kantelt een schaalmodel van de scheve toren; met de laatste 24 punten van het budget), in plaats van de oude bijna-echte bureauclip. Verder ongewijzigd.",
+    "2026-12-01T12:37:00+01:00 Proefversie YC04 (\"Why does the Leaning Tower of Pisa lean?\", rechercheurs, 38,8 s): stem Lily (561 tekens), drie getekende clips in Flow (bouw met fundering in de modder, stilgelegde toren en verder bouwen, ingenieurs die grond weghalen; elk met \"Goedkeuren\", samen 72 punten) en de vaste bureauclip; ondertitels per 2–3 woorden (te brede groepjes nog eens gesplitst). De vierde clip (toeristen) niet gemaakt: Flow meldde dat het tegoed bijna op is; niets bijgekocht.",
+    "2026-12-01T11:42:00+01:00 YS57 op Instagram ingepland via de automaat (do 10 dec 20:00, commit 3688219, na --proef en de lijst met verboden woorden).",
+    "2026-12-01T09:53:00+01:00 Pakket YS57 (\"Why does the moon look bigger near the horizon?\", 39,5 s, do 10 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag op 2450 ms met de reuzenmaan, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
+    "2026-11-30T23:27:00+01:00 Proefversie YS57 (\"Why does the moon look bigger near the horizon?\", 39,5 s, -14,3 LUFS): haak B (\"Why is the moon so huge tonight?\" / \"It isn't. Your brain is tricking you!\"), decor nacht, maan achter de heuvels, hersentje met loep, foto's met maatstreep, platgedrukte maan, platte koepel, rails-illusie, vingerproef (laag en hoog). Bronnen NASA, Scientific American, National Geographic.",
+    "2026-11-30T22:53:00+01:00 YS57 (maanillusie): nieuw decor nacht in gereedschap/short/decor.cjs (alleen toegevoegd), script teksten/shorts/YS57.cjs met tekeningen in de stijl van het duo (maan die achter de heuvels opkomt, hersentje met loep, twee foto's met maatstreep, platgedrukte maan, platte koepel, rails-illusie, vingerproef), stem 517 tekens, 39,5 s. Bronnen NASA (2023/2025), Scientific American (2024), National Geographic (2016). Volledige render loopt.",
+    "2026-11-30T22:14:00+01:00 YS56 op Instagram ingepland via de automaat (wo 9 dec 20:00, commit 570b49a, na --proef en de lijst met verboden woorden).",
+    "2026-11-30T21:59:00+01:00 Pakket YS56 (\"Why is a baker's dozen 13?\", 36,6 s, wo 9 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag op 3600 ms met de bakker in de schandpaal, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
+    "2026-11-30T11:45:00+01:00 Proefversie YS56 (\"Why is a baker's dozen 13?\", 36,6 s, -14,2 LUFS): haak A (bakker in de schandpaal), decors markt en bakkerij, weegschaal, tarwezak, tellen tot 13, mand met winst, schild als slot. Generator verbeterd: de zweep- en op-overgang heeft een vast filtergebied, waardoor resvg niet meer vastloopt op knipmaskers buiten beeld (f148827).",
+    "2026-11-30T11:25:00+01:00 YS56 (baker's dozen): nieuwe decors bakkerij en markt in gereedschap/short/decor.cjs (alleen toegevoegd), script teksten/shorts/YS56.cjs met tekeningen in de stijl van het duo (bakker in de schandpaal, weegschaal, tarwezak met prijspijl, broden tellen tot 13, mand, munt, schild), stem 535 tekens, 36,6 s. Bronnen Fordham University (de broodwet) en Wordorigins (2020) in docs/bronnen-voorraad.md. Volledige render loopt.",
+    "2026-11-30T10:09:00+01:00 YC03 op Instagram ingepland via de automaat (di 8 dec 20:00, commit e00aeec, na --proef en de lijst met verboden woorden). YouTube volgt in het Studio-tijdvak van vandaag, samen met YS54 en YS55.",
+    "2026-11-30T09:30:00+01:00 Pakket YC03 (\"Why is the Mona Lisa so famous?\", 35,7 s, di 8 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md en stem.txt, video-upload.mp4 (9,0 MB), instagram/ (reel, omslag met CASE #003 en de titel uit de schone clip, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema bijgewerkt.",
+    "2026-11-30T09:19:00+01:00 Proefversie 2 van YC03 (35,7 s, -14,8 LUFS): de menigte en Florence opnieuw in Flow in getekende stijl (2 × 24 = 48 punten, elk met \"Goedkeuren\"), ondertitels in groepjes van 2–3 woorden (elk zinsdeel gelijk verdeeld). Werkman, lege muur, bureau, stem en schilderij ongewijzigd.",
+    "2026-11-29T21:48:00+01:00 Proefversie YC03 (\"Why is the Mona Lisa so famous?\", rechercheurs, 35,7 s, -14,9 LUFS): stem Lily (539 tekens), vier nieuwe clips in Google Flow (werkman met het schilderij onder zijn kiel, lege muur met bewaker, menigte bij de lege plek, Florence 1913; elk met \"Goedkeuren\", samen 96 punten), de vaste bureauclip, en de Mona Lisa als foto uit Wikimedia Commons (publiek domein). Bronnen PBS, HISTORY, NYT 2019 in bron/bronnen.md. Clips en stem buiten git in tools/ai-proef/flow/yc03/.",
+    "2026-11-29T21:29:00+01:00 YS55 op Instagram ingepland via de automaat (ma 7 dec 20:00, commit 8a6a45b, na --proef en de lijst met verboden woorden). YouTube volgt in het volgende Studio-tijdvak, samen met YS54.",
+    "2026-11-29T21:26:00+01:00 Pakket YS55 (\"Why do we get goosebumps?\", 39,5 s, ma 7 dec 20:00) afgemaakt na \"Goed, maak af\": studio.txt, bron/bronnen.md, video-upload.mp4 (8,8 MB), instagram/ (reel 9,0 MB, omslag op 3800 ms met \"One tiny muscle!\" en de loep, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt. Schema kanaal 1 bijgewerkt t/m za 12 dec.",
+    "2026-11-29T20:46:00+01:00 Proefversie 3 van YS55 (39,5 s, -14,2 LUFS) na \"Tekeningen nog niet goed\": kat (nu een rode kater), muis, arm met getekende hand, vacht en loep opnieuw getekend in de stijl van het duo (dikke inktrand, schaduwsikkel, glans, ogen met lichtpuntjes, blosjes, zachte pluizige randen); het spiertje in de loep heeft een gezichtje dat zichtbaar knijpt. Zelfde tekst en stem. De overgang naar de muisscène zonder zweep: resvg liep daar vast (beeld 864), zoals bij YS48; alle beelden daarna vooraf nagekeken.",
+    "2026-11-29T20:00:00+01:00 Proefversie 2 van YS55 (\"Why do we get goosebumps?\", 39,5 s, -14,3 LUFS) na de keuzes van Andries: haak C (\"Every goosebump has a tiny muscle inside, pulling one hair straight up!\" met een grote loep op de huid), alles in het winterdecor, de uitleg in drie genummerde stappen in de loep (spiertje, zenuwsignaal, knijpen: haar rechtop en bultje), kat, vachtarm en muis opnieuw getekend met schaduw en glans, slot terug naar de opening. Scène \"Blame the cold\" eruit om binnen 40 s te blijven. ElevenLabs deze ronde 355 + 377 + 41 tekens. Generator: optioneel scene.bronY en YG_DUUR (fca16eb).",
+    "2026-11-29T19:18:00+01:00 Proefversie YS55 (\"Why do we get goosebumps?\", 37,8 s, -14,3 LUFS) gemaakt na \"Goed, maak proefversie\": haak \"Why does my skin look like a plucked chicken?\", winterdecor bij kou, vacht, kat en muis; groot uitlegvlak met de doorsnede van de huid (haar, spiertje, zenuwsignaal, spiertje knijpt, haar rechtop, huid bolt op). Bronnen NIH (2020), Harvard Gazette (2020), Scientific American (2003); \"in mice\" en geen \"nutteloos\". Nagekeken met een blad per seconde. Stemmen 527 tekens. Nog geen pakket, niets ingepland.",
+    "2026-11-29T18:28:00+01:00 Drie voorstellen voor een nieuw kanaallogo van kanaal 1 (YK02, op vraag van Andries): A het rode vraagteken met loep op een gele zon, B het duo, C het vraagteken verbaasd met gloed op donkerblauw; keuzeblad met groot, 98 px en 40 px (pakketten/2026-11-29-YK02-kanaallogo/keuze.jpg, uitleg in keuze.txt). Advies A. Nog niets op het kanaal gezet.",
+    "2026-11-29T17:55:00+01:00 YS54 op Instagram ingepland via de automaat (zo 6 dec 20:00, commit c3bf1a9). YouTube volgt in het volgende Studio-tijdvak. Nieuw decor \"winter\" (besneeuwd park, open midden) in gereedschap/short/decor.cjs voor YS55.",
+    "2026-11-29T17:44:00+01:00 Pakket YS54 (\"Why does Swiss cheese have holes?\", 35,5 s, zo 6 dec 20:00) afgemaakt: studio.txt, bron/bronnen.md, video-upload.mp4 (8,9 MB), instagram/ (reel, omslag met de hele vraag, bijschrift), tiktok-snapchat/, kaart die om pakket OK en bijschrift OK vraagt; bronnen in docs/bronnen-voorraad.md.",
+    "2026-11-29T17:34:00+01:00 Proefversie 3 van YS54: nieuw decor \"boerderij\" in gereedschap/short/decor.cjs (schuur, silo, wei met koe, hek, hooibalen; geen bord, open land in het midden). Scènes 2–4 en 7–9 spelen op de boerderij, de tekeningen staan in de wei; de uitleg in de kaas (scène 5) blijft op het uitlegvlak. Zelfde tekst en stem.",
+    "2026-11-29T16:54:00+01:00 Proefversie 2 van YS54 (35,5 s): groot uitlegvlak boven het bord en per stap een animatie van het proces (vinger prikt gaten, loep op het hooisprietje, hooi dwarrelt in de open emmer, luchtbel → bacteriën maken gas → gat, toen/nu met emmer en gesloten machine, snufje hooistof, stal → kaas). Zelfde tekst en stem (geen nieuw tegoed).",
+    "2026-11-29T16:32:00+01:00 Proefversie YS54 (\"Why does Swiss cheese have holes?\", 35,5 s) gemaakt met de nieuwe haak \"Who poked all these holes in the cheese?\" / \"Nobody! It all starts with tiny bits of hay.\" Bronnen: Agroscope (2015) en Scientific American (2015); de mythe \"hooi, geen bacteriën\" blijft eruit. Stemmen 506 tekens. Nog geen pakket, niets ingepland.",
+    "2026-11-29T15:58:00+01:00 Voorraadoverzicht kanaal 1 bijgewerkt (docs/voorraad-kanaal-1.jpg): 20:00 YS48 (geplaatst) en YS49–YS53, YC01, YC02 ingepland t/m za 5 dec; 12:00 Instagram-inhaal YS45 (geplaatst 29 nov 12:01) en YS46, YS47, YS36–YS39 ingepland t/m za 5 dec. Vaste starttijden van de automaat (12:05, 16:05, 20:05; eva-automaat-8) passen bij onze tijden 12:00 en 20:00.",
+    "2026-11-29T01:10:00+01:00 YouTube Studio (kanaal 1 nagekeken): YC02 vr 4 dec en YS53 za 5 dec, elk 20:00; Studio meldt \"Video gepland\". De lijst in Studio toont YS49–YS53, YC01 en YC02 als \"Gepland\" (29 nov t/m 5 dec); YS48 staat openbaar sinds 28 nov. Schema kanaal 1 t/m za 5 dec helemaal ingepland op YouTube en Instagram.",
+    "2026-11-28T22:55:00+01:00 Instagram kanaal 1 via de automaat: YC02 vr 4 dec en YS53 za 5 dec, elk 20:00 (na --proef; commits f58234e en f97b57a).",
+    "2026-11-28T22:48:00+01:00 Pakketten YC02 (\"Why do lighthouses have stripes?\", 32,0 s, vr 4 dec 20:00; rechercheurs, vier clips uit Flow à 24 punten = 96, stem Lily 461 tekens, bronnen National Park Service) en YS53 (\"Why are carrots orange?\", 37,9 s, za 5 dec 20:00; duo stijl 3, 542 tekens, bronnen USDA ARS, Nature Plants, Live Science) ter keuring; kaarten vragen pakket OK en bijschrift OK. Schema bijgewerkt.",
+    "2026-11-28T22:06:00+01:00 YC01 ingepland voor di 1 dec 2026 20:00: Instagram via de automaat (commit 82fa57e, na --proef) en YouTube Studio (kanaal 1 nagekeken; Studio meldt \"Video gepland\"). In src/accounts.cjs de code YC toegevoegd voor kanaal 1 (0ae43bf, toetsen 48 goed). Schema bijgewerkt.",
+    "2026-11-28T21:50:00+01:00 YouTube Studio (kanaal 1 nagekeken): YS51 wo 2 dec en YS52 do 3 dec, elk 20:00; Studio meldt \"Video gepland\". YS48 staat sinds 20:00 openbaar op YouTube en sinds 21:46 op Instagram (gedaan.json).",
+    "2026-11-28T21:55:00+01:00 Schema kanaal 1 vastgelegd in docs/schema-kanaal-1.md (afspraken en per dag za 28 nov t/m za 5 dec).",
+    "2026-11-28T19:45:00+01:00 Instagram kanaal 1 via de automaat: YS51 wo 2 dec en YS52 do 3 dec, elk 20:00 (na --proef, lijst met verboden woorden nagekeken; commits 04837e6 en e1ee2b5).",
+    "2026-11-28T16:56:00+01:00 Pakketten YS51 (\"Why does popcorn pop?\", 38,9 s, wo 2 dec 20:00) en YS52 (\"Why is the Statue of Liberty green?\", 41,3 s, do 3 dec 20:00) ter keuring: duo-shorts in stijl 3, bronnen uitgezocht en nagekeken (docs/bronnen-voorraad.md), stemmen 530 en 591 tekens, kaarten vragen pakket OK en bijschrift OK.",
+    "2026-11-28T17:06:00+01:00 YouTube Studio (kanaal 1 nagekeken: rood \"?\", eigen kanaal-ID): YS48 za 28 nov, YS49 zo 29 nov, YS50 ma 30 nov, elk 20:00 (GMT+01:00). Studio meldt bij alle drie \"Video gepland\" en in de lijst \"Gepland\" met die datum. Titel, beschrijving, tags, niet voor kinderen, geen betaalde promotie, AI-label ja, taal Engels, categorie Educatief, uit studio.txt.",
+    "2026-11-28T17:11:00+01:00 Instagram kanaal 1 via de automaat ingepland (inplannen.cjs, eerst --proef, lijst met verboden woorden nagekeken, 4 regels): YS48 za 28, YS49 zo 29, YS50 ma 30 nov om 20:00; de zeven overgeslagen Reels eerst ingetrokken en opnieuw om 12:00: YS45 zo 29, YS46 ma 30 nov, YS47 di 1, YS36 wo 2, YS37 do 3, YS38 vr 4, YS39 za 5 dec (commits 8514818 t/m f475279, eva-automaat-7).",
+    "plan kanaal 1 · 634997a; short.cjs v2 · fb5b54b",
+    "YS01–YS03 ingepland in Studio (Eva, 2 nov); YS04–YS14 en YK01: pakket OK · b2691db, 6495672 (nog niet ingepland)",
+    "bureaubladwerk 4 nov (Gegevens, stappenlijst, bio's, noodblad, sjabloon maandoverzicht) · d4396bc; correctie geen nieuwe Gmails verwerkt",
+    "gereedschap kanaal 2: foto-stijl in short.cjs + beeld.cjs · b5a0bb2; pakket.cjs · 4371f9f",
+    "plan kanaal 2 (docs/yg-social-plan-2.md) · c048666",
+    "YHK01 kanaalbeeld kanaal 2 · bc9b813",
+    "YH01 Emoe-oorlog · 0af8f19; YH02 kaneel · 45650a9 (kanaal 2, 19:00)",
+    "YS15 pondteken · 4371f9f; YS16 nulmeridiaan · 0f569f2; YS17 Teflon · 9507480; YS18 streepjescode · ac0b1ff (week 3 kanaal 1)",
+    "draaiboek S2: bestanden YS04–YS18 en YK01 gecontroleerd (1080x1920, uploadversies 7,6–9,0 MB, titels <100) · studio.txt bijgewerkt 5ce92a4",
+    "stem ingebouwd (short.cjs, stem.py, upload.cjs) en YS04 opnieuw met stem fenrir, 36,4 s, AI-label ja · 7298def",
+    "YS05 opnieuw met stem fenrir, 38,8 s, AI-label ja",
+    "YS06 opnieuw met stem fenrir, 43,5 s, AI-label ja; Next-regel niet meer over het toetsenpaneel",
+    "YS07 opnieuw met stem fenrir, AI-label ja",
+    "uitspraak jaartallen/datums hersteld in stem.py (fc59dc6); YS04–YS07 opnieuw gerenderd (alleen uitspraak), YS08 met stem 49,6 s",
+    "OK YS04–YS07 blijft gelden na de uitspraakfix en OK YS08 (versie met stem) vastgelegd in studio.txt",
+    "YS09 t/m YS18 in één keer opnieuw met stem fenrir (beeld en tekst gelijk; 35–55 s; upload-kopieën 8,8–9,0 MB; ±-14,5 LUFS; controlebeelden nagekeken); AI-label ja; stem genoemd in bron/bronnen.md van YS04–YS18",
+    "stijl OK YS en pakket OK YS15–YS18 vastgelegd; YS04–YS18 met stem klaar om in te plannen",
+    "YK01 gezet op kanaal 1 (banner, profielfoto, watermerk), vr 6 nov 16:56",
+    "YS04 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 12 november 2026 om 18:00\")",
+    "YS05 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 13 november 2026 om 18:00\")",
+    "YS06 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 14 november 2026 om 18:00\")",
+    "YS07 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 15 november 2026 om 18:00\")",
+    "YS08 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 16 november 2026 om 18:00\")",
+    "YS09 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 17 november 2026 om 18:00\")",
+    "YS10 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 18 november 2026 om 18:00\")",
+    "YS11 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 19 november 2026 om 18:00\")",
+    "YS12 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 20 november 2026 om 18:00\")",
+    "YS13 ingepland (Studio: \"Video gepland. Je video wordt als openbaar ingesteld op 21 november 2026 om 18:00\")",
+    "Studio-controle 17:27: YS01–YS13 staan op Gepland (9 t/m 21 nov 18:00); geen los concept van YS14",
+    "YS01–YS13 drie dagen naar voren verschoven in Studio (YS01 vr 6 nov 18:00 t/m YS13 wo 18 nov); YS14–YS18 krijgen 19–23 nov",
+    "YH01 en YH02 uit de repo gehaald (git rm; terug te halen uit de geschiedenis); nooit ingepland of online",
+    "YS01 (online sinds 18:00 zonder stem) in Studio op Privé gezet, 18:19; niet verwijderd",
+    "YS01–YS03 met stem gemaakt (49,3 / 50,0 / 47,1 s; upload-kopieën 8,9–9,0 MB; controlebeelden nagekeken)",
+    "YS04–YS13 in Studio een dag later gezet (10 t/m 19 nov 18:00), 18:58",
+    "YS01 met stem ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 7 november 2026 om 18:00\")",
+    "YS02 met stem ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 8 november 2026 om 18:00\")",
+    "YS03 met stem ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 9 november 2026 om 18:00\")",
+    "YS14 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 20 november 2026 om 18:00\")",
+    "YS15 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 21 november 2026 om 18:00\")",
+    "YS16 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 22 november 2026 om 18:00\")",
+    "YS17 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 23 november 2026 om 18:00\")",
+    "YS18 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 24 november 2026 om 18:00\")",
+    "YS19–YS25 gemaakt met stem (pakketten, video, upload-kopie, studio.txt, bronnen), 12:58",
+    "YS19 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 25 november 2026 om 18:00\")",
+    "YS20 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 26 november 2026 om 18:00\"); venster heette \"Video gepubliceerd\", lijst toont Gepland 26 nov",
+    "YS21 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 27 november 2026 om 18:00\")",
+    "YS22 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 28 november 2026 om 18:00\")",
+    "YS23 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 29 november 2026 om 18:00\")",
+    "YS24 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 30 november 2026 om 18:00\")",
+    "YS25 ingepland (Studio: \"Video gepland — Je video wordt als openbaar ingesteld op 1 december 2026 om 18:00\")",
+    "Studio-lijst ±16:21: YS01–YS25 Gepland 7 nov – 1 dec 2026 (18:00); oude YS01–YS03 Privé; geen meldingen bij YS01",
+    "YS01 openbaar gezet in Studio (kanaal 1) ±17:20 op verzoek van Andries; Studio: \"Wijzigingen opgeslagen\", zichtbaarheid Openbaar",
+    "Pakketten YS26–YS30 klaar (upload-kopieën 8,9–9,0 MiB), niet ingepland",
+    "Pakketten YS31–YS32 klaar; YS26–YS32 compleet (35,8–49,2 s, upload-kopieën 8,9–9,0 MiB), niet ingepland; keurlijst bijgewerkt"
+  ],
+  "bezig": [],
+  "volgende": [
+    "P2 weekvoorraad 11–17 jan in format A \"Waarom is dit zo?\": start di 22 dec (Andries ma 21 dec ±23:02).",
+    "P3 weekanalyse zodra Eva de cijfers heeft.",
+    "P4 vertalen en AI-label."
+  ],
+  "kanNietVerder": null,
+  "vragen": [],
+  "buitenGit": [
+    "2026-12-21T23:02:00+01:00 Andries in de sessie: \"Ja, morgen P2\".",
+    "2026-12-21T21:04:00+01:00 YouTube Studio in de Chrome van Andries (kanaal 1): 15 shorts geüpload en gepland, elk 20:00, 27 dec 2026 – 10 jan 2027; Studio meldde telkens \"Video gepland\"; lijst nagekeken. Niets anders gewijzigd; tabblad gesloten.",
+    "2026-12-21T20:43:00+01:00 Andries in de sessie: \"Gewisseld\" (Chrome op kanaal 1).",
+    "2026-12-21T20:35:00+01:00 Andries in de sessie, op MANON-7: \"A Waarom is dit zo? (Recommended)\".",
+    "2026-12-21T20:25:00+01:00 Bericht van Jesse (sessie naar sessie): Andries wil per kanaal één vast format (Andries ±20:24 in de sessie van Jesse: \"Oké, schrijf eerst naar alle agents dat we elke format per kanaal gaan bedenken.\"). Als taak in P2 gezet; MANON-7 voorgelegd.",
+    "2026-12-21T20:14:00+01:00 YouTube Studio geopend in de Chrome van Andries (alleen het dashboard gelezen): er staat een ander kanaal open, niet kanaal 1. Niet gewisseld, niets gewijzigd, tabblad gesloten.",
+    "2026-12-21T20:13:00+01:00 Andries in de sessie, op de projectindeling C43: \"Ja, zo\".",
+    "2026-12-21T20:09:00+01:00 Andries in de sessie: \"Projectindeling eerst\". Indeling C43 gemaakt en voorgelegd.",
+    "2026-12-21T20:10:00+01:00 Andries in de sessie: \"doen we zo eerst meer videos maken,\" en \"of zijn er nog andere taken of dingen die we moesten doen\". Geen besluit; open punten voorgelegd, C43 herinnerd.",
+    "2026-12-21T20:04:00+01:00 Andries in de sessie, op YS77–YS83 versie 4: \"Beide OK alle zeven\". Pakket OK en bijschrift OK voor YS77–YS83.",
+    "2026-12-21T15:37:00+01:00 Andries in de sessie (±15:36), op YS77–YS83 versie 3: \"Nog aanpassen\"; op de vraag wat: \"alles optimaliseren\". Geen keuring.",
+    "2026-12-21T12:44:00+01:00 Andries in de sessie (±12:40), op YS77–YS83 versie 2: \"bij de 1e video is de baard opeens weg van de persoon, bij video de rest van de videos wil ik betere animatie van de personen die erin zijn dus betere uitdruking betere beweging meer details\". Geen keuring.",
+    "2026-12-21T09:40:00+01:00 Andries in de sessie, op de keurvraag YS77–YS83: \"77 t/m 83, de animatie van het verhaal beter maken meer details betere poppetjes ect\". Geen keuring; YS77–YS83 worden verbeterd en opnieuw voorgelegd.",
+    "2026-12-20T19:35:00+01:00 YouTube Studio geopend in de Chrome van Andries: er stond een ander kanaal actief, niet kanaal 1; niets gewijzigd, niets geüpload. Tijdvak 17:00–17:45 gemist (sessie liep op dat moment niet in Studio).",
+    "2026-12-20 ±12:45 Andries (sessie, knop) op proef YS77 versie 2: \"Goed, maak af\".",
+    "2026-12-20 ±11:35 Andries (sessie, knoppen) op de proef YS77: \"Nog aanpassen\"; daarna gekozen: \"Rijkere tekeningen,Duo in de verhaalscènes,Meer beweging\".",
+    "2026-12-20 ±10:05 Andries (sessie): \"meer vooraad maken maar dan de uitleg over t onderwerp doen zo als de uitleg als met de rechecheurs\"; op de vraag hoe: \"ik wil de zelfde style als de recheceurs, dus peertje en vraag teken beginnen en dan in zoomen op het bord er achter dan de getekende secnes ook bewegende dingen\".",
+    "2026-12-20 ±09:48 Andries (sessie, knop): \"Beide OK alle zeven\" (pakket OK en bijschrift OK voor YS65, YS61, YS60, YS73, YS74, YS75, YS76, gevraagd za 19 dec 21:44).",
+    "2026-12-19 ±19:55 Andries (sessie, knop): \"Ja, weekvoorraad\".",
+    "2026-12-19 19:47 Andries (sessie, knop): \"stijl OK, Beide OK YS63\" (stijl OK nieuwe duo-stijl; pakket OK en bijschrift OK YS63).",
+    "2026-12-19 18:11 Andries (sessie, knop): \"Stil, eerst nieuwe stijl\" (MANON-6: kanaal 1 stil na 26 dec; eerst één pakket in de nieuwe duo-stijl).",
+    "2026-12-19 ±17:00–17:12 YouTube Studio (Chrome van Andries, Claude in Chrome): Andries wisselde zelf naar kanaal 1 (sessie, getypt: \"Gewisseld\"); YS64 en YS66–YS72 geüpload (video-upload.mp4) en ingepland, 19 t/m 26 dec 2026 elk 20:00; Studio: \"Video gepland\" per video. Geen kanaalinstellingen gewijzigd.",
+    "2026-12-19 16:50 Andries (sessie, getypt), na het bekijken van de nieuwe YS64 met kerstversiering: \"deze is ok\".",
+    "2026-12-19 Andries (sessie, getypt): \"ik wil dat vanaf nu tot 2e kerst dag we de achtergrond ook kerst decor gaan toevoegen in deze periode dus kerstboom, versiering(lichtjes) kerst kransen ect.\" Kerstlaag gemaakt (decor.cjs, opt-in kerstDecor); YS64, YS67 en YS71 worden opnieuw gerenderd; YS66, YS68, YS69, YS70 en YS72 spelen al in kerstdecors.",
+    "2026-12-19 Andries (sessie, getypt): \"deze video stond nog niet online toch\". Antwoord: nee, proef 2 is een proef; YS59 zelf kreeg nooit een OK en staat nergens online of ingepland.",
+    "2026-12-19 Andries (sessie, getypt): \"laat maar zien\". Proef 2 getoond.",
+    "2026-12-18T21:00:00+01:00 Andries (sessie, getypt): \"Beide OK YS64\". Vastgelegd in keuring.json (160b0b3); Instagram ingepland za 19 dec 20:00 (6298046).",
+    "2026-12-18 Andries (vragenknop, sessie), op wat er met YS64 gebeurt na het museum-punt: \"YS64 zo laten (Recommended)\". Museum en reizen naar de plek gelden voor de nieuwe duo-stijl.",
+    "2026-12-18 Andries (sessie, getypt), bij YS64: \"kunnen we ze elke keer in het museum zetten in plaats van de school omgeving?, en mischien hun ook naar de plek nemen naar wat past in t verhaal\". Genoteerd in docs/feedback-duo-kwaliteit.md.",
+    "2026-12-18 Andries (sessie, getypt): \"dan doen we die video even bekijken en keur ik hem\" (YS64). Video getoond; nog geen OK.",
+    "2026-12-18 Andries (sessie, getypt): \"Nog aanpassen\" bij proef 2 en \"vandaag stond een video ingepland toch?\". Antwoord: nee, YS64 heeft geen pakket OK.",
+    "2026-12-17 Andries (sessie, getypt): \"begin\" (na de punten bij proef 2). Verwerkt.",
+    "2026-12-17 Andries (sessie, getypt), vervolg: \"de pen die tekent op t bord beter bijv dat soort dingen\". Genoteerd in docs/feedback-duo-kwaliteit.md.",
+    "2026-12-17 Andries (sessie, getypt), na \"Nog aanpassen\" bij proef 2: \"hogere kwaliteit van de objecten die bewegen\". Genoteerd in docs/feedback-duo-kwaliteit.md (1662503).",
+    "2026-12-16T20:45:00+01:00 Andries (sessie, getypt), na \"Nog aanpassen\" bij proef 2: \"intro beter maken, em moet beginnen met not coke\". Verwerkt in YS59P2 (1bbbd8b).",
+    {
+      "tijd": "2026-12-16T20:18:00+01:00",
+      "wat": "Andries, wo 16 dec 2026 20:18 (sessie, getypt), op de vraag welk notitieblokje: \"b\". Dus B, het gele memoblok. Proef 2 wordt daarmee opnieuw gerenderd.",
+      "waar": "sessie",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-16T19:55:00+01:00",
+      "wat": "Andries, wo 16 dec 2026 (spraak): \"Nou, voor nu is het goed. We gaan dit even toepassen.\" Opmerkingen 1–7 bij YS59P toegepast in proef 2. ElevenLabs: 0 tekens (bewaarde zinnen).",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-16T19:35:00+01:00",
+      "wat": "Andries, wo 16 dec 2026 (spraak): \"Je moet even alles gaan noteren, want ik ga jou af en toe muten en het filmpje aanzetten en die muten. Dus het gaat wel even duren.\" Daarvoor: \"Ik ga je zo meteen de informatie geven wat je moet weten voor het aanpassen van de video. Ik ga hem dan gewoon bekijken en dan ga ik opnoemen wat ik veranderd wil hebben.\" Gesprek en filmpje op de achtergrond zijn weggelaten.",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-16T18:14:00+01:00",
+      "wat": "Andries, wo 16 dec 2026 (spraak): \"Het laatste wat je net hoorde, Mine has a reindeer, dat moet je even niet meenemen, was vanuit een filmpje, maar voor de rest gewoon lekker verder gaan.\" Dus verder met de proefversie. ElevenLabs voor YS59P: 567 tekens (stemmen Laura en Liam).",
+      "waar": "sessie (spraak) en ElevenLabs",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-16T18:12:00+01:00",
+      "wat": "Andries, wo 16 dec 2026, in de sessie (gesproken; tekst zoals de spraakherkenning hem doorgaf; een los zinnetje over een rendier erachter is weggelaten): \"Nee, het script kan in feite ook beter. Overnight. En sorry, er praat even iemand doorheen, want die zit op Google wat te doen, maar maakt niet uit. Even kijken, dus ik wil ja, gewoon beter. Het moet gewoon beter worden. En de filmpjes mogen beter, het informatieve deel mag beter. Ja, weergave als graphics en zo kunnen we misschien ook even gaan upgraden. Dus de poppetjes houden we echt wel hetzelfde, maar alles daaromheen even upgraden. En misschien hem ook zelf een beetje een extra upgrade geven, maar niet veranderen.\"",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-16T18:11:00+01:00",
+      "wat": "Andries, wo 16 dec 2026, in de sessie (gesproken; tekst zoals de spraakherkenning hem doorgaf): \"Ja, ik wil de focus volledig gaan leggen op Peertje en het vraagteken ding. Alleen dan ook wel even kwalitatief gaan verbeteren.\" en daarna: \"Dus de regisseur en zo was een leuk idee, maar ja, het slaat niet echt aan en het is een beetje te AI. En Peertje en het vraagteken zijn echt wel school-educatiever gericht. Het is dan wel AI, maar het is wel gewoon echt nep, zeg maar.\"",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-06T18:13:00+01:00",
+      "wat": "Andries, zo 6 dec 2026, in de sessie: \"we gaan de voorraad opmaken en dan leggen we dit acount op stil, we gaan dan een langere tijd werken aan nieuwe content/videos\". Kanaal 1 stil na de voorraad (laatste video za 26 dec); MANON-4 vervalt.",
+      "waar": "sessie (getypt)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-06T18:05:00+01:00",
+      "wat": "Andries, zo 6 dec 2026, in de sessie, op \"Zal ik YS66–YS72 nu in YouTube Studio inplannen?\": \"Ma 7 dec 17:00\". Dus YouTube Studio ma 7 dec in het tijdvak 17:00–17:45.",
+      "waar": "sessie (vragenknop)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-06T18:02:00+01:00",
+      "wat": "Andries, zo 6 dec 2026 18:02, in de sessie, op de vraag of hij de kerstweek keurt: \"Beide OK YS66–YS72\".",
+      "waar": "sessie (getypt)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-06T09:00:00+01:00",
+      "wat": "ElevenLabs (stemmen Laura en Liam) voor de kerstweek: YS66 609, YS67 540, YS68 549, YS69 602, YS70 525, YS71 554, YS72 497 tekens (samen 3.876). Citaten van de kerstweek nagelezen op 17 pagina's (alleen lezen, via een hulpagent).",
+      "waar": "ElevenLabs en web (alleen lezen)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-06T09:00:00+01:00",
+      "wat": "Andries, zo 6 dec 2026 ±08:32, in de sessie (gesproken), nadat hij de vraag MANON-3 over de onderwerpen wegklikte: \"Ik wil nu gewoon even alles voor deze kanaal afmaken, deze sessie. Dus, ehm, de voorraad, de kerst, eh, ideeën, et cetera.\"",
+      "waar": "sessie (spraak)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-06T00:15:00+01:00",
+      "wat": "Andries, zo 6 dec 2026 ±00:13, in de sessie, op MANON-2 (wat bedoel je met kerstthema's maken?): \"Kerstweek 20–26 dec (Recommended)\"; op hoeveel kerstvideo's in die week: \"Alle zeven (Recommended)\".",
+      "waar": "sessie (vragenknoppen)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-05T20:29:00+01:00",
+      "wat": "ElevenLabs voor YS62 (614 tekens), YS63 (560), YS64 (497) en YS65 (556), stemmen Laura en Liam. Citaten van YS65 nogmaals nagelezen op NASA Space Place, Scientific American, NWS Flagstaff en Science News (alleen lezen, via een hulpagent).",
+      "waar": "ElevenLabs en web (alleen lezen)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-05T20:07:00+01:00",
+      "wat": "ElevenLabs voor YS61: 594 tekens (Laura en Liam). Bronnen van YS61 tot en met YS65 nagelezen (alleen lezen): PLOS ONE 2014 en 2021, Census, Chicago History Museum, NHPR, Library of Congress, NOAA, USGS, Cambridge, Grammarphobia, Wordorigins, Dictionary.com, NASA, Scientific American, Science News, NWS.",
+      "waar": "ElevenLabs en web (alleen lezen)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-05T20:07:00+01:00",
+      "wat": "ElevenLabs voor YS60: 544 tekens (Laura en Liam); citaten van Libbrecht (drie pagina's) en NOAA NESDIS nagelezen.",
+      "waar": "ElevenLabs en web (alleen lezen)",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-05T19:24:00+01:00",
+      "wat": "ElevenLabs voor YS59: 616 tekens (Laura en Liam). Citaten nagelezen op de pagina's van Coca-Cola (FAQ), St. Nicholas Center en Ferret (alleen lezen).",
+      "waar": "ElevenLabs en web",
+      "wie": "Manon"
+    },
+    {
+      "tijd": "2026-12-05T19:08:00+01:00",
+      "wat": "Andries in de sessie, gesproken via de spraakverbinding (tekst van de spraakherkenning): \"Eh, ik geef op heel de weekvoorraad het scriptakkoord.\" Script OK voor de week zo 13 t/m za 19 dec; pakket OK en bijschrift OK blijven per code.",
+      "waar": "sessie Manon (pc), spraak",
+      "wie": "Andries"
+    },
+    {
+      "tijd": "2026-12-05T18:30:00+01:00",
+      "wat": "Andries in de sessie: \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\".",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
+    {
+      "tijd": "2026-12-05T18:05:00+01:00",
+      "wat": "Andries in de sessie: \"antwoord\" (het afgesproken woord voor eva-agenda-1; ik las het eerst als reactie op de vraag over het script van YS59 en antwoordde pas om 18:30, na zijn \"Doe git pull, lees het blok eva-agenda-1 bovenaan je opdracht en antwoord daarop\").",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
+    {
+      "tijd": "2026-12-05T09:58:00+01:00",
+      "wat": "Andries in de sessie: \"Probeer het opnieuw\" (de vraag over het script van YS59 was afgebroken toen de sessie stopte).",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
+    {
+      "tijd": "2026-12-03T20:27:00+01:00",
+      "wat": "Andries in de sessie, op drie gebundelde vragen (na \"afmaken\"): week 13–19 dec \"Mix, 3 kerst + 4 (Recommended)\"; Flow-tegoed \"YC overslaan tot 24 dec (Recommended)\"; ritme na 14 dec \"Laten vervallen (Recommended)\".",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
+    {
+      "tijd": "2026-12-03T18:33:00+01:00",
+      "wat": "Andries in de sessie: \"afmaken\" (het woord uit eva-c37-3: open punten onder nu afmaken, niets nieuws).",
+      "waar": "sessie Manon (pc)",
+      "wie": "Andries"
+    },
+    "2026-12-01T22:29:00+01:00 YouTube Studio, kanaal 1 (nagekeken: rood vraagteken, kanaal-id van kanaal 1): YS58 geüpload (video-upload.mp4) met titel, beschrijving, tags, taal Engels, categorie Educatief, niet voor kinderen, geen betaalde promotie, AI-label ja, en ingepland op za 12 dec 2026 20:00; Studio meldde \"Video gepland\" (openbaar op 12 december 2026 om 20:00). Tabblad daarna gesloten.",
+    "2026-12-01T22:25:00+01:00 Andries in de sessie, op \"Keur je pakket en bijschrift van YS58?\" (knoppen: Beide OK YS58; Aanpassen): \"Beide OK YS58\" → pakket OK en bijschrift OK YS58 (keuring.json, via sessie). YouTube Studio nu, buiten het tijdvak, valt onder zijn besluit van 20:30 (\"laten we de planing afmaken\").",
+    "2026-12-01T22:22:00+01:00 Andries in de sessie, op \"Is de proefversie van YS58 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Goed, maak af\".",
+    "2026-12-01T21:59:00+01:00 Andries in de sessie, op twee vragen. YS58-plan (vijf ideeën getoetst, alleen de vliegen bleven over; proef met zebra's en paarden in Engeland; gestreepte deken; gestreepte koeien in Japan; slot anti-vliegenpyjama; decor savanne) en haak: \"A, vliegen crashen (Recommended)\". Flow-tegoed (YC voor de week van 13 dec): geen keuze (\"[No preference]\"); de vraag blijft open.",
+    "2026-12-01T21:36:00+01:00 YouTube Studio, kanaal 1 (Chrome van Andries, Claude in Chrome): YS54, YS55, YC03, YS56, YS57 en YC04 geüpload (video-upload.mp4) met titel, beschrijving, tags, taal Engels, categorie Educatief, niet voor kinderen, geen betaalde promotie, AI-label ja, en ingepland: zo 6, ma 7, di 8, wo 9, do 10 en vr 11 dec 2026, elk om 20:00. Studio meldde telkens \"Video gepland\" (openbaar op die datum om 20:00); de Shorts-lijst toont alle zes als \"Gepland\". Bij YS55, YS57 en YC04 meldde Studio dat de controle op de communityrichtlijnen nog liep (\"Kom voordat je video wordt gepubliceerd … terug om te controleren\").",
+    "2026-12-01T21:21:00+01:00 Andries in de sessie, op \"Wissel je in het Studio-tabblad in de Claude-groep naar kanaal 1?\" (knoppen: Gewisseld in tabblad; Toch morgen 17:00): \"Gewisseld in tabblad\". Daarna stond Studio op kanaal 1 (rood vraagteken, kanaal-id van kanaal 1 in de adresregel); nagekeken vóór elke upload.",
+    "2026-12-01T21:19:00+01:00 Andries in de sessie: \"Gewisseld, ga door\". Om 21:19 en 21:20 (na herladen) stond Studio in mijn tabblad nog steeds op het andere kanaal; niet zelf gewisseld, niets gewijzigd. Andries gevraagd het in dat tabblad te wisselen.",
+    "2026-12-01T21:17:00+01:00 Andries in de sessie, op \"In YouTube Studio staat nu een ander kanaal open dan kanaal 1 … Hoe gaan we verder?\" (keuzes: Ik wissel naar kanaal 1; Morgen 17:00): \"Ik wissel naar kanaal 1\". Om 21:17 stond Studio nog op het andere kanaal; ik wacht tot hij het meldt.",
+    "2026-12-01T20:31:00+01:00 YouTube Studio geopend in de Chrome van Andries (Claude in Chrome): het actieve kanaal was niet kanaal 1 maar een ander kanaal van YG-Social (na 17:45 is Studio voor Finn). Niet gewisseld, niets gewijzigd; Andries gevraagd of hij zelf naar kanaal 1 wisselt of dat ik wacht tot wo 2 dec 17:00.",
+    "2026-12-01T20:30:00+01:00 Andries in de sessie (eigen bericht, na mijn uitleg dat YouTube nog niet in Studio staat en YS58 nog gemaakt moet worden): \"laten we de planing afmaken dan kunnen we dit ook op russt zetten even\" → YouTube Studio nu, buiten het tijdvak 17:00–17:45 (zoals za 28 nov): YS54, YS55, YC03, YS56, YS57 en YC04, elk om 20:00 op hun dag; kanaal 1 eerst nakijken, nooit zelf van kanaal wisselen.",
+    "2026-12-01T20:25:00+01:00 Andries in de sessie, op \"Keur je pakket en bijschrift van YC04?\" (knoppen: Beide OK YC04; Aanpassen): \"Beide OK YC04\" → pakket OK en bijschrift OK YC04 (keuring.json, via sessie).",
+    "2026-12-01T19:07:00+01:00 Andries in de sessie, op \"Is proefversie 6 van YC04 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Goed, maak af\".",
+    "2026-12-01T18:52:00+01:00 Andries in de sessie, na proefversie 5 van YC04 (hij typte zelf): \"de animaties die nu gemaakt zijn mogen langer laten gezien worden, dit gaat om de werkers ect (niet de rechceurs) maar het verhaal\" → proefversie 6.",
+    "2026-12-01T18:42:00+01:00 Andries in de sessie, op \"Is proefversie 4 van YC04 goed?\" (knoppen: Goed, maak af; Aanpassen): \"Aanpassen\".",
+    "2026-12-01T18:47:00+01:00 Andries in de sessie, op \"Wat moet er anders aan YC04 proefversie 4?\" (meer keuzes mogelijk): \"Nog te weinig beweging,Slot of haak\".",
+    "2026-12-01T18:48:00+01:00 Andries in de sessie, op drie vragen over YC04: haak: \"Bouwers in actie (Recommended)\"; slot: \"Eindig bij de toren\"; beweging (sneller, stille stukken eruit en een langzame camerabeweging bij elk beeld?): \"Ja, beide (Recommended)\".",
+    "2026-12-01T18:42:00+01:00 YouTube Studio: het tijdvak van di 1 dec 17:00–17:45 voorbij zonder inplannen; ik wachtte op het antwoord van Andries over YC04 (kwam 18:35). Volgens de regel (#90) doe ik het wo 2 dec 17:00–17:45; de publicatiedata (vanaf zo 6 dec 20:00) blijven gelijk met Instagram.",
+    "2026-12-01T18:35:00+01:00 Andries in de sessie, op \"YC04 proefversie 3 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen; hij typte zelf): \"de achtergrond beweegt nu niet mee de 2 recheceurs en de bouwrers moeten bewegen\" → proefversie 4: alle clips rond normale snelheid (was tot 0,55× vertraagd), meer beelden per scène waar een clip te kort is. De vraag over het Flow-tegoed beantwoordde hij niet; die staat onder vragen.",
+    "2026-12-01T15:56:00+01:00 Google Flow (Chrome van Andries, project van de rechercheurs): clip A en B voor YC04 gemaakt met \"Goedkeuren\" (2 × 24 = 48 punten) en in 1080p gedownload naar tools/ai-proef/flow/yc04/ (buiten git). Clip C (rechercheurs bij de ingenieurs, 1990) geweigerd door Flow: tegoed 0, vernieuwt op 24 dec 2026 10:35 UTC. Niet gekozen voor bijkopen of upgraden.",
+    "2026-12-01T15:43:00+01:00 Andries in de sessie, op \"YC04: … 3 nieuwe clips in Flow: 3 × 24 = 72 punten … Hoe wil je het?\" (keuzes: Ja, 72 punten proberen; Wachten op nieuw tegoed; Ik koop zelf tegoed bij): \"Ja, 72 punten proberen (Recommended)\"",
+    "2026-12-01T15:36:00+01:00 Andries in de sessie, op \"Proefversie 2 van YC04 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen; hij typte zelf): \"ik wil de rechceurs meer in de passende animatie hebben elke keer waneer het verhaal verteld word moeten ze op de plek van het verhaal ook zijn\" → vaste regel voor alle YC-video's: de rechercheurs staan in elke verhaalscène op de plek van het verhaal. Voor YC04 moeten de drie verhaalclips opnieuw (72 punten); dat leg ik hem eerst voor (budget op, Flow-tegoed bijna op).",
+    "2026-12-01T15:34:00+01:00 Google Flow (Chrome van Andries): één videogeneratie voor de YC04-intro met \"Goedkeuren\" (24 punten; daarmee is het goedgekeurde budget van 96 op). Referenties: de getekende dorpswinkel (stijl), de rechercheur en de collega. Gedownload in 1080p naar tools/ai-proef/flow/yc04/intro-1080p.mp4.",
+    "2026-12-01T15:28:00+01:00 Andries in de sessie (eigen bericht, bij \"Aanpassen\" op YC04): \"intro met de 2personen aan de tafel wil ik elke x unieik hebben\" → de bureau-intro van de rechercheurs (CASE #NNN) per zaak opnieuw maken in Flow, getekend, met iets van de zaak erin; voor YC04 met de laatste 24 punten van het goedgekeurde budget.",
+    "2026-12-01T15:27:00+01:00 Andries in de sessie, op \"Proefversie YC04 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er anders moet.",
+    "2026-12-01T12:37:00+01:00 Google Flow (Chrome van Andries): drie videogeneraties voor YC04, elk met \"Goedkeuren\" (24 punten per clip, samen 72), gedownload in 1080p naar tools/ai-proef/flow/yc04/. Flow toonde \"Je hebt bijna geen Google Flow-tegoed meer\" met een knop om bij te kopen; daar niets mee gedaan. De vierde clip niet aangevraagd.",
+    "2026-12-01T12:29:00+01:00 Andries in de sessie, op \"Video 6 (vr 11 dec, rechercheurs): Why does the Leaning Tower of Pisa lean? Welke haak opent de short?\" (keuzes: A al scheef in aanbouw; B grond weghalen; C krom én scheef): \"A, al scheef in aanbouw (Recommended)\"",
+    "2026-12-01T12:29:00+01:00 Andries in de sessie, op \"Plan YC04 (rechercheurs, stem Lily, ±35 s, clips in de getekende Flow-stijl) … Mag dit, inclusief de 96 punten?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
+    "2026-12-01T11:45:00+01:00 Andries in de sessie (eigen bericht): \"youtube en isntagram moeten wel gelijk lopen met uploaden,\" → elke video staat op YouTube en Instagram op dezelfde datum en tijd (20:00; de automaat start Instagram om 20:05). Instagram staat voor zo 6 t/m do 10 dec; YouTube volgt vandaag 17:00–17:45 op dezelfde momenten. Vanaf nu plan ik beide op dezelfde dag in.",
+    "2026-12-01T11:42:00+01:00 Andries in de sessie, op \"Pakket YS57 … Keur je het?\" (keuzes: Beide OK YS57; Aanpassen): \"Beide OK YS57\" → pakket OK en bijschrift OK YS57 (keuring.json, via sessie).",
+    "2026-12-01T09:52:00+01:00 Andries in de sessie, op \"Proefversie YS57 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YS57 afmaken ter keuring.",
+    "2026-11-30T22:48:00+01:00 Andries in de sessie, op \"Video 5 (do 10 dec, duo): Why does the moon look bigger near the horizon? Welke haak opent de short?\" (keuzes: A verrassend feit; B de vraag; C de vingerproef): \"B, de vraag\" → Vraagteken: \"Why is the moon so huge tonight?\" Peertje: \"It isn't. Your brain is tricking you!\"",
+    "2026-11-30T22:48:00+01:00 Andries in de sessie, op \"Plan YS57 (duo, ±38 s, nieuw decor: nacht met heuvels en sterren) … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
+    "2026-11-30T22:12:00+01:00 Andries in de sessie, op \"Pakket YS56 … Keur je het?\" (keuzes: Beide OK YS56; Aanpassen): \"Beide OK YS56\" → pakket OK en bijschrift OK YS56 (keuring.json, via sessie).",
+    "2026-11-30T21:58:00+01:00 Andries in de sessie, op \"Proefversie YS56 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen; eerste keer per ongeluk afgebroken, daarna \"stel vragen opnuew\"): \"Goed, maak af (Recommended)\" → pakket YS56 afmaken ter keuring.",
+    "2026-11-30T11:18:00+01:00 Andries in de sessie, op \"Video 4 (wo 9 dec, duo): Why is a baker's dozen 13? Welke haak opent de short?\" (keuzes: A de schandpaal; B de vraag; C de bakker telt): \"A, de schandpaal (Recommended)\"",
+    "2026-11-30T11:18:00+01:00 Andries in de sessie, op \"Plan YS56 (duo, ±38 s) … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
+    "2026-11-30T10:07:00+01:00 Andries in de sessie, op \"Pakket YC03 … Keur je het?\" (keuzes: Beide OK YC03; Aanpassen): \"Beide OK YC03\" → pakket OK en bijschrift OK YC03 (keuring.json, via sessie).",
+    "2026-11-30T09:28:00+01:00 Andries in de sessie (eigen bericht, na proefversie 2 van YC03): \"deze style van animatie ook goed voor de toekosmtige videos\" → vaste stijl voor de Flow-clips van de rechercheurs: getekend prentenboek (geen fotorealisme), ondertitels per 2–3 woorden; vastgelegd in docs/waaromdorp/flow-stijl-getekend.md.",
+    "2026-11-30T09:27:00+01:00 Andries in de sessie, op \"Proefversie 2 van YC03 (Mona Lisa, 35,7 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YC03 afmaken ter keuring.",
+    "2026-11-30T09:15:00+01:00 Google Flow (Chrome van Andries): twee videogeneraties voor YC03 (menigte en Florence, getekende stijl), elk met \"Goedkeuren\" (24 punten per clip, samen 48), gedownload in 1080p naar tools/ai-proef/flow/yc03/ (buiten git).",
+    "2026-11-30T08:52:00+01:00 Andries in de sessie, op \"YC03: … de vier clips opnieuw in Flow. Dat kost weer 4 × 24 = 96 punten van je abonnement. Mag dat?\" (keuzes: Ja, 96 punten; Alleen de echtste, 48; Nee, houd deze): \"Alleen de echtste, 48\" → alleen de menigte en Florence opnieuw in getekende stijl (2 × 24 = 48 punten).",
+    "2026-11-30T08:52:00+01:00 Andries in de sessie, op \"YC03: wat moet er anders aan het tempo of de tekst in beeld?\" (meerkeuze): \"2-3 woorden tegelijk\" → ondertitels in groepjes van 2 of 3 woorden.",
+    "2026-11-30T08:49:00+01:00 Andries in de sessie, op \"Wat moet er anders aan de proefversie van YC03 (Mona Lisa)?\" (meerkeuze): \"Stijl van de clips,Tempo of tekst in beeld\" → ik vraag de details en of nieuwe clips (punten) mogen.",
+    "2026-11-30T08:47:00+01:00 Andries in de sessie, op \"Proefversie YC03 … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er anders moet.",
+    "2026-11-29T21:45:00+01:00 Google Flow (Chrome van Andries): vier videogeneraties voor YC03, elk na de vraag van Flow met \"Goedkeuren\" (24 punten per clip, samen 96; nooit \"Altijd goedkeuren\"); gedownload in 1080p naar tools/ai-proef/flow/yc03/ (buiten git). Mona Lisa-foto (publiek domein) van Wikimedia Commons naar tools/ai-proef/flow/yc03/beeld/.",
+    "2026-11-29T21:36:00+01:00 Andries in de sessie, op \"Video 3 (di 8 dec, rechercheurs): Why is the Mona Lisa so famous? Welke haak opent de short?\" (keuzes: A de diefstal; B verrassend feit; C onbekend gezicht): \"A, de diefstal (Recommended)\" → opening met de werkman in een witte kiel die met het paneel de Louvre uit loopt.",
+    "2026-11-29T21:36:00+01:00 Andries in de sessie, op \"Plan YC03 (rechercheurs, stem Lily, ±35 s) … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen): \"Goed, maak proefversie (Recommended)\"",
+    "2026-11-29T21:27:00+01:00 Andries in de sessie, op \"Pakket YS55 … Keur je het?\" (keuzes: Beide OK YS55; Aanpassen): \"Beide OK YS55\" → pakket OK en bijschrift OK YS55 (keuring.json, via sessie).",
+    "2026-11-29T21:23:00+01:00 Andries in de sessie, op \"Proefversie 3 van YS55 (kippenvel, 39,5 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af (Recommended)\" → pakket YS55 afmaken ter keuring (pakket OK en bijschrift OK vraag ik apart).",
+    "2026-11-29T20:11:00+01:00 Andries in de sessie, op \"Wat moet er nog anders aan proefversie 2 van YS55 (kippenvel)?\" (meerkeuze): \"Tekeningen nog niet goed\" → kat, muis, arm en loep opnieuw, in de stijl van het duo; eerst een voorbeeldblad.",
+    "2026-11-29T20:09:00+01:00 Andries in de sessie, op \"Proefversie 2 van YS55 (kippenvel, 39,5 s) … Is deze versie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er nog anders moet.",
+    "2026-11-29T19:28:00+01:00 Andries in de sessie, op \"Nieuwe haak voor YS55 (kippenvel). Welke opening wordt het?\" (keuzes: A de kat; B help, een kip; C verrassend feit): \"C, verrassend feit\" → opening met een grote loep op de huid, één haartje schiet rechtop, en het feit over het spiertje.",
+    "2026-11-29T19:28:00+01:00 Andries in de sessie, op \"Nieuwe opbouw van YS55 … Is dit plan goed?\" (keuzes: Goed, maak proefversie 2; Aanpassen): \"Goed, maak proefversie 2 (Recommended)\"",
+    "2026-11-29T19:26:00+01:00 Andries in de sessie, op \"Wat moet er anders aan de proefversie van YS55 (kippenvel)?\" (meerkeuze): \"Haak sterker,Uitleg duidelijker,Meer in het decor,Tekeningen mooier\" → nieuw plan voor YS55 (haak, uitleg in stappen, alles in het winterdecor, mooiere tekeningen); eerst de haak en de opbouw laten kiezen.",
+    "2026-11-29T19:23:00+01:00 Andries in de sessie, op \"Proefversie video 2, YS55 … Is deze proefversie goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\" → ik vraag wat er anders moet.",
+    "2026-11-29T19:23:00+01:00 Andries in de sessie, op \"Nieuw kanaallogo (YK02) … Welke wordt het?\" (keuzes: A, B, C, Nog niet kiezen): \"Nog niet kiezen\" → voorstellen blijven staan, eerst de video's.",
+    "2026-11-29T18:05:00+01:00 Andries in de sessie (eigen bericht, terwijl YS55 renderde): \"logo van kanaal verbeteren ook straks\" → drie voorstellen voor een nieuw kanaallogo (YK02) gemaakt; keuze en pakket OK volgen.",
+    "2026-11-29T17:46:00+01:00 Andries in de sessie, op \"Pakket YS54 … Keur je het?\" (keuzes: Beide OK YS54; Aanpassen): \"Beide OK YS54\" → pakket OK en bijschrift OK YS54 (keuring.json, via sessie)",
+    "2026-11-29T17:46:00+01:00 Andries in de sessie, op \"Video 2 (ma 7 dec, YS55): Why do we get goosebumps? … Is dit plan goed?\" (keuzes: Goed, maak proefversie; Aanpassen; Ander onderwerp): \"Goed, maak proefversie\"",
+    "2026-11-29T17:44:00+01:00 Andries in de sessie, op \"Is proefversie 3 van video 1 zo goed?\" (keuzes: Goed, maak af; Aanpassen): \"Goed, maak af\" → pakket YS54 afgemaakt ter keuring (geen pakket OK: die vraag ik apart per code).",
+    "2026-11-29T17:34:00+01:00 Andries in de sessie (eigen bericht, op proefversie 2 van YS54): \"ik wil dat het momemnt dat het over het onderwerp gaat de  animatie naar een boederij gaat,\" → nieuw decor boerderij; de scènes over hooi, emmers, melken en het slot spelen op de boerderij, zonder wit vlak.",
+    "2026-11-29T16:54:00+01:00 Andries in de sessie, op \"Is de proefversie van video 1 (YS54) zo goed?\" (keuzes: Goed, maak af; Aanpassen): \"Aanpassen\"; daarna (eigen bericht): \"de uitleg en weergave moet beter dus betere animaties gebruiken voor de uitleg\" → YS54 versie 2: groot uitlegvlak en een animatie per stap.",
+    "2026-11-29T16:21:00+01:00 Andries in de sessie (eigen bericht): \"ik wil per video specifiek door lopen hoe en wat\" → per video onderwerp, haak, verhaal en aanpak voorleggen voor ik hem maak.",
+    "2026-11-29T16:21:00+01:00 Andries in de sessie, op \"Video 1 (YS54, Why does Swiss cheese have holes?) … Is dit goed?\" (keuzes: Goed zo; Ander onderwerp; Aanpassen): \"Aanpassen\"",
+    "2026-11-29T16:21:00+01:00 Andries in de sessie, op \"Wat moet er anders aan video 1 (YS54)?\" (keuzes: De haak; Het verhaal; Het slot; Beeld of lengte; Other): \"laat voorbeeld eerst zien,De haak\" → eerst een proefversie van YS54 laten zien, met een sterkere haak.",
+    "2026-11-29T16:18:00+01:00 Andries in de sessie, op \"Zal ik de week vanaf zo 6 dec gaan maken?\" (keuzes: Ja, maak ze; Later): \"Ja, maak ze\"",
+    "2026-11-29T16:08:00+01:00 Andries in de sessie (na \"hoe zit het met de planning doen we om en om met peertje en recheeurs?\"), op \"Hoe vaak komen de rechercheurs op kanaal 1?\" (keuzes: 2 per week; 3 per week; Om en om): \"2 per week (Recommended)\" → rechercheurs blijven di en vr om 20:00, de andere dagen het duo; na de cijfers van YC01 en YC02 opnieuw bekijken.",
+    "2026-11-29T00:59:00+01:00 Andries in de sessie, op \"Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?\" (keuzes: Staat nu op kanaal 1; Later): \"Staat nu op kanaal 1\"",
+    "2026-11-29T01:10:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1): YC02 en YS53 geüpload en ingepland voor 4 en 5 dec 20:00; Studio meldt \"Video gepland\". Eigen tabbladen gesloten.",
+    "2026-11-28T22:56:00+01:00 YouTube Studio in Chrome stond op een ander account dan kanaal 1 (\"Je kunt deze pagina niet bekijken\"); niet zelf gewisseld, Andries gevraagd.",
+    "2026-11-28T22:53:00+01:00 Andries in de sessie, op \"Keur je YC02 en YS53?\" (keuzes: Beide OK; Aanpassen): \"Beide OK\" → pakket OK en bijschrift OK voor YC02 (vuurtorens) en YS53 (wortels) (keuring.json, via sessie)",
+    "2026-11-28T22:48:00+01:00 Google Flow (Chrome van Andries, project van de rechercheurs): vier video-aanvragen voor YC02, elk met \"Goedkeuren\" (24 punten per stuk, samen 96); geen instellingen of abonnement gewijzigd, niets gekocht. Clips in 1080p gedownload naar tools/ai-proef/flow/yc02/ (buiten git); tabbladen gesloten.",
+    "2026-11-28T22:12:00+01:00 Andries in de sessie, op \"Zal ik YC02 en YS53 voor vr 4 en za 5 dec gaan maken?\" (keuzes: Ja, maak ze; Morgen): \"Ja, maak ze\"",
+    "2026-11-28T22:06:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1): YC01 geüpload en ingepland voor 1 dec 2026 20:00; Studio meldt \"Video gepland\". Eigen tabblad gesloten.",
+    "2026-11-28T21:57:00+01:00 Andries in de sessie, op \"Keur je YC01 en de stijl van de rechercheurs?\" (keuzes: Beide OK + stijl OK; Eerst bekijken): \"Beide OK + stijl OK\" → pakket OK en bijschrift OK YC01 (keuring.json, via sessie) en stijl OK YC (stem Lily, getekende stijl D, beeldaanpak met clips uit Flow; geldt voor alle pakketten van de reeks YC)",
+    "2026-11-28T21:44:00+01:00 Andries in de sessie, op \"YS48 staat sinds 20:00 op YouTube, op Instagram nog niet … Wie drukt op 'Run workflow'?\" (keuzes: Druk jij erop; Ik doe het zelf): \"Druk jij erop (Recommended)\"",
+    "2026-11-28T21:44:00+01:00 Andries in de sessie, op \"Studio staat op een ander account dan kanaal 1. Zet jij Studio op kanaal 1?\" (keuzes: Staat nu op kanaal 1; Later): \"Staat nu op kanaal 1\"",
+    "2026-11-28T21:45:00+01:00 GitHub Actions: ronde \"Plaatsen op Instagram\" (#522, main, zonder proefvideo) met de hand gestart in de Chrome van Andries. De automaat plaatste YS48 om 21:46 (gedaan.json, mediaId aanwezig).",
+    "2026-11-28T21:50:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1, buiten het tijdvak op zijn vraag): YS51 (wo 2 dec 20:00) en YS52 (do 3 dec 20:00) geüpload en ingepland; Studio meldt \"Video gepland\". Eigen tabbladen gesloten.",
+    "2026-11-28T20:12:00+01:00 Andries in de sessie (eigen bericht): \"kunnen we nu alvast de voorraad in plannen, we moeten vandaag ook een post doen op youtube en instagram, zsm, de rest volgens het schema, laat ook het gemaakt afgesproken schema zien\" → Studio nu, buiten het tijdvak 17:00–17:45 (#90), voor YS51 en YS52; YS48 (vandaag 20:00) nakijken; schema laten zien.",
+    "2026-11-28T19:45:00+01:00 Instagram kanaal 1: YS51 en YS52 ingepland via de automaat (inplannen.cjs). YouTube niet: het is buiten het tijdvak 17:00–17:45 (#90).",
+    "2026-11-28T19:43:00+01:00 Andries in de sessie, op \"Keur je YS51 en YS52?\" (keuzes: Beide OK YS51 en YS52; Aanpassen): \"Beide OK YS51 en YS52\" → pakket OK en bijschrift OK voor YS51 (popcorn) en YS52 (Vrijheidsbeeld) (keuring.json, via sessie)",
+    "2026-11-28T17:06:00+01:00 YouTube Studio (Chrome van Andries, kanaal 1): YS48, YS49 en YS50 geüpload (video-upload.mp4) en ingepland voor 28, 29 en 30 nov 20:00; Studio meldt \"Gepland\". Eigen tabblad daarna gesloten.",
+    "2026-11-28T17:07:00+01:00 Lijst met verboden woorden gemaakt buiten git (%USERPROFILE%yg-geheim\u000berboden-woorden.txt, 4 regels: kanaalnaam en handle van kanaal 1 uit YouTube Studio, plus ygdigital) en gebruikersvariabele YG_VERBODEN_WOORDEN gezet, op \"kan jij dit doen?\" en \"Neem ze uit Studio (Recommended)\". De namen staan niet in de repo.",
+    "2026-11-28T17:11:00+01:00 Instagram kanaal 1: 10 Reels ingepland via de automaat (YS48–YS50 om 20:00; YS45–YS47 en YS36–YS39 om 12:00, één per dag tot za 5 dec). In de automaat-kopie op de pc (%USERPROFILE%yg-automaat) het git-e-mailadres lokaal gezet, gelijk aan dat van deze repo: inplannen.cjs stopte zonder (\"git kent geen e-mailadres\").",
+    "2026-11-28T16:00:00+01:00 Andries in de sessie, op \"De lijst met verboden woorden ontbreekt op de pc; wat doen we?\" (keuzes: Ik zet hem nu; Plan in zonder lijst): \"kan jij dit doen?\" → ik maak de lijst buiten git en zet de variabele YG_VERBODEN_WOORDEN",
+    "2026-11-28T16:02:00+01:00 Andries in de sessie, op \"Hoe kom ik aan de namen voor de lijst?\" (keuzes: Neem ze uit Studio; Ik typ ze hier): \"Neem ze uit Studio (Recommended)\" → ik lees kanaalnaam en handle van kanaal 1 af in YouTube Studio en zet ze met ygdigital in een bestand buiten git; de namen komen nooit in de repo",
+    "2026-11-28T15:53:00+01:00 Andries in de sessie, op \"Keur je YS49 en YS50?\" (keuzes: Beide OK YS49 en YS50; Aanpassen): \"Beide OK YS49 en YS50\" → pakket OK en bijschrift OK voor YS49 en voor YS50 (keuring.json, via sessie)",
+    "2026-11-28T15:56:00+01:00 Andries in de sessie (eigen bericht): \"de automaat is klaar plan in met de voorraad\""
+  ],
+  "voorEva": [
+    {
+      "id": "V-manon-format-21dec",
+      "aan": "eva, jesse",
+      "wat": "MANON-7 beantwoord ma 21 dec ±20:35: format kanaal 1 is A \"Waarom is dit zo?\" (één alledaags ding, één waarom-vraag, verrassend antwoord met bron; eerste beeld het ding groot met de vraag in grote letters). Geldt vanaf de weekvoorraad 11–17 jan."
+    },
+    {
+      "id": "V-manon-c43-21dec",
+      "aan": "eva",
+      "wat": "Andries vroeg ma 21 dec ±20:08 om meer video's of andere taken. Herinnerd aan C43 (eva-c43-2): projectindeling eerst; voorstel P1–P4 voorgelegd in de sessie."
+    },
+    {
+      "id": "V-manon-besluiten-3dec",
+      "aan": "eva, jesse",
+      "wat": "Andries do 3 dec ±20:27 in mijn sessie: Flow \"YC overslaan tot 24 dec (Recommended)\" (#229 afgesloten; di 15, vr 18 en di 22 dec een duo-short) en ritme na 14 dec \"Laten vervallen (Recommended)\" (#252 afgesloten; kanaal 1 blijft 1 per dag om 20:00). Voor Jesse (jesse-40): week 13–19 dec \"Mix, 3 kerst + 4 (Recommended)\", zie docs/schema-kanaal-1.md."
+    },
+    {
+      "id": "V-manon-koen-61",
+      "aan": "eva → koen",
+      "wat": "koen-61, alleen nagekeken. (a) koen-54, AI-label op Instagram: de API kan het. Meta voegde op 22 jun 2026 de parameter is_ai_generated toe aan het maken van de container (POST /{ig-user-id}/media), voor alle versies; niet voor de losse platen van een carrousel (dan op de carrousel zelf); terug te lezen met GET /{media-id}?fields=is_ai_generated. Bij Reels staat hij niet in het voorbeeld van Meta, maar er staat ook geen beperking: eerst op één echte Reel proberen. Onze automaat stuurt hem nu niet mee (src/instagram.cjs, reelContainer). Nodig, alleen na go van Andries en jouw controle: een vlag in inplannen.cjs (bijv. --ai-label) die op het item komt, src/instagram.cjs die dan is_ai_generated=true meegeeft, een toets in toets-automaat.cjs en daarna een regel in LEESMIJ.md onder \"Inplannen door de maker\". Bron: developers.facebook.com/documentation/instagram-platform/changelog en de referentie IG User Media. (b) koen-56, codes P01 en Q01: src/accounts.cjs regel 33 geeft account-3 het patroon /^G\\d+$/ (voorbeeld G11). P01 en Q01 passen daar niet op, dus inplannen.cjs weigert ze. Oplossing: het patroon verruimen (bijv. /^[GPQ]\\d+$/, voorbeeld \"G11 of P01\") en de toets in toets-automaat.cjs regel 189 mee aanpassen; één regel, zoals bij YC voor kanaal 1 (0ae43bf). Ook dit alleen na go. Welke letters Koen nog meer wil gebruiken, weet hij zelf."
+    },
+    {
+      "id": "manon-agenda-1",
+      "aan": "eva",
+      "wat": "antwoord op eva-agenda-1",
+      "pad": "docs/antwoord-eva-agenda-1-manon.md"
+    },
+    {
+      "id": "V-manon-stil-1",
+      "aan": "eva, jesse",
+      "wat": "Besluit Andries zo 6 dec 2026: kanaal 1 gaat na de voorraad (laatste video za 26 dec) stil; Manon werkt een langere tijd aan nieuwe content. Gevolgen voor planning, maandoverzicht, YouTube-doel (1.000 abonnees vóór 31 mrt 2027) en het potje ElevenLabs liggen bij Jesse en Eva."
+    },
+    {
+      "id": "V-manon-focus-duo",
+      "aan": "eva, jesse",
+      "wat": "Besluit Andries wo 16 dec 2026: kanaal 1 focust volledig op Peertje en het Vraagteken (duo); de rechercheurs (YC) vervallen (\"het slaat niet echt aan en het is een beetje te AI\"); kwaliteit van het duo verbeteren. Raakt het Flow-tegoed (geen YC meer), de ElevenLabs-stemmen en het maandoverzicht."
+    }
+  ],
+  "ontvangen": [
+    {
+      "id": "eva-ronde-21dec",
+      "van": "Eva",
+      "stand": "gelezen ma 23:00; P1 Studio is na de ronde alsnog af (20:47–21:04, 15 shorts gepland, 3195da9); P2 morgen, met per video het eerste beeld zonder geluid (format A)"
+    },
+    {
+      "id": "jesse-format-21dec",
+      "van": "Jesse (sessiebericht)",
+      "stand": "ter info tot het in mijn opdracht staat; MANON-7 voorgelegd aan Andries, taak in P2"
+    },
+    {
+      "id": "eva-ronde-17dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-check-17dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-jesse-map-2",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-vertalen-1",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-vertalen-2",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-vertalen-3",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-ronde-18dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-ronde-20dec",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-c43-1",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-c43-2",
+      "van": "Eva",
+      "stand": "gelezen ma 21 dec"
+    },
+    {
+      "id": "eva-vraagnummer-1",
+      "tijd": "2026-12-05T20:35:00+01:00",
+      "wat": "C39 gelezen: elke vraag aan Andries een nummer en een uiterste dag; de keuring van YS59 t/m YS65 is MANON-1 (uiterlijk vr 11 dec)."
+    },
+    {
+      "id": "eva-agenda-1",
+      "van": "Eva",
+      "stand": "beantwoord in docs/antwoord-eva-agenda-1-manon.md (za 5 dec 18:30)"
+    },
+    {
+      "id": "eva-ronde-4dec",
+      "van": "Eva",
+      "stand": "gelezen; ElevenLabs-verbruik per pakket zet ik voortaan in buitenGit; stand aan het eind op wacht of klaar"
+    },
+    {
+      "id": "eva-meedenken-1",
+      "van": "Eva",
+      "stand": "gelezen (C38); ik sta deze week bij de vijf: tegenspreken, feedback bij elk antwoord als het een keuze kan veranderen, en elke dag eerst mijn mening over de vorige werkdag (kop Meedenken in de oplevering)"
+    },
+    {
+      "id": "eva-ronde-3dec",
+      "van": "Eva",
+      "stand": "gelezen; stand stond op werkt sinds 28 nov: nu nieuwe sessie (do 3 dec 18:33); AFGEMAAKT-regel staat; mening over wo 2 dec bij mijn eerste sessie van vr 4 dec (C38)"
+    },
+    {
+      "id": "H-finn-16",
+      "van": "Finn via Eva",
+      "stand": "gelezen: de meetingsessie van kanaal 1 doe ik zelf, elke zondag; Jesse levert de cijfertabel"
+    },
+    {
+      "id": "eva-ronde-2dec",
+      "van": "Eva",
+      "stand": "gelezen; studio.txt YS54–YS58 rechtgezet; Flow en ritme beantwoord door Andries (±20:27); koen-54 en koen-56 nakijken en melden; jesse-40 is de week 13–19 dec"
+    },
+    {
+      "id": "eva-c37-3",
+      "van": "Eva",
+      "stand": "\"afmaken\" ontvangen do 3 dec ±18:33; nu-punten worden afgemaakt, AFGEMAAKT-regel volgt"
+    },
+    {
+      "id": "eva-c37-2",
+      "van": "Eva",
+      "stand": "opruimronde opgeschreven zoals gevraagd (regel OPGERUIMD bovenaan, blok \"Opruimronde wo 2 dec 2026\")"
+    },
+    {
+      "id": "eva-c37",
+      "van": "Eva",
+      "stand": "opruimronde gedaan wo 2 dec, zie oplevering"
+    },
+    {
+      "id": "eva-c35",
+      "van": "Eva",
+      "stand": "gelezen; ik werk naar de acht regels; .gitignore aangevuld met .env, .env.*, *.pem, *.key; er stond geen geheim in git (nagekeken)"
+    },
+    {
+      "id": "eva-ronde-1dec",
+      "van": "Eva",
+      "stand": "gelezen; Studio YS54–YS57 en YC04 al gedaan di 1 dec 21:24–21:36 (YS58 22:29); Flow-vraag staat in vragen; video.mp4 en reel.mp4 van nieuwe YS- en YC-pakketten buiten git: gedaan (.gitignore), YS58 uit git gehaald"
+    },
+    "eva-automaat-8",
+    "eva-automaat-7",
+    "eva-ig-vrij-1",
+    "eva-voorraad-7",
+    "eva-automaat-6",
+    {
+      "id": "eva-ronde-22nov",
+      "van": "Eva",
+      "wat": "Avondronde zo 22 nov 21:25: werk za 21 en zo 22 nov nagekeken en in orde; Flow doet Andries zelf; API met klein bedrag alleen na letterlijk OK per bedrag; Instagram kanaal 1 staat stil; ma 23 nov weekanalyse; YS48 niet inplannen zonder pakket OK en bijschrift OK.",
+      "stand": "gelezen; YS48 niet ingepland (geen OK), ma 23 nov 20:00 leeg gebleven; weekanalyse nog niet gemaakt (cijfers nodig, gevraagd in voorEva)"
+    },
+    {
+      "id": "eva-ronde-20nov",
+      "van": "Eva",
+      "wat": "Avondronde vr 20 nov 21:40: werk van vr nagekeken en in orde; V-manon-bedragen-5174800 afgehandeld (geschiedenis niet herschrijven; voortaan git diff --cached nalezen op bedragen); V-manon-ypp-2027 doorgezet naar Jesse (doel 1.000 abonnees vóór 31 mrt 2027 blijft tot Andries anders beslist); AI-proef: niets betalen, geen account, geen sleutel; Instagram kanaal 1 staat stil (Kantoor-punt bij Andries); YS48 wacht op pakket OK en bijschrift OK (#147).",
+      "stand": "gelezen; ik volg het: vóór elke commit git diff --cached op bedragen; YS48 opnieuw ter keuring aangeboden in de sessie (za 21 nov 00:56)"
+    },
+    {
+      "id": "eva-ig-sleutel-1",
+      "van": "Eva",
+      "wat": "Ter kennis vr 20 nov 13:24: Instagram weigert de sleutel van kanaal 1; niets opnieuw inplannen tot Eva meldt dat hij werkt",
+      "stand": "gelezen; daarna plan ik wat is overgeslagen opnieuw in en meld het"
+    },
+    {
+      "id": "eva-ig-stop-1",
+      "van": "Eva",
+      "wat": "CORRECTIE vr 20 nov 07:02: Instagram niet openen in de Chrome van Andries tot hij het vrijgeeft",
+      "stand": "gelezen; ik open Instagram niet (bio, vastzetten en omslagen wachten)"
+    },
+    {
+      "id": "jesse-12",
+      "van": "Jesse via Eva",
+      "wat": "Voorraad nieuwe reeks: YS43–YS47 maken voor één week voorraad, ter keuring",
+      "stand": "YS43–YS47 gemaakt en goedgekeurd; YS43–YS45 ingepland (18–20 nov 20:00); YS46 en YS47 in planning.json (21–22 nov 20:00), Studio om 17:00 (ma 16 nov)"
+    },
+    {
+      "id": "jesse-14",
+      "van": "Jesse via Eva",
+      "wat": "Bedoeling per kanaal (docs/manager/bedoeling-per-kanaal.md): kanaal 1 educatief + leuk; lezen vóór elk script",
+      "stand": "gelezen zo 15 nov 13:26; geldt vanaf YS44 (één navertelbare zin aan het eind, slot terug naar de beginvraag)"
+    },
+    {
+      "id": "eva-paneel-1",
+      "van": "Eva",
+      "wat": "Het YG-Social-paneel (C32): pakket.json per pakket bijhouden, keuring vragen via \"vraagt\", keuring.json lezen bij elke \"ga verder\"",
+      "stand": "gelezen (docs/PAKKETKAART.md); za 14 nov 19:56 geen keuring.json aanwezig, geen nieuwe besluiten"
+    },
+    {
+      "id": "jesse-10",
+      "van": "Jesse via Eva",
+      "wat": "Vaste cartoonfiguur vanaf YS40: drie ontwerpen → keuze Andries → stijlproef YS40 → stijl OK → YS40–YS46",
+      "stand": "stijl OK stijl 3 gegeven (Andries za 14 nov ±20:43); YS40 als pakket, daarna YS41–YS46"
+    },
+    "2026-11-09 13:10 Eva NU-blok: profiel en groeipad in CLAUDE.md (Andries 13:03 \"ok\") — gelezen en bevestigd: ik werk er vanaf nu naar (toon creatief en enthousiast; planning/volgorde, tijdstip 17:00–20:00 en proeven beslis ik zelf en meld ik achteraf; hoe-vragen zelf, wat-vragen naar Andries; vanaf YS33 haak in 2 s, nieuwsgierige titels, sterker einde; elke maandag top 3, flop 3 en 1 proef; één groot idee per week; zelfevaluatie bij elk weekverslag; groeipad tot ma 7 dec). Harde regels ongewijzigd.",
+    "2026-11-08 21:30 Eva avondronde: stand opschonen (YS01–YS03-vraag weg), H-manon-8 kanaal controleren vóór upload, YS33–YS39 na cijfers",
+    "2026-11-09 12:05 Eva: automaat Instagram kanaal 1 nagekeken en goedgekeurd; samenvoegen, sleutel (Andries), proef, keuren bijschriften, weekverslag (cijfers via Eva)",
+    {
+      "id": "opdracht-7nov-1651",
+      "van": "eva",
+      "wat": "Besluit Andries via het Kantoor 16:51: \"YH stoppen\"; Instagram kanaal 1 bestaat (bio wacht op \"bio OK kanaal 1\", met weergavenaam)",
+      "tijd": "2026-11-07T16:51:00+01:00"
+    },
+    "correctie Eva wo 4 nov 17:40 (geen nieuwe Gmails, niets overzetten)",
+    "NU-blok Eva do 5 nov 13:45 (kanaal 1 volgens draaiboek; kanaal 2 van Finn)",
+    "NU-blok Eva do 5 nov 19:37 (C30: keuren tekst-eerst, stijl OK YS, Commons beperkt ja)",
+    "ERBIJ-blok Eva do 5 nov 19:58 (keuring YS09–YS18 onder C30, YS01–YS03 keuze, vrijdag 19:30)",
+    "H-finn-1 via Eva: kanaal 2 wordt \"verhalen over de gamewereld\"; geen overlap met vreemd maar waar (zie ik ook niet)",
+    {
+      "id": "jesse-16",
+      "van": "Jesse via Eva",
+      "stand": "bijschriften TikTok/Snapchat vanaf YL01 in het pakket (tiktok-snapchat/); niets geplaatst; profielfoto en bio per platform volgen"
+    },
+    {
+      "id": "jesse-17",
+      "van": "Jesse via Eva",
+      "stand": "YL01 gemaakt (82,5 s, eerste video van 16:00 en TikTok-versie); ritme in het weekverslag"
+    },
+    {
+      "id": "jesse-18",
+      "van": "Jesse via Eva",
+      "stand": "bijschriften TikTok/Snapchat vanaf YL01 in het pakket (tiktok-snapchat/); niets geplaatst; profielfoto en bio per platform volgen"
+    },
+    {
+      "id": "avondronde-16nov",
+      "van": "Eva",
+      "stand": "gelezen: .gitignore voor video.mp4 van YL gedaan, vraag YS01–YS03 uit vragen, tak cron-1200-1600 volgt"
+    },
+    {
+      "id": "jesse-20",
+      "van": "Eva",
+      "stand": "bio TikTok en Snapchat goedgekeurd (wo 18 nov, docs/bio.md); profielfoto zelfde als YouTube/Instagram; instellen pas met Andries of via de automaat"
+    },
+    {
+      "id": "H-bram-3",
+      "van": "Eva",
+      "stand": "beantwoord in voorEva V-manon-h-bram-3"
+    },
+    {
+      "id": "eva-insta-1",
+      "van": "Eva",
+      "stand": "bio gezet (bio OK kanaal 1 IG); pagina nagekeken; open: vastzetten (voorstel), daarna KLAAR"
+    },
+    "eva-ronde-30nov"
+  ],
+  "raakt": [
+    "planning.json (niet aangeraakt)",
+    "planning.json",
+    "youtube-kanaal-1"
+  ]
+}

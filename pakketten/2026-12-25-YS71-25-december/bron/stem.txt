@@ -1,0 +1,13 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is Christmas on December 25?
+2. [antwoord, Liam] Nobody knows for sure! The Bible doesn't give a date.
+3. [vraag, Laura] Not even a hint?
+4. [antwoord, Liam] Not even the time of year!
+5. [antwoord, Liam] The oldest record of December 25 is a Roman calendar from around the year 336.
+6. [vraag, Laura] So why that day?
+7. [antwoord, Liam] One theory: in 274, a Roman emperor started a sun festival on December 25.
+8. [antwoord, Liam] Another theory: people believed Jesus was conceived and died on the same day, March 25. Add nine months, and you get December 25!
+9. [vraag, Laura] What about the Roman party, Saturnalia?
+10. [antwoord, Liam] That ended on December 23!
+11. [antwoord, Liam] So nobody knows for sure, but the date is almost 1,700 years old!

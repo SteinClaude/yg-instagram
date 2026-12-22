@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why do we put lights on Christmas trees?
+2. [antwoord, Liam] Because candles on trees were too dangerous!
+3. [vraag, Laura] Candles? On a tree?
+4. [antwoord, Liam] Yes! People put real candles on the branches. That led to many home fires.
+5. [antwoord, Liam] Then in 1882, Edison's friend and partner Edward Johnson tried electric bulbs.
+6. [antwoord, Liam] He hand-wired eighty red, white and blue bulbs!
+7. [vraag, Laura] Eighty bulbs? In 1882?
+8. [antwoord, Liam] And he put the tree on a box that made it spin!
+9. [vraag, Laura] So everyone got electric lights?
+10. [antwoord, Liam] Not yet! In 1903, ready-made sets went on sale, but they were expensive.
+11. [antwoord, Liam] It took almost forty years for electric lights to become a tradition.
+12. [antwoord, Liam] So we have tree lights because candles were too dangerous!

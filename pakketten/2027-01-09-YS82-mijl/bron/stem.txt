@@ -1,0 +1,12 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [antwoord, Liam] A mile was once just a thousand Roman double steps!
+2. [vraag, Laura] Then why is a mile 5,280 feet? That is such a weird number!
+3. [antwoord, Liam] It starts with the Romans. Their mile was a thousand paces.
+4. [antwoord, Liam] One pace was a double step: five Roman feet. A thousand of those makes five thousand feet.
+5. [antwoord, Liam] The Romans brought their mile to England.
+6. [vraag, Laura] So where do the extra feet come from?
+7. [antwoord, Liam] From farming! The English measured fields in furlongs: a furrow long. As far as an ox could plough without a rest.
+8. [antwoord, Liam] In the 1590s, a law under Queen Elizabeth set the mile at 5,280 feet. Exactly eight furlongs!
+9. [vraag, Laura] So the mile met the farm!
+10. [antwoord, Liam] Yes! Roman steps, English fields, and one odd number: 5,280.

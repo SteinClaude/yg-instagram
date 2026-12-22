@@ -1,0 +1,23 @@
+{
+  "code": "YS63",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "stijl OK, Beide OK YS63",
+      "tijd": "2026-12-19T19:47:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-19T18:50:00+01:00"
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "stijl OK, Beide OK YS63",
+      "tijd": "2026-12-19T19:47:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-19T18:50:00+01:00"
+    }
+  ]
+}

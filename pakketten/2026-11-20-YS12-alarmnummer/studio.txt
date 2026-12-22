@@ -1,0 +1,49 @@
+STUDIO.TXT — YS12 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: pakket OK YS12 (Andries in de sessie van Manon, di 3 nov 2026: "OK voor alle zeven", op de vraag "Geef je pakket OK voor YS08 t/m YS14?") — geldt voor script, bronnen en titel (C30, Andries do 5 nov 2026 19:33). Versie met stem: stijl OK YS (Andries in de sessie van Manon, do 5 nov 2026 ±21:27: "Ja, alle vijf OK" (op de vraag "Geef je "stijl OK YS" en "pakket OK" voor YS15, YS16, YS17 en YS18?"; versies met stem, de020e7)). Klaar om in te plannen; Manon plant in via YouTube Studio, in het venster van kanaal 1, na het "ja, plan … in" van Andries in haar sessie.
+VERSCHOVEN door Manon in YouTube Studio, vr 6 nov 2026 17:46–17:55: nieuwe datum dinsdag 17 november 2026 18:00; Studio: "Wijzigingen opgeslagen", lijst toont "Gepland 17 nov 2026".
+OPNIEUW VERSCHOVEN door Manon, vr 6 nov 2026 18:58: woensdag 18 november 2026 18:00; Studio: "Wijzigingen opgeslagen", lijst toont "Gepland 18 nov 2026".
+INGEPLAND door Manon in YouTube Studio, venster van kanaal 1 (Chrome van Andries), vr 6 nov 2026 17:23, na "Ja, plan YS04 t/m YS18 in" (Andries, vr 6 nov ±16:50). Studio meldt: "Video gepland. Je video wordt als openbaar ingesteld op 20 november 2026 om 18:00". Geüpload: video-upload.mp4; AI-label ja; niet voor kinderen; taal Engels; categorie Educatief.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 41,2 s, Engelse stem (Kokoro-82M, open source, stem "fenrir", lokaal gemaakt) plus eigen geluidseffecten; geen muziek; luidheid -14 LUFS. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, AAC 96k; gereedschap/short/upload.cjs) voor het uploadgereedschap van Claude in Chrome (max 10 MB); in Studio mag ook video.mp4
+
+== Details ==
+Titel (55/100 tekens):
+Why is the emergency number 999? It started with a fire
+
+Beschrijving:
+The world's first emergency number came from London in 1937, after a fire two years earlier.
+
+What the source says:
+- In November 1935, a fire on Wimpole Street in London killed five women.
+- A review of that fire led to the Belgrave Committee, set up to study how telephone operators could identify emergency calls.
+- It recommended a single number to alert the emergency services, one that must be easy to remember. The answer: 999.
+- The first ever 999 call was made in London on 30 June 1937, the first service of its kind in the world.
+- In the first week, 1,336 calls were made.
+
+Source:
+Greater London Authority, City Hall blog, "999 celebrates its 77th birthday": https://www.london.gov.uk/city-hall-blog/999-celebrates-its-77th-birthday
+
+#Shorts #history #london #999
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene, na de klap).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stem is een realistische AI-stem (Kokoro). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+999, emergency number, why is it 999, first emergency number, London 1937, Wimpole Street fire, Belgrave Committee, history of everyday things, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education).
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: woensdag 18 november 2026, 18:00 (Amsterdam) — volgorde YS01–YS18 vanaf za 7 nov (Andries in de sessie van Manon, vr 6 nov 2026 ±18:45: "Ja, YS01 morgen" (op de vraag "Zet ik YS01 met stem morgen als eerste (7 nov) en schuif ik de rest één dag op?"); eerder: start vr 6 nov, Andries ±17:43)

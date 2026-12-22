@@ -1,0 +1,11 @@
+Why do we have leap years?
+
+2000 was a leap year. But 1900 wasn't! A year of seasons lasts about 365.2422 days, and no calendar of whole days can match that.
+
+Julius Caesar's calendar solved most of it: three years of 365 days, then one of 366. But that is a bit too much, about three quarters of a day per century. So in 1582 the Gregorian calendar added a rule: century years are only leap years if they divide by 400. Ten days were dropped to catch up.
+
+So mark your calendar: 2100 won't be a leap year!
+
+Sources: Royal Museums Greenwich; US Naval Observatory.
+
+#leapyear #calendar #science #todayilearned

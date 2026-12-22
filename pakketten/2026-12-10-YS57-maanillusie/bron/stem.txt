@@ -1,0 +1,12 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why is the moon so huge tonight?
+2. [antwoord, Liam] It isn't. Your brain is tricking you!
+3. [vraag, Laura] But it looks way bigger!
+4. [antwoord, Liam] Photos prove it: low or high, the moon is the same width.
+5. [antwoord, Liam] And the air doesn't magnify it. It even squashes it a little.
+6. [vraag, Laura] Then what's going on?
+7. [antwoord, Liam] Scientists think your brain sees the sky as a flat bowl, so the horizon seems farther away.
+8. [antwoord, Liam] Same width, but farther away? Your brain decides it must be bigger. Like these two moons!
+9. [antwoord, Liam] Try it: at arm's length, your fingertip covers the moon, low or high!
+10. [antwoord, Liam] Same moon. Your brain just zooms in!

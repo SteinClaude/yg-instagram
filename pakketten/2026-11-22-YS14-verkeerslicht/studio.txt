@@ -1,0 +1,48 @@
+STUDIO.TXT — YS14 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: pakket OK YS14 (Andries in de sessie van Manon, di 3 nov 2026: "OK voor alle zeven", op de vraag "Geef je pakket OK voor YS08 t/m YS14?") — geldt voor script, bronnen en titel (C30, Andries do 5 nov 2026 19:33). Versie met stem: stijl OK YS (Andries in de sessie van Manon, do 5 nov 2026 ±21:27: "Ja, alle vijf OK" (op de vraag "Geef je "stijl OK YS" en "pakket OK" voor YS15, YS16, YS17 en YS18?"; versies met stem, de020e7)). Klaar om in te plannen; Manon plant in via YouTube Studio, in het venster van kanaal 1, na het "ja, plan … in" van Andries in haar sessie.
+INGEPLAND door Manon in YouTube Studio, venster van kanaal 1 (Chrome van Andries), za 7 nov 2026 11:46, na "Ja, plan YS04 t/m YS18 in" (Andries, vr 6 nov ±16:50); eerder geblokkeerd door de Studio-daglimiet. Studio meldt: "Video gepland — Je video wordt als openbaar ingesteld op 20 november 2026 om 18:00". Geüpload: video-upload.mp4; AI-label ja; niet voor kinderen; taal Engels; categorie Educatief.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 43,5 s, Engelse stem (Kokoro-82M, open source, stem "fenrir", lokaal gemaakt) plus eigen geluidseffecten; geen muziek; luidheid -14 LUFS. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, AAC 96k; gereedschap/short/upload.cjs) voor het uploadgereedschap van Claude in Chrome (max 10 MB); in Studio mag ook video.mp4
+
+== Details ==
+Titel (40/100 tekens):
+The world's first traffic light exploded
+
+Beschrijving:
+In December 1868 London got the first traffic light, outside the Houses of Parliament. The idea came from railway signals.
+
+What the sources say:
+- December 1868: the world's first traffic lights were installed in Westminster, London, outside the Houses of Parliament.
+- They were designed by J P Knight, a railway signalling engineer, who took the idea from the railway signalling system onto roads.
+- By day, semaphore arms directed the traffic; at night, red and green gas lamps. All of it was operated by a police constable.
+- A leak in the gas line made one of the lights explode, seriously burning the policeman on duty, and the trial was scrapped.
+- Traffic lights disappeared from the UK for more than 40 years; electric signals became common in London around 1929.
+
+Sources:
+PA Media, "Ready, steady, go: 150 years since world's first traffic light in London" (December 2018, via Yahoo News UK): https://uk.news.yahoo.com/ready-steady-150-years-since-091344126.html
+History Hit, "Where Were the World's First Traffic Lights?": https://www.historyhit.com/1868-first-traffic-light/
+
+#Shorts #history #london #traffic
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene, na de klap).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stem is een realistische AI-stem (Kokoro). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+traffic lights, first traffic light, why are traffic lights red and green, 1868, Westminster, John Peake Knight, railway signals, gas lamp explosion, history of everyday things, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education).
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: vrijdag 20 november 2026, 18:00 (Amsterdam) — volgorde YS01–YS18 vanaf za 7 nov (Andries in de sessie van Manon, vr 6 nov 2026 ±18:45: "Ja, YS01 morgen" (op de vraag "Zet ik YS01 met stem morgen als eerste (7 nov) en schuif ik de rest één dag op?"); eerder: start vr 6 nov, Andries ±17:43)

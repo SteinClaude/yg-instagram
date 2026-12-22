@@ -1,0 +1,49 @@
+STUDIO.TXT — YS06 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: pakket OK YS06 — versie met stem (Andries in de sessie van Manon, do 5 nov 2026 ±17:40: "pakket OK YS06" (nieuwe versie met stem, f269786; op de vraag "Is YS06 met stem goed zo?")). Daarna (do 5 nov) alleen de uitspraak van jaartallen en datums hersteld ("nineteen seventy-one" in plaats van "nineteen hundred seventy-one"); beeld en tekst ongewijzigd. De OK blijft gelden voor deze versie (Andries in de sessie van Manon, do 5 nov 2026 ±19:32: "Ja, en OK YS08" (op de vraag "Blijft je OK voor YS04–YS07 gelden, en is YS08 goed?"; YS04–YS07 na alleen de uitspraakfix, 5f76637; YS08 nieuwe versie met stem, 5f76637)). Klaar om in te plannen; Manon plant in via YouTube Studio, in het venster van kanaal 1, na het "ja" van Andries in haar sessie. Stijl OK YS (Andries in de sessie van Manon, do 5 nov 2026 ±21:27: "Ja, alle vijf OK" (op de vraag "Geef je "stijl OK YS" en "pakket OK" voor YS15, YS16, YS17 en YS18?"; versies met stem, de020e7)).
+VERSCHOVEN door Manon in YouTube Studio, vr 6 nov 2026 17:46–17:55: nieuwe datum woensdag 11 november 2026 18:00; Studio: "Wijzigingen opgeslagen", lijst toont "Gepland 11 nov 2026".
+OPNIEUW VERSCHOVEN door Manon, vr 6 nov 2026 18:58: donderdag 12 november 2026 18:00; Studio: "Wijzigingen opgeslagen", lijst toont "Gepland 12 nov 2026".
+INGEPLAND door Manon in YouTube Studio, venster van kanaal 1 (Chrome van Andries), vr 6 nov 2026 17:09, na "Ja, plan YS04 t/m YS18 in" (Andries, vr 6 nov ±16:50). Studio meldt: "Video gepland. Je video wordt als openbaar ingesteld op 14 november 2026 om 18:00". Geüpload: video-upload.mp4; AI-label ja; niet voor kinderen; taal Engels; categorie Educatief.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 43,1 s, Engelse stem (Kokoro-82M, open source, stem "fenrir", lokaal gemaakt) plus eigen geluidseffecten; geen muziek; luidheid -14 LUFS. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (9,0 MB; H.264 twee passen, AAC 96k; gereedschap/short/upload.cjs) voor het uploadgereedschap van Claude in Chrome (max 10 MB); in Studio mag ook video.mp4
+
+== Details ==
+Titel (51/100 tekens):
+Why your PIN has 4 digits (it was supposed to be 6)
+
+Beschrijving:
+The inventor of the cash machine planned a six-digit PIN. Then his wife told him six was too many.
+
+What the source says:
+- 27 June 1967: the first cash machine was installed at a Barclays branch in a north London suburb.
+- Inventor John Shepherd-Barron got the idea from a chocolate bar dispenser, "replacing chocolate with cash".
+- There were no plastic bank cards yet: the machine used special cheques coded with a mildly radioactive material.
+- He first planned six-digit PINs, but cut them to four after his wife said six was too many. In his words: "she could only remember four figures, so because of her, four figures became the world standard."
+- By 2010 there were at least 1.7 million cash machines worldwide.
+
+Source:
+Al Jazeera English, "Cash machine inventor dies at 84" (May 20, 2010): https://www.aljazeera.com/news/europe/2010/05/2010520132141953856.html
+
+#Shorts #history #money #inventions
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene, na de klap).
+Afspeellijsten: geen (eerste week).
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stem is een realistische AI-stem (Kokoro). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+PIN code, why is a PIN 4 digits, ATM history, cash machine, John Shepherd-Barron, first ATM, Barclays 1967, history of everyday things, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education).
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: donderdag 12 november 2026, 18:00 (Amsterdam) — volgorde YS01–YS18 vanaf za 7 nov (Andries in de sessie van Manon, vr 6 nov 2026 ±18:45: "Ja, YS01 morgen" (op de vraag "Zet ik YS01 met stem morgen als eerste (7 nov) en schuif ik de rest één dag op?"); eerder: start vr 6 nov, Andries ±17:43)

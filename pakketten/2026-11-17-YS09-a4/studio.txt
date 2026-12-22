@@ -1,0 +1,51 @@
+STUDIO.TXT — YS09 (YouTube Studio, uploadscherm van boven naar beneden)
+Status: pakket OK YS09 (Andries in de sessie van Manon, di 3 nov 2026: "OK voor alle zeven", op de vraag "Geef je pakket OK voor YS08 t/m YS14?") — geldt voor script, bronnen en titel (C30, Andries do 5 nov 2026 19:33). Versie met stem: stijl OK YS (Andries in de sessie van Manon, do 5 nov 2026 ±21:27: "Ja, alle vijf OK" (op de vraag "Geef je "stijl OK YS" en "pakket OK" voor YS15, YS16, YS17 en YS18?"; versies met stem, de020e7)). Klaar om in te plannen; Manon plant in via YouTube Studio, in het venster van kanaal 1, na het "ja, plan … in" van Andries in haar sessie.
+VERSCHOVEN door Manon in YouTube Studio, vr 6 nov 2026 17:46–17:55: nieuwe datum zaterdag 14 november 2026 18:00; Studio: "Wijzigingen opgeslagen", lijst toont "Gepland 14 nov 2026".
+OPNIEUW VERSCHOVEN door Manon, vr 6 nov 2026 18:58: zondag 15 november 2026 18:00; Studio: "Wijzigingen opgeslagen", lijst toont "Gepland 15 nov 2026".
+INGEPLAND door Manon in YouTube Studio, venster van kanaal 1 (Chrome van Andries), vr 6 nov 2026 17:16, na "Ja, plan YS04 t/m YS18 in" (Andries, vr 6 nov ±16:50). Studio meldt: "Video gepland. Je video wordt als openbaar ingesteld op 17 november 2026 om 18:00". Geüpload: video-upload.mp4; AI-label ja; niet voor kinderen; taal Engels; categorie Educatief.
+
+== Bestand ==
+video.mp4   1080x1920 (9:16), 30 fps, H.264, 54,8 s, Engelse stem (Kokoro-82M, open source, stem "fenrir", lokaal gemaakt) plus eigen geluidseffecten; geen muziek; luidheid -14 LUFS. Ingesproken tekst: bron/stem.txt
+video-upload.mp4   zelfde video, opnieuw gecodeerd onder 10 MB (8,9 MB; H.264 twee passen, AAC 96k; gereedschap/short/upload.cjs) voor het uploadgereedschap van Claude in Chrome (max 10 MB); in Studio mag ook video.mp4
+
+== Details ==
+Titel (50/100 tekens):
+Fold A4 in half and it keeps its shape. Here's why
+
+Beschrijving:
+A4 looks like a random size: 210 by 297 mm. It is not. Its sides follow the square root of two, so every half has the same shape.
+
+What the source says:
+- In the ISO paper sizes, height divided by width is always the square root of two (1.4142 : 1).
+- Cut such a page in half and the result has the same width/height ratio again.
+- A0 has an area of exactly one square metre; A4 is 210 × 297 mm.
+- One of the oldest written records of the √2 ratio for paper is a letter by Georg Christoph Lichtenberg to Johann Beckmann, dated 25 October 1786.
+- A French law on paper taxation of 3 November 1798 already defined formats that correspond exactly to the modern ISO sizes.
+- Germany adopted the sizes as standard DIN 476 in 1922, reinvented by Dr. Walter Porstmann.
+- In 1975 it became an international standard (ISO 216) and the official United Nations document format. Today it is used almost everywhere, except North America.
+
+Source:
+Markus Kuhn, "International standard paper sizes" (University of Cambridge): https://www.cl.cam.ac.uk/~mgk25/iso-paper.html
+
+#Shorts #history #paper #design
+
+Miniatuur: geen eigen bestand; kies in Studio een beeld uit de video (voorstel: de eerste scene, na de klap).
+Afspeellijsten: geen.
+Publiek / Gemaakt voor kinderen: Nee, deze video is niet gemaakt voor kinderen.
+Leeftijdsbeperking: Nee.
+
+== Meer weergeven ==
+Betaalde promotie: Nee.
+Gewijzigde of synthetische content (AI-label): Ja — de stem is een realistische AI-stem (Kokoro). Beeld: eigen getekende animatie en tekst; geen AI-beelden, geen echte personen nagebootst.
+Tags:
+A4 paper, why is A4 that size, paper sizes, ISO 216, square root of 2, A0 one square metre, DIN 476, Lichtenberg, history of everyday things, why things are the way they are, shorts
+Taal van de video: Engels.
+Opnamedatum en locatie: leeg laten.
+Licentie: Standaard YouTube-licentie.
+Insluiten toestaan: Ja.
+Categorie: Onderwijs (Education).
+Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
+Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
+
+== Zichtbaarheid ==
+Plannen: zondag 15 november 2026, 18:00 (Amsterdam) — volgorde YS01–YS18 vanaf za 7 nov (Andries in de sessie van Manon, vr 6 nov 2026 ±18:45: "Ja, YS01 morgen" (op de vraag "Zet ik YS01 met stem morgen als eerste (7 nov) en schuif ik de rest één dag op?"); eerder: start vr 6 nov, Andries ±17:43)

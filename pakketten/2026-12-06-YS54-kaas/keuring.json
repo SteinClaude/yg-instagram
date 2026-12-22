@@ -1,0 +1,23 @@
+{
+  "code": "YS54",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "Beide OK YS54",
+      "tijd": "2026-11-29T17:46:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-11-29T17:44:00+01:00"
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "Beide OK YS54",
+      "tijd": "2026-11-29T17:46:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-11-29T17:44:00+01:00"
+    }
+  ]
+}

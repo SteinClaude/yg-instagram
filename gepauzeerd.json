@@ -1,0 +1,10 @@
+{
+  "uitleg": "Gepauzeerde items: uit de actieve planning gehaald en hier bewaard. De automaat (src/plaatsen.cjs) leest alleen planning.json, dus niets hierin wordt geplaatst. De oude reeks (V45 tot en met V52) is op 30 september 2026 weggehaald en staat in planning-oud-2026-09-30.json. Zolang pauze.actief true is, weigeren plan-14-dagen.cjs, klaarzetten.cjs en planning-vak.cjs in planning.json te schrijven (gereedschap/pauze.cjs): die maken de oude contentlijn.",
+  "pauze": {
+    "actief": true,
+    "sinds": "2026-09-28",
+    "reden": "de oude contentlijn is gestopt; de nieuwe planning (conceptprojecten zoals Salon Avelijn) wordt apart opgebouwd.",
+    "opheffen": "Opheffen alleen na akkoord van Gijs: zet pauze.actief in gepauzeerd.json op false."
+  },
+  "items": []
+}

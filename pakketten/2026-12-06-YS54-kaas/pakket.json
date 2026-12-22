@@ -1,0 +1,25 @@
+{
+  "code": "YS54",
+  "titel": "Why does Swiss cheese have holes?",
+  "soort": "short",
+  "video": "pakketten/2026-12-06-YS54-kaas/video.mp4",
+  "vraagt": {
+    "pakket": "2026-11-29T17:44:00+01:00",
+    "bijschrift": "2026-11-29T17:44:00+01:00"
+  },
+  "opmerking": "Duo-short in stijl 3 met watermerk, 35,5 s, na drie proefversies met Andries (zo 29 nov): sterkere haak (\"Who poked all these holes in the cheese?\" / \"Nobody! It all starts with tiny bits of hay.\"), groot uitlegvlak met een animatie per stap, en de scènes over hooi en melken op het nieuwe decor boerderij. Slot: \"the holes in your cheese start in the barn!\" Bronnen: Agroscope (2015) en Scientific American (2015). Stemmen 506 tekens. Pakket OK dekt script, bronnen en titel; bijschrift OK dekt Instagram en de bijschriften voor TikTok en Snapchat. Bedoeld voor zo 6 dec 2026, 20:00, op YouTube en Instagram.",
+  "plaatsen": [
+    {
+      "platform": "youtube",
+      "stand": "ingepland",
+      "wanneer": "2026-12-06T20:00:00+01:00",
+      "noot": "In YouTube Studio ingepland op kanaal 1 (di 1 dec 2026 21:24); Studio meldde \"Video gepland\" en openbaar op deze datum en tijd. Buiten het tijdvak op besluit van Andries (di 1 dec 20:30)."
+    },
+    {
+      "platform": "instagram",
+      "stand": "ingepland",
+      "wanneer": "2026-12-06T20:00:00+01:00",
+      "noot": "Via de automaat (inplannen.cjs, commit c3bf1a9), zo 29 nov 2026 ±17:50, na --proef en de lijst met verboden woorden."
+    }
+  ]
+}

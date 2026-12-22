@@ -1,0 +1,14 @@
+Stem: ElevenLabs (tekst naar spraak, betaald abonnement), vraag = Laura (eleven_v4, tempo 1.12), antwoord = Liam (eleven_v4, tempo 1.12); gemaakt met gereedschap/short/elevenlabs.cjs. Lange stiltes zijn ingekort.
+Ingesproken tekst per scène:
+1. [vraag, Laura] Why do we kiss under mistletoe?
+2. [antwoord, Liam] Because people in England started doing it in the 1700s!
+3. [vraag, Laura] But why mistletoe?
+4. [antwoord, Liam] It's a strange plant. It grows on trees and steals water from them!
+5. [antwoord, Liam] Its name may even mean 'dung on a twig'!
+6. [vraag, Laura] Gross! So when did the kissing start?
+7. [antwoord, Liam] Somewhere between 1720 and 1784, in England.
+8. [antwoord, Liam] A comic opera from 1784 may be the first record of it!
+9. [vraag, Laura] What about the Vikings?
+10. [antwoord, Liam] A Norse myth has mistletoe, but nothing about kissing or Christmas!
+11. [antwoord, Liam] In an old book, young men picked a berry for every kiss. When the berries ran out, so did the kisses!
+12. [antwoord, Liam] So we kiss under mistletoe because the English started it in the 1700s!
