@@ -1,3 +1,4 @@
+KLAAR: tak manon/account-4 klaar voor Eva (9003027): regel account-4 (4E01, Iris, keuring pakket, hoogstens 5 inhaaluren, geheimnamen K4), vlag --ai-label -> is_ai_generated (standaard uit), workflow geeft de K4-geheimen door; toetsen 52 goed, 0 fout; niet op main, niets in planning.json · 9003027
 KLAAR: YS84–YS90 op Instagram ingepland, elk 20:00, ma 11 t/m zo 17 jan 2027 (b8bbe3d–cda0ef2); YouTube Studio wacht: Chrome staat op een ander kanaal dan kanaal 1 · stand
 KLAAR: YS84–YS90 gekeurd (Andries wo 23 dec 2026 15:17: "Beide OK alle zeven"); inplannen op Instagram en YouTube Studio volgt · stand
 KLAAR: P2 weekvoorraad 11–17 jan in format A "Waarom is dit zo?": YS84 basketbalring, YS85 golfgat, YS86 piano, YS87 rugbybal, YS88 AM en PM, YS89 bevroren puck, YS90 pooltafel; nieuw openingsbeeld (ding groot + vraag in grote letters); bronnen gelezen; video, studio.txt, upload, reel, omslag, bijschrift en kaart klaar; vraagt pakket OK en bijschrift OK per code · stand
@@ -357,6 +358,17 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 - Renderfout: de zweep-overgang liet resvg crashen op YS84 en YS85 (bekend, zie `gereedschap/short/beweging.cjs`). In YS84–YS90 vervangen door flits (3780580); daarna alle zeven goed gerenderd.
 - YS86: het label bij het groeiende klavier telde eerst alleen de witte toetsen (52); nu telt het alle toetsen, van 54 tot 88.
 - Keuring: per code "Beide OK YSxx" (pakket en bijschrift). Daarna plan ik Instagram in via de automaat en YouTube in Studio (11–17 jan, elk 20:00).
+
+## Tak manon/account-4 (wo 23 dec 2026, voor Eva, eva-ronde-22dec)
+
+- Commit `9003027` op de tak `manon/account-4`, niet samengevoegd. Wacht op de controle van Eva en de go van Andries (B30).
+- `src/accounts.cjs`: regel `account-4` (codes `4E01`, maker Iris, taal Engels, keuring `pakket`, `inhaaluren: 5`, geheimnamen `IG_TOKEN_K4` en `IG_USER_ID_K4`). Nieuw veld `inhaaluren`: een bovengrens per account, ook als een item meer vraagt.
+- `src/plaatsen.cjs`: de inhaaltijd per account begrensd; `aiLabel` moet true/false zijn en kan alleen op een reel (anders wordt het item niet geplaatst, liever dan zonder label).
+- `src/instagram.cjs`: `is_ai_generated=true` op de reelcontainer als `aiLabel` aan staat; standaard uit.
+- `gereedschap/inplannen.cjs`: vlag `--ai-label`; regel "AI-label: aan" in de commit; inhaaluren = min(18, account).
+- `.github/workflows/plaatsen.yml`: **ook nodig, niet in het verzoek**: de workflow geeft de geheimen per account door, dus de twee namen van account 4 staan nu bij "Plaatsen" en bij "Proef". Zonder dat zou account 4 als "niet ingesteld" blijven staan, ook met de geheimen in GitHub. De uitleg bovenin `src/accounts.cjs` zei nog dat de workflow niet hoefde te veranderen; rechtgezet.
+- Toetsen: 52 goed, 0 fout. Nieuw: AI-label bij plaatsen (met, zonder, foto met label geweigerd), bij inplannen (`--ai-label`, 5 inhaaluren), in de echte Instagram-module (met nagemaakt netwerk) en de inhaaltijd van account 4.
+- Wat Andries nog moet doen na de go: de twee geheimen van account 4 in GitHub zetten; de naam van kanaal 4 in de lijst met verboden woorden.
 
 ## Projecten (C43) — goedgekeurd door Andries ma 21 dec 2026 ±20:13 ("Ja, zo")
 

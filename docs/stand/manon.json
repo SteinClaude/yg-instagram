@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-23T15:31:00+01:00",
+  "tijd": "2026-12-23T16:10:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,12 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "Tak manon/account-4: regel account-4, --ai-label naar is_ai_generated, K4-geheimnamen in de workflow; toetsen 52/52",
+      "commits": [
+        "9003027"
+      ]
+    },
     {
       "wat": "YS84-YS90 gekeurd (\"Beide OK alle zeven\", wo 23 dec 15:17) en op Instagram ingepland, 11-17 jan 2027, 20:00",
       "commits": [
@@ -34,13 +40,12 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)",
     "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742).",
-    "2026-12-21T13:26:00+01:00 YS77–YS83 versie 3 na de opmerking van Andries (ma 21 dec ±12:40): baard matroos YS77 vast in beide scènes; personen met uitdrukkingen (blij, grijns, lachen, verbaasd, schrik, denken, trots, streng, roepen, idee) en gebaren (zwaaien, wijzen, juichen, denken, schouders, klappen, tonen), gewicht verplaatsen, leunen, rondkijken, meer details; per scène afgestemd op het verhaal. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (5b16733, e9f5237).",
-    "2026-12-21T10:19:00+01:00 YS77–YS83 versie 2 na de opmerking van Andries (ma 21 dec ±09:40): nieuw mensfiguur in verhaal-dingen.cjs (ellebogen, knieën, handen met duim, schoenen, hals, kraag, riem, plooien, kapsels, oogwit en knipperen, pratende mond, baard met strengen, jurk met plooien), ook voor de matrozen van YS77; kamers met behang, gordijnen, stofjes in het licht, schilderij en plank; wiegend gras met bloemen buiten; kazerne met jassen, slang, bijl en idee-lampje. Alle zeven opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (8380714)."
+    "2026-12-21T13:26:00+01:00 YS77–YS83 versie 3 na de opmerking van Andries (ma 21 dec ±12:40): baard matroos YS77 vast in beide scènes; personen met uitdrukkingen (blij, grijns, lachen, verbaasd, schrik, denken, trots, streng, roepen, idee) en gebaren (zwaaien, wijzen, juichen, denken, schouders, klappen, tonen), gewicht verplaatsen, leunen, rondkijken, meer details; per scène afgestemd op het verhaal. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (5b16733, e9f5237)."
   ],
-  "bezig": "YS84-YS90 op Instagram ingepland (11-17 jan, 20:00). YouTube Studio wacht tot Chrome op kanaal 1 staat.",
+  "bezig": "Tak manon/account-4 klaar voor Eva (9003027). YS84-YS90 Studio wacht op de wissel naar kanaal 1.",
   "volgende": [
     "YS84-YS90 in YouTube Studio inplannen (11-17 jan, 20:00) zodra Chrome op kanaal 1 staat.",
-    "Bijtaak: tak manon/account-4 (accounts.cjs, --ai-label, toetsen) voor Eva.",
+    "Na controle Eva en go Andries: tak manon/account-4 naar main (B30).",
     "P3 weekanalyse zodra Eva de cijfers heeft.",
     "P4 vertalen en AI-label."
   ],
@@ -58,6 +63,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-23T16:10:00+01:00",
+      "wat": "Andries in het spraakgesprek, op de vraag of ik aan de tak voor account 4 begin: \"Oké, doe jij dan eerst jouw ding met wat je moet doen.\""
+    },
     {
       "tijd": "2026-12-23T15:31:00+01:00",
       "wat": "Andries in de sessie, op de vraag of hij in Studio naar kanaal 1 wisselt: \"Later\"."
@@ -330,6 +339,11 @@
     "2026-11-28T15:56:00+01:00 Andries in de sessie (eigen bericht): \"de automaat is klaar plan in met de voorraad\""
   ],
   "voorEva": [
+    {
+      "id": "manon-account-4-tak",
+      "aan": "eva",
+      "wat": "Tak manon/account-4 (9003027) klaar voor controle: regel account-4, --ai-label -> is_ai_generated, inhaaluren 5. Let op: ook .github/workflows/plaatsen.yml gewijzigd (geheimen K4 doorgeven), anders blijft account 4 niet ingesteld. Toetsen 52/52. Na go Andries: geheimen K4 in GitHub en naam kanaal 4 in de verboden woorden."
+    },
     {
       "id": "hoofdtaak-manon",
       "aan": "eva → andries",
@@ -620,6 +634,7 @@
   "raakt": [
     "planning.json (niet aangeraakt)",
     "planning.json",
-    "youtube-kanaal-1"
+    "youtube-kanaal-1",
+    "automaat (tak manon/account-4)"
   ]
 }
