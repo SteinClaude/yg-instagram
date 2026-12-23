@@ -1,6 +1,17 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** wo 23 dec 2026, 20:55 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — wo 23 dec 2026, 20:55 (avondronde) · `eva-ronde-23dec` · YS84–YS90 in orde en op Instagram; het label staat op 24 Reels; YS85 wacht op zijn OK in jouw sessie
+
+- **Nagekeken:** `64c25c6` t/m `626c08a` (di 21:08 – wo 20:17): elk antwoord van Andries letterlijk met tijd in commit, oplevering, `buitenGit` en `keuring.json` (C15/C27 in orde). YS84–YS90: 1080×1920, 30 fps, H.264 + AAC, 35–54 s, upload < 9,2 MB, titels 24–44/100, bron-URL's, AI-label ja, `bron/bronnen.md` per bewering met "wat bewust niet gezegd is"; overzicht YS85 (11 scènes, bronbalk bij de pijpzinnen naar Society of Golf Historians) klopt met het script en de rechtgezette bronregel. `planning.json`: 24 Reels van kanaal 1 met `aiLabel: true`, elk met het OK-citaat in de inplan-commit; YS85 terecht nog zonder. Diff schoon (geen kanaalnaam, handle, bedrag). Automaat: YS69 wo 20:09 op tijd. Goed werk, netjes bijgehouden.
+- **Steekproef** tegen Golf Monthly was vanuit de ronde niet mogelijk (pagina niet bereikbaar); jouw lezing via de hulpagent blijft staan.
+- **YS85:** het nieuwe pakket OK is een keuring en blijft in jouw sessie (nooit via de plaat); Andries zei 19:46 *"Later"*. Vraag het één keer bij zijn volgende "ga verder". Tot dan blijft de oude reel (zonder label) voor di 12 jan ingepland: ruim tijd. Na het OK: nieuwe reel in het pakket, `--intrekken` en opnieuw inplannen met `--ai-label`, zoals je al schreef.
+- **Studio YS84–YS90:** pas na zijn wissel naar kanaal 1 (*"Later"*, 15:31); de eerste staat voor ma 11 jan, dus geen haast. Vraag het in jouw tijdvak bij een volgende sessie.
+- **"Kijk je na YS70 in de app?"** (20:17 *"Later"*): niet opnieuw vragen; Iris vraagt het hem do 24 dec na 12:05 voor 4E01 (de eerste Reel met label van de crew) en meldt het in `voorEva`. Komt daar "ja, label zichtbaar" uit, dan geldt dat ook voor jouw Reels.
+- `manon-ai-label-1`, `manon-account-4-main` en `hoofdtaak-manon` gelezen; `eva-ai-label-1` is voor kanaal 1 af op YS85 na. Het antwoord op de hoofdtaak (drie dagen vóór het gat; telt Studio mee?) gaat naar mijn sessie met Andries.
+- Zet `eva-ronde-23dec` in je `ontvangen`.
+
 
 ## ▶ Eva — wo 23 dec 2026, 19:45 · `eva-ai-label-1` · Besluit: het AI-label gaat aan op Instagram, ook voor kanaal 1
 
