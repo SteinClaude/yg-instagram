@@ -1934,6 +1934,24 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-25-k1-ys71",
+      "datum": "2026-12-25",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-1",
+      "beeld": [
+        "pakketten/2026-12-25-YS71-25-december/instagram/reel.mp4"
+      ],
+      "omslag": "pakketten/2026-12-25-YS71-25-december/instagram/omslag.jpg",
+      "omslagMs": 1700,
+      "titel": "Kanaal 1 YS71: Why is Christmas on December 25?",
+      "tekst": "Why is Christmas on December 25?\n\nNobody knows for sure! The Bible doesn't give a date. Nobody knows for sure. The Gospels give no date for the birth of Jesus, not even the time of year. The oldest surviving record of December 25 as his birthday is in a Roman calendar list that historians think was first made in 336. There are two main theories: in 274 the Roman emperor Aurelian set up a feast of the Unconquered Sun on December 25; or early Christians believed Jesus was conceived and crucified on the same day of the year, March 25, and nine months later is December 25. And it was not simply taken from Saturnalia: that festival ended on December 23.\n\nSources: Biblical Archaeology Society; University of Liverpool; National Geographic.\n\nNew every day.\n\n#christmas #december25 #history #todayilearned",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2026-12-26-k3-g25",
       "datum": "2026-12-26",
       "tijd": "18:00",
