@@ -1,3 +1,4 @@
+KLAAR: YS84–YS90 op Instagram ingepland, elk 20:00, ma 11 t/m zo 17 jan 2027 (b8bbe3d–cda0ef2); YouTube Studio wacht: Chrome staat op een ander kanaal dan kanaal 1 · stand
 KLAAR: YS84–YS90 gekeurd (Andries wo 23 dec 2026 15:17: "Beide OK alle zeven"); inplannen op Instagram en YouTube Studio volgt · stand
 KLAAR: P2 weekvoorraad 11–17 jan in format A "Waarom is dit zo?": YS84 basketbalring, YS85 golfgat, YS86 piano, YS87 rugbybal, YS88 AM en PM, YS89 bevroren puck, YS90 pooltafel; nieuw openingsbeeld (ding groot + vraag in grote letters); bronnen gelezen; video, studio.txt, upload, reel, omslag, bijschrift en kaart klaar; vraagt pakket OK en bijschrift OK per code · stand
 KLAAR: YS59 en YS62 vervallen op de kaarten (vraagt weg; Andries di 22 dec 12:56 via Eva: "Ja, laten afvallen"); eva-herstel-main-1, eva-ronde-22dec en eva-hoofdtaak-1 ontvangen; P2 gestart · stand

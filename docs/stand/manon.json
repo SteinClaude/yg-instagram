@@ -1,13 +1,27 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-23T15:17:00+01:00",
+  "tijd": "2026-12-23T15:19:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-23T15:17:00+01:00"
   },
-  "status": "werkt",
+  "status": "wacht",
   "af": [
+    {
+      "wat": "YS84-YS90 gekeurd (\"Beide OK alle zeven\", wo 23 dec 15:17) en op Instagram ingepland, 11-17 jan 2027, 20:00",
+      "commits": [
+        "35455b0",
+        "b8bbe3d",
+        "caf49c9",
+        "58e2e47",
+        "13f4835",
+        "63f77fb",
+        "cda0ef2",
+        "cabcebf",
+        "a85d355"
+      ]
+    },
     {
       "wat": "P2: openingsbeeld format A, zeven scripts met bronnen, video, studio.txt, upload, reel, omslag, bijschrift en kaart voor YS84-YS90",
       "commits": [
@@ -21,19 +35,33 @@
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)",
     "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742).",
     "2026-12-21T13:26:00+01:00 YS77–YS83 versie 3 na de opmerking van Andries (ma 21 dec ±12:40): baard matroos YS77 vast in beide scènes; personen met uitdrukkingen (blij, grijns, lachen, verbaasd, schrik, denken, trots, streng, roepen, idee) en gebaren (zwaaien, wijzen, juichen, denken, schouders, klappen, tonen), gewicht verplaatsen, leunen, rondkijken, meer details; per scène afgestemd op het verhaal. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (5b16733, e9f5237).",
-    "2026-12-21T10:19:00+01:00 YS77–YS83 versie 2 na de opmerking van Andries (ma 21 dec ±09:40): nieuw mensfiguur in verhaal-dingen.cjs (ellebogen, knieën, handen met duim, schoenen, hals, kraag, riem, plooien, kapsels, oogwit en knipperen, pratende mond, baard met strengen, jurk met plooien), ook voor de matrozen van YS77; kamers met behang, gordijnen, stofjes in het licht, schilderij en plank; wiegend gras met bloemen buiten; kazerne met jassen, slang, bijl en idee-lampje. Alle zeven opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (8380714).",
-    "2026-12-20T20:33:00+01:00 Voorraad 5–10 jan 2027 klaar in de nieuwe uitleg, ter keuring: YS78 postzegels (di 5), YS79 muntranden (wo 6), YS80 vork (do 7), YS81 24 uur (vr 8), YS82 mijl (za 9), YS83 brandweerpaal (zo 10), elk 20:00; video, upload onder 10 MB, studio.txt, bronnen, reel, omslag, bijschriften Instagram/TikTok/Snapchat; controlestroken nagekeken (YS78, YS81, YS82 opnieuw met vette letters, YS79 met grotere stapel, YS83 met labels lager). Kaarten vragen pakket OK en bijschrift OK. Niets ingepland."
+    "2026-12-21T10:19:00+01:00 YS77–YS83 versie 2 na de opmerking van Andries (ma 21 dec ±09:40): nieuw mensfiguur in verhaal-dingen.cjs (ellebogen, knieën, handen met duim, schoenen, hals, kraag, riem, plooien, kapsels, oogwit en knipperen, pratende mond, baard met strengen, jurk met plooien), ook voor de matrozen van YS77; kamers met behang, gordijnen, stofjes in het licht, schilderij en plank; wiegend gras met bloemen buiten; kazerne met jassen, slang, bijl en idee-lampje. Alle zeven opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (8380714)."
   ],
-  "bezig": "YS84-YS90 gekeurd; inplannen op Instagram (automaat) en YouTube Studio, 11-17 jan, elk 20:00.",
+  "bezig": "YS84-YS90 op Instagram ingepland (11-17 jan, 20:00). YouTube Studio wacht tot Chrome op kanaal 1 staat.",
   "volgende": [
-    "Na \"Beide OK\" per code: YS84-YS90 inplannen op Instagram (automaat) en YouTube (Studio), 11-17 jan, elk 20:00.",
+    "YS84-YS90 in YouTube Studio inplannen (11-17 jan, 20:00) zodra Chrome op kanaal 1 staat.",
     "Bijtaak: tak manon/account-4 (accounts.cjs, --ai-label, toetsen) voor Eva.",
     "P3 weekanalyse zodra Eva de cijfers heeft.",
     "P4 vertalen en AI-label."
   ],
   "kanNietVerder": null,
-  "vragen": [],
+  "vragen": [
+    {
+      "vraag": "Chrome staat in YouTube Studio op een ander kanaal dan kanaal 1. Wil je naar kanaal 1 wisselen, zodat ik YS84-YS90 kan inplannen?",
+      "aan": "andries",
+      "keuzes": [
+        "Gewisseld",
+        "Later"
+      ],
+      "advies": "Gewisseld: dan staan 11-17 jan ook op YouTube klaar.",
+      "blokkeert": true
+    }
+  ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-23T15:19:00+01:00",
+      "wat": "YouTube Studio in de Chrome van Andries geopend: het kanaal in beeld is niet kanaal 1 (geen shorts); niets gewijzigd, tabblad gesloten."
+    },
     {
       "tijd": "2026-12-23T15:17:00+01:00",
       "wat": "Andries in de sessie, op de keurvraag YS84-YS90: \"Beide OK alle zeven\" (pakket OK en bijschrift OK voor alle zeven)."
