@@ -28,7 +28,7 @@ on:
         required: false
         default: ''
       proefaccount:
-        description: 'Proef: op welk account (ygdigital, kanaal-1, kanaal-2 of account-3; de namen uit src/accounts.cjs)'
+        description: 'Proef: op welk account (ygdigital, kanaal-1, kanaal-2, account-3 of account-4; de namen uit src/accounts.cjs)'
         required: false
         default: 'ygdigital'
 
@@ -77,6 +77,8 @@ jobs:
           IG_USER_ID_K2: ${{ secrets.IG_USER_ID_K2 }}
           IG_TOKEN_K3: ${{ secrets.IG_TOKEN_K3 }}
           IG_USER_ID_K3: ${{ secrets.IG_USER_ID_K3 }}
+          IG_TOKEN_K4: ${{ secrets.IG_TOKEN_K4 }}
+          IG_USER_ID_K4: ${{ secrets.IG_USER_ID_K4 }}
           # Niet alle geheimen in één keer doorgeven: daarop houdt GitHub de workflow tegen als "mogelijk kwaadaardig".
           # Een nieuw account krijgt hier (en hieronder bij de proef) twee eigen regels.
           REPO_RAW: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
@@ -96,6 +98,8 @@ jobs:
           IG_USER_ID_K2: ${{ secrets.IG_USER_ID_K2 }}
           IG_TOKEN_K3: ${{ secrets.IG_TOKEN_K3 }}
           IG_USER_ID_K3: ${{ secrets.IG_USER_ID_K3 }}
+          IG_TOKEN_K4: ${{ secrets.IG_TOKEN_K4 }}
+          IG_USER_ID_K4: ${{ secrets.IG_USER_ID_K4 }}
           REPO_RAW: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
           PROEF_VIDEO: ${{ github.event.inputs.proefvideo }}
           PROEF_OMSLAG: ${{ github.event.inputs.proefomslag }}

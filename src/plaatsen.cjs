@@ -71,6 +71,8 @@ const kortAdres = u => { for (const basis of [RAW, PAGES]) if (basis && u.starts
 // Hoeveel uur terug we nog inhalen. Staat een run een keer stil, dan wordt dat
 // ingehaald; is het langer geleden, dan slaan we over in plaats van alles te dumpen.
 const INHAALUREN = 6;
+// De inhaaltijd van een item: die van het item zelf (of INHAALUREN), maar nooit meer dan het account toestaat.
+const inhaalUren = item => { const max = (T.zoek(accountVan(item)) || {}).inhaaluren; const eigen = item.inhaaluren || INHAALUREN; return max ? Math.min(eigen, max) : eigen; };
 // Na een mislukte poging wacht de automaat voordat hij hetzelfde item opnieuw probeert: 10, 20, 40 en daarna
 // steeds 55 minuten. Zonder die rem zou één kapotte video bij elke start (elke tien minuten) een rode run en
 // een mail geven. De stand staat per item in status.json (accounts.<naam>.mislukt).
@@ -125,6 +127,9 @@ function gebrek(item) {
   if (item.soort !== 'bericht' && item.soort !== 'verhaal') return `de soort "${item.soort}" is geen bericht of verhaal`;
   if (!Array.isArray(item.beeld) || !item.beeld.length || item.beeld.some(b => typeof b !== 'string' || !b)) return 'het beeld ontbreekt';
   if (item.inhaaluren !== undefined && !(Number.isFinite(item.inhaaluren) && item.inhaaluren >= 0)) return 'inhaaluren is geen getal';
+  if (item.aiLabel !== undefined && typeof item.aiLabel !== 'boolean') return 'aiLabel is geen true of false';
+  // Het AI-label kan alleen op een reel. Liever niet plaatsen dan zonder het label dat is afgesproken.
+  if (item.aiLabel === true && (item.soort !== 'bericht' || item.beeld.length !== 1 || !/\.mp4$/i.test(item.beeld[0]))) return 'aiLabel kan alleen bij een reel (één video)';
   return null;
 }
 
@@ -355,7 +360,7 @@ async function main() {
     if (!werkt.has(acc)) continue;                           // account niet ingesteld of sleutel geweigerd: laten staan
     const verschil = nuMin - naarMinuten(item.datum, item.tijd);
     if (verschil < 0) continue;                              // nog niet
-    if (verschil > (item.inhaaluren || INHAALUREN) * 60) { teLaat.push(item); continue; }   // per item ruimer mogelijk
+    if (verschil > inhaalUren(item) * 60) { teLaat.push(item); continue; }   // per item ruimer mogelijk, per account begrensd
     aanDeBeurt.push(item);
   }
   if (vreemd.length) {
@@ -491,7 +496,8 @@ async function plaatsAlles(items, gedaan, nu, nuMin, open, eenmalig, bewaarGedaa
         // eigen omslag per reel (velden omslag en omslagMs uit de plan-gereedschappen); zonder die velden blijft het 4 s
         const omslag = { url: item.omslag ? beeldUrl(item.omslag) : undefined, ms: Number.isFinite(item.omslagMs) ? item.omslagMs : undefined };
         if (omslag.url) console.log(`   omslag: ${kortAdres(omslag.url)}${Number.isFinite(omslag.ms) ? `, terugval ${omslag.ms} ms` : ''}`);
-        const r = await IG.plaatsReel(IG_ID, TOKEN, urls[0], item.tekst || '', omslag);
+        if (item.aiLabel === true) console.log('   AI-label: aan (is_ai_generated)');
+        const r = await IG.plaatsReel(IG_ID, TOKEN, urls[0], item.tekst || '', omslag, { aiLabel: item.aiLabel === true });
         mediaId = r.id; extra = { omslag: r.omslag };            // welke omslag Instagram aannam, voor de nacontrole
       } else if (urls.length > 1) {
         mediaId = await IG.plaatsCarrousel(IG_ID, TOKEN, urls, item.tekst || '', item.alt || []);
@@ -509,7 +515,7 @@ async function plaatsAlles(items, gedaan, nu, nuMin, open, eenmalig, bewaarGedaa
       bewaarGedaan();
       const pogingen = (eerder ? eerder.pogingen : 0) + 1;
       mislukt[acc][item.id] = { pogingen, laatste: `${nu.datum} ${nu.tijd}`, fout: /[.!?]$/.test(melding) ? melding : melding + '.' };
-      console.log(`   poging ${pogingen}; volgende poging op zijn vroegst over ${wachtMinuten(pogingen)} minuten, tot ${item.inhaaluren || INHAALUREN} uur na de geplande tijd`);
+      console.log(`   poging ${pogingen}; volgende poging op zijn vroegst over ${wachtMinuten(pogingen)} minuten, tot ${inhaalUren(item)} uur na de geplande tijd`);
       stil.add(acc);
       gefaald++;
     }

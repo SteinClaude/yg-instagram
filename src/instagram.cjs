@@ -164,8 +164,12 @@ async function reelContainer(igId, token, velden, omslag = {}) {
 }
 
 // Geeft { id, omslag } terug: het media-id en welke omslag Instagram heeft aangenomen.
-async function plaatsReel(igId, token, videoUrl, bijschrift, omslag = {}) {
-  const r = await reelContainer(igId, token, { video_url: videoUrl, caption: bijschrift, share_to_feed: 'true' }, omslag);
+// opties.aiLabel: zet het label "Gemaakt met AI" op de reel (is_ai_generated bij het maken van de container,
+// in de Instagram API sinds juni 2026). Standaard uit; alleen een item met aiLabel: true zet het aan.
+async function plaatsReel(igId, token, videoUrl, bijschrift, omslag = {}, opties = {}) {
+  const velden = { video_url: videoUrl, caption: bijschrift, share_to_feed: 'true' };
+  if (opties && opties.aiLabel === true) velden.is_ai_generated = 'true';
+  const r = await reelContainer(igId, token, velden, omslag);
   return { id: await publiceer(igId, token, r.id), omslag: r.omslag };
 }
 
