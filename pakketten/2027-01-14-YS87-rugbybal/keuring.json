@@ -1,0 +1,23 @@
+{
+  "code": "YS87",
+  "besluiten": [
+    {
+      "soort": "pakket",
+      "uitkomst": "ok",
+      "tekst": "Beide OK alle zeven",
+      "tijd": "2026-12-23T15:17:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-22T22:10:00+01:00"
+    },
+    {
+      "soort": "bijschrift",
+      "uitkomst": "ok",
+      "tekst": "Beide OK alle zeven",
+      "tijd": "2026-12-23T15:17:00+01:00",
+      "via": "sessie",
+      "door": "Andries",
+      "opVraag": "2026-12-22T22:10:00+01:00"
+    }
+  ]
+}
