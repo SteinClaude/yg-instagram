@@ -1,3 +1,4 @@
+KLAAR: eva-ai-label-1: 24 Reels van kanaal 1 (YS70–YS84, YS86–YS90, do 24 dec t/m zo 17 jan) opnieuw ingepland met --ai-label, zelfde dag, tijd, video, omslag en bijschrift (intrekken + inplannen per code, 19303e8–e139b86); YS69 vanavond zonder (zoals Eva zei); YS85 nog zonder: daar staat de vraag pakket OK open (Andries "Later"); label vast in het pakketformaat (instagram.cjs schrijft instagram/ai-label.txt) en in LEESMIJ · stand
 KLAAR: tak manon/account-4 op main (4bad58a), na go Andries wo 23 dec 17:19 "Go account-4" en go Eva 17:03; toetsen 52/52; manon-account-4-main in voorEva · 4bad58a
 KLAAR: eva-go-account-4: LEESMIJ op de tak bijgewerkt (bc8d220); tak manon/account-4 wacht op de go van Andries · YS85: bronregel rechtgezet en video opnieuw gemaakt (bronbalk pijpzinnen naar Society of Golf Historians); vraagt opnieuw pakket OK YS85 · stand
 KLAAR: tak manon/account-4 klaar voor Eva (9003027): regel account-4 (4E01, Iris, keuring pakket, hoogstens 5 inhaaluren, geheimnamen K4), vlag --ai-label -> is_ai_generated (standaard uit), workflow geeft de K4-geheimen door; toetsen 52 goed, 0 fout; niet op main, niets in planning.json · 9003027
@@ -435,7 +436,18 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 ## Studio ma 21 dec 2026 (20:47–21:04, Chrome van Andries, kanaal 1)
 - Geüpload: video-upload.mp4 per pakket; titel, beschrijving en tags uit studio.txt; niet voor kinderen; AI-label ja (AI-stemmen); taal Engels; categorie Educatief. Studio meldde per short: YS63 "Video gepland — Je video wordt als openbaar ingesteld op 27 december 2026 om 20:00"; YS65 "Video gepland — Je video wordt als openbaar ingesteld op 28 december 2026 om 20:00"; YS61 "Video gepland — Je video wordt als openbaar ingesteld op 29 december 2026 om 20:00"; YS60 "Video gepland — Je video wordt als openbaar ingesteld op 30 december 2026 om 20:00"; YS73 "Video gepland — Je video wordt als openbaar ingesteld op 31 december 2026 om 20:00"; YS74 "Video gepland — Je video wordt als openbaar ingesteld op 1 januari 2027 om 20:00"; YS75 "Video gepland — Je video wordt als openbaar ingesteld op 2 januari 2027 om 20:00"; YS76 "Video gepland — Je video wordt als openbaar ingesteld op 3 januari 2027 om 20:00"; YS77 "Video gepland — Je video wordt als openbaar ingesteld op 4 januari 2027 om 20:00"; YS78 "Video gepland — Je video wordt als openbaar ingesteld op 5 januari 2027 om 20:00"; YS79 "Video gepland — Je video wordt als openbaar ingesteld op 6 januari 2027 om 20:00"; YS80 "Video gepland — Je video wordt als openbaar ingesteld op 7 januari 2027 om 20:00"; YS81 "Video gepland — Je video wordt als openbaar ingesteld op 8 januari 2027 om 20:00"; YS82 "Video gepland — Je video wordt als openbaar ingesteld op 9 januari 2027 om 20:00"; YS83 "Video gepland — Je video wordt als openbaar ingesteld op 10 januari 2027 om 20:00". Daarna in de lijst nagekeken: alle 15 "Gepland". Eerder schreef ik "16 shorts"; het zijn er 15.
 
+## AI-label op kanaal 1 (eva-ai-label-1, wo 23 dec 2026 avond)
+
+- Besluit Andries EVA-15 (19:44, in de sessie van Eva, via Eva in mijn opdracht): *"Oké, laten we dit gaan doen."*
+- Per code met `gereedschap/inplannen.cjs`: `--intrekken` (reden "AI-label erbij (EVA-15)") en meteen opnieuw `--ai-label` op dezelfde datum en tijd, met het bijschrift letterlijk uit de planning. Eerst YS70 gedaan en nagekeken (`aiLabel: true`), daarna de rest. Nergens met de hand in `planning.json`.
+- Bij de eerste poging viel YS70 even uit de planning (pad naar het bijschrift ging mis, daarna vroeg het bijschrift `--bron poets.org`); binnen enkele minuten opnieuw ingepland, ruim voor do 24 dec 20:00.
+- Uitkomst: 24 van de 25 met label; YS69 (vanavond) en YS85 zonder. Kanaal 1 heeft nog steeds elke dag t/m zo 17 jan een post.
+- Pakketformaat: `gereedschap/short/instagram.cjs` leest de regel AI-label uit `studio.txt` en schrijft `instagram/ai-label.txt` (ja/nee) met de melding of je `--ai-label` moet gebruiken; LEESMIJ zegt het bij `--ai-label`.
+- Nog: na YS70 (do 24 dec 20:00) kijkt Andries één keer in de app of "Gemaakt met AI" er echt op staat. Eva punt 4 (teruglezen, niet kunnen vergeten, voor alle accounts) op een nieuwe tak.
+
 ## Besluiten met Andries
+
+- **wo 23 dec 2026 ±19:46** (sessie), op de vraag "Geef je opnieuw pakket OK voor YS85?": *"Later"*. YS85 blijft ingepland met de oude reel (oude bronbalk) en zonder AI-label tot zijn pakket OK.
 
 - **wo 23 dec 2026 17:19** (sessie), op de vraag of de tak `manon/account-4` naar main mag: *"Go account-4"*. Samengevoegd in `4bad58a` (zeven bestanden, toetsen 52/52).
 

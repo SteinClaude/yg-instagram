@@ -7,8 +7,12 @@
 //     -> pakketten/<map>/instagram/reel.mp4    (H.264 gekopieerd, AAC 48 kHz 128k, faststart, geen edit list)
 //     -> pakketten/<map>/instagram/omslag.jpg  (beeld uit de video op --ms, 1080x1920)
 //
+//     -> pakketten/<map>/instagram/ai-label.txt (ja/nee, uit de regel AI-label van studio.txt)
+//
 // Daarna: bijschrift.txt in dezelfde map (pas na "bijschrift OK <code>"), en dan
-//   node gereedschap/plan-reel.cjs --account kanaal-1 ...
+//   node gereedschap/inplannen.cjs --account kanaal-1 ... [--ai-label]
+// AI-label (besluit Andries EVA-15, wo 23 dec 2026 19:44): staat in studio.txt "AI-label: Ja"
+// (realistische AI-stem of AI-beeld), dan plan je de reel in met --ai-label.
 'use strict';
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 
@@ -48,3 +52,11 @@ if (elst) fouten.push('er zit nog een edit list in');
 const mb = +p.format.size / 1048576;
 console.log(`instagram/reel.mp4: ${(+p.format.duration).toFixed(1)} s, ${mb.toFixed(2)} MB, AAC ${a && a.sample_rate} Hz; omslag op ${MS} ms`);
 if (fouten.length) stop(fouten.join('; '));
+
+// AI-label voor Instagram: zelfde keuze als in studio.txt (EVA-15, wo 23 dec 2026)
+const studio = path.join(map, 'studio.txt');
+const regel = fs.existsSync(studio) ? (fs.readFileSync(studio, 'utf8').split('\n').find(r => /AI-label\)?:/.test(r)) || '') : '';
+const label = /:\s*Ja\b/.test(regel) ? 'ja' : /:\s*Nee\b/.test(regel) ? 'nee' : null;
+if (!label) stop('in studio.txt staat geen regel "AI-label: Ja/Nee"; maak eerst het pakket (gereedschap/short/pakket.cjs)');
+fs.writeFileSync(path.join(uit, 'ai-label.txt'), label + '\n');
+console.log(label === 'ja' ? 'AI-label: JA (realistische AI-stem of AI-beeld) · plan in met --ai-label' : 'AI-label: nee · plan in zonder --ai-label');

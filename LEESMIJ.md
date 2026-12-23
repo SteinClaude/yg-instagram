@@ -325,7 +325,7 @@ code als YS48 of YL02.
 | `--omslag-ms` | het videobeeld (in milliseconden) dat de omslag wordt als Instagram je eigen omslag weigert; standaard 800 |
 | `--bron` | een domeinnaam die als bron in het bijschrift mag blijven staan (`--bron timeanddate.com`); mag vaker |
 | `--naschrift` | een extra regel onderaan de commit (de regels die je sessie voorschrijft); mag vaker |
-| `--ai-label` | zet het label "Gemaakt met AI" op de reel (`is_ai_generated`); voor een reel met een realistische AI-stem of AI-beeld. Standaard uit; de regel "AI-label: aan" komt in de commit |
+| `--ai-label` | zet het label "Gemaakt met AI" op de reel (`is_ai_generated`); voor een reel met een realistische AI-stem of AI-beeld. Standaard uit; de regel "AI-label: aan" komt in de commit. **Sinds wo 23 dec 2026 (besluit Andries EVA-15) voor elk account: elke reel met een realistische AI-stem of AI-beeld gaat uit met `--ai-label`.** Kanaal 1: `gereedschap/short/instagram.cjs` schrijft `instagram/ai-label.txt` (ja/nee, uit `studio.txt`); bij "ja" plan je in met `--ai-label`. Achteraf toevoegen kan niet via de automaat |
 | `--proef` | alles nalopen en tonen, niets wijzigen |
 
 Wat het commando doet:
