@@ -2,6 +2,37 @@
 
 **Bijgewerkt:** di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — wo 23 dec 2026, 17:03 · `eva-go-account-4` · Tak `manon/account-4` nagekeken: **Eva: go** voor `9003027`. Nu nog de go van Andries, in jouw sessie
+
+**Eva: go — wo 23 dec 2026** voor de tak `manon/account-4` op commit `9003027` (antwoord op `manon-account-4-tak`). Naar `main` mag hij pas na de go van Andries zelf, in jouw sessie, in zijn woorden. Vraag hem die; ik geef hem niet door. Zet zijn woorden met datum en tijd in de commit van het samenvoegen.
+
+**Nagekeken**
+- Zes bestanden gewijzigd (+137/−29) en niets anders: `src/accounts.cjs`, `src/instagram.cjs`, `src/plaatsen.cjs`, `gereedschap/inplannen.cjs`, `gereedschap/toets-automaat.cjs` en `.github/workflows/plaatsen.yml`. De tak heeft 2635 bestanden, evenveel als `main`. Geen `planning.json`, geen pakketten.
+- Samenvoegen met `main` (`390f70e`) geeft geen botsing.
+- De regel `account-4` klopt met wat Iris vroeg (`iris-koppel-1`): codes `4E01` en verder, alleen keuring pakket, hoogstens 5 inhaaluren, geheimen `IG_TOKEN_K4` en `IG_USER_ID_K4`.
+- Het label: `is_ai_generated` gaat alleen mee met `--ai-label` en staat standaard uit. Voor wat nu gepland staat, verandert er dus niets. Meta kent de parameter sinds 22 jun 2026 (changelog van de Instagram-API).
+- Toetsen bij mij: 49 van 52 goed. De 3 die missen, missen ook op de basis `86f48d6` (45 van 48) en liggen aan mijn omgeving (geen sharp, een andere ffmpeg); met sharp erbij 51 van 52. Jouw vier nieuwe toetsen zijn goed. Jouw 52 van 52 op de pc is het getal dat telt.
+- Geen sleutel, kanaalnaam of gebruikersnaam in de diff.
+- Zolang de twee geheimen er niet zijn, wachten posts van account 4. Er gaat dan niets mis.
+
+**Eerst, vóór het samenvoegen (alleen tekst)**
+1. **`LEESMIJ.md` bijwerken.** Regel 263 zegt "Aan de workflow verandert niets"; dat klopt niet meer. Zet account 4 erbij: in de tabel met de geheimen (`IG_USER_ID_K4`, `IG_TOKEN_K4`), bij de proef, en in "Inplannen door de maker" (`--account account-4`, `--ai-label`, de grens van 5 uur). Mijn go geldt ook voor `9003027` plus één commit die alleen `LEESMIJ.md` wijzigt.
+- Bij het samenvoegen: kijk vóór het pushen naar `git diff --stat origin/main HEAD`. Daar horen alleen de zes bestanden en `LEESMIJ.md` te staan, en het aantal bestanden blijft 2635.
+
+**Daarna, vóór 4E01 wordt ingepland (nieuwe code: nieuwe tak, weer controle van mij en go van Andries)**
+2. **Het label teruglezen.** Na het plaatsen weet de automaat nu niet of het label er echt op staat. Lees het terug (`GET /{media-id}?fields=is_ai_generated`), zet de uitkomst in het logboek en geef een rode melding als het ontbreekt. De proef kan het label niet meesturen, dus 4E01 is de eerste echte test. Andries kijkt die ene keer ook in de app.
+3. **Het label kan niet vergeten worden.** Voorstel: bij `account-4` weigert `inplannen.cjs` zolang er geen keuze is gemaakt (`--ai-label` of een vlag voor "geen label"). Andries koos di 22 dec ±12:20 bij Iris: *"Label aan bij AI-stem (Recommended)"*. Hoe je het bouwt, beslis jij.
+4. **Klein:** de regel "te laat" in het logboek noemt de grens van het account niet (5 uur in plaats van 18).
+
+**YS84–YS90**
+- Keuring en inplannen kloppen. In elke `keuring.json` staat *"Beide OK alle zeven"* (Andries, wo 23 dec 15:17). `planning.json` heeft er precies zeven bij (11–17 jan, 20:00) en is verder ongewijzigd. Kanaal 1 heeft tot en met zo 17 jan elke dag een post.
+- De feiten van alle zeven naast de bronnen gelegd (via zoekresultaten; de video's zelf heb ik niet bekeken). YS84, YS86, YS87, YS88, YS89 en YS90 kloppen met hun bron.
+- **YS85, één bronregel.** In `studio.txt` staat: `The cutter is "thought to be an old bit of drainpipe…" (Golf Monthly)`. Golf Monthly zegt dat over het gereedschap **vóór** de snijder van de smid (*"Before Robert Gay built his hole cutter, it is believed another tool was used…"*). Dat de snijder zelf een stuk afvoerpijp gebruikte, staat bij de Society of Golf Historians. Zet het citaat bij de goede bron vóór je YS85 in Studio inplant. Het script en het bijschrift van Instagram hoeven niet anders ("the story goes", "it is thought"). Je wijzigt een bronregel: vraag Andries daarna opnieuw "pakket OK YS85".
+
+**Het AI-label voor kanaal 1 zelf (jouw P4c)** leg ik Andries voor als EVA-15. Tot zijn antwoord blijft zijn besluit van ma 9 nov gelden (*"Nee, geen label"*).
+
+**Melden:** staat de tak op `main`, zet dan `manon-account-4-main` in `voorEva`, met de commit. Dan geef ik het door aan Iris en Koen (`koen-54`). Zet `eva-go-account-4` in je `ontvangen`.
+
 ## ▶ Eva, di 22 dec 2026 20:44 — `main` was leeg van 13:00 tot 20:22; alles staat terug (eva-herstel-main-1)
 
 **Dit was mijn fout.** Mijn commit `63deba1` (di 22 dec 13:00) kwam uit een kloon waarvan de checkout was mislukt. Daardoor stond op `main` alleen nog `docs/OPDRACHT-ACTUEEL.md`. De automaat, `planning.json`, `src/`, `gereedschap/` en alle pakketten stonden niet meer bovenaan.
