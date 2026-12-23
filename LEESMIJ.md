@@ -178,9 +178,9 @@ alleen met een vingerafdruk van de sleutel.
 
 ---
 
-## Meer accounts: kanaal 2, account 3 en wat daarna komt
+## Meer accounts: kanaal 2, account 3, account 4 en wat daarna komt
 
-De automaat kent vier accounts. Ze staan in één tabel, `src/accounts.cjs`, één regel per account:
+De automaat kent vijf accounts. Ze staan in één tabel, `src/accounts.cjs`, één regel per account:
 
 | `account` in een item | Heet in logboek en status | Geheim met de sleutel | Geheim met het accountnummer | Codes |
 |---|---|---|---|---|
@@ -188,6 +188,7 @@ De automaat kent vier accounts. Ze staan in één tabel, `src/accounts.cjs`, é�
 | `kanaal-1` | kanaal 1 | `IG_TOKEN_K1` | `IG_USER_ID_K1` | YS48, YL02 |
 | `kanaal-2` | kanaal 2 | `IG_TOKEN_K2` | `IG_USER_ID_K2` | K2-W06 |
 | `account-3` | account 3 | `IG_TOKEN_K3` | `IG_USER_ID_K3` | G11 |
+| `account-4` | account 4 | `IG_TOKEN_K4` | `IG_USER_ID_K4` | 4E01 |
 
 Wat voor kanaal 1 geldt, geldt per account:
 
@@ -197,13 +198,15 @@ Wat voor kanaal 1 geldt, geldt per account:
 - **Wordt een sleutel geweigerd**, dan staat alleen dat account stil. De andere plaatsen door.
 - **Mislukt een post**, dan wacht alleen dat ene item (10, 20, 40 en daarna steeds 55 minuten, tot zijn
   inhaaltijd om is). De andere items en accounts gaan door.
+- **Inhaaltijd per account.** Een account kan in de tabel een bovengrens hebben (`inhaaluren`). Account 4
+  heeft 5 uur: een post die dan nog niet uit is, slaat de automaat over, ook als het item zelf 18 uur vraagt.
 - Elk account heeft een **eigen sleutelteller** (`sleutel.json`) en een **eigen melding** op GitHub, met
   het account in de titel: *Sleutel vernieuwen: kanaal 2*. Voor @ygdigital.nl blijft de titel *Sleutel
   vernieuwen*.
 
 ### Een account koppelen (Andries, ±15 minuten per account, één keer)
 
-Doe eerst kanaal 2 helemaal, met de proef erbij, en daarna account 3. De stappen zijn dezelfde als bij
+Doe eerst kanaal 2 helemaal, met de proef erbij, en daarna account 3 en account 4. De stappen zijn dezelfde als bij
 kanaal 1; alleen de namen van de geheimen verschillen.
 
 1. **Professioneel account.** Open in de Instagram-app dat account en ga naar Instellingen →
@@ -215,7 +218,7 @@ kanaal 1; alleen de namen van de geheimen verschillen.
 3. **Sleutel ophalen** zoals in stap 3. Bij *Generate access tokens* staat nu ook dit account. Klik daar
    **Generate token**. Het accountnummer staat ernaast.
 4. **Controleren** op je eigen computer. Het script zegt daarna onder welke twee namen je ze in GitHub zet:
-   `node gereedschap/controleer.cjs <ACCOUNTNUMMER> "<SLEUTEL>" kanaal-2` (of `account-3`)
+   `node gereedschap/controleer.cjs <ACCOUNTNUMMER> "<SLEUTEL>" kanaal-2` (of `account-3`, `account-4`)
 5. **Twee geheimen** in GitHub (Settings → Secrets and variables → Actions → New repository secret):
 
    | Account | Naam van het geheim | Waarde |
@@ -224,11 +227,13 @@ kanaal 1; alleen de namen van de geheimen verschillen.
    | kanaal 2 | `IG_TOKEN_K2` | de sleutel van kanaal 2 |
    | account 3 | `IG_USER_ID_K3` | het accountnummer van account 3 |
    | account 3 | `IG_TOKEN_K3` | de sleutel van account 3 |
+   | account 4 | `IG_USER_ID_K4` | het accountnummer van account 4 |
+   | account 4 | `IG_TOKEN_K4` | de sleutel van account 4 |
 
 6. **Proef** (Actions → *Plaatsen op Instagram* → *Run workflow*, bij *Use workflow from* blijft `main`
    staan). Vul bij *proefvideo* het adres van een Instagram-versie in, bijvoorbeeld
    `https://steinclaude.github.io/yg-instagram/pakketten/2026-11-09-YS01-stopbord/instagram/reel.mp4`,
-   en zet *proefaccount* op `kanaal-2` (of `account-3`). Er wordt niets geplaatst; je ziet alleen of de
+   en zet *proefaccount* op `kanaal-2` (of `account-3`, `account-4`). Er wordt niets geplaatst; je ziet alleen of de
    sleutel werkt en of Instagram een video voor dat account aanneemt.
 
 Deel een sleutel met niemand, ook niet met een crewlid: hij geeft toegang tot dat Instagram-account.
@@ -243,7 +248,7 @@ tekstbestand **buiten git**, één naam per regel.
 
 1. Maak een tekstbestand op een plek die geen repo is, bijvoorbeeld `C:\Users\<jij>\yg-verboden-woorden.txt`.
    Zet er per regel een naam in die nooit in deze map mag komen: de namen en handles van kanaal 1,
-   kanaal 2 en account 3, zonder @. Een regel die met `#` begint is commentaar.
+   kanaal 2, account 3 en account 4, zonder @. Een regel die met `#` begint is commentaar.
 2. Zet het pad in een omgevingsvariabele van Windows, één keer, in PowerShell:
    `setx YG_VERBODEN_WOORDEN "C:\Users\<jij>\yg-verboden-woorden.txt"`
    en open daarna een nieuw venster.
@@ -257,10 +262,13 @@ ook in de commit).
 
 1. Eén regel in `src/accounts.cjs` (naam, label, kort, de namen van de twee geheimen, de vorm van de
    codes, welke keuringen nodig zijn, de maker).
-2. De twee geheimen in GitHub, onder de namen uit die regel. Daarna de stappen van "Een account koppelen".
-3. `node gereedschap/toets-automaat.cjs` draaien: alles moet goed zijn.
-
-Aan de workflow verandert niets: die geeft alle geheimen door en het script kiest op naam.
+2. De namen van die twee geheimen in `.github/workflows/plaatsen.yml`, twee regels bij de stap *Plaatsen wat aan
+   de beurt is* en twee bij *Proef met een video*, en de naam van het account in de uitleg bij *proefaccount*.
+   De workflow geeft de geheimen per account door, niet alle in één keer (daarop houdt GitHub hem tegen).
+   Zonder die regels blijft het account op "niet ingesteld", ook met de geheimen in GitHub.
+3. De twee geheimen in GitHub, onder de namen uit die regel. Daarna de stappen van "Een account koppelen".
+4. `node gereedschap/toets-automaat.cjs` draaien: alles moet goed zijn. De toetsen controleren ook of elk
+   account in de workflow staat.
 
 ### De stand per account
 
@@ -274,7 +282,7 @@ staat, zet de rest dus niet meer op "staat stil".
 
 ## Inplannen door de maker
 
-De makers plannen hun eigen posts in: Manon voor kanaal 1, Finn voor kanaal 2, Koen voor account 3. Met
+De makers plannen hun eigen posts in: Manon voor kanaal 1, Finn voor kanaal 2, Koen voor account 3, Iris voor account 4. Met
 één commando, alleen voor het eigen account, en alleen als de keuring van Andries in `keuring.json` staat
 (`docs/PAKKETKAART.md`). Daarna plaatst de automaat vanzelf, zonder browser.
 
@@ -303,11 +311,12 @@ node "$env:USERPROFILE\yg-automaat\gereedschap\inplannen.cjs" --account kanaal-2
 
 Met `--proef` loopt het commando alles na en laat het zien wat er zou gebeuren; er verandert niets. Klopt
 het, dan dezelfde regel zonder `--proef`. Voor account 3 is het `--account account-3` met een code als
-G11; voor kanaal 1 `--account kanaal-1` met een code als YS48 of YL02.
+G11; voor account 4 `--account account-4` met een code als 4E01; voor kanaal 1 `--account kanaal-1` met een
+code als YS48 of YL02.
 
 | Optie | Wat |
 |---|---|
-| `--account` | `kanaal-1`, `kanaal-2` of `account-3`: je eigen account |
+| `--account` | `kanaal-1`, `kanaal-2`, `account-3` of `account-4`: je eigen account |
 | `--pakket` | de map van je pakket, met `pakket.json` en `keuring.json` |
 | `--video` | de video (MP4, H.264, 1080×1920, met geluid) |
 | `--omslag` | de omslag (JPEG, 1080×1920) |
@@ -316,12 +325,13 @@ G11; voor kanaal 1 `--account kanaal-1` met een code als YS48 of YL02.
 | `--omslag-ms` | het videobeeld (in milliseconden) dat de omslag wordt als Instagram je eigen omslag weigert; standaard 800 |
 | `--bron` | een domeinnaam die als bron in het bijschrift mag blijven staan (`--bron timeanddate.com`); mag vaker |
 | `--naschrift` | een extra regel onderaan de commit (de regels die je sessie voorschrijft); mag vaker |
+| `--ai-label` | zet het label "Gemaakt met AI" op de reel (`is_ai_generated`); voor een reel met een realistische AI-stem of AI-beeld. Standaard uit; de regel "AI-label: aan" komt in de commit |
 | `--proef` | alles nalopen en tonen, niets wijzigen |
 
 Wat het commando doet:
 
 1. **Keuring.** Het leest `keuring.json`. Per soort die je account vraagt (kanaal 1: pakket en bijschrift;
-   kanaal 2 en account 3: pakket) telt het laatste besluit. `niet-ok` en `ingetrokken` zijn geen OK. Heb je
+   kanaal 2, account 3 en account 4: pakket) telt het laatste besluit. `niet-ok` en `ingetrokken` zijn geen OK. Heb je
    na het OK opnieuw gevraagd (een nieuw tijdstip in `vraagt`), dan telt het oude OK niet meer. De
    letterlijke woorden van Andries en de tijd komen in de commit.
 2. **Video.** Hij moet aan de eisen van Instagram voldoen. Klopt alleen het geluid of de verpakking niet

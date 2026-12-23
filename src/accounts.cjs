@@ -4,8 +4,9 @@
 //   gereedschap/plan-reel.cjs en plan-carrousel.cjs, gereedschap/controleer.cjs
 //   gereedschap/toets-automaat.cjs (de toetsen)
 //
-// EEN ACCOUNT ERBIJ = één regel in ACCOUNTS hieronder + twee geheimen in GitHub (LEESMIJ.md, "Meer accounts").
-// Aan de workflow hoeft niets te veranderen: die geeft alle geheimen door (IG_GEHEIMEN) en dit bestand kiest op naam.
+// EEN ACCOUNT ERBIJ = één regel in ACCOUNTS hieronder + twee geheimen in GitHub (LEESMIJ.md, "Meer accounts")
+// + de twee namen van die geheimen in .github/workflows/plaatsen.yml (bij "Plaatsen" en bij "Proef"). De workflow
+// geeft de geheimen per account door, niet alle in één keer; de toetsen controleren dat elk account erin staat.
 //
 // De map en de logboeken van Actions zijn OPENBAAR. Van de kanalen van YG-Social staat hier daarom alleen een
 // label ("kanaal 2"): nooit de naam, de handle of het accountnummer. Die staan alleen in de geheimen.
@@ -24,6 +25,8 @@
 //   maker      het crewlid dat voor dit account inplant (de auteur van de commit)
 //   taal       het veld "taal" van een item
 //   maxMb      grootste video die inplannen.cjs aanneemt (standaard MAX_MB); de repo moet klein blijven
+//   inhaaluren hoe lang na de geplande tijd een item van dit account hoogstens nog geplaatst mag worden. Geldt als
+//              bovengrens, ook als een item in planning.json zelf meer vraagt. Zonder dit veld: de inhaaltijd van het item.
 'use strict';
 
 const ACCOUNTS = [
@@ -31,6 +34,7 @@ const ACCOUNTS = [
   { naam: 'kanaal-1', label: 'kanaal 1', kort: 'k1', geheim: 'IG_TOKEN_K1', geheimId: 'IG_USER_ID_K1', codes: /^Y[SLC]\d{2}$/, voorbeeld: 'YS48 of YL02 of YC01', keuringen: ['pakket', 'bijschrift'], maker: 'Manon', taal: 'en' },
   { naam: 'kanaal-2', label: 'kanaal 2', kort: 'k2', geheim: 'IG_TOKEN_K2', geheimId: 'IG_USER_ID_K2', codes: /^K2-[A-Z]+\d+$/, voorbeeld: 'K2-W06', keuringen: ['pakket'], maker: 'Finn', taal: 'en' },
   { naam: 'account-3', label: 'account 3', kort: 'k3', geheim: 'IG_TOKEN_K3', geheimId: 'IG_USER_ID_K3', codes: /^G\d+$/, voorbeeld: 'G11', keuringen: ['pakket'], maker: 'Koen', taal: 'en' },
+  { naam: 'account-4', label: 'account 4', kort: 'k4', geheim: 'IG_TOKEN_K4', geheimId: 'IG_USER_ID_K4', codes: /^4E\d{2}$/, voorbeeld: '4E01', keuringen: ['pakket'], maker: 'Iris', taal: 'en', inhaaluren: 5 },
 ];
 
 // De tak waar de automaat van leest (GitHub start geplande workflows alleen op de standaardtak).
@@ -61,6 +65,7 @@ function controleerTabel(lijst = ACCOUNTS) {
       if (!a.kort) fout.push(`${wie}: kort ontbreekt`);
     }
     if (a.maxMb !== undefined && !(a.maxMb > 0 && a.maxMb <= 300)) fout.push(`${wie}: maxMb moet tussen 0 en 300 liggen`);
+    if (a.inhaaluren !== undefined && !(Number.isFinite(a.inhaaluren) && a.inhaaluren > 0 && a.inhaaluren <= 48)) fout.push(`${wie}: inhaaluren moet een getal tussen 0 en 48 zijn`);
     for (const [veld, waarden] of [['naam', [a.naam]], ['kort', [a.kort]], ['label', [a.label]], ['geheim', [a.geheim, a.geheimId]]]) {
       for (const w of waarden) {
         if (w === undefined) continue;

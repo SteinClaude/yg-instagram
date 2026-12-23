@@ -67,8 +67,9 @@ const NEP = {
   'kanaal-1': { naam: 'kanaal-1', id: '17841400000000011', token: 'IGnep.sleutel-kanaaleen-2222222222', gebruiker: 'nepkanaaleen' },
   'kanaal-2': { naam: 'kanaal-2', id: '17841400000000022', token: 'IGnep.sleutel-kanaaltwee-3333333333', gebruiker: 'nepkanaaltwee' },
   'account-3': { naam: 'account-3', id: '17841400000000033', token: 'IGnep.sleutel-accountdrie-4444444444', gebruiker: 'nepaccountdrie' },
+  'account-4': { naam: 'account-4', id: '17841400000000044', token: 'IGnep.sleutel-accountvier-5555555555', gebruiker: 'nepaccountvier' },
 };
-const GEHEIM = { ygdigital: ['IG_TOKEN', 'IG_USER_ID'], 'kanaal-1': ['IG_TOKEN_K1', 'IG_USER_ID_K1'], 'kanaal-2': ['IG_TOKEN_K2', 'IG_USER_ID_K2'], 'account-3': ['IG_TOKEN_K3', 'IG_USER_ID_K3'] };
+const GEHEIM = { ygdigital: ['IG_TOKEN', 'IG_USER_ID'], 'kanaal-1': ['IG_TOKEN_K1', 'IG_USER_ID_K1'], 'kanaal-2': ['IG_TOKEN_K2', 'IG_USER_ID_K2'], 'account-3': ['IG_TOKEN_K3', 'IG_USER_ID_K3'], 'account-4': ['IG_TOKEN_K4', 'IG_USER_ID_K4'] };
 // De geheimen als losse omgevingsvariabelen (zoals het altijd ging) of samen als JSON (zoals de workflow het nu ook doet).
 function geheimen(namen, { alsJson = false, bron = NEP } = {}) {
   const los = {};
@@ -118,7 +119,7 @@ module.exports = {
   plaatsFoto: async (i, t, url, tekst) => plaats('plaatsFoto', i, t, [url], tekst, {}),
   plaatsCarrousel: async (i, t, urls, tekst, alts) => plaats('plaatsCarrousel', i, t, urls, tekst, { alts }),
   plaatsVerhaal: async (i, t, url) => plaats('plaatsVerhaal', i, t, [url], '', {}),
-  plaatsReel: async (i, t, url, tekst, omslag) => ({ id: plaats('plaatsReel', i, t, [url], tekst, { omslag }), omslag: welkeOmslag(omslag) }),
+  plaatsReel: async (i, t, url, tekst, omslag, opties) => ({ id: plaats('plaatsReel', i, t, [url], tekst, { omslag, ...(opties && opties.aiLabel ? { aiLabel: true } : {}) }), omslag: welkeOmslag(omslag) }),
   proefVideo: async (i, t, url, omslag) => ({ id: plaats('proefVideo', i, t, [url], '', { omslag }), omslag: welkeOmslag(omslag) }),
 };
 `;
@@ -159,7 +160,7 @@ function alleUitvoer(map, r) {
   if (bestaat(m)) for (const f of fs.readdirSync(m)) t += `\n[${f}]\n` + fs.readFileSync(path.join(m, f), 'utf8');
   return t;
 }
-function geenLek(tekst, namen = ['kanaal-1', 'kanaal-2', 'account-3'], bron = NEP) {
+function geenLek(tekst, namen = ['kanaal-1', 'kanaal-2', 'account-3', 'account-4'], bron = NEP) {
   for (const n of namen) for (const veld of ['id', 'token', 'gebruiker']) bevatNiet(tekst, bron[n][veld], `lek van ${veld} van ${n}`);
   for (const n of Object.keys(bron)) bevatNiet(tekst, bron[n].token, `lek van de sleutel van ${n}`);
 }
@@ -178,9 +179,9 @@ const git = (map, args, opties = {}) => execFileSync('git', args, { cwd: map, en
 
 // =================================================================================
 async function deelPlaatsen() {
-  const VIER = ['ygdigital', 'kanaal-1', 'kanaal-2', 'account-3'];
+  const VIER = ['ygdigital', 'kanaal-1', 'kanaal-2', 'account-3', 'account-4'];   // alle accounts uit de tabel
 
-  await toets('de tabel klopt en heeft de vier accounts, met de afgesproken geheimen en codes', () => {
+  await toets('de tabel klopt en heeft de vijf accounts, met de afgesproken geheimen en codes', () => {
     const T = require(path.join(WORTEL, 'src', 'accounts.cjs'));
     gelijk(T.namen(), VIER, 'namen');
     gelijk(T.controleerTabel(), [], 'controleerTabel');
@@ -191,6 +192,10 @@ async function deelPlaatsen() {
     gelijk(T.zoek('kanaal-1').keuringen, ['pakket', 'bijschrift'], 'keuringen kanaal 1');
     gelijk(T.zoek('kanaal-2').keuringen, ['pakket'], 'keuringen kanaal 2');
     gelijk(T.zoek('account-3').keuringen, ['pakket'], 'keuringen account 3');
+    waar(T.zoek('account-4').codes.test('4E01') && T.zoek('account-4').codes.test('4E12') && !T.zoek('account-4').codes.test('4E1') && !T.zoek('account-4').codes.test('4E001') && !T.zoek('account-4').codes.test('G11') && !T.zoek('account-4').codes.test('YS48'), 'codes account 4');
+    gelijk([T.zoek('account-4').keuringen, T.zoek('account-4').maker, T.zoek('account-4').taal, T.zoek('account-4').inhaaluren, T.zoek('account-4').kort], [['pakket'], 'Iris', 'en', 5, 'k4'], 'account 4: keuring, maker, taal, inhaaluren, kort');
+    waar(['ygdigital', 'kanaal-1', 'kanaal-2', 'account-3'].every(n => T.zoek(n).inhaaluren === undefined), 'de andere accounts houden hun eigen inhaaltijd');
+    waar(T.controleerTabel([...T.ACCOUNTS.slice(0, 4), { ...T.zoek('account-4'), inhaaluren: 0 }]).some(x => x.includes('inhaaluren')), 'inhaaluren 0 wordt geweigerd');
     gelijk(T.accountVan({}), 'ygdigital', 'item zonder account');
     gelijk(T.itemId('account-3', '2026-11-24', 'G11'), '2026-11-24-k3-g11', 'id account 3');
   });
@@ -259,9 +264,9 @@ async function deelPlaatsen() {
     gelijk(r.plaatsingen[2].omslag, { url: `${RAW}/beeld/kanaal-2/K2-W06.jpg`, ms: 800 }, 'omslag kanaal 2');
     gelijk(lees(map, 'gedaan.json').items.map(i => i.resultaat), ['geplaatst', 'geplaatst', 'geplaatst', 'geplaatst'], 'gedaan');
     const s = lees(map, 'status.json');
-    gelijk([s.stand, s.bericht], ['in orde', 'Verbonden met @ygdigital.nl, kanaal 1, kanaal 2 en account 3.'], 'bovenste regel van status.json');
+    gelijk([s.stand, s.bericht], ['in orde', 'Verbonden met @ygdigital.nl, kanaal 1, kanaal 2, account 3 en account 4.'], 'bovenste regel van status.json');
     gelijk(Object.keys(s.accounts), VIER, 'accounts in status.json');
-    gelijk(VIER.map(a => [s.accounts[a].naam, s.accounts[a].stand]), [['@ygdigital.nl', 'in orde'], ['kanaal 1', 'in orde'], ['kanaal 2', 'in orde'], ['account 3', 'in orde']], 'stand per account');
+    gelijk(VIER.map(a => [s.accounts[a].naam, s.accounts[a].stand]), [['@ygdigital.nl', 'in orde'], ['kanaal 1', 'in orde'], ['kanaal 2', 'in orde'], ['account 3', 'in orde'], ['account 4', 'in orde']], 'stand per account');
     waar(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(s.sinds) && VIER.every(a => /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(s.accounts[a].sinds)), 'sinds heeft de vorm van altijd');
     geenLek(alleUitvoer(map, r));
     const sl = lees(map, 'sleutel.json');
@@ -337,7 +342,7 @@ async function deelPlaatsen() {
     gelijk(r.plaatsingen.map(p => p.account), ['kanaal-1'], 'plaatsingen');
     const s = lees(map, 'status.json');
     gelijk(s.stand, 'in orde', 'bovenste regel');
-    gelijk(s.bericht, 'Verbonden met kanaal 1. Doet nu niet mee, er staat niets voor in de planning: @ygdigital.nl (sleutel geweigerd), kanaal 2 (niet ingesteld) en account 3 (niet ingesteld).', 'bericht');
+    gelijk(s.bericht, 'Verbonden met kanaal 1. Doet nu niet mee, er staat niets voor in de planning: @ygdigital.nl (sleutel geweigerd), kanaal 2 (niet ingesteld), account 3 (niet ingesteld) en account 4 (niet ingesteld).', 'bericht');
     gelijk([s.accounts.ygdigital.stand, s.accounts['kanaal-1'].stand], ['sleutel geweigerd', 'in orde'], 'per account');
     gelijk(fs.readFileSync(path.join(map, 'waarschuwingen', 'ygdigital.txt'), 'utf8').split('\n')[0], 'Sleutel vernieuwen', 'de titel voor het eerste account blijft zoals hij was');
     // staat er wél iets voor dat account gepland, dan is het "staat stil"
@@ -601,23 +606,76 @@ async function deelPlaatsen() {
     gelijk([r.code, r.aanroepen.length], [0, 0], 'run\n' + r.uit);
     const s = lees(map, 'status.json');
     gelijk([s.stand, s.bericht], ['niet ingesteld', 'De sleutel of het accountnummer ontbreekt bij de instellingen van de repo.'], 'bovenste regel zoals altijd');
-    gelijk(Object.values(s.accounts).map(a => a.stand), ['niet ingesteld', 'niet ingesteld', 'niet ingesteld', 'niet ingesteld'], 'per account');
+    gelijk(Object.values(s.accounts).map(a => a.stand), ['niet ingesteld', 'niet ingesteld', 'niet ingesteld', 'niet ingesteld', 'niet ingesteld'], 'per account');
   });
 
-  await toets('een vijfde account is één regel in de tabel en twee geheimen', () => {
+  await toets('AI-label: een reel met aiLabel gaat met het label, zonder aiLabel zonder; een foto met aiLabel wordt niet geplaatst', () => {
+    const m = amsterdam(4);
+    const map = zandbak('ai-label', { planning: [
+      reelAnder('account-4', 'k4', '4E01', m, { aiLabel: true }),
+      reelAnder('account-4', 'k4', '4E02', amsterdam(3)),
+      reelK1('YS51', m),
+      fotoY('foto-met-label', m, { account: 'account-4', id: m.datum + '-k4-4e03', aiLabel: true }),
+      reelAnder('account-4', 'k4', '4E04', m, { aiLabel: 'ja' }),
+    ] });
+    const r = draai(map, geheimen(VIER));
+    gelijk(r.code, 0, 'afsluitcode\n' + r.uit);
+    gelijk(r.plaatsingen.map(p => [p.account, p.urls[0].split('/').pop(), p.aiLabel === true]),
+      [['account-4', '4E01.mp4', true], ['account-4', '4E02.mp4', false], ['kanaal-1', 'reel.mp4', false]], 'plaatsingen met en zonder label');
+    bevat(r.uit, 'AI-label: aan (is_ai_generated)', 'logboek');
+    bevat(r.uit, 'aiLabel kan alleen bij een reel', 'foto met label geweigerd');
+    bevat(r.uit, 'aiLabel is geen true of false', 'vreemde waarde geweigerd');
+    geenLek(alleUitvoer(map, r));
+  });
+
+  await toets('inhaaltijd: account 4 hoogstens 5 uur, ook als het item 18 vraagt; kanaal 1 houdt 18', () => {
+    const zes = amsterdam(6 * 60), vier = amsterdam(4 * 60);
+    const map = zandbak('inhaal-k4', { planning: [
+      reelAnder('account-4', 'k4', '4E05', zes),
+      reelAnder('account-4', 'k4', '4E06', vier),
+      reelK1('YS52', zes),
+    ] });
+    const r = draai(map, geheimen(VIER));
+    gelijk(r.code, 0, 'afsluitcode\n' + r.uit);
+    gelijk(r.plaatsingen.map(p => p.urls[0].split('/').pop()), ['4E06.mp4', 'reel.mp4'], 'alleen wat binnen de eigen inhaaltijd valt');
+    bevat(r.uit, '4e05', 'te laat genoemd');
+  });
+
+  await toets('src/instagram.cjs: plaatsReel stuurt is_ai_generated=true alleen met aiLabel, bij het maken van de container', async () => {
+    const IG = require(path.join(WORTEL, 'src', 'instagram.cjs'));
+    const echt = global.fetch, verzoeken = [];
+    global.fetch = async (url, opties = {}) => {
+      const body = opties.body ? Object.fromEntries(new URLSearchParams(String(opties.body))) : {};
+      verzoeken.push({ pad: new URL(String(url)).pathname, methode: opties.method || 'GET', body });
+      const pad = new URL(String(url)).pathname;
+      const antwoord = /\/media$/.test(pad) ? { id: 'C1' } : /media_publish$/.test(pad) ? { id: 'M1' } : { status_code: 'FINISHED' };
+      return { status: 200, json: async () => antwoord };
+    };
+    try {
+      await IG.plaatsReel('123', 'nep', 'https://voorbeeld.invalid/a.mp4', 'tekst', {}, { aiLabel: true });
+      await IG.plaatsReel('123', 'nep', 'https://voorbeeld.invalid/b.mp4', 'tekst', {});
+      await IG.plaatsReel('123', 'nep', 'https://voorbeeld.invalid/c.mp4', 'tekst', {}, { aiLabel: 'ja' });
+    } finally { global.fetch = echt; }
+    const containers = verzoeken.filter(v => v.methode === 'POST' && /\/media$/.test(v.pad));
+    gelijk(containers.map(c => [c.body.video_url.split('/').pop(), c.body.is_ai_generated, c.body.media_type]),
+      [['a.mp4', 'true', 'REELS'], ['b.mp4', undefined, 'REELS'], ['c.mp4', undefined, 'REELS']], 'is_ai_generated per container');
+    waar(verzoeken.filter(v => /media_publish$/.test(v.pad)).every(v => !('is_ai_generated' in v.body)), 'niet bij het publiceren');
+  });
+
+  await toets('een zesde account is één regel in de tabel en twee geheimen', () => {
     const tabel = fs.readFileSync(path.join(WORTEL, 'src', 'accounts.cjs'), 'utf8');
-    const regel = "  { naam: 'account-4', label: 'account 4', kort: 'k4', geheim: 'IG_TOKEN_K4', geheimId: 'IG_USER_ID_K4', codes: /^V\\d+$/, voorbeeld: 'V01', keuringen: ['pakket'], maker: 'Nieuw', taal: 'en' },\n];";
+    const regel = "  { naam: 'account-5', label: 'account 5', kort: 'k5', geheim: 'IG_TOKEN_K5', geheimId: 'IG_USER_ID_K5', codes: /^V\\d+$/, voorbeeld: 'V01', keuringen: ['pakket'], maker: 'Nieuw', taal: 'en' },\n];";
     waar(tabel.includes('\n];'), 'het einde van de tabel is niet gevonden');
     const metVijf = tabel.replace('\n];', '\n' + regel);
-    const vijfde = { naam: 'account-4', id: '17841400000000044', token: 'IGnep.sleutel-accountvier-5555555555', gebruiker: 'nepaccountvier' };
+    const vijfde = { naam: 'account-5', id: '17841400000000055', token: 'IGnep.sleutel-accountvijf-6666666666', gebruiker: 'nepaccountvijf' };
     const m = amsterdam(4);
-    const map = zandbak('vijfde', { planning: [reelAnder('account-4', 'k4', 'V01', m), reelK1('YS50', m)], accounts: { ...NEP, 'account-4': vijfde }, bron: { accounts: metVijf } });
-    const env = { ...geheimen(['kanaal-1']), IG_GEHEIMEN: JSON.stringify({ IG_TOKEN_K4: vijfde.token, IG_USER_ID_K4: vijfde.id }) };
+    const map = zandbak('vijfde', { planning: [reelAnder('account-5', 'k5', 'V01', m), reelK1('YS50', m)], accounts: { ...NEP, 'account-5': vijfde }, bron: { accounts: metVijf } });
+    const env = { ...geheimen(['kanaal-1']), IG_GEHEIMEN: JSON.stringify({ IG_TOKEN_K5: vijfde.token, IG_USER_ID_K5: vijfde.id }) };
     const r = draai(map, env);
     gelijk(r.code, 0, 'afsluitcode\n' + r.uit);
-    gelijk(r.plaatsingen.map(p => [p.account, p.urls[0]]), [['account-4', `${PAGES}/beeld/account-4/V01.mp4`], ['kanaal-1', `${PAGES}/pakketten/2026-12-15-YS50-proef/instagram/reel.mp4`]], 'plaatsingen');
-    gelijk(lees(map, 'status.json').accounts['account-4'], { naam: 'account 4', stand: 'in orde', bericht: 'Verbonden.', sinds: lees(map, 'status.json').accounts['account-4'].sinds }, 'stand van het nieuwe account');
-    waar(lees(map, 'sleutel.json')['account-4'].afdruk, 'sleutelteller van het nieuwe account');
+    gelijk(r.plaatsingen.map(p => [p.account, p.urls[0]]), [['account-5', `${PAGES}/beeld/account-5/V01.mp4`], ['kanaal-1', `${PAGES}/pakketten/2026-12-15-YS50-proef/instagram/reel.mp4`]], 'plaatsingen');
+    gelijk(lees(map, 'status.json').accounts['account-5'], { naam: 'account 5', stand: 'in orde', bericht: 'Verbonden.', sinds: lees(map, 'status.json').accounts['account-5'].sinds }, 'stand van het nieuwe account');
+    waar(lees(map, 'sleutel.json')['account-5'].afdruk, 'sleutelteller van het nieuwe account');
     for (const veld of ['id', 'token', 'gebruiker']) bevatNiet(alleUitvoer(map, r), vijfde[veld], `lek van ${veld} van het nieuwe account`);
   });
 
@@ -834,6 +892,30 @@ async function deelInplannen() {
     const map = zandbak('goed-plaatsen', { planning: p.items.map(i => i.id === id ? { ...i, datum: nu.datum, tijd: nu.tijd } : i) });
     const rp = draai(map, geheimen(['kanaal-2']));
     gelijk(rp.plaatsingen.map(x => [x.account, x.urls[0], x.omslag]), [['kanaal-2', `${PAGES}/beeld/kanaal-2/K2-W06.mp4`, { url: `${RAW}/beeld/kanaal-2/K2-W06.jpg`, ms: 800 }]], 'plaatsen.cjs plaatst het item');
+  });
+
+  await toets('account 4 met --ai-label: het item krijgt aiLabel en 5 inhaaluren, de commit noemt het label; zonder de vlag geen label', () => {
+    const a = nepAutomaat('ai-label');
+    maakPakket(a, '4E01'); maakPakket(a, '4E02');
+    const r = plan(a, argumenten(a, 'account-4', '4E01', { tijd: '18:00', extra: ['--ai-label'] }));
+    gelijk(r.code, 0, 'afsluitcode\n' + r.uit);
+    bevat(r.uit, 'AI-label: aan', 'uitvoer');
+    const id = `${MORGEN()}-k4-4e01`;
+    const item = planningOp(a).items.find(i => i.id === id);
+    gelijk([item.account, item.beeld, item.aiLabel, item.inhaaluren], ['account-4', ['account-4/4E01.mp4'], true, 5], 'het item');
+    bevat(gitRuw(a.origin, ['log', '-1', '--format=%B', 'main']), 'AI-label: aan (is_ai_generated)', 'de commit');
+    const r2 = plan(a, argumenten(a, 'account-4', '4E02', { tijd: '19:00' }));
+    gelijk(r2.code, 0, 'afsluitcode zonder vlag\n' + r2.uit);
+    const item2 = planningOp(a).items.find(i => i.id === `${MORGEN()}-k4-4e02`);
+    gelijk(['aiLabel' in item2, item2.inhaaluren], [false, 5], 'zonder vlag geen aiLabel');
+    bevatNiet(gitRuw(a.origin, ['log', '-1', '--format=%B', 'main']), 'AI-label', 'de commit zonder vlag');
+    gelijk(plan(a, argumenten(a, 'account-4', '4E1', { tijd: '20:00' })).code === 0, false, 'een code die niet bij account 4 past wordt geweigerd');
+
+    // de automaat plaatst het met het label
+    const nu = amsterdam(3);
+    const map = zandbak('ai-label-plaatsen', { planning: [{ ...item, datum: nu.datum, tijd: nu.tijd }] });
+    const rp = draai(map, geheimen(['account-4']));
+    gelijk(rp.plaatsingen.map(x => [x.account, x.urls[0], x.aiLabel]), [['account-4', `${PAGES}/beeld/account-4/4E01.mp4`, true]], 'plaatsen.cjs plaatst het item met het label');
   });
 
   await toets('--proef: alles nalopen en tonen, niets wijzigen', () => {

@@ -3,7 +3,7 @@
 //
 //   node <map van de automaat>/gereedschap/inplannen.cjs --account <account> --pakket <map met pakket.json en keuring.json>
 //        --video <video.mp4> --omslag <omslag.jpg> --bijschrift <bijschrift.txt> --datum <jjjj-mm-dd> --tijd <uu:mm>
-//        [--omslag-ms 800] [--bron <domein>]... [--naschrift "<regel>"]... [--proef]
+//        [--omslag-ms 800] [--bron <domein>]... [--naschrift "<regel>"]... [--ai-label] [--proef]
 //
 //   node <map van de automaat>/gereedschap/inplannen.cjs --intrekken --account <account> --code <code> --reden "<waarom>" [--proef]
 //
@@ -28,6 +28,9 @@
 //      toe aan planning.json. Dat gebeurt in een eigen, tijdelijke kopie van de automaat (alleen wat nodig is, een
 //      paar honderd kB), niet in de map waar dit commando staat. Heeft iemand anders intussen iets vastgelegd, dan
 //      wordt alles opnieuw nagekeken en uitgerekend op de nieuwe stand; er wordt nooit iets samengevoegd met de hand.
+//   --ai-label: zet aiLabel: true op het item; de automaat stuurt dan is_ai_generated mee, zodat Instagram het
+//      label "Gemaakt met AI" toont. Standaard uit. Gebruik het als de reel een realistische AI-stem of AI-beeld heeft.
+//   De inhaaltijd van het item is 18 uur, of minder als het account dat vraagt (inhaaluren in src/accounts.cjs).
 //   --proef: alles nalopen en tonen, niets wijzigen.
 //
 // Alleen nodig: node, git en ffmpeg (met ffprobe). Geen npm-pakketten.
@@ -40,7 +43,7 @@ const WORTEL = path.join(__dirname, '..');
 const GEBRUIK = [
   'gebruik:',
   '  node gereedschap/inplannen.cjs --account <account> --pakket <map> --video <video.mp4> --omslag <omslag.jpg>',
-  '       --bijschrift <bijschrift.txt> --datum <jjjj-mm-dd> --tijd <uu:mm> [--omslag-ms 800] [--bron <domein>]... [--naschrift "<regel>"]... [--proef]',
+  '       --bijschrift <bijschrift.txt> --datum <jjjj-mm-dd> --tijd <uu:mm> [--omslag-ms 800] [--bron <domein>]... [--naschrift "<regel>"]... [--ai-label] [--proef]',
   '  node gereedschap/inplannen.cjs --intrekken --account <account> --code <code> --reden "<waarom>" [--proef]',
 ].join('\n');
 
@@ -106,13 +109,14 @@ function bestaandeDatum(datum) {
 
 // ---------------------------------------------------------------- opties
 function leesOpties(argv) {
-  const o = { bron: [], naschrift: [], proef: false, intrekken: false, omslagMs: 800 };
+  const o = { bron: [], naschrift: [], proef: false, intrekken: false, omslagMs: 800, aiLabel: false };
   const metWaarde = { '--account': 'account', '--pakket': 'pakket', '--video': 'video', '--omslag': 'omslag', '--bijschrift': 'bijschrift',
     '--datum': 'datum', '--tijd': 'tijd', '--code': 'code', '--reden': 'reden' };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const waarde = () => { const w = argv[++i]; if (w === undefined || (w.startsWith('--') && a !== '--naschrift' && a !== '--reden')) stop(`${a} vraagt een waarde\n${GEBRUIK}`); return w; };
     if (a === '--proef') o.proef = true;
+    else if (a === '--ai-label') o.aiLabel = true;
     else if (a === '--intrekken') o.intrekken = true;
     else if (a === '--help' || a === '-h') stop(GEBRUIK);
     else if (a === '--bron') o.bron.push(waarde().toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/.*$/, ''));
@@ -525,7 +529,9 @@ async function inplannen(o, { uit, haken }) {
 
     const item = { id: T.itemId(acc.naam, o.datum, code), datum: o.datum, tijd: o.tijd, soort: 'bericht', taal: acc.taal || 'en', account: acc.naam,
       beeld: [itemBeeld], omslag: itemOmslag, omslagMs: o.omslagMs,
-      titel: `${T.hoofdletter(acc.label)} ${code}: ${b.tekst.split('\n')[0].slice(0, 60)}`, tekst: b.tekst, inhaaluren: 18, eenmalig: true };
+      titel: `${T.hoofdletter(acc.label)} ${code}: ${b.tekst.split('\n')[0].slice(0, 60)}`, tekst: b.tekst, inhaaluren: Math.min(18, acc.inhaaluren || 18), eenmalig: true };
+    if (o.aiLabel) item.aiLabel = true;
+    uit(`AI-label: ${o.aiLabel ? 'aan (Instagram toont "Gemaakt met AI")' : 'uit'} · inhaaltijd ${item.inhaaluren} uur`);
 
     // De commit: het letterlijke OK van Andries met de tijd, en wat er is nagekeken.
     const zelfde = oordeel.every(r => r.besluit.tekst === oordeel[0].besluit.tekst && r.besluit.tijd === oordeel[0].besluit.tijd && r.besluit.via === oordeel[0].besluit.via);
@@ -538,6 +544,7 @@ async function inplannen(o, { uit, haken }) {
       ...oordeel.map(r => `Keuring ${r.soort}: "${openbaar(r.besluit.tekst, verboden)}" · ${r.besluit.tijd} · via ${r.besluit.via}`),
       `Video: ${padVideo} (${mb(eerste.grootte)}, ${komma(eerste.duur)} s, sha256 ${shaVideo.slice(0, 12)})${omgezet ? ' · omgezet voor Instagram (beeld gekopieerd)' : ''}${inRepo ? ' · staat al in het pakket' : ''}`,
       `Omslag: ${padOmslag} (${kb(om.grootte)}), terugval videobeeld op ${o.omslagMs} ms`,
+      ...(o.aiLabel ? ['AI-label: aan (is_ai_generated)'] : []),
       `Bijschrift: ${b.tekens} tekens, ${b.tags} hashtags${b.bronnen.length ? `, bron in de tekst: ${b.bronnen.join(', ')}` : ''} · verboden woorden: ${verboden ? `lijst van ${verboden.regels.length} regels nagekeken` : 'geen lijst ingesteld'}`,
       'Ingepland met gereedschap/inplannen.cjs.',
       ...(o.naschrift.length ? ['', ...o.naschrift] : []),
