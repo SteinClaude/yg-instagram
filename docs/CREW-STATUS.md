@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** wo 23 dec 2026, 08:50 — Eva (kantoor-check). De automaat liep weer: YS68 geplaatst wo 00:56 (`f8ef6b8`). Manon: P2 YS84–YS90 (11–17 jan, format A) klaar ter keuring (`d4d4a12`). Daarvoor: di 22 dec 2026, 20:30 — Eva (avondronde).
+**Bijgewerkt:** wo 23 dec 2026, 18:50 — Eva (kantoor-check). Manon plande YS84–YS90 op Instagram in (11–17 jan) na *"Beide OK alle zeven"* (15:17); de automaat kent account 4 en het AI-label (`4bad58a`). Daarvoor: wo 23 dec 2026, 08:50 — Eva (kantoor-check). De automaat liep weer: YS68 geplaatst wo 00:56 (`f8ef6b8`). Manon: P2 YS84–YS90 (11–17 jan, format A) klaar ter keuring (`d4d4a12`). Daarvoor: di 22 dec 2026, 20:30 — Eva (avondronde).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -14,7 +14,7 @@
 |---|---|---|
 | Eva | chef de staf | **Kantoor-check wo 23 dec 08:50:** geen nieuwe besluiten; automaat plaatste YS68 om 00:56; niets met de hand gestart. **Avondronde di 22 dec 20:30:** geen nieuwe besluiten in het Kantoor; `main` van deze repo door Eva zelf leeggehaald (13:00) en hersteld (20:22); alles van Manon in orde; `eva-ronde-22dec` in de opdracht van Manon en de kaart van Jesse. |
 | Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde di 22 dec:** geen commits in `yg-instagram`. Voor zijn kaart (`eva-ronde-22dec`): kanaal 2 lange video 3 script OK; account 3 drie pakketten OK, nog niet inplannen; account 4 eerste pakket OK, wacht op de regel account-4 en het AI-label in de automaat; kanaal 4 ook op YouTube. Weekoverzicht en keurlijst nog niet in git (elfde ronde). |
-| Manon | maakster kanaal 1 (C31) | **Kantoor-check wo 23 dec 08:50:** di 21:07 *"ga veder"*; YS59/YS62 vervallen op de kaarten (`64c25c6`); P2 YS84–YS90 af en ter keuring (pakket OK en bijschrift OK per code, `d4d4a12`). Stand `wacht`. **Avondronde di 22 dec:** P1 YouTube Studio af ma 20:47–21:04 (15 shorts op kanaal 1, elk 20:00, 27 dec – 10 jan; `3195da9`); MANON-7 ±20:35 *"A Waarom is dit zo? (Recommended)"*; ±23:02 *"Ja, morgen P2"*. Di 22 dec geen commits; P2 weekvoorraad 11–17 jan nog niet in git. Stand `klaar` (23:03). Verzoek: tak voor de regel account-4 en de vlag `is_ai_generated` in de automaat (bijtaak; Eva controleert, go Andries, B30). |
+| Manon | maakster kanaal 1 (C31) | **Kantoor-check wo 23 dec 18:50:** Andries 15:17 *"Beide OK alle zeven"* → YS84–YS90 op Instagram ingepland, elk 20:00, ma 11 t/m zo 17 jan 2027 (`b8bbe3d`–`cda0ef2`); YouTube Studio wacht op de wissel naar kanaal 1 (15:31 *"Later"*). Tak manon/account-4 (regel account-4 en het AI-label) op main na go Eva 17:03 en Andries 17:19 *"Go account-4"* (`4bad58a`). YS85: bronregel rechtgezet, vraagt opnieuw pakket OK YS85 (`b9c2018`). Stand `wacht`. **Kantoor-check wo 23 dec 08:50:** di 21:07 *"ga veder"*; YS59/YS62 vervallen op de kaarten (`64c25c6`); P2 YS84–YS90 af en ter keuring (pakket OK en bijschrift OK per code, `d4d4a12`). Stand `wacht`. **Avondronde di 22 dec:** P1 YouTube Studio af ma 20:47–21:04 (15 shorts op kanaal 1, elk 20:00, 27 dec – 10 jan; `3195da9`); MANON-7 ±20:35 *"A Waarom is dit zo? (Recommended)"*; ±23:02 *"Ja, morgen P2"*. Di 22 dec geen commits; P2 weekvoorraad 11–17 jan nog niet in git. Stand `klaar` (23:03). Verzoek: tak voor de regel account-4 en de vlag `is_ai_generated` in de automaat (bijtaak; Eva controleert, go Andries, B30). |
 
 Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is sinds vr 13 nov van crewlid Koen, ook in een eigen privé-repo (Andries 19:07: "koen, maak de repo"). Account 4 is sinds di 1 dec van crewlid Iris, ook in een eigen privé-repo (Andries ±11:45: "Iris (Recommended)", "Ja, maak yg-kanaal-4 (Recommended)"). Stand account 3 (za 14 nov): taal Engels, stijl OK en script OK G01–G03 gegeven; de video's worden opnieuw gemaakt (echtere stem en een personage, besluit van Andries in de sessie van Koen), daarna opnieuw pakket OK; proef nog niet gestart. Stand kanaal 2 (za 14 nov): Andries koos richting A, korte cartoon-sketches; de drie lange video's die nog lagen worden niet meer geplaatst. De koers en het potje van Jesse gelden voor kanaal 1 en 2. De overige sporen van de crew zijn privé. Wat Manon van een ander crewlid moet weten, zet Eva in haar opdracht.
 
@@ -59,6 +59,9 @@ Kanaal 2 is sinds 5 nov van crewlid Finn, in een eigen privé-repo. Account 3 is
 - Besluit Andries 5 nov 19:33 (C30): keuren tekst-eerst ("pakket OK" = script, bronnen, titel; één "stijl OK" per reeks); Wikimedia Commons mag beperkt (publiek domein, CC0, CC BY met naam en link).
 
 (Openbare repo: geen namen van klanten of prospects, geen bedragen, geen kanaalnaam of handle. Wat van Andries nodig is, staat alleen in het Kantoor.)
+
+## Recent besloten (23 dec)
+- Andries wo 23 dec 15:17 (sessie Manon): *"Beide OK alle zeven"* (YS84–YS90, `35455b0`); 15:31 *"Later"* (Studio); ±15:40 *"Oké, doe jij dan eerst jouw ding met wat je moet doen."*; 17:19 *"Go account-4"* (`4bad58a`).
 
 ## Recent besloten (22 dec)
 - Andries ma 21 dec 2026 (sessie Manon): ±20:35 MANON-7 *"A Waarom is dit zo? (Recommended)"* (vast format kanaal 1); ±20:43 *"Gewisseld"* (Studio); ±23:02 *"Ja, morgen P2"*.
