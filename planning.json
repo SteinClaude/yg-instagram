@@ -2202,6 +2202,24 @@
       "aiLabel": true
     },
     {
+      "id": "2027-01-07-k1-ys80",
+      "datum": "2027-01-07",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-1",
+      "beeld": [
+        "pakketten/2027-01-07-YS80-vork/instagram/reel.mp4"
+      ],
+      "omslag": "pakketten/2027-01-07-YS80-vork/instagram/omslag.jpg",
+      "omslagMs": 800,
+      "titel": "Kanaal 1 YS80: Why do we eat with forks?",
+      "tekst": "Why do we eat with forks?\n\nPeople once said: why forks? God already gave you fingers! For thousands of years, people ate with their hands.\n\nBy the 600s, royal courts in the Middle East used forks at the table. In the 1000s, a Byzantine bride came to Venice and ate with a little golden fork, and a churchman was shocked: God gave us natural forks, our fingers! Even in Italy, forks only caught on in the 1500s. In 1608, Thomas Coryate brought them home to England, where people laughed at him. But by the 1650s, forks were fashionable.\n\nNow we hardly eat a meal without one. Sorry, fingers!\n\nSources: National Geographic (2025); California Academy of Sciences.\n\n#forks #history #food #todayilearned",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2027-01-08-k1-ys81",
       "datum": "2027-01-08",
       "tijd": "20:00",
