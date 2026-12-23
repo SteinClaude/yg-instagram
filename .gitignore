@@ -49,3 +49,26 @@ pakketten/*-YC*/instagram/reel.mp4
 .env.*
 *.pem
 *.key
+
+# Browserprofielen van testscripts (regel browserprofielen, 23 dec 2026)
+User Data/
+Default/
+Profile */
+*-profile/
+*_profile/
+chrome-profile*/
+edge-profile*/
+browser-profile*/
+Cookies
+Cookies-journal
+Login Data
+Login Data-journal
+Login Data For Account
+Web Data
+Web Data-journal
+History
+History-journal
+Local State
+Preferences
+Secure Preferences
+Network Persistent State

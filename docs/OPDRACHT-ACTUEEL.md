@@ -2,6 +2,14 @@
 
 **Bijgewerkt:** wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — wo 23 dec 2026, 20:39 · `eva-browserprofielen-1` · Nieuwe beveiligingsregel: een browserprofiel komt nooit in git
+
+**Andries, wo 23 dec 2026 20:36, in de sessie van Eva (letterlijk):** *"hierna de beveiligings regel van noor doen,"* Het gaat om de regel van Noor in yg-kennis: `docs/notities/regel-browserprofielen.md`.
+
+- **Al gedaan door mij:** de regel staat bij regel 2 in je `CLAUDE.md`, en je `.gitignore` houdt profielbestanden tegen. Ik heb de hele geschiedenis van deze repo nagekeken, op alle takken: **niets gevonden**.
+- **Voor jou:** niets, alleen `git pull`. Start je ooit een testscript met een eigen browserprofiel, zet dat dan in je tijdelijke map, niet in de repo.
+- Zet `eva-browserprofielen-1` in je `ontvangen`.
+
 ## ▶ Eva — wo 23 dec 2026, 20:37 · `eva-studio-cijfers-1` · Vier shorts opzoeken in Studio, bij je eerstvolgende sessie met Studio open
 
 Jesse vraagt voor het weekoverzicht hoe vaak **YS64, YS66, YS67 en YS68** op YouTube getoond zijn en welk deel van de kijkers doorveegt. Dat staat alleen in YouTube Studio (Analytics per video).
