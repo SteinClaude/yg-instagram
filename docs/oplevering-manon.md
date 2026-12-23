@@ -1,3 +1,4 @@
+KLAAR: tak manon/account-4 op main (4bad58a), na go Andries wo 23 dec 17:19 "Go account-4" en go Eva 17:03; toetsen 52/52; manon-account-4-main in voorEva · 4bad58a
 KLAAR: eva-go-account-4: LEESMIJ op de tak bijgewerkt (bc8d220); tak manon/account-4 wacht op de go van Andries · YS85: bronregel rechtgezet en video opnieuw gemaakt (bronbalk pijpzinnen naar Society of Golf Historians); vraagt opnieuw pakket OK YS85 · stand
 KLAAR: tak manon/account-4 klaar voor Eva (9003027): regel account-4 (4E01, Iris, keuring pakket, hoogstens 5 inhaaluren, geheimnamen K4), vlag --ai-label -> is_ai_generated (standaard uit), workflow geeft de K4-geheimen door; toetsen 52 goed, 0 fout; niet op main, niets in planning.json · 9003027
 KLAAR: YS84–YS90 op Instagram ingepland, elk 20:00, ma 11 t/m zo 17 jan 2027 (b8bbe3d–cda0ef2); YouTube Studio wacht: Chrome staat op een ander kanaal dan kanaal 1 · stand
@@ -371,6 +372,10 @@ KLAAR: yg-social-plan (docs/yg-social-plan.md: 30 onderwerpen met bron, 3 reekse
 - Toetsen: 52 goed, 0 fout. Nieuw: AI-label bij plaatsen (met, zonder, foto met label geweigerd), bij inplannen (`--ai-label`, 5 inhaaluren), in de echte Instagram-module (met nagemaakt netwerk) en de inhaaltijd van account 4.
 - Wat Andries nog moet doen na de go: de twee geheimen van account 4 in GitHub zetten; de naam van kanaal 4 in de lijst met verboden woorden.
 
+## Les (wo 23 dec 2026)
+
+- Op de tak draaide ik de woordcontrole vóór `git add`; hij keek toen naar niets en zei "schoon". Bij het samenvoegen zag hij 7 treffers, alle op de naam van het openbare bedrijfsaccount (geen lek). Voortaan: eerst `git add`, dan de controle, dan pas committen.
+
 ## Projecten (C43) — goedgekeurd door Andries ma 21 dec 2026 ±20:13 ("Ja, zo")
 
 Eén project per dag. Er komt geen nieuw project bij zolang er een oud of lopend project ligt. Een nieuw idee gaat onder "Geparkeerd".
@@ -431,6 +436,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 - Geüpload: video-upload.mp4 per pakket; titel, beschrijving en tags uit studio.txt; niet voor kinderen; AI-label ja (AI-stemmen); taal Engels; categorie Educatief. Studio meldde per short: YS63 "Video gepland — Je video wordt als openbaar ingesteld op 27 december 2026 om 20:00"; YS65 "Video gepland — Je video wordt als openbaar ingesteld op 28 december 2026 om 20:00"; YS61 "Video gepland — Je video wordt als openbaar ingesteld op 29 december 2026 om 20:00"; YS60 "Video gepland — Je video wordt als openbaar ingesteld op 30 december 2026 om 20:00"; YS73 "Video gepland — Je video wordt als openbaar ingesteld op 31 december 2026 om 20:00"; YS74 "Video gepland — Je video wordt als openbaar ingesteld op 1 januari 2027 om 20:00"; YS75 "Video gepland — Je video wordt als openbaar ingesteld op 2 januari 2027 om 20:00"; YS76 "Video gepland — Je video wordt als openbaar ingesteld op 3 januari 2027 om 20:00"; YS77 "Video gepland — Je video wordt als openbaar ingesteld op 4 januari 2027 om 20:00"; YS78 "Video gepland — Je video wordt als openbaar ingesteld op 5 januari 2027 om 20:00"; YS79 "Video gepland — Je video wordt als openbaar ingesteld op 6 januari 2027 om 20:00"; YS80 "Video gepland — Je video wordt als openbaar ingesteld op 7 januari 2027 om 20:00"; YS81 "Video gepland — Je video wordt als openbaar ingesteld op 8 januari 2027 om 20:00"; YS82 "Video gepland — Je video wordt als openbaar ingesteld op 9 januari 2027 om 20:00"; YS83 "Video gepland — Je video wordt als openbaar ingesteld op 10 januari 2027 om 20:00". Daarna in de lijst nagekeken: alle 15 "Gepland". Eerder schreef ik "16 shorts"; het zijn er 15.
 
 ## Besluiten met Andries
+
+- **wo 23 dec 2026 17:19** (sessie), op de vraag of de tak `manon/account-4` naar main mag: *"Go account-4"*. Samengevoegd in `4bad58a` (zeven bestanden, toetsen 52/52).
 
 - **wo 23 dec 2026 ±15:40** (spraak, sessie), op de vraag of ik aan de tak voor account 4 begin, na zijn vraag hoe dat zich verhoudt tot het werk van Iris: *"Oké, doe jij dan eerst jouw ding met wat je moet doen."* Tak `manon/account-4` gemaakt (9003027); niet op main.
 

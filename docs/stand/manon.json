@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-23T17:10:00+01:00",
+  "tijd": "2026-12-23T17:22:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,12 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "Tak manon/account-4 op main na go Andries (\"Go account-4\", 17:19) en Eva; toetsen 52/52",
+      "commits": [
+        "4bad58a"
+      ]
+    },
     {
       "wat": "LEESMIJ voor account 4 op de tak (eva-go-account-4); YS85 bronregel en bronbalk rechtgezet, video opnieuw gemaakt",
       "commits": [
@@ -44,12 +50,10 @@
       ]
     },
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
-    "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)",
-    "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742)."
+    "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Wacht op Andries: go voor tak manon/account-4 (Eva: go, 9003027 + bc8d220) en opnieuw pakket OK YS85 (bronregel). Studio YS84-YS90 wacht op kanaal 1.",
+  "bezig": "Wacht op pakket OK YS85 (bronregel) en de wissel naar kanaal 1 in Studio (YS84-YS90).",
   "volgende": [
-    "Na go Andries: tak manon/account-4 op main, manon-account-4-main in voorEva.",
     "Na pakket OK YS85: nieuwe reel in het pakket (vervangt de ingeplande).",
     "YS84-YS90 in YouTube Studio zodra Chrome op kanaal 1 staat.",
     "Daarna (nieuwe tak, Eva punt 2-4): AI-label teruglezen na plaatsen, account 4 verplicht kiezen voor of tegen het label, grens in de regel te laat.",
@@ -57,16 +61,6 @@
   ],
   "kanNietVerder": null,
   "vragen": [
-    {
-      "vraag": "Go om tak manon/account-4 (account 4 en het AI-label in de automaat) op main te zetten? Eva gaf haar go.",
-      "aan": "andries",
-      "keuzes": [
-        "Go",
-        "Nog niet"
-      ],
-      "advies": "Go: toetsen 52/52, Eva nagekeken; zonder de geheimen van account 4 gebeurt er niets.",
-      "blokkeert": true
-    },
     {
       "vraag": "Opnieuw pakket OK YS85? Alleen de bronregel en de bronbalk bij de pijpzinnen zijn veranderd.",
       "aan": "andries",
@@ -79,6 +73,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-23T17:19:00+01:00",
+      "wat": "Andries in de sessie, op de vraag of de tak manon/account-4 naar main mag: \"Go account-4\"."
+    },
     {
       "tijd": "2026-12-23T16:10:00+01:00",
       "wat": "Andries in het spraakgesprek, op de vraag of ik aan de tak voor account 4 begin: \"Oké, doe jij dan eerst jouw ding met wat je moet doen.\""
@@ -355,6 +353,11 @@
     "2026-11-28T15:56:00+01:00 Andries in de sessie (eigen bericht): \"de automaat is klaar plan in met de voorraad\""
   ],
   "voorEva": [
+    {
+      "id": "manon-account-4-main",
+      "aan": "eva",
+      "wat": "Tak manon/account-4 staat op main: 4bad58a (go Andries wo 23 dec 17:19 \"Go account-4\"). Voor Iris en Koen (koen-54). Nog nodig van Andries: geheimen IG_TOKEN_K4 en IG_USER_ID_K4 in GitHub, naam van kanaal 4 in de verboden woorden. Punten 2-4 uit eva-go-account-4 (label teruglezen, label verplicht kiezen bij account 4, grens in de regel te laat) doe ik op een nieuwe tak vóór 4E01."
+    },
     {
       "id": "hoofdtaak-manon",
       "aan": "eva → andries",
