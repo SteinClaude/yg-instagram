@@ -3,12 +3,15 @@
   "titel": "Why is a golf hole 4.25 inches wide?",
   "soort": "short",
   "video": "pakketten/2027-01-12-YS85-golfgat/video.mp4",
-  "opmerking": "P2 weekvoorraad, format A \"Waarom is dit zo?\" (MANON-7, Andries ma 21 dec 2026 ±20:35): eerste beeld = het ding groot met de vraag in grote letters, daarna museum, zoom in het schilderij, getekende verhaalscènes, terug naar het museum. Opening: \"The story goes: because of an old drainpipe!\" (overlevering, zo ook in de bron). Bronnen: Golf Monthly (2024); Society of Golf Historians (2025). Geen naam van de smid. Strik en kapiteinspet. Vraagt pakket OK en bijschrift OK. Bedoeld voor di 12 jan 2027, 20:00, op YouTube en Instagram.",
+  "opmerking": "P2 weekvoorraad, format A \"Waarom is dit zo?\" (MANON-7, Andries ma 21 dec 2026 ±20:35): eerste beeld = het ding groot met de vraag in grote letters, daarna museum, zoom in het schilderij, getekende verhaalscènes, terug naar het museum. Opening: \"The story goes: because of an old drainpipe!\" (overlevering, zo ook in de bron). Bronnen: Golf Monthly (2024); Society of Golf Historians (2025). Geen naam van de smid. Strik en kapiteinspet. Vraagt pakket OK en bijschrift OK. Bedoeld voor di 12 jan 2027, 20:00, op YouTube en Instagram. Nieuwe vraag 2026-12-23 17:10: bronregel rechtgezet (gezien door Eva). Golf Monthly zegt dat de afvoerpijp het gereedschap vóór de snijder van de smid was; dat de snijder van 1829 zelf een stuk afvoerpijp gebruikte, staat bij de Society of Golf Historians. Daarom: in studio.txt en bronnen.md het citaat bij de goede bron, en in de video de bronbalk bij de twee pijpzinnen van Golf Monthly naar Society of Golf Historians. Stem, beeld, titel en Instagram-bijschrift zijn gelijk. De nieuwe reel staat klaar en vervangt de ingeplande pas na pakket OK.",
   "plaatsen": [
     {
       "platform": "instagram",
       "stand": "ingepland",
       "wanneer": "2027-01-12T20:00:00+01:00"
     }
-  ]
+  ],
+  "vraagt": {
+    "pakket": "2026-12-23T17:10:00+01:00"
+  }
 }

@@ -1,3 +1,4 @@
+KLAAR: eva-go-account-4: LEESMIJ op de tak bijgewerkt (bc8d220); tak manon/account-4 wacht op de go van Andries · YS85: bronregel rechtgezet en video opnieuw gemaakt (bronbalk pijpzinnen naar Society of Golf Historians); vraagt opnieuw pakket OK YS85 · stand
 KLAAR: tak manon/account-4 klaar voor Eva (9003027): regel account-4 (4E01, Iris, keuring pakket, hoogstens 5 inhaaluren, geheimnamen K4), vlag --ai-label -> is_ai_generated (standaard uit), workflow geeft de K4-geheimen door; toetsen 52 goed, 0 fout; niet op main, niets in planning.json · 9003027
 KLAAR: YS84–YS90 op Instagram ingepland, elk 20:00, ma 11 t/m zo 17 jan 2027 (b8bbe3d–cda0ef2); YouTube Studio wacht: Chrome staat op een ander kanaal dan kanaal 1 · stand
 KLAAR: YS84–YS90 gekeurd (Andries wo 23 dec 2026 15:17: "Beide OK alle zeven"); inplannen op Instagram en YouTube Studio volgt · stand

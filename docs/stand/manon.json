@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-23T16:10:00+01:00",
+  "tijd": "2026-12-23T17:10:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,12 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "LEESMIJ voor account 4 op de tak (eva-go-account-4); YS85 bronregel en bronbalk rechtgezet, video opnieuw gemaakt",
+      "commits": [
+        "bc8d220"
+      ]
+    },
     {
       "wat": "Tak manon/account-4: regel account-4, --ai-label naar is_ai_generated, K4-geheimnamen in de workflow; toetsen 52/52",
       "commits": [
@@ -39,26 +45,36 @@
     },
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)",
-    "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742).",
-    "2026-12-21T13:26:00+01:00 YS77–YS83 versie 3 na de opmerking van Andries (ma 21 dec ±12:40): baard matroos YS77 vast in beide scènes; personen met uitdrukkingen (blij, grijns, lachen, verbaasd, schrik, denken, trots, streng, roepen, idee) en gebaren (zwaaien, wijzen, juichen, denken, schouders, klappen, tonen), gewicht verplaatsen, leunen, rondkijken, meer details; per scène afgestemd op het verhaal. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (5b16733, e9f5237)."
+    "2026-12-21T16:15:00+01:00 YS77–YS83 versie 4 na \"alles optimaliseren\" (Andries ma 21 dec ±15:36): poppetjes 14% groter, gekleurde ogen met ooglid, dikkere wenkbrauwen die meebewegen, lokjes en bakkebaarden, onderlip, glans en schaduw in het gezicht; praten met beide handen en knikken, meer wiegen, lang haar zwaait mee. Opnieuw gerenderd en ingepakt; controlestroken nagekeken; kaarten vragen opnieuw pakket OK en bijschrift OK. Niets ingepland (4f42742)."
   ],
-  "bezig": "Tak manon/account-4 klaar voor Eva (9003027). YS84-YS90 Studio wacht op de wissel naar kanaal 1.",
+  "bezig": "Wacht op Andries: go voor tak manon/account-4 (Eva: go, 9003027 + bc8d220) en opnieuw pakket OK YS85 (bronregel). Studio YS84-YS90 wacht op kanaal 1.",
   "volgende": [
-    "YS84-YS90 in YouTube Studio inplannen (11-17 jan, 20:00) zodra Chrome op kanaal 1 staat.",
-    "Na controle Eva en go Andries: tak manon/account-4 naar main (B30).",
-    "P3 weekanalyse zodra Eva de cijfers heeft.",
-    "P4 vertalen en AI-label."
+    "Na go Andries: tak manon/account-4 op main, manon-account-4-main in voorEva.",
+    "Na pakket OK YS85: nieuwe reel in het pakket (vervangt de ingeplande).",
+    "YS84-YS90 in YouTube Studio zodra Chrome op kanaal 1 staat.",
+    "Daarna (nieuwe tak, Eva punt 2-4): AI-label teruglezen na plaatsen, account 4 verplicht kiezen voor of tegen het label, grens in de regel te laat.",
+    "P3 weekanalyse zodra Eva de cijfers heeft."
   ],
   "kanNietVerder": null,
   "vragen": [
     {
-      "vraag": "Chrome staat in YouTube Studio op een ander kanaal dan kanaal 1. Wissel je naar kanaal 1, zodat ik YS84-YS90 kan inplannen (vóór ma 11 jan)?",
+      "vraag": "Go om tak manon/account-4 (account 4 en het AI-label in de automaat) op main te zetten? Eva gaf haar go.",
       "aan": "andries",
       "keuzes": [
-        "Gewisseld",
-        "Later"
+        "Go",
+        "Nog niet"
       ],
-      "advies": "Gewisseld, ruim vóór ma 11 jan.",
+      "advies": "Go: toetsen 52/52, Eva nagekeken; zonder de geheimen van account 4 gebeurt er niets.",
+      "blokkeert": true
+    },
+    {
+      "vraag": "Opnieuw pakket OK YS85? Alleen de bronregel en de bronbalk bij de pijpzinnen zijn veranderd.",
+      "aan": "andries",
+      "keuzes": [
+        "pakket OK YS85",
+        "Nog aanpassen"
+      ],
+      "advies": "pakket OK YS85",
       "blokkeert": false
     }
   ],
@@ -339,11 +355,6 @@
     "2026-11-28T15:56:00+01:00 Andries in de sessie (eigen bericht): \"de automaat is klaar plan in met de voorraad\""
   ],
   "voorEva": [
-    {
-      "id": "manon-account-4-tak",
-      "aan": "eva",
-      "wat": "Tak manon/account-4 (9003027) klaar voor controle: regel account-4, --ai-label -> is_ai_generated, inhaaluren 5. Let op: ook .github/workflows/plaatsen.yml gewijzigd (geheimen K4 doorgeven), anders blijft account 4 niet ingesteld. Toetsen 52/52. Na go Andries: geheimen K4 in GitHub en naam kanaal 4 in de verboden woorden."
-    },
     {
       "id": "hoofdtaak-manon",
       "aan": "eva → andries",
@@ -629,7 +640,8 @@
       "van": "Eva",
       "stand": "bio gezet (bio OK kanaal 1 IG); pagina nagekeken; open: vastzetten (voorstel), daarna KLAAR"
     },
-    "eva-ronde-30nov"
+    "eva-ronde-30nov",
+    "eva-go-account-4"
   ],
   "raakt": [
     "planning.json (niet aangeraakt)",

@@ -9,13 +9,13 @@ https://www.golfmonthly.com/features/what-size-is-the-golf-hole-and-why
 
 - "For example Royal Aberdeen had holes six inches in diameter; at Royal Musselburgh it was 4.25 inches." Daarom: "every club picked its own size".
 - "In 1829 Royal Musselburgh had paid a local blacksmith" … "for a device for 'forming the hole'."
-- "thought to be an old bit of drainpipe whose diameter happened to be 4.25 inches." Een overlevering; daarom "the story goes" in beeld en stem.
+- "Before Robert Gay built his hole cutter, it is believed another tool was used to cut the holes at Royal Musselburgh," … "thought to be an old bit of drainpipe whose diameter happened to be 4.25 inches." Let op: hier is de afvoerpijp het gereedschap vóór de snijder van de smid, niet de snijder zelf (gezien door Eva wo 23 dec 2026, door Manon nagelezen). De zin in de video over de snijder rust daarom op de Society of Golf Historians.
 - "When the R&A came to draw up the first national rules of golf in 1891," … "it set a size for the diameter of the hole at 4.25 inches".
 
 ## The Society of Golf Historians, nieuwsbrief #85, Connor Lewis (26 aug 2025)
 https://thesocietyofgolfhistorians.beehiiv.com/p/the-society-newsletter-85
 
-- "utilized a section of drainpipe that happened to measure 4.25 inches across."
+- "fashioned a hole-cutter from iron and utilized a section of drainpipe that happened to measure 4.25 inches across." De afvoerpijp zat hier in de snijder van 1829 zelf. Daarom: "the story goes he used a piece of old drainpipe" (de bronnen verschillen; daarom "the story goes").
 - "The new cutter worked so well that Musselburgh's hole size quickly became the accepted norm across Scotland." Daarom: "it spread across Scotland".
 
 ## Wat bewust niet gezegd is
