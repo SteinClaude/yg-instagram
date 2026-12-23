@@ -2112,6 +2112,24 @@
       "aiLabel": true
     },
     {
+      "id": "2027-01-02-k1-ys75",
+      "datum": "2027-01-02",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-1",
+      "beeld": [
+        "pakketten/2027-01-02-YS75-schrikkeljaar/instagram/reel.mp4"
+      ],
+      "omslag": "pakketten/2027-01-02-YS75-schrikkeljaar/instagram/omslag.jpg",
+      "omslagMs": 800,
+      "titel": "Kanaal 1 YS75: Why do we have leap years?",
+      "tekst": "Why do we have leap years?\n\n2000 was a leap year. But 1900 wasn't! A year of seasons lasts about 365.2422 days, and no calendar of whole days can match that.\n\nJulius Caesar's calendar solved most of it: three years of 365 days, then one of 366. But that is a bit too much, about three quarters of a day per century. So in 1582 the Gregorian calendar added a rule: century years are only leap years if they divide by 400. Ten days were dropped to catch up.\n\nSo mark your calendar: 2100 won't be a leap year!\n\nSources: Royal Museums Greenwich; US Naval Observatory.\n\n#leapyear #calendar #science #todayilearned",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2027-01-03-k1-ys76",
       "datum": "2027-01-03",
       "tijd": "20:00",
