@@ -1,7 +1,7 @@
 {
  "stand": "in orde",
- "bericht": "Verbonden met kanaal 1 en account 3. Doet nu niet mee, er staat niets voor in de planning: @ygdigital.nl (niet ingesteld) en kanaal 2 (sleutel geweigerd).",
- "sinds": "2026-12-13 03:06",
+ "bericht": "Verbonden met kanaal 1, kanaal 2, account 3 en account 4. Doet nu niet mee, er staat niets voor in de planning: @ygdigital.nl (niet ingesteld).",
+ "sinds": "2026-12-23 20:09",
  "accounts": {
   "ygdigital": {
    "naam": "@ygdigital.nl",
@@ -17,15 +17,21 @@
   },
   "kanaal-2": {
    "naam": "kanaal 2",
-   "stand": "sleutel geweigerd",
-   "bericht": "Instagram weigert de sleutel: Instagram weigert /<kanaal-2>: Error validating access token: Session key is malformed because of invalid user id. (code 190)",
-   "sinds": "2026-12-13 03:06"
+   "stand": "in orde",
+   "bericht": "Verbonden.",
+   "sinds": "2026-12-23 20:09"
   },
   "account-3": {
    "naam": "account 3",
    "stand": "in orde",
    "bericht": "Verbonden.",
    "sinds": "2026-11-28 15:50"
+  },
+  "account-4": {
+   "naam": "account 4",
+   "stand": "in orde",
+   "bericht": "Verbonden.",
+   "sinds": "2026-12-23 20:09"
   }
  }
 }
