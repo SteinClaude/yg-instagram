@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** wo 23 dec 2026, 20:55 — Eva (avondronde; venster sinds di 22 dec 20:18). Manon: P2 weekvoorraad 11–17 jan af en gekeurd (*"Beide OK alle zeven"*, 15:17), op Instagram ingepland; tak voor account 4 en het AI-label op main na go Eva en *"Go account-4"* (17:19, `4bad58a`); AI-label aan voor alle kanalen (besluit Andries 19:44 in Eva's sessie), 24 Reels van kanaal 1 opnieuw ingepland met label; de automaat plaatste wo 20:09 op tijd. Alles in orde, geen namen of bedragen in de repo. Daarvoor: wo 23 dec 2026, 18:50 — Eva (kantoor-check).
+**Bijgewerkt:** wo 23 dec 2026, 20:36 — Eva (avondronde; venster sinds di 22 dec 20:18). Manon: P2 weekvoorraad 11–17 jan af en gekeurd (*"Beide OK alle zeven"*, 15:17), op Instagram ingepland; tak voor account 4 en het AI-label op main na go Eva en *"Go account-4"* (17:19, `4bad58a`); AI-label aan voor alle kanalen (besluit Andries 19:44 in Eva's sessie), 24 Reels van kanaal 1 opnieuw ingepland met label; de automaat plaatste wo 20:09 op tijd. Alles in orde, geen namen of bedragen in de repo. Daarvoor: wo 23 dec 2026, 18:50 — Eva (kantoor-check).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
@@ -12,7 +12,7 @@
 ## In deze repo
 | Wie | Rol | Nu |
 |---|---|---|
-| Eva | chef de staf | **Avondronde wo 23 dec 20:55:** geen nieuwe besluiten in het Kantoor; alles van Manon in orde; `eva-ronde-23dec` in de opdracht van Manon en de kaart van Jesse. Overdag (Eva-chat): tak voor account 4 gekeurd en op main; AI-label voor alle kanalen (`eva-ai-label-1`); nieuw account van kanaal 2 en account 4 gekoppeld aan de automaat (`status.json` "in orde" voor alle vier). |
+| Eva | chef de staf | **Avondronde wo 23 dec 20:36:** geen nieuwe besluiten in het Kantoor; alles van Manon in orde; `eva-ronde-23dec` in de opdracht van Manon en de kaart van Jesse. Overdag (Eva-chat): tak voor account 4 gekeurd en op main; AI-label voor alle kanalen (`eva-ai-label-1`); nieuw account van kanaal 2 en account 4 gekoppeld aan de automaat (`status.json` "in orde" voor alle vier). |
 | Jesse | manager YG-Social (C31, ma 9 nov) | **Avondronde wo 23 dec:** geen commits in `yg-instagram`. Voor zijn kaart (`eva-ronde-23dec`): weekvoorraad kanaal 1 gekeurd en ingepland; AI-label voor alle kanalen; account 4 gekoppeld, eerste Reel do 24 dec 12:00; kanaal 2 Reels ter keuring; lange video 3 van kanaal 2 in Studio. Weekoverzicht en keurlijst nog niet in git (twaalfde ronde). |
 | Manon | maakster kanaal 1 (C31) | **Avondronde wo 23 dec:** ±65 commits di 21:08 – wo 20:17, alle in orde, elk antwoord letterlijk met tijd: P2 YS84–YS90 in format A klaar (`d4d4a12`); *"Beide OK alle zeven"* (15:17) → op Instagram 11–17 jan 20:00; Studio *"Later"* (15:31); tak `manon/account-4` op main (`4bad58a`); YS85 bronregel rechtgezet, vraagt opnieuw pakket OK — *"Later"* (19:46); AI-label: 24 Reels ingetrokken en opnieuw ingepland met `aiLabel: true` (19:49–19:57), YS85 nog zonder tot het OK; *"Later"* (20:17) op "kijk je na YS70 in de app". Technisch: alle zeven 1080×1920, H.264 + AAC, upload < 9,2 MB, titels 24–44/100, AI-label ja, bronnen per bewering; overzicht YS85 klopt met het script. Automaat: YS69 en G22 wo 20:09 op tijd. Stand `wacht` (20:17). |
 
