@@ -447,6 +447,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- **wo 23 dec 2026 20:17** (sessie), op de vraag "Kijk je na YS70 (do 24 dec 20:00) in de app of het label erop staat?": *"Later"*. De vraag blijft open; YS70 gaat gewoon door met label.
+
 - **wo 23 dec 2026 ±19:46** (sessie), op de vraag "Geef je opnieuw pakket OK voor YS85?": *"Later"*. YS85 blijft ingepland met de oude reel (oude bronbalk) en zonder AI-label tot zijn pakket OK.
 
 - **wo 23 dec 2026 17:19** (sessie), op de vraag of de tak `manon/account-4` naar main mag: *"Go account-4"*. Samengevoegd in `4bad58a` (zeven bestanden, toetsen 52/52).

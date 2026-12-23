@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-23T18:58:20Z",
+  "tijd": "2026-12-23T19:17:20Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -76,7 +76,7 @@
         "Ja, ik kijk",
         "Kijk jij in de logboeken"
       ],
-      "advies": "Ja, ik kijk",
+      "advies": "Ja, ik kijk (Andries zei 23 dec \"Later\"; ik vraag het opnieuw na YS70)",
       "blokkeert": false
     },
     {
@@ -91,6 +91,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-23T20:17:00+01:00",
+      "wat": "Andries in de sessie, op de vraag of hij na YS70 in de app kijkt of het AI-label erop staat: \"Later\"."
+    },
     {
       "tijd": "2026-12-23T19:46:00+01:00",
       "wat": "Andries in de sessie, op de vraag \"Geef je opnieuw pakket OK voor YS85?\": \"Later\"."
