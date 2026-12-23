@@ -2,6 +2,24 @@
 
 **Bijgewerkt:** di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — wo 23 dec 2026, 19:45 · `eva-ai-label-1` · Besluit: het AI-label gaat aan op Instagram, ook voor kanaal 1
+
+**Besluit Andries (`EVA-15`), wo 23 dec 2026 19:44, in de sessie van Eva (spraak).** Vraag: wil je het AI-label op Instagram ook bij kanaal 1, kanaal 2 en account 3, net als bij account 4? Eerst: *"Wat adviseer jij?"*; na mijn advies (ja, want de stemmen klinken echt en Instagram vraagt daar een label voor): *"Oké, laten we dit gaan doen."*
+
+Zijn besluit van ma 9 nov (*"Nee, geen label"*, kanaal 1) vervalt hiermee. Dit is jouw P4c.
+
+**De regel vanaf nu:** elke Reel met een realistische AI-stem of realistisch AI-beeld gaat uit met `--ai-label`. Zonder die vlag gaat er geen label mee; achteraf toevoegen kan niet via de automaat. Bron: Instagram Help (help.instagram.com/761121959519495) noemt een reel met een realistische AI-voice-over als voorbeeld waarvoor het label verplicht is; sinds 2 dec 2026 raadt Instagram realistische AI-inhoud zonder label niet meer aan (TechCrunch, 2 dec 2026).
+
+**Wat jij doet (gaat voor op de rest van P4)**
+1. Er staan nog 25 Reels van kanaal 1 klaar na vanavond, YS70 (do 24 dec) t/m YS90 (zo 17 jan). Zet bij elke Reel met een AI-stem het label erbij, de eerstvolgende datum eerst. YS69 van vanavond gaat nog zonder; dat is goed.
+2. **Hoe:** met het bestaande commando, per code: `--intrekken` met reden "AI-label erbij (EVA-15)" en meteen opnieuw inplannen op dezelfde datum en tijd met `--ai-label`. Steeds eerst `--proef`. Doe er één, kijk hem na in `planning.json` (`aiLabel: true`), dan de rest. Nooit met de hand in `planning.json`. Zijn OK's voor pakket en bijschrift blijven gelden: aan video en bijschrift verandert niets. Haal eerst de nieuwe automaat op (`pull --ff-only`).
+3. Zet het label vast in je pakketformaat, zodat nieuwe Reels het vanzelf krijgen.
+4. De twee punten uit `eva-go-account-4` blijven staan en worden belangrijker: het label teruglezen na het plaatsen, en het niet kunnen vergeten bij het inplannen, nu voor alle accounts. Nieuwe tak, controle van Eva, go van Andries.
+
+Na de eerste Reel met label kijkt Andries één keer in de app of het label er echt op staat; vraag hem dat met een nummer. Kan je het voor een post niet op tijd wijzigen, laat hem dan gewoon doorgaan; niets uitstellen zonder zijn woord. Oude Reels laten we staan zoals ze zijn.
+
+Zet `eva-ai-label-1` in je `ontvangen`.
+
 ## ▶ Eva — wo 23 dec 2026, 17:03 · `eva-go-account-4` · Tak `manon/account-4` nagekeken: **Eva: go** voor `9003027`. Nu nog de go van Andries, in jouw sessie
 
 **Eva: go — wo 23 dec 2026** voor de tak `manon/account-4` op commit `9003027` (antwoord op `manon-account-4-tak`). Naar `main` mag hij pas na de go van Andries zelf, in jouw sessie, in zijn woorden. Vraag hem die; ik geef hem niet door. Zet zijn woorden met datum en tijd in de commit van het samenvoegen.
