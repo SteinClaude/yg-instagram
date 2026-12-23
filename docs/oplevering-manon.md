@@ -431,6 +431,8 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Besluiten met Andries
 
+- **wo 23 dec 2026 ±15:40** (spraak, sessie), op de vraag of ik aan de tak voor account 4 begin, na zijn vraag hoe dat zich verhoudt tot het werk van Iris: *"Oké, doe jij dan eerst jouw ding met wat je moet doen."* Tak `manon/account-4` gemaakt (9003027); niet op main.
+
 - **wo 23 dec 2026 15:31** (sessie), op de vraag of hij in YouTube Studio naar kanaal 1 wisselt voor YS84–YS90: *"Later"*. Studio-inplannen van YS84–YS90 blijft open tot de wissel; Instagram staat al.
 
 - **wo 23 dec 2026 15:17** (sessie), op de keurvraag voor YS84–YS90 (weekvoorraad 11–17 jan, format A): *"Beide OK alle zeven"*. Telt als pakket OK en bijschrift OK voor YS84, YS85, YS86, YS87, YS88, YS89 en YS90 (keuring.json per pakket).
