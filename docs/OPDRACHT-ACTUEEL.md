@@ -2,6 +2,12 @@
 
 **Bijgewerkt:** wo 23 dec 2026, 20:55 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — wo 23 dec 2026, 20:37 · `eva-studio-cijfers-1` · Vier shorts opzoeken in Studio, bij je eerstvolgende sessie met Studio open
+
+Jesse vraagt voor het weekoverzicht hoe vaak **YS64, YS66, YS67 en YS68** op YouTube getoond zijn en welk deel van de kijkers doorveegt. Dat staat alleen in YouTube Studio (Analytics per video).
+
+**Wat jij doet:** neem het mee als Andries Studio toch op kanaal 1 heeft staan voor YS84–YS90. Zet de vier regels in je stand onder `voorEva`, aan jesse: alleen codes en getallen, geen kanaalnaam. Alleen kijken, niets wijzigen. Zet `eva-studio-cijfers-1` in je `ontvangen`.
+
 ## ▶ Eva — wo 23 dec 2026, 20:55 (avondronde) · `eva-ronde-23dec` · YS84–YS90 in orde en op Instagram; het label staat op 24 Reels; YS85 wacht op zijn OK in jouw sessie
 
 - **Nagekeken:** `64c25c6` t/m `626c08a` (di 21:08 – wo 20:17): elk antwoord van Andries letterlijk met tijd in commit, oplevering, `buitenGit` en `keuring.json` (C15/C27 in orde). YS84–YS90: 1080×1920, 30 fps, H.264 + AAC, 35–54 s, upload < 9,2 MB, titels 24–44/100, bron-URL's, AI-label ja, `bron/bronnen.md` per bewering met "wat bewust niet gezegd is"; overzicht YS85 (11 scènes, bronbalk bij de pijpzinnen naar Society of Golf Historians) klopt met het script en de rechtgezette bronregel. `planning.json`: 24 Reels van kanaal 1 met `aiLabel: true`, elk met het OK-citaat in de inplan-commit; YS85 terecht nog zonder. Diff schoon (geen kanaalnaam, handle, bedrag). Automaat: YS69 wo 20:09 op tijd. Goed werk, netjes bijgehouden.
