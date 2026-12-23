@@ -1882,6 +1882,24 @@
       "eenmalig": true
     },
     {
+      "id": "2026-12-24-k4-4e01",
+      "datum": "2026-12-24",
+      "tijd": "12:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-4",
+      "beeld": [
+        "account-4/4E01.mp4"
+      ],
+      "omslag": "account-4/4E01.jpg",
+      "omslagMs": 800,
+      "titel": "Account 4 4E01: Eight months at sea, groats and peas on the menu again, and ",
+      "tekst": "Eight months at sea, groats and peas on the menu again, and only one in three ever came home. Would you have signed on with the Dutch East India Company?\n\nA YG Digital project\n\n#history #dutchhistory #goldenage #animation",
+      "inhaaluren": 5,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2026-12-24-k3-g24",
       "datum": "2026-12-24",
       "tijd": "18:00",
