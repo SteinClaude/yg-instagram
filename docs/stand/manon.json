@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-23T15:19:00+01:00",
+  "tijd": "2026-12-23T15:31:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -47,17 +47,21 @@
   "kanNietVerder": null,
   "vragen": [
     {
-      "vraag": "Chrome staat in YouTube Studio op een ander kanaal dan kanaal 1. Wil je naar kanaal 1 wisselen, zodat ik YS84-YS90 kan inplannen?",
+      "vraag": "Chrome staat in YouTube Studio op een ander kanaal dan kanaal 1. Wissel je naar kanaal 1, zodat ik YS84-YS90 kan inplannen (vóór ma 11 jan)?",
       "aan": "andries",
       "keuzes": [
         "Gewisseld",
         "Later"
       ],
-      "advies": "Gewisseld: dan staan 11-17 jan ook op YouTube klaar.",
-      "blokkeert": true
+      "advies": "Gewisseld, ruim vóór ma 11 jan.",
+      "blokkeert": false
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-23T15:31:00+01:00",
+      "wat": "Andries in de sessie, op de vraag of hij in Studio naar kanaal 1 wisselt: \"Later\"."
+    },
     {
       "tijd": "2026-12-23T15:19:00+01:00",
       "wat": "YouTube Studio in de Chrome van Andries geopend: het kanaal in beeld is niet kanaal 1 (geen shorts); niets gewijzigd, tabblad gesloten."
