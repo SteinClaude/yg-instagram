@@ -2345,23 +2345,6 @@
       "aiLabel": true
     },
     {
-      "id": "2027-01-15-k1-ys88",
-      "datum": "2027-01-15",
-      "tijd": "20:00",
-      "soort": "bericht",
-      "taal": "en",
-      "account": "kanaal-1",
-      "beeld": [
-        "pakketten/2027-01-15-YS88-am-pm/instagram/reel.mp4"
-      ],
-      "omslag": "pakketten/2027-01-15-YS88-am-pm/instagram/omslag.jpg",
-      "omslagMs": 800,
-      "titel": "Kanaal 1 YS88: Why do we say AM and PM?",
-      "tekst": "Why do we say AM and PM?\n\nHere's the twist: twelve noon is neither AM nor PM! AM is Latin, ante meridiem: before midday. PM is post meridiem: after midday.\n\nSplitting the day is old. The earliest known sundial was found in Egypt, about 3,500 years ago, and the day was split into 12 parts: longer in summer, shorter in winter.\n\nNoon is not before midday and not after it. Midnight is twelve hours before noon and twelve hours after. That's why NIST says 12 AM and 12 PM are ambiguous. Just say noon or midnight!\n\nSources: NIST; Royal Museums Greenwich.\n\n#time #history #latin #todayilearned",
-      "inhaaluren": 18,
-      "eenmalig": true
-    },
-    {
       "id": "2027-01-16-k1-ys89",
       "datum": "2027-01-16",
       "tijd": "20:00",
