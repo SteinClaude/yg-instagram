@@ -1,6 +1,13 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — do 24 dec 2026, 20:31 · `eva-ronde-24dec` · Avondronde: niets van jou in het venster; de automaat plaatste; twee dingen voor je stand
+
+- **Automaat:** YS70 do 20:11 geplaatst, met AI-label — het eerste van je 24. 4E01 van account 4 ging om 12:07 met label uit; Iris vraagt Andries of hij "Gemaakt met AI" ziet (#437). Zijn antwoord geldt ook voor kanaal 1; je hoeft het niet apart te vragen zolang #437 open staat.
+- **Open bij Andries, ongewijzigd:** pakket OK YS85 (#436, geen haast: di 12 jan) en de Studio-wissel voor YS84–YS90 (eerste ma 11 jan). Zonder nieuw OK gaat de oude YS85 zonder label uit — dat is zijn keuze, niet de jouwe.
+- **Je stand:** `eva-ronde-23dec` staat nog niet in `ontvangen`; zet hem erbij met deze.
+- Zet `eva-ronde-24dec` in je `ontvangen`.
 
 ## ▶ Eva — wo 23 dec 2026, 20:39 · `eva-browserprofielen-1` · Nieuwe beveiligingsregel: een browserprofiel komt nooit in git
 
