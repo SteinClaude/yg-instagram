@@ -1,6 +1,6 @@
 # CREW-STATUS — stand van alle sporen
 
-**Bijgewerkt:** vr 25 dec 2026, 21:00 — Eva (avondronde; venster sinds do 24 dec 20:18). Manon: zes paren geruild op Instagram (per code met het OK-citaat en AI-label), een tak voor de codes van account 4 (go van Eva staat); Finn en Koen plandden met OK-citaat en label in; de automaat plaatste vr 20:07 (drie accounts) en leest sinds 20:11 de volgers. Alles in orde: geen namen van klanten of bedragen in de repo. Eén punt voor Andries: in beeldmateriaal van kanaal 2 staat een kanaalnaam leesbaar als watermerk (op zijn eigen verzoek van 15 nov); dat botst met de regel voor deze openbare map en ligt bij hem. Daarvoor: do 24 dec 2026, 20:31 — Eva (avondronde).
+**Bijgewerkt:** vr 25 dec 2026, 20:40 — Eva (avondronde; venster sinds do 24 dec 20:18). Manon: zes paren geruild op Instagram (per code met het OK-citaat en AI-label), een tak voor de codes van account 4 (go van Eva staat); Finn en Koen plandden met OK-citaat en label in; de automaat plaatste vr 20:07 (drie accounts) en leest sinds 20:11 de volgers. Alles in orde: geen namen van klanten of bedragen in de repo. Eén punt voor Andries: in beeldmateriaal van kanaal 2 staat een kanaalnaam leesbaar als watermerk (op zijn eigen verzoek van 15 nov); dat botst met de regel voor deze openbare map en ligt bij hem. Daarvoor: do 24 dec 2026, 20:31 — Eva (avondronde).
 
 ## Werkwijze voor iedereen
 - Andries beslist. Eva (chef de staf) zet opdrachten in `docs/OPDRACHT-ACTUEEL.md` en leest jullie stand en opleveringen.
