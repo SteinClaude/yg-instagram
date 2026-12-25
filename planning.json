@@ -2206,6 +2206,24 @@
       "aiLabel": true
     },
     {
+      "id": "2026-12-29-k2-k2-i18",
+      "datum": "2026-12-29",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-2",
+      "beeld": [
+        "kanaal-2/K2-I18.mp4"
+      ],
+      "omslag": "kanaal-2/K2-I18.jpg",
+      "omslagMs": 800,
+      "titel": "Kanaal 2 K2-I18: When the game needs a 48 GB update 💀",
+      "tekst": "When the game needs a 48 GB update 💀\n\nKids asleep. Snacks ready. Finally a night to play. Then the screen says: UPDATE REQUIRED. Dad waited. And waited.\n\nA made-up sketch. Original clay-style animation. Voices are AI-generated.\n\n#gaming #gamer #dad #animation #funny",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2026-12-30-k3-g29",
       "datum": "2026-12-30",
       "tijd": "18:00",
