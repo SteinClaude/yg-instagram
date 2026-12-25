@@ -2386,6 +2386,24 @@
       "aiLabel": true
     },
     {
+      "id": "2027-01-02-k3-g32",
+      "datum": "2027-01-02",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/G32.mp4"
+      ],
+      "omslag": "account-3/G32.jpg",
+      "omslagMs": 800,
+      "titel": "Account 3 G32: GTA 6 logic: leaving your car running",
+      "tekst": "GTA 6 logic: leaving your car running\n\nIn GTA 6, cars wait for you. In real Florida, you can't leave your car alone with the engine running. The law says: stop the engine, lock the ignition and take the key before you walk away. A remote starter is allowed, if the ignition, the transmission and the doors are locked. Breaking the rule is a noncriminal traffic infraction: not a crime, but still a ticket. Source: Florida Statutes 316.1975.\n\nNot affiliated with Rockstar Games or Take-Two Interactive. All visuals are original animation. Voices: AI-generated.\n\n#gta6 #gtavi #grandtheftauto #florida #driving",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2027-01-02-k2-k2-i09",
       "datum": "2027-01-02",
       "tijd": "20:00",
