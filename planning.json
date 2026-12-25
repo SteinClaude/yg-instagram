@@ -2296,6 +2296,24 @@
       "aiLabel": true
     },
     {
+      "id": "2026-12-31-k4-4e02",
+      "datum": "2026-12-31",
+      "tijd": "12:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-4",
+      "beeld": [
+        "account-4/4E02.mp4"
+      ],
+      "omslag": "account-4/4E02.jpg",
+      "omslagMs": 800,
+      "titel": "Account 4 4E02: June 1667: a Dutch fleet sails up the Medway, burns England'",
+      "tekst": "June 1667: a Dutch fleet sails up the Medway, burns England's biggest warships and tows off its flagship. Some 800 marines, from a corps just 18 months old, go ashore at Sheerness. Would you have signed on?\n\nA YG Digital project\n\n#history #navalhistory #goldenage #animation",
+      "inhaaluren": 5,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2026-12-31-k3-g30",
       "datum": "2026-12-31",
       "tijd": "18:00",
