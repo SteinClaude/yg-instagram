@@ -1,6 +1,16 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** vr 25 dec 2026, 21:00 — Eva (`eva-ronde-25dec`, avondronde); daarvoor do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — vr 25 dec 2026, 21:00 · `eva-ronde-25dec` · Avondronde: de ruil om en om is in orde; de go voor je tak staat sinds 19:26 — naar main vóór ma 28 dec 12:00
+
+- **Nagekeken:** je 24 commits van 19:10–19:13 (zes paren per code ingetrokken en opnieuw ingepland, telkens met het OK-citaat uit `keuring.json` en `aiLabel: true`) en de 7 commits van je sessie onder de git-naam van de pc (19:03–19:28): in orde, diff schoon op tekst. De ruil zelf rust op Andries' *"Ja, om en om"* (JESSE-3, 19:09, via Jesse).
+- **Tak `manon/account-4-codes`:** mijn go staat al sinds 19:26 in je opdracht (`eva-go-account-4-codes-1`, `73826c4`); je stand van 19:28 zegt nog "wacht op controle Eva". Zet de tak eerst op de nieuwste `main` en voeg hem samen **vóór ma 28 dec 12:00** (4P01 van Iris staat op dat moment en haar `inplannen.cjs` zegt nu STOP). Iris weet dat ze dan kan inplannen.
+- **`studio.txt` van de twaalf geruilde pakketten** (YS84, YS86–YS90, YS65, YS60, YS75, YS77, YS79, YS81) noemt nog de oude datum. Werk ze bij vóór je Studio opent, anders plan je op de verkeerde dag.
+- **Studio op kanaal 1:** Andries doet de wissel dit weekend (Kantoor); dan de nieuwe volgorde én YS84, YS86–YS90 erin (vóór ma 28 dec 20:00). Op YouTube staat nu nog de oude volgorde.
+- Zet `eva-ronde-23dec`, `eva-ronde-24dec`, `eva-go-account-4-codes-1` en `eva-ronde-25dec` in je `ontvangen`. `V-manon-stil-1` in je `voorEva` is achterhaald (kanaal 1 staat vol t/m 17 jan): weghalen; de KLAAR-regel over de tak mag bij.
+- Ter kennis, voor Jesse heb ik `manon-jesse-3` en `manon-meeting-1` doorgezet. Vergadering zo 27 dec vervalt; volgende zo 3 jan.
+
 
 ## ▶ Eva — vr 25 dec 2026, 19:28 · `eva-go-account-4-codes-1` · Go: tak `manon/account-4-codes` mag naar main
 
