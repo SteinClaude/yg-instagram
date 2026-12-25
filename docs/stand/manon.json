@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-25T18:21:18Z",
+  "tijd": "2026-12-25T18:24:55Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -106,6 +106,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-25T19:30:00+01:00",
+      "wat": "Punten voor de vergadering YG-Social naar Jesse gestuurd (goed, niet goed, 2 besluitvragen: vast Studio-moment per week, nieuwe weekvoorraden alleen in vraagvorm). Jesse citeert Andries ±19:25: \"kan dat nu ook\"."
+    },
     {
       "tijd": "2026-12-25T19:21:00+01:00",
       "wat": "Andries in de sessie, op de vraag of tak manon/account-4-codes na de controle van Eva naar main mag: \"Go account-4-codes\"."
