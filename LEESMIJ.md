@@ -17,7 +17,7 @@ gratis voor openbare mappen.
 | `gedaan.json` | Wat al geplaatst is. Voorkomt dubbel plaatsen. Wordt vanzelf bijgewerkt. |
 | `sleutel.json` | Wanneer de huidige sleutel voor het eerst gezien is, om op tijd te waarschuwen. Alleen een vingerafdruk, nooit de sleutel zelf. |
 | `status.json` | De stand van de automaat: bovenaan in het geheel, daaronder per account. Wordt vanzelf bijgewerkt. |
-| `cijfers.json` | Volgers per account, en likes en reacties per geplaatste post, voor het paneel. Zonder namen, nummers en links. Wordt vanzelf bijgewerkt, na het plaatsen, hoogstens eens per anderhalf uur. |
+| `cijfers.json` | Volgers per account, en likes en reacties per geplaatste post, voor het paneel. Zonder namen, nummers en links. Wordt één keer per dag bijgewerkt, bij de start van 20:05, na het plaatsen. |
 | `src/plaatsen.cjs` | Het script dat het werk doet. |
 | `src/cijfers.cjs` | Leest die cijfers. Plaatst nooit iets; gaat het mis, dan heeft het plaatsen er geen last van. |
 | `src/instagram.cjs` | De koppeling met Instagram. |

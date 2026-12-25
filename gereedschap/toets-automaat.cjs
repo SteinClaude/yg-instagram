@@ -1585,10 +1585,18 @@ async function deelCijfers() {
     gelijk([a.items[0].weergaven, a.weergaven, a.dagen.map(d => d.volgers)], [1234, 'ja', [350, 360]], 'weergaven en dagstanden\n' + r.uit);
   });
 
+  await toets('één keer per dag: vanaf acht uur \'s avonds, en een gemiste avond haalt de eerste start daarna in', () => {
+    const { magLezen } = require(path.join(WORTEL, 'src', 'cijfers.cjs')), t = s => new Date(s);
+    const toen = '2026-12-25T19:08:00Z';                                                                       // 20:08 in Amsterdam
+    const uit = ['2026-12-25T22:12:00Z', '2026-12-25T23:48:00Z', '2026-12-26T11:06:00Z', '2026-12-26T19:07:00Z', '2026-12-26T23:30:00Z'].map(n => magLezen(toen, t(n)));
+    gelijk(uit, [false, false, false, true, true], 'dezelfde avond, na middernacht, de middag erna, de avond erna, en een gemiste avond');
+    gelijk([magLezen(null, t(toen)), magLezen('onzin', t(toen)), magLezen('2026-07-01T18:10:00Z', t('2026-07-02T18:06:00Z'))], [true, true, true], 'nog nooit gelezen, onleesbaar, en in de zomertijd');
+  });
+
   await toets('net gelezen = niet nog eens; een kapot bestand houdt het lezen niet tegen', () => {
     const map = basis('cijfers-3', met({ 'kanaal-1': { volgers: 1 } }), { oud: '{kapot' });
     gelijk(run(map, ['kanaal-1']).vragen.length > 0, true, 'leest');
-    const r = run(map, ['kanaal-1']); gelijk(r.vragen.length, 0, 'tweede keer niet'); bevat(r.uit, 'net gelezen', 'melding');
+    const r = run(map, ['kanaal-1']); gelijk(r.vragen.length, 0, 'tweede keer niet'); bevat(r.uit, 'vandaag al gelezen', 'melding');
   });
 
   await toets('een geweigerde sleutel of een storing: de oude cijfers blijven, de andere accounts gaan door, geen lek, altijd afsluitcode 0', () => {

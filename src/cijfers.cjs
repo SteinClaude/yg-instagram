@@ -2,6 +2,7 @@
 //
 // Besluit van Andries, wo 23 dec 2026 (EVA-11): "Eerst wat al kan (Recommended)". Volgers, likes en reacties,
 // met de sleutels die er al zijn; het script probeert ook of weergaven lukken.
+// Andries, vr 25 dec 2026 (EVA-21), op de vraag of het aan mag: "1keer per dag is genoeg".
 //
 // Dit draait in een eigen stap van .github/workflows/plaatsen.yml, ná het plaatsen en ná het bewaren van het
 // logboek. Het raakt planning.json, gedaan.json, status.json en sleutel.json niet aan, plaatst nooit iets en
@@ -20,7 +21,8 @@ const WORTEL = path.join(__dirname, '..');
 const BESTAND = path.join(WORTEL, 'cijfers.json');
 const GEDAAN = path.join(WORTEL, 'gedaan.json');
 
-const TUSSEN_MIN = 90;            // niet vaker lezen dan eens per anderhalf uur; de automaat start soms vlak na elkaar
+const VANAF_UUR = 20;             // één keer per dag: de eerste start vanaf acht uur 's avonds (de vaste start van 20:05)
+const TE_OUD_UUR = 28;            // viel die start een avond uit, dan leest de eerste start daarna
 const DAGEN = 90;                 // zoveel dagstanden van de volgers blijven staan
 const POSTS = 50;                 // zoveel posts per account per keer
 const WEERGAVEN = 25;             // van zoveel posts vragen we ook de weergaven (één vraag per post)
@@ -33,6 +35,15 @@ const moment = (d = new Date()) => {
     .formatToParts(d).reduce((a, x) => (a[x.type] = x.value, a), {});
   return { dag: `${p.year}-${p.month}-${p.day}`, tekst: `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}` };
 };
+
+// Eén keer per dag. Nog nooit gelezen: meteen.
+function magLezen(laatste, nu) {
+  const toen = Date.parse(laatste || '');
+  if (!Number.isFinite(toen) || toen > nu.getTime()) return true;
+  const a = moment(new Date(toen)), b = moment(nu);
+  if (a.dag === b.dag) return false;
+  return Number(b.tekst.slice(11, 13)) >= VANAF_UUR || nu - toen >= TE_OUD_UUR * 3600e3;
+}
 
 // Alleen de code van een fout, nooit de tekst.
 function foutCode(e) {
@@ -79,8 +90,7 @@ async function leesAccount(geheim, oud, bekend, nu) {
 
 async function lees({ env = process.env, altijd = false, nu = new Date() } = {}) {
   const geheimen = T.leesGeheimen(env), oud = leesJson(BESTAND) || {}, tijd = moment(nu);
-  const vorige = Date.parse(oud.moment || '');
-  if (!altijd && Number.isFinite(vorige) && nu - vorige >= 0 && nu - vorige < TUSSEN_MIN * 60000) { console.log('cijfers: net gelezen, deze keer niet'); return false; }
+  if (!altijd && !magLezen(oud.moment, nu)) { console.log('cijfers: vandaag al gelezen, of nog geen acht uur; deze keer niet'); return false; }
   const logboek = (leesJson(GEDAAN) || {}).items || [];
   const bekend = new Map(logboek.filter(i => i && i.mediaId && i.id).map(i => [String(i.mediaId), i.id]));
   const uit = { uitleg: 'Volgers per account, likes en reacties per post. Gelezen door src/cijfers.cjs. Zonder namen, nummers en links.', moment: nu.toISOString(), gelezen: tijd.tekst, accounts: { ...(oud.accounts || {}) } };
@@ -100,12 +110,13 @@ async function lees({ env = process.env, altijd = false, nu = new Date() } = {})
     }
   }
   if (!goed && !Object.keys(uit.accounts).length) { console.log('cijfers: geen account ingesteld'); return false; }
+  if (!goed) uit.moment = oud.moment || null;                  // niets gelezen: de volgende start probeert het opnieuw
   fs.writeFileSync(`${BESTAND}.tmp`, JSON.stringify(uit, null, 1) + '\n');
   fs.renameSync(`${BESTAND}.tmp`, BESTAND);
   return true;
 }
 
-module.exports = { lees, foutCode };
+module.exports = { lees, magLezen, foutCode };
 if (require.main === module) {
   lees({ altijd: process.argv.includes('--nu') })
     .catch(() => console.log('cijfers: niet gelukt; het plaatsen heeft hier geen last van'))
