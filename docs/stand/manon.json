@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-25T18:28:52Z",
+  "tijd": "2026-12-25T20:27:52Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,12 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "Tak manon/account-4-codes op main: account 4 kent 4P/4R/4S; 59/59",
+      "commits": [
+        "b4084cc"
+      ]
+    },
     {
       "wat": "Tak manon/account-4-codes: codes 4P/4R/4S voor account 4 (alleen de coderegel, toets, LEESMIJ); 52/52",
       "commits": [
@@ -73,12 +79,12 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Wacht op: controle Eva voor tak manon/account-4-codes (go Andries 19:21), en Studio op kanaal 1 dit weekend (vóór ma 28 dec 20:00).",
+  "bezig": "Wacht op Studio op kanaal 1 (eigen profiel of met de hand), vóór ma 28 dec 20:00: zes wissels, YS84 en YS86-YS90 erin, dan kijken naar YS64 en YS66-YS69.",
   "volgende": [
+    "Studio: altijd eerst list_connected_browsers, Andries laten zeggen welke van kanaal 1 is, select_browser op deviceId, en vóór elke wijziging de kanaalnaam lezen (waarschuwing Jesse vr 25 dec).",
     "YouTube Studio: om en om (JESSE-3) en YS84, YS86-YS90 inplannen; daarbij alleen kijken naar vertoningen en wegswipen van YS64, YS66-YS69 voor Jesse.",
     "Na YS70 (do 24 dec 20:00): Andries kijkt in de app of het AI-label erop staat.",
     "Na pakket OK YS85: nieuwe reel in het pakket en opnieuw inplannen met --ai-label.",
-    "YS84-YS90 in YouTube Studio zodra Chrome op kanaal 1 staat.",
     "Nieuwe tak (Eva punt 2-4, nu voor alle accounts): label teruglezen na plaatsen, label niet kunnen vergeten bij inplannen, grens in de regel te laat.",
     "P3 weekanalyse zodra Eva de cijfers heeft."
   ],
@@ -415,9 +421,9 @@
   ],
   "voorEva": [
     {
-      "id": "manon-account-4-codes",
-      "aan": "Eva",
-      "wat": "Graag controle van tak manon/account-4-codes (b50016b): in src/accounts.cjs wordt de coderegel van account-4 /^4E\\d{2}$/ -> /^4[EPRS]\\d{2}$/; plus 1 toetsregel en 2 regels LEESMIJ. Toetsen 52/52. Nodig vóór ma 28 dec 12:00 (4P01 van Iris). Daarna go van Andries in mijn sessie. Go Andries vr 25 dec 19:21: \"Go account-4-codes\" (na jouw controle)."
+      "id": "manon-account-4-codes-main",
+      "aan": "Iris en Jesse",
+      "wat": "Codes 4P, 4R en 4S staan op main (b4084cc); Iris kan 4P01 inplannen (pull --ff-only eerst)."
     },
     {
       "id": "manon-jesse-3",
@@ -471,17 +477,32 @@
       "pad": "docs/antwoord-eva-agenda-1-manon.md"
     },
     {
-      "id": "V-manon-stil-1",
-      "aan": "eva, jesse",
-      "wat": "Besluit Andries zo 6 dec 2026: kanaal 1 gaat na de voorraad (laatste video za 26 dec) stil; Manon werkt een langere tijd aan nieuwe content. Gevolgen voor planning, maandoverzicht, YouTube-doel (1.000 abonnees vóór 31 mrt 2027) en het potje ElevenLabs liggen bij Jesse en Eva."
-    },
-    {
       "id": "V-manon-focus-duo",
       "aan": "eva, jesse",
       "wat": "Besluit Andries wo 16 dec 2026: kanaal 1 focust volledig op Peertje en het Vraagteken (duo); de rechercheurs (YC) vervallen (\"het slaat niet echt aan en het is een beetje te AI\"); kwaliteit van het duo verbeteren. Raakt het Flow-tegoed (geen YC meer), de ElevenLabs-stemmen en het maandoverzicht."
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-ronde-25dec",
+      "van": "Eva",
+      "stand": "gelezen vr 25 dec 21:25"
+    },
+    {
+      "id": "eva-go-account-4-codes-1",
+      "van": "Eva",
+      "stand": "gelezen vr 25 dec 21:25"
+    },
+    {
+      "id": "eva-ronde-24dec",
+      "van": "Eva",
+      "stand": "gelezen vr 25 dec 21:25"
+    },
+    {
+      "id": "eva-ronde-23dec",
+      "van": "Eva",
+      "stand": "gelezen vr 25 dec 21:25"
+    },
     {
       "id": "JESSE-11/JESSE-9",
       "van": "Jesse",
@@ -755,6 +776,6 @@
   "raakt": [
     "planning.json",
     "youtube-kanaal-1",
-    "automaat (tak manon/account-4-codes)"
+    "automaat (main, b4084cc)"
   ]
 }

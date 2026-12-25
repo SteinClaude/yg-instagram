@@ -1,3 +1,4 @@
+KLAAR: tak manon/account-4-codes op main (b4084cc): account 4 kent 4E, 4P, 4R en 4S; go Andries vr 25 dec 19:21 "Go account-4-codes", go Eva 19:28; toetsen 59/59 op de samengevoegde main · b4084cc
 KLAAR: tak manon/account-4-codes klaar (b50016b): account 4 kent ook 4P, 4R en 4S; toetsen 52/52; wacht op controle Eva en go Andries (nodig vóór ma 28 dec 12:00, 4P01) · stand
 KLAAR: JESSE-3 om en om op Instagram: zes paren gewisseld (YS84/YS65, YS86/YS60, YS87/YS75, YS88/YS77, YS89/YS79, YS90/YS81), elk 20:00, met AI-label; YouTube wacht op Chrome op kanaal 1 · stand
 KLAAR: manon-meeting-1: korte analyse kanaal 1 voor Jesse (waarom YS67/YS68 aansloegen), zonder Studio-cijfers · stand
