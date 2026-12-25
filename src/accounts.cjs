@@ -34,7 +34,7 @@ const ACCOUNTS = [
   { naam: 'kanaal-1', label: 'kanaal 1', kort: 'k1', geheim: 'IG_TOKEN_K1', geheimId: 'IG_USER_ID_K1', codes: /^Y[SLC]\d{2}$/, voorbeeld: 'YS48 of YL02 of YC01', keuringen: ['pakket', 'bijschrift'], maker: 'Manon', taal: 'en' },
   { naam: 'kanaal-2', label: 'kanaal 2', kort: 'k2', geheim: 'IG_TOKEN_K2', geheimId: 'IG_USER_ID_K2', codes: /^K2-[A-Z]+\d+$/, voorbeeld: 'K2-W06', keuringen: ['pakket'], maker: 'Finn', taal: 'en' },
   { naam: 'account-3', label: 'account 3', kort: 'k3', geheim: 'IG_TOKEN_K3', geheimId: 'IG_USER_ID_K3', codes: /^G\d+$/, voorbeeld: 'G11', keuringen: ['pakket'], maker: 'Koen', taal: 'en' },
-  { naam: 'account-4', label: 'account 4', kort: 'k4', geheim: 'IG_TOKEN_K4', geheimId: 'IG_USER_ID_K4', codes: /^4E\d{2}$/, voorbeeld: '4E01', keuringen: ['pakket'], maker: 'Iris', taal: 'en', inhaaluren: 5 },
+  { naam: 'account-4', label: 'account 4', kort: 'k4', geheim: 'IG_TOKEN_K4', geheimId: 'IG_USER_ID_K4', codes: /^4[EPRS]\d{2}$/, voorbeeld: '4E01', keuringen: ['pakket'], maker: 'Iris', taal: 'en', inhaaluren: 5 },
 ];
 
 // De tak waar de automaat van leest (GitHub start geplande workflows alleen op de standaardtak).
