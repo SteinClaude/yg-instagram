@@ -2565,6 +2565,24 @@
       "eenmalig": true
     },
     {
+      "id": "2027-01-13-k1-ys60",
+      "datum": "2027-01-13",
+      "tijd": "20:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "kanaal-1",
+      "beeld": [
+        "pakketten/2026-12-14-YS60-sneeuwvlok/instagram/reel.mp4"
+      ],
+      "omslag": "pakketten/2026-12-14-YS60-sneeuwvlok/instagram/omslag.jpg",
+      "omslagMs": 800,
+      "titel": "Kanaal 1 YS60: Why do snowflakes have six arms?",
+      "tekst": "Why do snowflakes have six arms?\n\nBecause ice is made of hexagons! Inside ice, water molecules lock into a six-sided pattern. A snow crystal starts as a tiny six-sided plate, and its arms sprout from the six corners.\n\nWhy do all six arms match? They don't talk to each other. They travel together: all six take the same path through the cloud and feel the same changes at the same time.\n\nMost snowflakes are lopsided, though. Photos show the pretty ones. And when two small crystals collide and stick together, a snowflake can even get twelve arms.\n\nSources: Kenneth G. Libbrecht (Caltech), \"Snowflake primer\", \"Myths and nonsense\" and \"Guide to snowflakes\"; NOAA NESDIS and NASA Space Place, \"How do snowflakes form?\" (2025).\n\n#snowflake #snow #science #winter #todayilearned",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2027-01-14-k1-ys87",
       "datum": "2027-01-14",
       "tijd": "20:00",
