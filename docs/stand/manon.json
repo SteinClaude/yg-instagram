@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-25T18:03:38Z",
+  "tijd": "2026-12-25T18:14:14Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,10 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "JESSE-3: zes paren op Instagram gewisseld (om en om vraag/stelling), met AI-label",
+      "commits": []
+    },
     {
       "wat": "manon-meeting-1: analyse kanaal 1 voor Jesse (oplevering, kop \"Analyse kanaal 1 voor de meeting\")",
       "commits": []
@@ -63,8 +67,9 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Wacht op Andries: pakket OK YS85 (zei \"Later\") en de wissel naar kanaal 1 in Studio (YS84-YS90).",
+  "bezig": "Wacht op Andries: Chrome op kanaal 1 (YouTube: zes datums wisselen en YS84, YS86-YS90 erin, eerste moment ma 28 dec 20:00), pakket OK YS85.",
   "volgende": [
+    "YouTube Studio: om en om (JESSE-3) en YS84, YS86-YS90 inplannen; daarbij alleen kijken naar vertoningen en wegswipen van YS64, YS66-YS69 voor Jesse.",
     "Na YS70 (do 24 dec 20:00): Andries kijkt in de app of het AI-label erop staat.",
     "Na pakket OK YS85: nieuwe reel in het pakket en opnieuw inplannen met --ai-label.",
     "YS84-YS90 in YouTube Studio zodra Chrome op kanaal 1 staat.",
@@ -95,6 +100,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-25T19:20:00+01:00",
+      "wat": "Bericht van Jesse: besluit JESSE-3, Andries vr 25 dec ±19:15 op de vraag om vraag- en stelling-shorts vanaf zo 27 dec om en om te plaatsen: \"Ja, om en om\"."
+    },
     {
       "tijd": "2026-12-25T19:00:00+01:00",
       "wat": "Bericht van Jesse (sessie): vraag om een korte analyse van kanaal 1 voor een meeting met Andries; Jesse citeert Andries: \"Ja, dat is goed.\" en \"Ja, als het kan, zo snel mogelijk.\""
@@ -388,6 +397,11 @@
   ],
   "voorEva": [
     {
+      "id": "manon-jesse-3",
+      "aan": "Jesse",
+      "wat": "Om en om op Instagram klaar: zes paren gewisseld, één post per dag, alle met AI-label (YS85 nog zonder). YouTube wacht op Chrome op kanaal 1."
+    },
+    {
       "id": "manon-meeting-1",
       "aan": "Jesse",
       "wat": "Analyse kanaal 1: de shorts die aansloegen openen met een vraag van het Vraagteken en een korte, verrassende draai van Peertje; de flops openen met een stelling of een vlak antwoord. Studio-cijfers ontbreken: Chrome staat niet op kanaal 1. Details in docs/oplevering-manon.md."
@@ -445,6 +459,11 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "JESSE-3",
+      "van": "Jesse",
+      "stand": "Instagram gedaan vr 25 dec; YouTube wacht op Chrome op kanaal 1"
+    },
     {
       "id": "jesse-meeting-1",
       "van": "Jesse (bericht vr 25 dec ±19:00)",
