@@ -188,7 +188,7 @@ De automaat kent vijf accounts. Ze staan in één tabel, `src/accounts.cjs`, é�
 | `kanaal-1` | kanaal 1 | `IG_TOKEN_K1` | `IG_USER_ID_K1` | YS48, YL02 |
 | `kanaal-2` | kanaal 2 | `IG_TOKEN_K2` | `IG_USER_ID_K2` | K2-W06 |
 | `account-3` | account 3 | `IG_TOKEN_K3` | `IG_USER_ID_K3` | G11 |
-| `account-4` | account 4 | `IG_TOKEN_K4` | `IG_USER_ID_K4` | 4E01 |
+| `account-4` | account 4 | `IG_TOKEN_K4` | `IG_USER_ID_K4` | 4E01, 4P01, 4R01, 4S01 |
 
 Wat voor kanaal 1 geldt, geldt per account:
 
@@ -311,7 +311,7 @@ node "$env:USERPROFILE\yg-automaat\gereedschap\inplannen.cjs" --account kanaal-2
 
 Met `--proef` loopt het commando alles na en laat het zien wat er zou gebeuren; er verandert niets. Klopt
 het, dan dezelfde regel zonder `--proef`. Voor account 3 is het `--account account-3` met een code als
-G11; voor account 4 `--account account-4` met een code als 4E01; voor kanaal 1 `--account kanaal-1` met een
+G11; voor account 4 `--account account-4` met een code als 4E01, 4P01, 4R01 of 4S01; voor kanaal 1 `--account kanaal-1` met een
 code als YS48 of YL02.
 
 | Optie | Wat |

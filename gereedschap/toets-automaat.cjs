@@ -192,7 +192,7 @@ async function deelPlaatsen() {
     gelijk(T.zoek('kanaal-1').keuringen, ['pakket', 'bijschrift'], 'keuringen kanaal 1');
     gelijk(T.zoek('kanaal-2').keuringen, ['pakket'], 'keuringen kanaal 2');
     gelijk(T.zoek('account-3').keuringen, ['pakket'], 'keuringen account 3');
-    waar(T.zoek('account-4').codes.test('4E01') && T.zoek('account-4').codes.test('4E12') && !T.zoek('account-4').codes.test('4E1') && !T.zoek('account-4').codes.test('4E001') && !T.zoek('account-4').codes.test('G11') && !T.zoek('account-4').codes.test('YS48'), 'codes account 4');
+    waar(T.zoek('account-4').codes.test('4E01') && T.zoek('account-4').codes.test('4E12') && T.zoek('account-4').codes.test('4P01') && T.zoek('account-4').codes.test('4R01') && T.zoek('account-4').codes.test('4S12') && !T.zoek('account-4').codes.test('4X01') && !T.zoek('account-4').codes.test('4P1') && !T.zoek('account-4').codes.test('4E1') && !T.zoek('account-4').codes.test('4E001') && !T.zoek('account-4').codes.test('G11') && !T.zoek('account-4').codes.test('YS48'), 'codes account 4');
     gelijk([T.zoek('account-4').keuringen, T.zoek('account-4').maker, T.zoek('account-4').taal, T.zoek('account-4').inhaaluren, T.zoek('account-4').kort], [['pakket'], 'Iris', 'en', 5, 'k4'], 'account 4: keuring, maker, taal, inhaaluren, kort');
     waar(['ygdigital', 'kanaal-1', 'kanaal-2', 'account-3'].every(n => T.zoek(n).inhaaluren === undefined), 'de andere accounts houden hun eigen inhaaltijd');
     waar(T.controleerTabel([...T.ACCOUNTS.slice(0, 4), { ...T.zoek('account-4'), inhaaluren: 0 }]).some(x => x.includes('inhaaluren')), 'inhaaluren 0 wordt geweigerd');
