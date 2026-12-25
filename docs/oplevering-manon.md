@@ -472,6 +472,8 @@ Wat ik als eerste verbeter aan Peertje en het Vraagteken (hoogstens 3):
 
 ## Besluiten met Andries
 
+- **vr 25 dec 2026 19:21** (sessie), op de vraag "Mag de tak manon/account-4-codes naar main, na de controle van Eva?": *"Go account-4-codes"*. Samenvoegen zodra Eva de tak (b50016b) heeft nagekeken.
+
 - **wo 23 dec 2026 20:17** (sessie), op de vraag "Kijk je na YS70 (do 24 dec 20:00) in de app of het label erop staat?": *"Later"*. De vraag blijft open; YS70 gaat gewoon door met label.
 
 - **wo 23 dec 2026 ±19:46** (sessie), op de vraag "Geef je opnieuw pakket OK voor YS85?": *"Later"*. YS85 blijft ingepland met de oude reel (oude bronbalk) en zonder AI-label tot zijn pakket OK.

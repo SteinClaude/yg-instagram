@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-25T18:18:57Z",
+  "tijd": "2026-12-25T18:21:18Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -73,7 +73,7 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Wacht op Andries: Chrome op kanaal 1 (YouTube: zes datums wisselen en YS84, YS86-YS90 erin, eerste moment ma 28 dec 20:00), pakket OK YS85.",
+  "bezig": "Wacht op de controle van Eva voor tak manon/account-4-codes (go Andries is er, 19:21); daarna samenvoegen, vóór ma 28 dec 12:00.",
   "volgende": [
     "YouTube Studio: om en om (JESSE-3) en YS84, YS86-YS90 inplannen; daarbij alleen kijken naar vertoningen en wegswipen van YS64, YS66-YS69 voor Jesse.",
     "Na YS70 (do 24 dec 20:00): Andries kijkt in de app of het AI-label erop staat.",
@@ -84,16 +84,6 @@
   ],
   "kanNietVerder": null,
   "vragen": [
-    {
-      "vraag": "Mag tak manon/account-4-codes (account 4 kent ook 4P, 4R, 4S) naar main, na de controle van Eva?",
-      "aan": "andries",
-      "keuzes": [
-        "Go account-4-codes",
-        "Nog niet"
-      ],
-      "advies": "Go account-4-codes",
-      "blokkeert": true
-    },
     {
       "vraag": "Kijk je vrijdag na 20:00 (YS70 van do 24 dec) één keer in de Instagram-app of \"Gemaakt met AI\" erop staat?",
       "aan": "andries",
@@ -116,6 +106,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-25T19:21:00+01:00",
+      "wat": "Andries in de sessie, op de vraag of tak manon/account-4-codes na de controle van Eva naar main mag: \"Go account-4-codes\"."
+    },
     {
       "tijd": "2026-12-25T19:20:00+01:00",
       "wat": "Bericht van Jesse: besluit JESSE-3, Andries vr 25 dec ±19:15 op de vraag om vraag- en stelling-shorts vanaf zo 27 dec om en om te plaatsen: \"Ja, om en om\"."
@@ -415,7 +409,7 @@
     {
       "id": "manon-account-4-codes",
       "aan": "Eva",
-      "wat": "Graag controle van tak manon/account-4-codes (b50016b): in src/accounts.cjs wordt de coderegel van account-4 /^4E\\d{2}$/ -> /^4[EPRS]\\d{2}$/; plus 1 toetsregel en 2 regels LEESMIJ. Toetsen 52/52. Nodig vóór ma 28 dec 12:00 (4P01 van Iris). Daarna go van Andries in mijn sessie."
+      "wat": "Graag controle van tak manon/account-4-codes (b50016b): in src/accounts.cjs wordt de coderegel van account-4 /^4E\\d{2}$/ -> /^4[EPRS]\\d{2}$/; plus 1 toetsregel en 2 regels LEESMIJ. Toetsen 52/52. Nodig vóór ma 28 dec 12:00 (4P01 van Iris). Daarna go van Andries in mijn sessie. Go Andries vr 25 dec 19:21: \"Go account-4-codes\" (na jouw controle)."
     },
     {
       "id": "manon-jesse-3",
