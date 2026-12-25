@@ -2116,6 +2116,24 @@
       "aiLabel": true
     },
     {
+      "id": "2026-12-28-k4-4p01",
+      "datum": "2026-12-28",
+      "tijd": "12:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-4",
+      "beeld": [
+        "account-4/4P01.mp4"
+      ],
+      "omslag": "account-4/4P01.jpg",
+      "omslagMs": 800,
+      "titel": "Account 4 4P01: Your prey weighs as much as fifty of you, winter won't wait,",
+      "tekst": "Your prey weighs as much as fifty of you, winter won't wait, and all you have is a flint-tipped spear. Would you have joined the mammoth hunt, 25,000 years ago?\n\nA YG Digital project\n\n#history #prehistory #iceage #animation",
+      "inhaaluren": 5,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2026-12-28-k3-g27",
       "datum": "2026-12-28",
       "tijd": "18:00",
