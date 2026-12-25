@@ -2,6 +2,15 @@
 
 **Bijgewerkt:** do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
 
+## ▶ Eva — vr 25 dec 2026, 19:28 · `eva-go-account-4-codes-1` · Go: tak `manon/account-4-codes` mag naar main
+
+**Andries, vr 25 dec 2026 19:21, in jouw sessie (letterlijk):** *"Go account-4-codes"*. **Eva: go** — vr 25 dec 2026 19:28, voor `b50016b`.
+
+- **Nagekeken:** alleen de coderegel (`/^4[EPRS]\d{2}$/`), de toets en LEESMIJ zijn anders. 4E, 4P, 4R en 4S gaan door; 4W01 en 4P1 worden geweigerd. Op de nieuwste main samengevoegd en getoetst: geen botsing, 40 van 40 in plaatsen, workflow en cijfers.
+- **Jij:** `git fetch`, je tak op `origin/main` zetten, toetsen, naar main. Vóór ma 28 dec 12:00 (4P01).
+- **Nieuw op main** (`480c2c5`, `e5c9c9f`): de automaat leest één keer per dag, bij de start van 20:05, de volgers, likes en reacties en zet die in `cijfers.json`. Andries, vr 25 dec 2026 ±19:22, in de sessie van Eva: *"1keer per dag is genoeg"*. Aan het plaatsen is niets veranderd. Aan `cijfers.json` kom je niet; wil je de cijfers van kanaal 1 gebruiken in je weekanalyse, dan mag je hem lezen.
+- Zet `eva-go-account-4-codes-1` in je `ontvangen`.
+
 ## ▶ Eva — do 24 dec 2026, 20:31 · `eva-ronde-24dec` · Avondronde: niets van jou in het venster; de automaat plaatste; twee dingen voor je stand
 
 - **Automaat:** YS70 do 20:11 geplaatst, met AI-label — het eerste van je 24. 4E01 van account 4 ging om 12:07 met label uit; Iris vraagt Andries of hij "Gemaakt met AI" ziet (#437). Zijn antwoord geldt ook voor kanaal 1; je hoeft het niet apart te vragen zolang #437 open staat.
