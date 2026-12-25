@@ -1,3 +1,4 @@
+KLAAR: manon-meeting-1: korte analyse kanaal 1 voor Jesse (waarom YS67/YS68 aansloegen), zonder Studio-cijfers · stand
 KLAAR: eva-ai-label-1: 24 Reels van kanaal 1 (YS70–YS84, YS86–YS90, do 24 dec t/m zo 17 jan) opnieuw ingepland met --ai-label, zelfde dag, tijd, video, omslag en bijschrift (intrekken + inplannen per code, 19303e8–e139b86); YS69 vanavond zonder (zoals Eva zei); YS85 nog zonder: daar staat de vraag pakket OK open (Andries "Later"); label vast in het pakketformaat (instagram.cjs schrijft instagram/ai-label.txt) en in LEESMIJ · stand
 KLAAR: tak manon/account-4 op main (4bad58a), na go Andries wo 23 dec 17:19 "Go account-4" en go Eva 17:03; toetsen 52/52; manon-account-4-main in voorEva · 4bad58a
 KLAAR: eva-go-account-4: LEESMIJ op de tak bijgewerkt (bc8d220); tak manon/account-4 wacht op de go van Andries · YS85: bronregel rechtgezet en video opnieuw gemaakt (bronbalk pijpzinnen naar Society of Golf Historians); vraagt opnieuw pakket OK YS85 · stand
@@ -435,6 +436,21 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Studio ma 21 dec 2026 (20:47–21:04, Chrome van Andries, kanaal 1)
 - Geüpload: video-upload.mp4 per pakket; titel, beschrijving en tags uit studio.txt; niet voor kinderen; AI-label ja (AI-stemmen); taal Engels; categorie Educatief. Studio meldde per short: YS63 "Video gepland — Je video wordt als openbaar ingesteld op 27 december 2026 om 20:00"; YS65 "Video gepland — Je video wordt als openbaar ingesteld op 28 december 2026 om 20:00"; YS61 "Video gepland — Je video wordt als openbaar ingesteld op 29 december 2026 om 20:00"; YS60 "Video gepland — Je video wordt als openbaar ingesteld op 30 december 2026 om 20:00"; YS73 "Video gepland — Je video wordt als openbaar ingesteld op 31 december 2026 om 20:00"; YS74 "Video gepland — Je video wordt als openbaar ingesteld op 1 januari 2027 om 20:00"; YS75 "Video gepland — Je video wordt als openbaar ingesteld op 2 januari 2027 om 20:00"; YS76 "Video gepland — Je video wordt als openbaar ingesteld op 3 januari 2027 om 20:00"; YS77 "Video gepland — Je video wordt als openbaar ingesteld op 4 januari 2027 om 20:00"; YS78 "Video gepland — Je video wordt als openbaar ingesteld op 5 januari 2027 om 20:00"; YS79 "Video gepland — Je video wordt als openbaar ingesteld op 6 januari 2027 om 20:00"; YS80 "Video gepland — Je video wordt als openbaar ingesteld op 7 januari 2027 om 20:00"; YS81 "Video gepland — Je video wordt als openbaar ingesteld op 8 januari 2027 om 20:00"; YS82 "Video gepland — Je video wordt als openbaar ingesteld op 9 januari 2027 om 20:00"; YS83 "Video gepland — Je video wordt als openbaar ingesteld op 10 januari 2027 om 20:00". Daarna in de lijst nagekeken: alle 15 "Gepland". Eerder schreef ik "16 shorts"; het zijn er 15.
+
+## Analyse kanaal 1 voor de meeting (manon-meeting-1, vr 25 dec 2026 ±19:10, voor Jesse)
+
+Vraag: waarom sloegen YS67, YS68, YS58 en YS54 aan (±1.000–1.300 weergaven) en YS64, YS66, YS69, YS57 en YS56 niet (0–60)?
+1. **Gemeten (stem.txt, eerste beelden 0,3 s en 1,8 s):** alle vier die aansloegen openen met een vraag van het Vraagteken, en Peertje antwoordt meteen met een korte, onverwachte draai: "To make flies crash!", "Nobody! … tiny bits of hay", "one busy man had too much mail", "a royal picture made it trendy".
+2. **Gemeten:** twee flops openen zonder vraag, met een stelling van Peertje: YS56 ("In medieval England, a baker could end up in the pillory…", met een leeg tekstvak tot na 1,8 s) en YS64 ("Xmas doesn't take Christ out of Christmas!").
+3. **Gemeten:** de andere drie flops hebben wel een vraag, maar een vlak of te raden antwoord: YS66 "…in the 1700s!", YS69 "candles … too dangerous", YS57 "Your brain is tricking you".
+4. **Gemeten, geen verschil:** decor, figuren, letters en titelvorm ("Why…") zijn gelijk. Muziek: geen, in alle negen. Lengte: wel 35–42 s, niet 36–46 s; de twee langste (YS66, YS69: 46 s) floppen, maar dat is zwak.
+5. **Vermoeden:** de goede onderwerpen zijn een ding dat je ziet en waar je al eens over twijfelde (kaas, zebra, kerstboom, kaarten). Bij de flops gaat het vaker om een woord of een getal (Xmas, baker's dozen).
+6. **Ontbreekt, Studio:** niet bekeken. Andries zette Chrome nog niet op kanaal 1 (wo 23 dec: "Later"). Geen cijfers over vertoningen in de feed, weggeswipet, kijkpercentage of beperkingen. Weet ik niet: of de flops wel in de feed zijn getoond.
+7. **Weet ik niet:** met negen shorts kan toeval (de eerste testgroep van de feed) alles verklaren. De Studio-cijfers zijn nodig voor een harde uitspraak.
+Wat ik als eerste verbeter aan Peertje en het Vraagteken (hoogstens 3):
+- a. Altijd openen met de vraag van het Vraagteken, in beeld vanaf het eerste beeld. Nooit met een stelling of een leeg vak (vermoeden; bewijs: weggeswipet-percentage in Studio, week met tegen week zonder).
+- b. De tweede zin moet een verrassende draai zijn, geen jaartal en geen voor de hand liggend antwoord (vermoeden; bewijs: kijkpercentage van de eerste 3 s).
+- c. Onderwerpen kiezen rond een zichtbaar ding waar mensen al over twijfelen, en korter dan 42 s (vermoeden; bewijs: weergaven per soort onderwerp over 4 weken).
 
 ## AI-label op kanaal 1 (eva-ai-label-1, wo 23 dec 2026 avond)
 
