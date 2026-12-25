@@ -11,6 +11,8 @@
 //                zandbak), met proefpakketten en proefvideo's die hier met ffmpeg worden gemaakt.
 //   * workflow   de stappen uit .github/workflows/plaatsen.yml die het logboek bewaren en meldingen maken,
 //                letterlijk uit het bestand gehaald en in de zandbak gedraaid (met een nagemaakte gh).
+//   * cijfers    src/cijfers.cjs draait in een zandbak met een nagemaakte Instagram-module: wat er in cijfers.json
+//                en in het logboek komt, en dat een fout nooit het plaatsen raakt.
 //   * plangereedschap   plan-reel.cjs en plan-carrousel.cjs met de tabel (alleen als het pakket sharp er is: npm ci).
 // Er gaat niets naar Instagram of GitHub. Alles staat in een tijdelijke map die na afloop wordt weggehaald
 // (bewaren: zet YG_TOETS_BEWAAR=1).
@@ -1325,15 +1327,15 @@ async function deelWorkflow() {
     }
     const py = spawnSync('python3', ['-c', 'import sys, json, yaml\nd = yaml.safe_load(open(sys.argv[1], encoding="utf-8"))\nj = d["jobs"]["plaatsen"]\nprint(json.dumps([j.get("timeout-minutes")] + [s.get("timeout-minutes") for s in j["steps"]]))', path.join(WORTEL, '.github', 'workflows', 'plaatsen.yml')], { encoding: 'utf8' });
     if (py.status !== 0) { console.log('        (de vergelijking met een YAML-lezer is overgeslagen: python3 met yaml is hier niet beschikbaar)'); return; }
-    gelijk(JSON.parse(py.stdout), [Number(job[1]), null, null, plaats, proef, null, null], 'de grenzen zoals een YAML-lezer ze ziet: job, ophalen, node, plaatsen, proef, bewaren, melden');
+    gelijk(JSON.parse(py.stdout), [Number(job[1]), null, null, plaats, proef, null, null, 4, 2], 'de grenzen zoals een YAML-lezer ze ziet: job, ophalen, node, plaatsen, proef, bewaren, melden, cijfers lezen, cijfers bewaren');
   });
 
   await toets('de stappen die hier worden gedraaid zijn letterlijk de stappen uit plaatsen.yml (vergeleken met een YAML-lezer)', () => {
     const py = spawnSync('python3', ['-c', 'import sys, json, yaml\nd = yaml.safe_load(open(sys.argv[1], encoding="utf-8"))\nprint(json.dumps({s["name"]: s.get("run") for j in d["jobs"].values() for s in j["steps"] if "name" in s}))', path.join(WORTEL, '.github', 'workflows', 'plaatsen.yml')], { encoding: 'utf8' });
     if (py.status !== 0) { console.log('        (overgeslagen: python3 met yaml is hier niet beschikbaar)'); return; }
     const echt = JSON.parse(py.stdout);
-    for (const naam of ['Bijhouden wat geplaatst is', 'Waarschuwen als een sleutel niet meer werkt of bijna verloopt']) gelijk(stap(naam).script, echt[naam], `de stap "${naam}"`);
-    gelijk(Object.keys(echt), ['Plaatsen wat aan de beurt is', 'Proef met een video (er wordt niets geplaatst)', 'Bijhouden wat geplaatst is', 'Waarschuwen als een sleutel niet meer werkt of bijna verloopt'], 'de stappen van de workflow, in volgorde');
+    for (const naam of ['Bijhouden wat geplaatst is', 'Waarschuwen als een sleutel niet meer werkt of bijna verloopt', 'Cijfers bewaren']) gelijk(stap(naam).script, echt[naam], `de stap "${naam}"`);
+    gelijk(Object.keys(echt), ['Plaatsen wat aan de beurt is', 'Proef met een video (er wordt niets geplaatst)', 'Bijhouden wat geplaatst is', 'Waarschuwen als een sleutel niet meer werkt of bijna verloopt', 'Cijfers van Instagram lezen', 'Cijfers bewaren'], 'de stappen van de workflow, in volgorde');
   });
 
   if (!heeftBash()) { console.log('        (de stappen zelf zijn niet gedraaid: bash ontbreekt op deze computer)'); return; }
@@ -1526,8 +1528,100 @@ async function deelPlangereedschap() {
 }
 
 // =================================================================================
+// De cijfers. De nagemaakte module antwoordt op api(pad, velden) zoals Instagram dat doet, en schrijft elke vraag op.
+const NEP_CIJFERS = `'use strict';
+const fs = require('fs');
+const SC = JSON.parse(fs.readFileSync(process.env.NEP_SCENARIO, 'utf8'));
+module.exports = { api: async (pad, velden, methode) => {
+  fs.appendFileSync(process.env.NEP_LOG, JSON.stringify({ pad, velden: { ...velden, access_token: undefined }, methode: methode || 'GET' }) + '\\n');
+  const a = Object.values(SC.accounts).find(x => x.token === velden.access_token);
+  if (!a) throw new Error('VERKEERDE SLEUTEL');
+  if (a.stuk) throw new Error(a.stuk.split('<id>').join(a.id).split('<gebruiker>').join(a.gebruiker));
+  if (pad === '/' + a.id) return { id: a.id, followers_count: a.volgers, media_count: (a.posts || []).length };
+  if (pad === '/' + a.id + '/media') { if (a.mediaStuk) throw new Error('Instagram weigert ' + pad + ': kapot (code 2)'); return { data: a.posts || [] }; }
+  const m = /^[/]([^/]+)[/]insights$/.exec(pad);
+  if (m && a.weergaven) return { data: [{ name: 'views', period: 'lifetime', values: [{ value: a.weergaven[m[1]] }] }] };
+  throw new Error('Instagram weigert ' + pad + ': (#10) Application does not have permission for @' + a.gebruiker + ' (code 10)');
+} };
+`;
+async function deelCijfers() {
+  const post = (id, likes, reacties) => ({ id, like_count: likes, comments_count: reacties });
+  const basis = (naam, accounts, { gedaan = [], oud } = {}) => {
+    const map = path.join(TMP, naam);
+    fs.mkdirSync(path.join(map, 'src'), { recursive: true });
+    for (const f of ['cijfers.cjs', 'accounts.cjs']) fs.copyFileSync(path.join(WORTEL, 'src', f), path.join(map, 'src', f));
+    fs.writeFileSync(path.join(map, 'src', 'instagram.cjs'), NEP_CIJFERS);
+    fs.writeFileSync(path.join(map, 'gedaan.json'), JSON.stringify({ items: gedaan }));
+    if (oud) fs.writeFileSync(path.join(map, 'cijfers.json'), typeof oud === 'string' ? oud : JSON.stringify(oud));
+    fs.writeFileSync(path.join(map, 'scenario.json'), JSON.stringify({ accounts }));
+    return map;
+  };
+  const run = (map, namen, args = []) => {
+    const log = path.join(map, 'vragen.log'); fs.rmSync(log, { force: true });
+    const r = spawnSync(process.execPath, [path.join(map, 'src', 'cijfers.cjs'), ...args], { env: { PATH: process.env.PATH, NEP_SCENARIO: path.join(map, 'scenario.json'), NEP_LOG: log, ...geheimen(namen) }, encoding: 'utf8' });
+    return { code: r.status, uit: `${r.stdout}${r.stderr}`, vragen: bestaat(log) ? fs.readFileSync(log, 'utf8').trim().split('\n').map(l => JSON.parse(l)) : [] };
+  };
+  const met = extra => Object.fromEntries(Object.entries(NEP).map(([n, a]) => [n, { ...a, ...(extra[n] || {}) }]));
+  const alles = (map, r) => r.uit + (bestaat(path.join(map, 'cijfers.json')) ? fs.readFileSync(path.join(map, 'cijfers.json'), 'utf8') : '');
+
+  await toets('volgers van elk ingesteld account, likes en reacties alleen van posts uit het logboek; niets herleidbaars', () => {
+    const map = basis('cijfers-1', met({ 'kanaal-1': { volgers: 849, posts: [post('91', 12, 3), post('92', 5, 0)] }, 'kanaal-2': { volgers: 0, posts: [] } }), { gedaan: [{ id: '2026-12-24-k1-ys70', resultaat: 'geplaatst', mediaId: '91' }] });
+    const r = run(map, ['kanaal-1', 'kanaal-2']);
+    gelijk(r.code, 0, 'afsluitcode\n' + r.uit);
+    const c = lees(map, 'cijfers.json');
+    gelijk(Object.keys(c.accounts), ['kanaal-1', 'kanaal-2'], 'alleen de ingestelde accounts');
+    gelijk([c.accounts['kanaal-1'].volgers, c.accounts['kanaal-2'].volgers, c.accounts['kanaal-1'].posts], [849, 0, 2], 'volgers en posts');
+    gelijk(c.accounts['kanaal-1'].items, [{ id: '2026-12-24-k1-ys70', likes: 12, reacties: 3 }], 'alleen de post van de automaat');
+    gelijk(c.accounts['kanaal-1'].weergaven, 'nee: Instagram weigerde (code 10)', 'geen recht op weergaven: alleen de code');
+    gelijk(r.vragen.filter(v => v.pad.endsWith('/insights')).length, 1, 'na één weigering niet verder vragen');
+    waar(r.vragen.every(v => v.methode === 'GET'), 'alleen lezen');
+    geenLek(alles(map, r)); bevatNiet(alles(map, r), '"91"', 'nummer van de post');
+  });
+
+  await toets('met recht op weergaven komen ze erbij; een tweede keer op dezelfde dag geeft één dagstand', () => {
+    const map = basis('cijfers-2', met({ 'account-3': { volgers: 360, posts: [post('7', 1, 0)], weergaven: { 7: 1234 } } }), { gedaan: [{ id: '2026-12-24-k3-g24', mediaId: '7' }], oud: { accounts: { 'account-3': { volgers: 359, dagen: [{ dag: '2026-12-01', tijd: '20:00', volgers: 350 }] } } } });
+    run(map, ['account-3']); const r = run(map, ['account-3'], ['--nu']);
+    const a = lees(map, 'cijfers.json').accounts['account-3'];
+    gelijk([a.items[0].weergaven, a.weergaven, a.dagen.map(d => d.volgers)], [1234, 'ja', [350, 360]], 'weergaven en dagstanden\n' + r.uit);
+  });
+
+  await toets('net gelezen = niet nog eens; een kapot bestand houdt het lezen niet tegen', () => {
+    const map = basis('cijfers-3', met({ 'kanaal-1': { volgers: 1 } }), { oud: '{kapot' });
+    gelijk(run(map, ['kanaal-1']).vragen.length > 0, true, 'leest');
+    const r = run(map, ['kanaal-1']); gelijk(r.vragen.length, 0, 'tweede keer niet'); bevat(r.uit, 'net gelezen', 'melding');
+  });
+
+  await toets('een geweigerde sleutel of een storing: de oude cijfers blijven, de andere accounts gaan door, geen lek, altijd afsluitcode 0', () => {
+    const map = basis('cijfers-4', met({ 'kanaal-1': { stuk: 'Instagram weigert /<id>: Error validating access token for <gebruiker> (code 190/463)' }, 'account-3': { volgers: 5, mediaStuk: true } }), { oud: { accounts: { 'kanaal-1': { gelezen: '2026-12-01 20:00', volgers: 800, dagen: [] } } } });
+    const r = run(map, ['kanaal-1', 'account-3']); const c = lees(map, 'cijfers.json').accounts;
+    gelijk([r.code, c['kanaal-1'].volgers, c['kanaal-1'].gelezen, c['kanaal-1'].fout], [0, 800, '2026-12-01 20:00', 'Instagram weigerde (code 190/463)'], 'kanaal 1 houdt zijn oude stand\n' + r.uit);
+    gelijk([c['account-3'].volgers, c['account-3'].fout], [5, 'likes en reacties: Instagram weigerde (code 2)'], 'volgers wel, posts niet');
+    geenLek(alles(map, r));
+    gelijk(run(basis('cijfers-5', met({})), []).code, 0, 'zonder sleutels');
+  });
+
+  await toets('in de workflow: helemaal achteraan, telt nooit als fout, en de stap die bewaart heeft geen geheimen', () => {
+    const y = WORKFLOW(), T = require(path.join(WORTEL, 'src', 'accounts.cjs')), l = stap('Cijfers van Instagram lezen'), b = stap('Cijfers bewaren');
+    waar(y.indexOf('- name: Waarschuwen als') < y.indexOf('- name: Cijfers van Instagram lezen') && y.indexOf('- name: Cijfers van Instagram lezen') < y.indexOf('- name: Cijfers bewaren'), 'de volgorde');
+    for (const st of [l, b]) waar(st.kop.includes('continue-on-error: true') && st.kop.includes("if: github.event.inputs.proefvideo == ''"), 'telt nooit als fout, niet bij een proef');
+    for (const a of T.ACCOUNTS) for (const g of [a.geheim, a.geheimId]) waar(l.kop.includes(`${g}: \${{ secrets.${g} }}`), `${g} wordt niet doorgegeven`);
+    bevatNiet(b.tekst, 'secrets.', 'bewaren'); bevatNiet(b.script, '${{', 'bewaren');
+  });
+
+  if (!heeftBash()) return;
+  await toets('bewaren: alleen cijfers.json, ook als een maker intussen iets vastlegde; zonder nieuws geen commit', () => {
+    const a = nepAutomaat('cijfers-bewaren', { bestanden: { 'src/plaatsen.cjs': '// script\n' } }), script = stap('Cijfers bewaren').script, werk = runnerKloon(a, 'runner-cijfers');
+    const voor = kopVan(a); gelijk(draaiStap(script, werk).code, 0, 'niets'); gelijk(kopVan(a), voor, 'geen commit');
+    maakPakket(a, 'K2-H01'); gelijk(plan(a, argumenten(a, 'kanaal-2', 'K2-H01')).code, 0, 'de maker plant in');
+    fs.writeFileSync(path.join(werk, 'cijfers.json'), '{"accounts":{}}\n'); fs.writeFileSync(path.join(werk, 'status.json'), '{"iets":"anders"}');
+    const r = draaiStap(script, werk); gelijk(r.code, 0, r.uit);
+    gelijk(gewijzigdIn(a), ['A cijfers.json'], 'alleen de cijfers'); gelijk(planningOp(a).items.length, 1, 'het item van de maker staat er nog');
+  });
+}
+
+// =================================================================================
 (async () => {
-  const delen = [['plaatsen', deelPlaatsen], ['inplannen', deelInplannen], ['workflow', deelWorkflow], ['plangereedschap', deelPlangereedschap]];
+  const delen = [['plaatsen', deelPlaatsen], ['inplannen', deelInplannen], ['workflow', deelWorkflow], ['cijfers', deelCijfers], ['plangereedschap', deelPlangereedschap]];
   for (const [naam, fn] of delen) {
     if (!doetMee(naam)) continue;
     deelNu = naam;

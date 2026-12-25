@@ -160,3 +160,45 @@ jobs:
               gh issue create --title "$titel" --body-file "$RUNNER_TEMP/melding.txt" || echo "kon de melding \"$titel\" niet maken; de volgende run probeert het opnieuw"
             fi
           done
+
+      # Volgers, likes en reacties voor het paneel (EVA-11). Met opzet helemaal achteraan: het plaatsen, het
+      # logboek en de meldingen zijn dan al klaar. Mislukt dit of duurt het te lang, dan telt dat niet als fout.
+      # src/cijfers.cjs plaatst niets en schrijft alleen cijfers.json, zonder namen, nummers en links.
+      - name: Cijfers van Instagram lezen
+        if: github.event.inputs.proefvideo == ''
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN_K1: ${{ secrets.IG_TOKEN_K1 }}
+          IG_USER_ID_K1: ${{ secrets.IG_USER_ID_K1 }}
+          IG_TOKEN_K2: ${{ secrets.IG_TOKEN_K2 }}
+          IG_USER_ID_K2: ${{ secrets.IG_USER_ID_K2 }}
+          IG_TOKEN_K3: ${{ secrets.IG_TOKEN_K3 }}
+          IG_USER_ID_K3: ${{ secrets.IG_USER_ID_K3 }}
+          IG_TOKEN_K4: ${{ secrets.IG_TOKEN_K4 }}
+          IG_USER_ID_K4: ${{ secrets.IG_USER_ID_K4 }}
+        run: node src/cijfers.cjs
+
+      # Een eigen stap, zonder geheimen.
+      - name: Cijfers bewaren
+        if: github.event.inputs.proefvideo == ''
+        continue-on-error: true
+        timeout-minutes: 2
+        run: |
+          if [ ! -f cijfers.json ] || [ -z "$(git status --porcelain cijfers.json)" ]; then
+            echo "geen nieuwe cijfers"
+            exit 0
+          fi
+          git config user.name  "YG plaatser"
+          git config user.email "actions@users.noreply.github.com"
+          git add cijfers.json
+          git commit -m "cijfers gelezen op $(TZ=Europe/Amsterdam date '+%d-%m-%Y %H:%M')" -- cijfers.json
+          for poging in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "push mislukt, poging $poging; eerst ophalen"
+            git pull --rebase --autostash || true
+            sleep 3
+          done
+          echo "kon de cijfers niet wegschrijven; de volgende run probeert het opnieuw"
