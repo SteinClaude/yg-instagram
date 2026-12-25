@@ -2278,6 +2278,24 @@
       "aiLabel": true
     },
     {
+      "id": "2026-12-31-k3-g30",
+      "datum": "2026-12-31",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/G30.mp4"
+      ],
+      "omslag": "account-3/G30.jpg",
+      "omslagMs": 800,
+      "titel": "Account 3 G30: GTA 6 logic: fireworks on New Year's Eve",
+      "tekst": "GTA 6 logic: fireworks on New Year's Eve\n\nIn GTA 6, every night is fireworks night. In real Florida, New Year's Eve is actually one of the days fireworks are legal. Since 2020, state law allows fireworks on three designated holidays: New Year's Eve, New Year's Day and the Fourth of July. The rest of the year the law is a lot stricter, though sparklers approved by the state are a different story. On those three days a homeowners' association can't take that right away, but your city can still have its own rules, so check them first. Sources: Florida Statutes 791.08 and 791.01.\n\nNot affiliated with Rockstar Games or Take-Two Interactive. All visuals are original animation. Voices: AI-generated.\n\n#gta6 #gtavi #grandtheftauto #florida #newyearseve",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2026-12-31-k1-ys73",
       "datum": "2026-12-31",
       "tijd": "20:00",
