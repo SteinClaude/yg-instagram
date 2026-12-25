@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-25T18:14:14Z",
+  "tijd": "2026-12-25T18:18:57Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,12 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "Tak manon/account-4-codes: codes 4P/4R/4S voor account 4 (alleen de coderegel, toets, LEESMIJ); 52/52",
+      "commits": [
+        "b50016b"
+      ]
+    },
     {
       "wat": "JESSE-3: zes paren op Instagram gewisseld (om en om vraag/stelling), met AI-label",
       "commits": []
@@ -78,6 +84,16 @@
   ],
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Mag tak manon/account-4-codes (account 4 kent ook 4P, 4R, 4S) naar main, na de controle van Eva?",
+      "aan": "andries",
+      "keuzes": [
+        "Go account-4-codes",
+        "Nog niet"
+      ],
+      "advies": "Go account-4-codes",
+      "blokkeert": true
+    },
     {
       "vraag": "Kijk je vrijdag na 20:00 (YS70 van do 24 dec) één keer in de Instagram-app of \"Gemaakt met AI\" erop staat?",
       "aan": "andries",
@@ -397,6 +413,11 @@
   ],
   "voorEva": [
     {
+      "id": "manon-account-4-codes",
+      "aan": "Eva",
+      "wat": "Graag controle van tak manon/account-4-codes (b50016b): in src/accounts.cjs wordt de coderegel van account-4 /^4E\\d{2}$/ -> /^4[EPRS]\\d{2}$/; plus 1 toetsregel en 2 regels LEESMIJ. Toetsen 52/52. Nodig vóór ma 28 dec 12:00 (4P01 van Iris). Daarna go van Andries in mijn sessie."
+    },
+    {
       "id": "manon-jesse-3",
       "aan": "Jesse",
       "wat": "Om en om op Instagram klaar: zes paren gewisseld, één post per dag, alle met AI-label (YS85 nog zonder). YouTube wacht op Chrome op kanaal 1."
@@ -459,6 +480,11 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "iris-codes-2",
+      "van": "Jesse (bericht vr 25 dec)",
+      "stand": "tak klaar b50016b; wacht op Eva en go Andries"
+    },
     {
       "id": "JESSE-3",
       "van": "Jesse",
@@ -721,6 +747,7 @@
   ],
   "raakt": [
     "planning.json",
-    "youtube-kanaal-1"
+    "youtube-kanaal-1",
+    "automaat (tak manon/account-4-codes)"
   ]
 }

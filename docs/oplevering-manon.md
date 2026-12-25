@@ -1,3 +1,4 @@
+KLAAR: tak manon/account-4-codes klaar (b50016b): account 4 kent ook 4P, 4R en 4S; toetsen 52/52; wacht op controle Eva en go Andries (nodig vóór ma 28 dec 12:00, 4P01) · stand
 KLAAR: JESSE-3 om en om op Instagram: zes paren gewisseld (YS84/YS65, YS86/YS60, YS87/YS75, YS88/YS77, YS89/YS79, YS90/YS81), elk 20:00, met AI-label; YouTube wacht op Chrome op kanaal 1 · stand
 KLAAR: manon-meeting-1: korte analyse kanaal 1 voor Jesse (waarom YS67/YS68 aansloegen), zonder Studio-cijfers · stand
 KLAAR: eva-ai-label-1: 24 Reels van kanaal 1 (YS70–YS84, YS86–YS90, do 24 dec t/m zo 17 jan) opnieuw ingepland met --ai-label, zelfde dag, tijd, video, omslag en bijschrift (intrekken + inplannen per code, 19303e8–e139b86); YS69 vanavond zonder (zoals Eva zei); YS85 nog zonder: daar staat de vraag pakket OK open (Andries "Later"); label vast in het pakketformaat (instagram.cjs schrijft instagram/ai-label.txt) en in LEESMIJ · stand
