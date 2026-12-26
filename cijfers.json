@@ -1,32 +1,43 @@
 {
  "uitleg": "Volgers per account, likes en reacties per post. Gelezen door src/cijfers.cjs. Zonder namen, nummers en links.",
- "moment": "2026-12-25T19:11:23.268Z",
- "gelezen": "2026-12-25 20:11",
+ "moment": "2026-12-26T19:10:01.440Z",
+ "gelezen": "2026-12-26 20:10",
  "accounts": {
   "kanaal-1": {
    "naam": "kanaal 1",
-   "gelezen": "2026-12-25 20:11",
+   "gelezen": "2026-12-26 20:10",
    "volgers": 850,
-   "posts": 36,
+   "posts": 37,
    "dagen": [
     {
      "dag": "2026-12-25",
      "tijd": "20:11",
      "volgers": 850
+    },
+    {
+     "dag": "2026-12-26",
+     "tijd": "20:10",
+     "volgers": 850
     }
    ],
    "items": [
     {
-     "id": "2026-12-25-k1-ys71",
+     "id": "2026-12-26-k1-ys72",
      "likes": 0,
      "reacties": 0,
      "weergaven": 0
     },
     {
+     "id": "2026-12-25-k1-ys71",
+     "likes": 25,
+     "reacties": 0,
+     "weergaven": 1166
+    },
+    {
      "id": "2026-12-24-k1-ys70",
      "likes": 3,
      "reacties": 0,
-     "weergaven": 133
+     "weergaven": 137
     },
     {
      "id": "2026-12-23-k1-ys69",
@@ -48,21 +59,21 @@
     },
     {
      "id": "2026-12-20-k1-ys66",
-     "likes": 4,
+     "likes": 5,
      "reacties": 0,
-     "weergaven": 206
+     "weergaven": 211
     },
     {
      "id": "2026-12-19-k1-ys64",
      "likes": 32,
      "reacties": 0,
-     "weergaven": 1557
+     "weergaven": 1565
     },
     {
      "id": "2026-12-12-k1-ys58",
      "likes": 16,
      "reacties": 0,
-     "weergaven": 2062
+     "weergaven": 2063
     },
     {
      "id": "2026-12-11-k1-yc04",
@@ -80,7 +91,7 @@
      "id": "2026-12-09-k1-ys56",
      "likes": 2,
      "reacties": 0,
-     "weergaven": 147
+     "weergaven": 150
     },
     {
      "id": "2026-12-08-k1-yc03",
@@ -163,27 +174,26 @@
     {
      "id": "2026-11-28-k1-ys48",
      "likes": 11,
-     "reacties": 1,
-     "weergaven": 146
+     "reacties": 1
     },
     {
      "id": "2026-11-19-k1-ys44",
-     "likes": 12,
+     "likes": 11,
      "reacties": 0
     },
     {
      "id": "2026-11-19-k1-yl01",
-     "likes": 5,
+     "likes": 4,
      "reacties": 0
     },
     {
      "id": "2026-11-19-k1-ys35",
-     "likes": 10,
+     "likes": 9,
      "reacties": 0
     },
     {
      "id": "2026-11-18-k1-ys43",
-     "likes": 6,
+     "likes": 5,
      "reacties": 0
     },
     {
@@ -227,34 +237,45 @@
   },
   "kanaal-2": {
    "naam": "kanaal 2",
-   "gelezen": "2026-12-25 20:11",
-   "volgers": 969,
-   "posts": 3,
+   "gelezen": "2026-12-26 20:10",
+   "volgers": 978,
+   "posts": 4,
    "dagen": [
     {
      "dag": "2026-12-25",
      "tijd": "20:11",
      "volgers": 969
+    },
+    {
+     "dag": "2026-12-26",
+     "tijd": "20:10",
+     "volgers": 978
     }
    ],
    "items": [
     {
-     "id": "2026-12-25-k2-k2-w22",
+     "id": "2026-12-26-k2-k2-w23",
      "likes": 0,
      "reacties": 0,
      "weergaven": 0
     },
     {
+     "id": "2026-12-25-k2-k2-w22",
+     "likes": 1,
+     "reacties": 0,
+     "weergaven": 247
+    },
+    {
      "id": "2026-12-24-k2-k2-w24",
      "likes": 2,
      "reacties": 0,
-     "weergaven": 179
+     "weergaven": 181
     },
     {
      "id": "2026-12-23-k2-k2-w21",
      "likes": 10,
      "reacties": 0,
-     "weergaven": 1529
+     "weergaven": 1532
     }
    ],
    "weergaven": "ja",
@@ -262,22 +283,33 @@
   },
   "account-3": {
    "naam": "account 3",
-   "gelezen": "2026-12-25 20:11",
-   "volgers": 370,
-   "posts": 20,
+   "gelezen": "2026-12-26 20:10",
+   "volgers": 368,
+   "posts": 21,
    "dagen": [
     {
      "dag": "2026-12-25",
      "tijd": "20:11",
      "volgers": 370
+    },
+    {
+     "dag": "2026-12-26",
+     "tijd": "20:10",
+     "volgers": 368
     }
    ],
    "items": [
     {
-     "id": "2026-12-25-k3-g26",
+     "id": "2026-12-26-k3-g25",
      "likes": 0,
      "reacties": 0,
      "weergaven": 0
+    },
+    {
+     "id": "2026-12-25-k3-g26",
+     "likes": 0,
+     "reacties": 0,
+     "weergaven": 119
     },
     {
      "id": "2026-12-24-k3-g24",
@@ -289,19 +321,19 @@
      "id": "2026-12-23-k3-g22",
      "likes": 0,
      "reacties": 0,
-     "weergaven": 32
+     "weergaven": 33
     },
     {
      "id": "2026-12-22-k3-g21",
      "likes": 4,
      "reacties": 0,
-     "weergaven": 124
+     "weergaven": 125
     },
     {
      "id": "2026-12-21-k3-g20",
      "likes": 2,
      "reacties": 0,
-     "weergaven": 149
+     "weergaven": 150
     },
     {
      "id": "2026-12-16-k3-g19",
@@ -325,7 +357,7 @@
      "id": "2026-12-10-k3-g09",
      "likes": 7,
      "reacties": 0,
-     "weergaven": 168
+     "weergaven": 170
     },
     {
      "id": "2026-12-09-k3-g16",
@@ -337,7 +369,7 @@
      "id": "2026-12-08-k3-g08",
      "likes": 1,
      "reacties": 0,
-     "weergaven": 180
+     "weergaven": 181
     },
     {
      "id": "2026-12-07-k3-g13",
@@ -399,14 +431,19 @@
   },
   "account-4": {
    "naam": "account 4",
-   "gelezen": "2026-12-25 20:11",
-   "volgers": 343,
+   "gelezen": "2026-12-26 20:10",
+   "volgers": 345,
    "posts": 1,
    "dagen": [
     {
      "dag": "2026-12-25",
      "tijd": "20:11",
      "volgers": 343
+    },
+    {
+     "dag": "2026-12-26",
+     "tijd": "20:10",
+     "volgers": 345
     }
    ],
    "items": [
@@ -414,7 +451,7 @@
      "id": "2026-12-24-k4-4e01",
      "likes": 13,
      "reacties": 0,
-     "weergaven": 1276
+     "weergaven": 1278
     }
    ],
    "weergaven": "ja",
