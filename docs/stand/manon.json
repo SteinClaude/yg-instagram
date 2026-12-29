@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-29T21:15:46Z",
+  "tijd": "2026-12-29T21:18:51Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -85,7 +85,7 @@
   ],
   "bezig": "Voorraad nagekeken di 29 dec 20:30: Instagram kanaal 1 t/m zo 17 jan; YouTube t/m zo 10 jan, zonder de wissels en zonder YS84, YS86-YS90 (Studio nog niet op kanaal 1). Vraagt Andries: weekvoorraad 18-24 jan (YS91-YS97) maken.",
   "volgende": [
-    "Na ja van Andries (via Jesse): scripts YS91-YS97 (ma 18-zo 24 jan), proef tweede zin, om en om; dan script OK en pakket OK per code.",
+    "YS91-YS97: Andries zei \"Nog niet\" (di 29 dec ±22:16, via Jesse); wachten tot hij ja zegt of iets anders kiest.",
     "Studio: altijd eerst list_connected_browsers, Andries laten zeggen welke van kanaal 1 is, select_browser op deviceId, en vóór elke wijziging de kanaalnaam lezen (waarschuwing Jesse vr 25 dec).",
     "YouTube Studio: om en om (JESSE-3) en YS84, YS86-YS90 inplannen; daarbij alleen kijken naar vertoningen en wegswipen van YS64, YS66-YS69 voor Jesse.",
     "Na YS70 (do 24 dec 20:00): Andries kijkt in de app of het AI-label erop staat.",
@@ -117,6 +117,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-29T22:16:00+01:00",
+      "wat": "Via Jesse: Andries ±22:16 op de vraag of Manon de zeven scripts voor 18-24 jan mag schrijven (vier met tweede zin, drie zonder): \"Nog niet\". Niets schrijven of bouwen voor YS91-YS97."
+    },
     {
       "tijd": "2026-12-29T23:00:00+01:00",
       "wat": "Afronding met Jesse: eens over Studio eerst, dan proef B (tweede zin), dan C vanaf 25 jan. Verdeling YS91-YS97 (ma 18 t/m zo 24 jan) na correctie Jesse: met tweede zin banaan, uil, kat, bellen (\"Why are bubbles always round? Even from a square wand?!\"); alleen de vraag appel, hond, rits (\"Why do zippers say YKK?\"). Niets schrijven tot Andries ja zegt (via Jesse)."
