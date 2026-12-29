@@ -1,3 +1,4 @@
+KLAAR: uitleg "wat onze best bekeken video's anders doen" naar Jesse (manon-meeting-2) · stand
 KAN NIET VERDER: YouTube kanaal 1 loopt achter (wissels JESSE-3 en YS84, YS86-YS90 niet in Studio; op ma 28 dec ging daar YS65) · nodig: Andries (Chrome op kanaal 1)
 KLAAR: tak manon/account-4-codes op main (b4084cc): account 4 kent 4E, 4P, 4R en 4S; go Andries vr 25 dec 19:21 "Go account-4-codes", go Eva 19:28; toetsen 59/59 op de samengevoegde main · b4084cc
 KLAAR: tak manon/account-4-codes klaar (b50016b): account 4 kent ook 4P, 4R en 4S; toetsen 52/52; wacht op controle Eva en go Andries (nodig vóór ma 28 dec 12:00, 4P01) · stand
@@ -440,6 +441,19 @@ Op `eva-c37` en `eva-c37-2` (Andries wo 2 dec 09:38 en 14:05). Per open punt: **
 
 ## Studio ma 21 dec 2026 (20:47–21:04, Chrome van Andries, kanaal 1)
 - Geüpload: video-upload.mp4 per pakket; titel, beschrijving en tags uit studio.txt; niet voor kinderen; AI-label ja (AI-stemmen); taal Engels; categorie Educatief. Studio meldde per short: YS63 "Video gepland — Je video wordt als openbaar ingesteld op 27 december 2026 om 20:00"; YS65 "Video gepland — Je video wordt als openbaar ingesteld op 28 december 2026 om 20:00"; YS61 "Video gepland — Je video wordt als openbaar ingesteld op 29 december 2026 om 20:00"; YS60 "Video gepland — Je video wordt als openbaar ingesteld op 30 december 2026 om 20:00"; YS73 "Video gepland — Je video wordt als openbaar ingesteld op 31 december 2026 om 20:00"; YS74 "Video gepland — Je video wordt als openbaar ingesteld op 1 januari 2027 om 20:00"; YS75 "Video gepland — Je video wordt als openbaar ingesteld op 2 januari 2027 om 20:00"; YS76 "Video gepland — Je video wordt als openbaar ingesteld op 3 januari 2027 om 20:00"; YS77 "Video gepland — Je video wordt als openbaar ingesteld op 4 januari 2027 om 20:00"; YS78 "Video gepland — Je video wordt als openbaar ingesteld op 5 januari 2027 om 20:00"; YS79 "Video gepland — Je video wordt als openbaar ingesteld op 6 januari 2027 om 20:00"; YS80 "Video gepland — Je video wordt als openbaar ingesteld op 7 januari 2027 om 20:00"; YS81 "Video gepland — Je video wordt als openbaar ingesteld op 8 januari 2027 om 20:00"; YS82 "Video gepland — Je video wordt als openbaar ingesteld op 9 januari 2027 om 20:00"; YS83 "Video gepland — Je video wordt als openbaar ingesteld op 10 januari 2027 om 20:00". Daarna in de lijst nagekeken: alle 15 "Gepland". Eerder schreef ik "16 shorts"; het zijn er 15.
+
+## Wat onze best bekeken video's anders doen (voor de sessie van Andries met YG-Social, di 29 dec 2026 avond, aan Jesse)
+
+Cijfers van Jesse (YouTube, di 29 dec ±20:45). Ik heb de gesproken tekst (bron/stem.txt) en de lengte van de toppers naast die van de missers gelegd.
+1. **Verschil, gemeten:** alle 7 toppers openen met de vraag van het Vraagteken (YS68, YS67, YS54, YS49, YS50, YS58, YS48). De 3 shorts die met een stelling openen, missen alle 3 (YS56 baker's dozen 0, YS55 kippenvel 4, YS64 Xmas 14). Wat het tegenspreekt: 5 missers openen óók met de vraag (YS53, YS70, YS72, YS52, YS66). De vraag is dus nodig, maar niet genoeg.
+2. **Geen verschil, gemeten:** lengte (toppers 35–42 s, missers 36–46 s), aantal zinnen (9–12 tegen 8–12), slot (bijna alle eindigen met "So …", bij beide groepen), stijl, figuren en geluid. Een verrassend antwoord hebben beide groepen (topper "To make flies crash!"; misser "It has nothing to do with boxing!").
+3. **Wat wel opvalt (vermoeden):**
+   - 5 van de 7 toppers gaan over een dier, eten of een ding dat je vasthoudt (flamingo, uien, potloden, zebra, kaas). Missers zijn vaker een woord, een feestdag of een kunstwerk (baker's dozen, Xmas, Boxing Day, Mona Lisa, Vrijheidsbeeld). Tegenspraak: wortels (YS53) is eten en mist.
+   - Timing: de kerstshorts liepen goed vóór kerst (kaarten 21 dec, boom 22 dec) en slecht op of na de dag zelf (sokken 24 dec, Boxing Day 26 dec).
+4. **Het grootste, gemeten:** de 20 shorts die op 25 nov binnen 10 minuten online gingen, haalden hoogstens 16 weergaven per stuk. Los geplaatst om 20:00 kwamen 7 van de 23 boven 900.
+- **Weglaten:** nooit meer meerdere shorts tegelijk online zetten, en nooit openen met een stelling van Peertje (bewijs: 25 nov; YS56, YS55, YS64).
+- **Vaker doen:** onderwerpen rond een dier, eten of een ding in je hand, en feestdagen 3 à 4 dagen vóór de dag (bewijs: 5 van de 7 toppers; YS67 en YS68 tegen YS70 en YS72; tegenspraak: YS53).
+- **Proef:** de drie shorts van 18–20 jan allemaal over een dier of eten, met de vraag als opening. Grens vooraf: minstens 2 van de 3 boven 900 weergaven na 7 dagen houdt het vermoeden overeind. 1 of 0 boven 900 laat het vallen.
 
 ## Uitkomst vergadering YG-Social (vr 25 dec 2026, via Jesse)
 
