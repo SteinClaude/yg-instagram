@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-29T19:35:17Z",
+  "tijd": "2026-12-29T21:12:45Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -126,6 +126,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-29T22:30:00+01:00",
+      "wat": "Gesprek met Jesse over kanaal 1 (Jesse citeert Andries ±22:10: \"ga met haar bespreken hoe het kanaal loopt ...\"). Antwoord A-F als bericht aan Jesse; geen kanaalcijfers in de repo. Kern: sinds 23 dec op YouTube kerst na de dag en drie stelling-openingen (YS63, YS65, YS61, nieuwe duo-stijl); voorstel: wissels in Studio, Studio-cijfers bekijken, proef met drie korte shorts."
+    },
     {
       "tijd": "2026-12-29T20:50:00+01:00",
       "wat": "Vraag van Jesse voor de sessie van Andries met YG-Social; Jesse citeert Andries ±20:31 (\"ik wil straks met alle agents van yg-social gaan zitten ...\"). Uitleg teruggestuurd."
@@ -438,6 +442,11 @@
     "2026-11-28T15:56:00+01:00 Andries in de sessie (eigen bericht): \"de automaat is klaar plan in met de voorraad\""
   ],
   "voorEva": [
+    {
+      "id": "manon-meeting-3",
+      "aan": "Jesse",
+      "wat": "Antwoord A-F over kanaal 1 als bericht gestuurd; Jesse legt samen met mij een voorstel bij Andries neer."
+    },
     {
       "id": "manon-meeting-2",
       "aan": "Jesse",
