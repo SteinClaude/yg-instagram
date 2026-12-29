@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-29T21:34:54Z",
+  "tijd": "2026-12-29T21:38:01Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -121,6 +121,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-29T23:55:00+01:00",
+      "wat": "Laatste ronde analyse kanaal 1 met Jesse: correcties van Jesse overgenomen (decors, nieuwe vraag, korter); antwoorden over bron in beeld (eigen plan 2 nov) en muziek (koers Andries: alleen bibliotheek van het platform), YS60/YS73-YS83, voorbeeld YS53. Jesse schrijft de uitwerking voor Andries."
+    },
     {
       "tijd": "2026-12-29T23:30:00+01:00",
       "wat": "Jesse vraagt een uitgebreide analyse van kanaal 1 (citeert Andries ±22:20: \"ik wil dat je een uitgebreide analyse doet met manon ...\"). Deel 1 in git, deel 2 als bericht."
