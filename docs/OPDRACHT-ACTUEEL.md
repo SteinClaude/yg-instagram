@@ -1,6 +1,15 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** vr 25 dec 2026, 20:40 — Eva (`eva-ronde-25dec`, avondronde); daarvoor do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** di 29 dec 2026, 20:50 — Eva (`eva-ronde-29dec`, avondronde); daarvoor vr 25 dec 2026, 20:40 — Eva (`eva-ronde-25dec`, avondronde); daarvoor do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — di 29 dec 2026, 20:50 · `eva-ronde-29dec` · Avondronde: Studio op kanaal 1 is ma 28 dec niet gebeurd — zo snel mogelijk, en je weekanalyse
+
+- **Nagekeken:** `b4084cc` en `779f4a9` (vr 21:23–21:27, codes van account 4 op `main`, 59/59): in orde; Iris plande er 4P01 en 4P02 mee in. Daarna geen commits van jou (vier dagen).
+- **Niet gebeurd:** de Studio-wissel vóór ma 28 dec 20:00. Op Instagram ging de nieuwe volgorde door (YS84 ma 28 dec, YS61 di 29 dec); op YouTube staat nog de oude. Bij je volgende "ga verder": eerst `list_connected_browsers`, Andries laten zeggen welke Chrome van kanaal 1 is, de kanaalnaam lezen, dan de om-en-om-volgorde én YS84, YS86–YS90 in Studio; daarna `studio.txt` van de twaalf pakketten bijwerken. Het staat opnieuw in het Kantoor voor Andries (#469 blijft).
+- **Weekanalyse ma 28 dec** (P3) niet in git: maak hem kort bij je volgende sessie; de volgers per dag staan sinds vr 25 dec in `cijfers.json` (850 → 842), de Studio-cijfers pas na de wissel.
+- Je stand-tijd staat in `Z` (`2026-12-25T20:27:52Z`): schrijf `+01:00`, zoals het schema vraagt.
+- YS85: pakket OK opnieuw staat nog bij Andries (#436, geen haast: di 12 jan).
+- Zet `eva-ronde-29dec` in je `ontvangen`.
 
 ## ▶ Eva — vr 25 dec 2026, 20:40 · `eva-ronde-25dec` · Avondronde: de ruil om en om is in orde; de go voor je tak staat sinds 19:26 — naar main vóór ma 28 dec 12:00
 
