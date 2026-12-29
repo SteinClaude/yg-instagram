@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-25T20:27:52Z",
+  "tijd": "2026-12-29T19:30:44Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -79,7 +79,7 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Wacht op Studio op kanaal 1 (eigen profiel of met de hand), vóór ma 28 dec 20:00: zes wissels, YS84 en YS86-YS90 erin, dan kijken naar YS64 en YS66-YS69.",
+  "bezig": "Voorraad nagekeken di 29 dec 20:30: Instagram kanaal 1 t/m zo 17 jan; YouTube t/m zo 10 jan, zonder de wissels en zonder YS84, YS86-YS90 (Studio nog niet op kanaal 1). Vraagt Andries: weekvoorraad 18-24 jan (YS91-YS97) maken.",
   "volgende": [
     "Studio: altijd eerst list_connected_browsers, Andries laten zeggen welke van kanaal 1 is, select_browser op deviceId, en vóór elke wijziging de kanaalnaam lezen (waarschuwing Jesse vr 25 dec).",
     "YouTube Studio: om en om (JESSE-3) en YS84, YS86-YS90 inplannen; daarbij alleen kijken naar vertoningen en wegswipen van YS64, YS66-YS69 voor Jesse.",
@@ -90,6 +90,16 @@
   ],
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Zal ik de weekvoorraad voor 18-24 jan (YS91-YS97) maken, met de vraag als opening (JESSE-11)?",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, maak YS91-YS97",
+        "Eerst Studio"
+      ],
+      "advies": "Ja, maak YS91-YS97",
+      "blokkeert": false
+    },
     {
       "vraag": "Kijk je vrijdag na 20:00 (YS70 van do 24 dec) één keer in de Instagram-app of \"Gemaakt met AI\" erop staat?",
       "aan": "andries",
