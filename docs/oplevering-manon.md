@@ -1,3 +1,4 @@
+KLAAR: manon-meeting-4 deel 1: kenmerken van 29 shorts gemeten (docs/analyse/kenmerken-shorts.json, zonder weergaven); deel 2 als bericht aan Jesse · stand
 KLAAR: uitleg "wat onze best bekeken video's anders doen" naar Jesse (manon-meeting-2) · stand
 KAN NIET VERDER: YouTube kanaal 1 loopt achter (wissels JESSE-3 en YS84, YS86-YS90 niet in Studio; op ma 28 dec ging daar YS65) · nodig: Andries (Chrome op kanaal 1)
 KLAAR: tak manon/account-4-codes op main (b4084cc): account 4 kent 4E, 4P, 4R en 4S; go Andries vr 25 dec 19:21 "Go account-4-codes", go Eva 19:28; toetsen 59/59 op de samengevoegde main · b4084cc

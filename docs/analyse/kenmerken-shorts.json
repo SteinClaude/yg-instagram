@@ -1,0 +1,920 @@
+{
+ "uitleg": {
+  "gemaakt": "di 29 dec 2026, Manon, voor de analyse van kanaal 1 met Jesse (manon-meeting-4). Geen weergaven of kanaalgegevens.",
+  "meting": {
+   "lengte": "ffprobe op video.mp4",
+   "woorden": "geteld in bron/stem.txt",
+   "eersteZin": "bron/stem.txt",
+   "reactie3s": "bron/stem.txt plus de pauzes in het geluid (silencedetect, -35 dB, 0,2 s)",
+   "eersteStem": "stemStart van scène 1 in het script (YS); YC onbekend",
+   "beeld01": "met het oog op het beeld van 0,1 s",
+   "beeldwissels": "harde beeldwissels, ffmpeg scene > 0,25 (zooms en schuiven tellen niet mee)",
+   "antwoord": "einde van de pauze na de vraag (silencedetect); bij een stelling-opening 0,05 als de stelling het antwoord is",
+   "achtergronden": "decors in het script (YS); YC onbekend",
+   "muziek": "script en studio.txt",
+   "geluidseffecten": "aantal geplande effecten in het script (YS); YC onbekend",
+   "oordeel": "rechtzetten, slot en vastpakken zijn een oordeel van Manon op de tekst"
+  }
+ },
+ "shorts": {
+  "YS46": {
+   "titel": "Why is the right side of a ship called \"starboard\"?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 47,
+   "woorden": 134,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why is the right side of a ship called starboard? Is it about the stars?"
+   },
+   "reactieEerste3s": "ja: \"Is it about the stars?\" (raadt fout)",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (schip)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 13.9,
+    "totaal": 5
+   },
+   "antwoord_s": 4.06,
+   "slot": {
+    "tekst": "So starboard has nothing to do with stars. It's just the side where you steer!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 20,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS47": {
+   "titel": "Why do clocks go clockwise?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 39.6,
+   "woorden": 107,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do clocks go clockwise? Who picked this direction?"
+   },
+   "reactieEerste3s": "ja: \"Who picked this direction?\" (vraagt door)",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (klok)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 15.2,
+    "totaal": 6
+   },
+   "antwoord_s": 3.78,
+   "slot": {
+    "tekst": "So who picked clockwise? The sun did!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 3,
+   "muziek": "nee",
+   "geluidseffecten": 18,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS48": {
+   "titel": "Why are flamingos pink?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 41.4,
+   "woorden": 112,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why are flamingos pink? Wait, they aren't even born pink?"
+   },
+   "reactieEerste3s": "ja: \"Wait, they aren't even born pink?\" (verbaasd)",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (flamingo)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 4.2,
+    "totaal": 8
+   },
+   "antwoord_s": "onbekend",
+   "slot": {
+    "tekst": "So flamingos really are what they eat!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 3,
+   "muziek": "nee",
+   "geluidseffecten": 19,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS49": {
+   "titel": "Why do onions make you cry?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 41.8,
+   "woorden": 114,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do onions make me cry? I'm not even sad!"
+   },
+   "reactieEerste3s": "ja: \"I'm not even sad!\" (voelt iets)",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (ui)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 13,
+    "totaal": 6
+   },
+   "antwoord_s": 3.56,
+   "slot": {
+    "tekst": "So next time an onion makes you cry, it's just self-defense!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 4,
+   "muziek": "nee",
+   "geluidseffecten": 21,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS50": {
+   "titel": "Why are so many pencils yellow?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 40.3,
+   "woorden": 103,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why are so many pencils yellow?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (potlood)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 6.4,
+    "totaal": 8
+   },
+   "antwoord_s": 2.28,
+   "slot": {
+    "tekst": "So your yellow pencil is dressed like royalty, and it has no lead!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 4,
+   "muziek": "nee",
+   "geluidseffecten": 21,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS51": {
+   "titel": "Why does popcorn pop?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 38.9,
+   "woorden": 101,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why does popcorn pop?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (popcorn in pan)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2,
+    "totaal": 6
+   },
+   "antwoord_s": 1.86,
+   "slot": {
+    "tekst": "And it all happens in a few hundredths of a second. Pop!",
+    "soort": "anders (uitroep \"Pop!\")"
+   },
+   "achtergronden": 4,
+   "muziek": "nee",
+   "geluidseffecten": 24,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS52": {
+   "titel": "Why is the Statue of Liberty green?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 41.3,
+   "woorden": 112,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why is the Statue of Liberty green?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (Vrijheidsbeeld)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 7.6,
+    "totaal": 7
+   },
+   "antwoord_s": 2.45,
+   "slot": {
+    "tekst": "So that green isn't damage. It's her armor!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 5,
+   "muziek": "nee",
+   "geluidseffecten": 23,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS53": {
+   "titel": "Why are carrots orange?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 37.9,
+   "woorden": 95,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why are carrots orange?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (wortel)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.1,
+    "totaal": 6
+   },
+   "antwoord_s": 1.9,
+   "slot": {
+    "tekst": "So your orange carrot is a 500-year-old makeover!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 4,
+   "muziek": "nee",
+   "geluidseffecten": 20,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS54": {
+   "titel": "Why does Swiss cheese have holes?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 35.5,
+   "woorden": 100,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Who poked all these holes in the cheese?"
+   },
+   "reactieEerste3s": "ja: \"Who poked all these holes in the cheese?\" (grapje in de vraag)",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Who\")",
+    "dingUitTitel": "ja (kaas)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 11.1,
+    "totaal": 4
+   },
+   "antwoord_s": 2.35,
+   "slot": {
+    "tekst": "So the holes in your cheese start in the barn!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 3,
+   "muziek": "nee",
+   "geluidseffecten": 18,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS55": {
+   "titel": "Why do we get goosebumps?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 39.5,
+   "woorden": 93,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "Every goosebump has a tiny muscle inside, pulling one hair straight up!"
+   },
+   "reactieEerste3s": "nee (reactie \"Wait, why?\" pas rond 4,8 s)",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"One tiny\")",
+    "dingUitTitel": "ja (haartje onder vergrootglas)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 4.8,
+    "totaal": 5
+   },
+   "antwoord_s": 0.05,
+   "slot": {
+    "tekst": "So every goosebump? One tiny muscle, one hair, straight up!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 1,
+   "muziek": "nee",
+   "geluidseffecten": 27,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS56": {
+   "titel": "Why is a baker's dozen 13?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 36.6,
+   "woorden": 102,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "In medieval England, a baker could end up in the pillory for a loaf that was too light!"
+   },
+   "reactieEerste3s": "nee (reactie \"Wait, is that why…\" pas rond 4,8 s)",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "nee (leeg tekstvak)",
+    "dingUitTitel": "nee (marktplein, geen brood)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 4.8,
+    "totaal": 4
+   },
+   "antwoord_s": "onbekend (eerste zin is een hint, het antwoord komt later)",
+   "slot": {
+    "tekst": "So a baker's dozen? Probably the baker's insurance!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 20,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS57": {
+   "titel": "Why does the moon look bigger near the horizon?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 39.5,
+   "woorden": 100,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why is the moon so huge tonight?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "nee (leeg tekstvak)",
+    "dingUitTitel": "ja (maan)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 5.8,
+    "totaal": 2
+   },
+   "antwoord_s": 2.84,
+   "slot": {
+    "tekst": "Same moon. Your brain just zooms in!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 1,
+   "muziek": "nee",
+   "geluidseffecten": 20,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS58": {
+   "titel": "Why do zebras have stripes?",
+   "stijl": "duo (stijl 3, klas/kamer)",
+   "lengte_s": 39.4,
+   "woorden": 92,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do zebras have stripes?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (zebra)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 4.5,
+    "totaal": 4
+   },
+   "antwoord_s": 2.38,
+   "slot": {
+    "tekst": "Not for lions. Stripes make flies crash!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 30,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YC01": {
+   "titel": "Why do barber poles have red and white stripes?",
+   "stijl": "zaak",
+   "lengte_s": 34.1,
+   "woorden": 93,
+   "eersteZin": {
+    "soort": "stelling (begint met een halve vraag van de verteller, \"That red and white pole…?\")",
+    "tekst": "That red and white pole outside the barber's? The story behind it is bloody."
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": "onbekend",
+   "beeld01s": {
+    "tekst": "ja (\"THAT\")",
+    "dingUitTitel": "ja (kapperspaal)",
+    "figuurMetGezicht": "nee"
+   },
+   "beeldwissels": {
+    "eerste_s": 4.3,
+    "totaal": 5
+   },
+   "antwoord_s": "onbekend (het antwoord komt aan het eind, vóór \"Case closed\")",
+   "slot": {
+    "tekst": "But the pole stayed. So that cheerful pole may be an old advert for bloodletting. Case closed.",
+    "soort": "vaste afsluiter \"Case closed\""
+   },
+   "achtergronden": "onbekend",
+   "muziek": "nee",
+   "geluidseffecten": "onbekend",
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YC02": {
+   "titel": "Why do lighthouses have stripes?",
+   "stijl": "zaak",
+   "lengte_s": 32,
+   "woorden": 88,
+   "eersteZin": {
+    "soort": "stelling, met in de tweede helft een vraag van de verteller",
+    "tekst": "Our lighthouse is plain stone. So why do so many others wear stripes?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": "onbekend",
+   "beeld01s": {
+    "tekst": "ja (\"OUR\")",
+    "dingUitTitel": "ja (vuurtoren)",
+    "figuurMetGezicht": "nee (mensen van achteren)"
+   },
+   "beeldwissels": {
+    "eerste_s": 4.8,
+    "totaal": 5
+   },
+   "antwoord_s": "onbekend (het antwoord komt aan het eind, vóór \"Case closed\")",
+   "slot": {
+    "tekst": "So those stripes are a name tag, made to be read from far out at sea. Case closed.",
+    "soort": "vaste afsluiter \"Case closed\""
+   },
+   "achtergronden": "onbekend",
+   "muziek": "nee",
+   "geluidseffecten": "onbekend",
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YC03": {
+   "titel": "Why is the Mona Lisa so famous?",
+   "stijl": "zaak",
+   "lengte_s": 35.7,
+   "woorden": 104,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "In 1911, a man walked out of the Louvre with the Mona Lisa under his smock."
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": "onbekend",
+   "beeld01s": {
+    "tekst": "ja (\"IN 1911\")",
+    "dingUitTitel": "nee (gang met schilderijen)",
+    "figuurMetGezicht": "nee (man van achteren)"
+   },
+   "beeldwissels": {
+    "eerste_s": 4.9,
+    "totaal": 4
+   },
+   "antwoord_s": "onbekend (het antwoord komt aan het eind, vóór \"Case closed\")",
+   "slot": {
+    "tekst": "By then, she was the most famous painting in the world. Case closed.",
+    "soort": "vaste afsluiter \"Case closed\""
+   },
+   "achtergronden": "onbekend",
+   "muziek": "nee",
+   "geluidseffecten": "onbekend",
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YC04": {
+   "titel": "Why does the Leaning Tower of Pisa lean?",
+   "stijl": "zaak",
+   "lengte_s": 38.8,
+   "woorden": 103,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "This tower started leaning before it was even finished."
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": "onbekend",
+   "beeld01s": {
+    "tekst": "ja (\"THIS TOWER STARTED\")",
+    "dingUitTitel": "ja (toren)",
+    "figuurMetGezicht": "onbekend (kleine figuren)"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.6,
+    "totaal": 11
+   },
+   "antwoord_s": "onbekend (het antwoord komt aan het eind, vóór \"Case closed\")",
+   "slot": {
+    "tekst": "Now it should stand for at least 200 more years. Still leaning. Case closed.",
+    "soort": "vaste afsluiter \"Case closed\""
+   },
+   "achtergronden": "onbekend",
+   "muziek": "nee",
+   "geluidseffecten": "onbekend",
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS61": {
+   "titel": "Why do your fingers wrinkle in water?",
+   "stijl": "duo (museum, nieuwe duo-stijl van 19 dec)",
+   "lengte_s": 45.4,
+   "woorden": 103,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "Wrinkly bath fingers aren't soggy skin. Your nerves do it!"
+   },
+   "reactieEerste3s": "nee (reactie \"My nerves? How?\" pas rond 4 s)",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "nee (leeg tekstvak)",
+    "dingUitTitel": "ja (hand)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 3.9,
+    "totaal": 6
+   },
+   "antwoord_s": 0.05,
+   "slot": {
+    "tekst": "Nobody knows yet. But it's your nerves, not soggy skin!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 29,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS63": {
+   "titel": "Why is the sea salty?",
+   "stijl": "duo (museum, nieuwe duo-stijl van 19 dec)",
+   "lengte_s": 43.7,
+   "woorden": 116,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "Most of the salt in the sea comes from rocks!"
+   },
+   "reactieEerste3s": "nee (reactie \"Rocks? How…\" rond 3,0 s, net te laat)",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "nee (leeg tekstvak)",
+    "dingUitTitel": "ja (zee met zout)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 3,
+    "totaal": 5
+   },
+   "antwoord_s": 0.05,
+   "slot": {
+    "tekst": "So most of the salt in the sea? It started out as rock!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 27,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS64": {
+   "titel": "Why do we write \"Xmas\"?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 40.1,
+   "woorden": 94,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "Xmas doesn't take Christ out of Christmas!"
+   },
+   "reactieEerste3s": "ja: \"Then what's the X?\" (vraagt door, rond 2,9 s)",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Not crossed\")",
+    "dingUitTitel": "ja (X op het bord)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.9,
+    "totaal": 9
+   },
+   "antwoord_s": 0.05,
+   "slot": {
+    "tekst": "Totally! Xmas still has Christ in it. Just in Greek!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 1,
+   "muziek": "nee",
+   "geluidseffecten": 26,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS65": {
+   "titel": "Why is the sky blue?",
+   "stijl": "duo (museum, nieuwe duo-stijl van 19 dec)",
+   "lengte_s": 43.5,
+   "woorden": 109,
+   "eersteZin": {
+    "soort": "stelling",
+    "tekst": "Air scatters blue light almost ten times more than red!"
+   },
+   "reactieEerste3s": "nee (reactie \"Ten times?…\" pas rond 3,6 s)",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "nee (leeg tekstvak)",
+    "dingUitTitel": "nee (golflijnen, geen lucht)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 3.6,
+    "totaal": 5
+   },
+   "antwoord_s": 0.05,
+   "slot": {
+    "tekst": "So the sky is blue because air scatters blue light the most!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 25,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS66": {
+   "titel": "Why do we kiss under mistletoe?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 46.1,
+   "woorden": 116,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do we kiss under mistletoe?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (maretak)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.2,
+    "totaal": 7
+   },
+   "antwoord_s": 2.36,
+   "slot": {
+    "tekst": "So we kiss under mistletoe because the English started it in the 1700s!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 1,
+   "muziek": "nee",
+   "geluidseffecten": 28,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS67": {
+   "titel": "Why do we send Christmas cards?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 41.8,
+   "woorden": 105,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do we send Christmas cards?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (kerstkaart)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.2,
+    "totaal": 6
+   },
+   "antwoord_s": "onbekend",
+   "slot": {
+    "tekst": "So we send cards because one busy man had too much mail!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 27,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS68": {
+   "titel": "Why do we put a tree inside at Christmas?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 40,
+   "woorden": 101,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do we put a tree inside at Christmas?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "nee (leeg tekstvak)",
+    "dingUitTitel": "ja (boom in huisje)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.9,
+    "totaal": 7
+   },
+   "antwoord_s": 2.98,
+   "slot": {
+    "tekst": "So we bring a tree inside because a royal picture made it trendy!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 1,
+   "muziek": "nee",
+   "geluidseffecten": 27,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS69": {
+   "titel": "Why do we put lights on Christmas trees?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 46.4,
+   "woorden": 109,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do we put lights on Christmas trees?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (kerstboom)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 5.7,
+    "totaal": 5
+   },
+   "antwoord_s": 2.68,
+   "slot": {
+    "tekst": "So we have tree lights because candles were too dangerous!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 26,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS70": {
+   "titel": "Why do we hang stockings at Christmas?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 39.5,
+   "woorden": 99,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why do we hang stockings at Christmas?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "ja (kerstsok)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.5,
+    "totaal": 8
+   },
+   "antwoord_s": 2.62,
+   "slot": {
+    "tekst": "So we hang stockings because of a legend about secret gold!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 1,
+   "muziek": "nee",
+   "geluidseffecten": 26,
+   "vandaagZienOfVastpakken": "ja"
+  },
+  "YS71": {
+   "titel": "Why is Christmas on December 25?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 44.1,
+   "woorden": 106,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why is Christmas on December 25?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "nee (leeg bord)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.8,
+    "totaal": 8
+   },
+   "antwoord_s": 2.88,
+   "slot": {
+    "tekst": "So nobody knows for sure, but the date is almost 1,700 years old!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 24,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS72": {
+   "titel": "Why is it called Boxing Day?",
+   "stijl": "duo (kerstdecor)",
+   "lengte_s": 37.7,
+   "woorden": 92,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why is it called Boxing Day?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "ja",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (\"Why\")",
+    "dingUitTitel": "nee (leeg bord)",
+    "figuurMetGezicht": "ja"
+   },
+   "beeldwissels": {
+    "eerste_s": 2.2,
+    "totaal": 9
+   },
+   "antwoord_s": 2.33,
+   "slot": {
+    "tekst": "So Boxing Day is about boxes of money, not boxing gloves!",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 23,
+   "vandaagZienOfVastpakken": "nee"
+  },
+  "YS84": {
+   "titel": "Why is a basketball hoop 10 feet high?",
+   "stijl": "duo (museum, nieuwe duo-stijl van 19 dec, opening format A)",
+   "lengte_s": 46.8,
+   "woorden": 121,
+   "eersteZin": {
+    "soort": "vraag",
+    "tekst": "Why is a basketball hoop exactly ten feet high?"
+   },
+   "reactieEerste3s": "nee",
+   "zetMisvattingRecht": "nee",
+   "eersteStem_s": 0.05,
+   "beeld01s": {
+    "tekst": "ja (hele vraag)",
+    "dingUitTitel": "ja (basketbalring)",
+    "figuurMetGezicht": "ja (klein)"
+   },
+   "beeldwissels": {
+    "eerste_s": 7.7,
+    "totaal": 7
+   },
+   "antwoord_s": "onbekend",
+   "slot": {
+    "tekst": "A lucky one! One balcony rail, and the hoop has been ten feet high ever since.",
+    "soort": "terug naar het begin"
+   },
+   "achtergronden": 2,
+   "muziek": "nee",
+   "geluidseffecten": 26,
+   "vandaagZienOfVastpakken": "nee"
+  }
+ }
+}
