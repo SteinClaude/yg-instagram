@@ -1,3 +1,4 @@
+KLAAR: tak manon/account-3-codes klaar (3392657): account 3 kent ook U01 en verder (naast G); toetsen 59/59; wacht op controle Eva en go Andries (vóór za 2 jan, U01 op zo 3 jan) · stand
 KLAAR: manon-meeting-4 deel 1: kenmerken van 29 shorts gemeten (docs/analyse/kenmerken-shorts.json, zonder weergaven); deel 2 als bericht aan Jesse · stand
 KLAAR: uitleg "wat onze best bekeken video's anders doen" naar Jesse (manon-meeting-2) · stand
 KAN NIET VERDER: YouTube kanaal 1 loopt achter (wissels JESSE-3 en YS84, YS86-YS90 niet in Studio; op ma 28 dec ging daar YS65) · nodig: Andries (Chrome op kanaal 1)

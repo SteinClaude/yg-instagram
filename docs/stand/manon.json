@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-30T10:40:39Z",
+  "tijd": "2026-12-30T16:40:57Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,12 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "Tak manon/account-3-codes: account 3 kent U-codes (alleen de coderegel, toets, LEESMIJ); 59/59",
+      "commits": [
+        "3392657"
+      ]
+    },
     {
       "wat": "manon-meeting-4: kenmerken 29 shorts (docs/analyse/kenmerken-shorts.json) en oordeel als maker naar Jesse",
       "commits": []
@@ -99,6 +105,16 @@
   ],
   "kanNietVerder": null,
   "vragen": [
+    {
+      "vraag": "Mag tak manon/account-3-codes (account 3 kent ook U01 en verder) naar main, na de controle van Eva?",
+      "aan": "andries",
+      "keuzes": [
+        "Go account-3-codes",
+        "Nog niet"
+      ],
+      "advies": "Go account-3-codes",
+      "blokkeert": true
+    },
     {
       "vraag": "Kijk je vrijdag na 20:00 (YS70 van do 24 dec) één keer in de Instagram-app of \"Gemaakt met AI\" erop staat?",
       "aan": "andries",
@@ -462,6 +478,11 @@
   ],
   "voorEva": [
     {
+      "id": "manon-account-3-codes",
+      "aan": "Eva",
+      "wat": "Graag controle van tak manon/account-3-codes (3392657): coderegel account-3 /^G\\d+$/ -> /^[GU]\\d+$/, voorbeeld \"G11 of U01\", 1 toetsregel, 2 regels LEESMIJ. Toetsen 59/59. Nodig vóór za 2 jan (U01 van Koen op zo 3 jan 18:00). Daarna go van Andries in mijn sessie."
+    },
+    {
       "id": "manon-meeting-3",
       "aan": "Jesse",
       "wat": "Antwoord A-F over kanaal 1 als bericht gestuurd; Jesse legt samen met mij een voorstel bij Andries neer."
@@ -534,6 +555,11 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "koen-codes-U",
+      "van": "Jesse namens Koen (bericht wo 30 dec)",
+      "stand": "tak klaar 3392657; wacht op Eva en go Andries"
+    },
     {
       "id": "eva-ronde-25dec",
       "van": "Eva",
