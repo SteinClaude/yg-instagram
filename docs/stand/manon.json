@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-29T21:38:01Z",
+  "tijd": "2026-12-30T10:40:39Z",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -87,7 +87,7 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Voorraad nagekeken di 29 dec 20:30: Instagram kanaal 1 t/m zo 17 jan; YouTube t/m zo 10 jan, zonder de wissels en zonder YS84, YS86-YS90 (Studio nog niet op kanaal 1). Vraagt Andries: weekvoorraad 18-24 jan (YS91-YS97) maken.",
+  "bezig": "Klaar om de wissels (JESSE-3) en YS84, YS86-YS90 in Studio te doen; wacht op het woord van Andries in mijn sessie.",
   "volgende": [
     "YS91-YS97: Andries zei \"Nog niet\" (di 29 dec ±22:16, via Jesse); wachten tot hij ja zegt of iets anders kiest.",
     "Studio: altijd eerst list_connected_browsers, Andries laten zeggen welke van kanaal 1 is, select_browser op deviceId, en vóór elke wijziging de kanaalnaam lezen (waarschuwing Jesse vr 25 dec).",
@@ -121,6 +121,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-30T11:45:00+01:00",
+      "wat": "Jesse meldt: Studio staat op kanaal 1 in Chrome van Andries; wissels pas beginnen als Andries het in mijn sessie zegt (daarna moet hij door naar kanaal 4). Vraag over 25 en 28 nov beantwoord (YS20-YS39 op 25 nov tegelijk openbaar na Andries \"Toch alles vandaag\")."
+    },
     {
       "tijd": "2026-12-29T23:55:00+01:00",
       "wat": "Laatste ronde analyse kanaal 1 met Jesse: correcties van Jesse overgenomen (decors, nieuwe vraag, korter); antwoorden over bron in beeld (eigen plan 2 nov) en muziek (koers Andries: alleen bibliotheek van het platform), YS60/YS73-YS83, voorbeeld YS53. Jesse schrijft de uitwerking voor Andries."
