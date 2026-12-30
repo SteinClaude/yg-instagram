@@ -189,7 +189,7 @@ async function deelPlaatsen() {
     gelijk(T.controleerTabel(), [], 'controleerTabel');
     for (const n of VIER) gelijk([T.zoek(n).geheim, T.zoek(n).geheimId], GEHEIM[n], `geheimen van ${n}`);
     waar(T.zoek('kanaal-2').codes.test('K2-W06') && T.zoek('kanaal-2').codes.test('K2-L12') && !T.zoek('kanaal-2').codes.test('YS01') && !T.zoek('kanaal-2').codes.test('K2-06'), 'codes kanaal 2');
-    waar(T.zoek('account-3').codes.test('G11') && T.zoek('account-3').codes.test('G1') && !T.zoek('account-3').codes.test('G') && !T.zoek('account-3').codes.test('K2-W06'), 'codes account 3');
+    waar(T.zoek('account-3').codes.test('G11') && T.zoek('account-3').codes.test('G1') && T.zoek('account-3').codes.test('G32') && T.zoek('account-3').codes.test('U01') && T.zoek('account-3').codes.test('U03') && !T.zoek('account-3').codes.test('U') && !T.zoek('account-3').codes.test('X01') && !T.zoek('account-3').codes.test('G') && !T.zoek('account-3').codes.test('K2-W06'), 'codes account 3');
     waar(T.zoek('kanaal-1').codes.test('YS48') && T.zoek('kanaal-1').codes.test('YL02') && !T.zoek('kanaal-1').codes.test('YH01') && !T.zoek('kanaal-1').codes.test('G11'), 'codes kanaal 1');
     gelijk(T.zoek('kanaal-1').keuringen, ['pakket', 'bijschrift'], 'keuringen kanaal 1');
     gelijk(T.zoek('kanaal-2').keuringen, ['pakket'], 'keuringen kanaal 2');
