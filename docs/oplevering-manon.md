@@ -1,3 +1,6 @@
+KAN NIET VERDER: YS85 op YouTube (di 12 jan 20:00) kan niet, Studio in Chrome staat op een ander kanaal dan kanaal 1 · nodig: Andries zet Studio weer op kanaal 1 en zegt het in de sessie · do 31 dec 2026 ±14:10
+KLAAR: YS85 pakket OK ("ook ok voor ygpakket 85", Andries do 31 dec 2026 ±13:58); reel en omslag opnieuw uit de nieuwe video; Instagram ingetrokken (9c0e367) en opnieuw ingepland di 12 jan 20:00 met AI-label (2496a3f) · do 31 dec 2026 ±14:08
+KLAAR: tak manon/account-3-codes op main (c70a538): account 3 kent ook U01 en verder; 59/59; go Andries do 31 dec 2026 ±13:57 · do 31 dec 2026 14:00
 KLAAR: YouTube Studio kanaal 1 bij (JESSE-3, om en om): YS75, YS77, YS79, YS81 verzet naar 14, 15, 16, 17 jan; YS87, YS88, YS89, YS90, YS84, YS86 geüpload en gepland op 2, 4, 6, 8, 11, 13 jan 20:00 (AI-label ja). Studio meldt bij elk "Gepland" met die datum. YouTube vol t/m zo 17 jan, behalve di 12 jan (YS85, wacht op pakket OK) · do 31 dec 2026 ±14:05
 KLAAR: tak manon/account-3-codes klaar (3392657): account 3 kent ook U01 en verder (naast G); toetsen 59/59; wacht op controle Eva en go Andries (vóór za 2 jan, U01 op zo 3 jan) · stand
 KLAAR: manon-meeting-4 deel 1: kenmerken van 29 shorts gemeten (docs/analyse/kenmerken-shorts.json, zonder weergaven); deel 2 als bericht aan Jesse · stand
@@ -498,6 +501,10 @@ Wat ik als eerste verbeter aan Peertje en het Vraagteken (hoogstens 3):
 - Nog: na YS70 (do 24 dec 20:00) kijkt Andries één keer in de app of "Gemaakt met AI" er echt op staat. Eva punt 4 (teruglezen, niet kunnen vergeten, voor alle accounts) op een nieuwe tak.
 
 ## Besluiten met Andries
+
+- **do 31 dec 2026 ±13:58**, in de sessie: *"ook ok voor ygpakket 85"* — pakket OK YS85 (nieuwe versie met rechtgezette bronbalk). Bijschrift ongewijzigd; bijschrift OK van wo 23 dec 15:17 blijft. (In keuring.json eerst als 14:20 geschat, rechtgezet naar 13:58.)
+- **do 31 dec 2026 ±13:57**, in de sessie: *"go de aanpasing van de acount 3 codes mogen live"* — go voor tak manon/account-3-codes naar main. (In de merge-commit staat ±14:15; de juiste tijd is ±13:57.)
+- **do 31 dec 2026 ±13:10**, in de sessie: *"ga veder"* — op de vraag of ik in Studio de wissels mocht doen en YS84, YS86–YS90 mocht inplannen.
 
 - **vr 25 dec 2026 19:21** (sessie), op de vraag "Mag de tak manon/account-4-codes naar main, na de controle van Eva?": *"Go account-4-codes"*. Samenvoegen zodra Eva de tak (b50016b) heeft nagekeken.
 
