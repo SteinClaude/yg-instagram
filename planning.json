@@ -2494,6 +2494,24 @@
       "aiLabel": true
     },
     {
+      "id": "2027-01-03-k3-u01",
+      "datum": "2027-01-03",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/U01.mp4"
+      ],
+      "omslag": "account-3/U01.jpg",
+      "omslagMs": 800,
+      "titel": "Account 3 U01: crawling through an air vent for the last donut",
+      "tekst": "crawling through an air vent for the last donut\n\nEverybody wants the last donut. Enzo takes the air vent. He's basically invisible.\n\nCartoon vent. Don't climb into a real one: most are too small for a person, and the straps are made to hold ducts, not people.\n\nMan-bars are real. The 2020 US rules for certain high-security rooms (SCIFs) asked for fixed bars or grills in vents over 96 square inches that go through the outer walls, with a few exceptions. Not for normal offices.\n\nSource: US Technical Specifications for SCIFs, version 1.5 (13 March 2020).\n\nAll visuals are original animation. Voices: AI-generated.\n\n#animation #comedy #cartoon #office #donut",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2027-01-03-k1-ys76",
       "datum": "2027-01-03",
       "tijd": "20:00",
