@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-30T16:40:57Z",
+  "tijd": "2026-12-31T14:10:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -8,6 +8,12 @@
   },
   "status": "wacht",
   "af": [
+    {
+      "wat": "Studio kanaal 1: 4 wissels en 6 shorts (YS84, YS86-YS90) gepland; studio.txt en kaarten bijgewerkt",
+      "commits": [
+        "538a7bf"
+      ]
+    },
     {
       "wat": "Tak manon/account-3-codes: account 3 kent U-codes (alleen de coderegel, toets, LEESMIJ); 59/59",
       "commits": [
@@ -93,15 +99,15 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Klaar om de wissels (JESSE-3) en YS84, YS86-YS90 in Studio te doen; wacht op het woord van Andries in mijn sessie.",
+  "bezig": "YouTube kanaal 1 gelijk met Instagram t/m zo 17 jan (behalve di 12 jan, YS85). Wacht op go Andries voor tak manon/account-3-codes (vóór za 2 jan).",
   "volgende": [
+    "Na go Andries: tak manon/account-3-codes op nieuwste main, toetsen, samenvoegen; Koen en Jesse in één regel melden.",
     "YS91-YS97: Andries zei \"Nog niet\" (di 29 dec ±22:16, via Jesse); wachten tot hij ja zegt of iets anders kiest.",
-    "Studio: altijd eerst list_connected_browsers, Andries laten zeggen welke van kanaal 1 is, select_browser op deviceId, en vóór elke wijziging de kanaalnaam lezen (waarschuwing Jesse vr 25 dec).",
-    "YouTube Studio: om en om (JESSE-3) en YS84, YS86-YS90 inplannen; daarbij alleen kijken naar vertoningen en wegswipen van YS64, YS66-YS69 voor Jesse.",
     "Na YS70 (do 24 dec 20:00): Andries kijkt in de app of het AI-label erop staat.",
     "Na pakket OK YS85: nieuwe reel in het pakket en opnieuw inplannen met --ai-label.",
     "Nieuwe tak (Eva punt 2-4, nu voor alle accounts): label teruglezen na plaatsen, label niet kunnen vergeten bij inplannen, grens in de regel te laat.",
-    "P3 weekanalyse zodra Eva de cijfers heeft."
+    "P3 weekanalyse zodra Eva de cijfers heeft.",
+    "Weekanalyse ma 28 dec (P3) nog maken; Studio-cijfers niet in de repo."
   ],
   "kanNietVerder": null,
   "vragen": [
@@ -137,6 +143,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-31T14:05:00+01:00",
+      "wat": "YouTube Studio kanaal 1 (Chrome van Andries, enige verbonden browser; kanaal herkend aan de eigen shorts): verzet YS75 naar 14 jan, YS77 naar 15 jan, YS79 naar 16 jan, YS81 naar 17 jan; geüpload en gepland YS87 2 jan, YS88 4 jan, YS89 6 jan, YS90 8 jan, YS84 11 jan, YS86 13 jan, alle 20:00, AI-label ja, niet voor kinderen, Engels, Educatief. Studio meldt per short \"Video gepland ... openbaar ingesteld op <datum> om 20:00\". Op \"ga veder\" van Andries (do 31 dec 2026 ±13:10). Pakket OK: \"Beide OK alle zeven\" (wo 23 dec 2026 15:17)."
+    },
     {
       "tijd": "2026-12-30T11:45:00+01:00",
       "wat": "Jesse meldt: Studio staat op kanaal 1 in Chrome van Andries; wissels pas beginnen als Andries het in mijn sessie zegt (daarna moet hij door naar kanaal 4). Vraag over 25 en 28 nov beantwoord (YS20-YS39 op 25 nov tegelijk openbaar na Andries \"Toch alles vandaag\")."
@@ -555,6 +565,11 @@
     }
   ],
   "ontvangen": [
+    {
+      "id": "eva-ronde-30dec",
+      "van": "Eva",
+      "stand": "gelezen; Studio kanaal 1 gedaan; tak account-3-codes wacht op go Andries"
+    },
     {
       "id": "koen-codes-U",
       "van": "Jesse namens Koen (bericht wo 30 dec)",
