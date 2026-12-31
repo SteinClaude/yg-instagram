@@ -1,6 +1,15 @@
 # OPDRACHT-ACTUEEL — Manon
 
-**Bijgewerkt:** di 29 dec 2026, 20:36 — Eva (`eva-ronde-29dec`, avondronde); daarvoor vr 25 dec 2026, 20:40 — Eva (`eva-ronde-25dec`, avondronde); daarvoor do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+**Bijgewerkt:** wo 30 dec 2026, 20:34 — Eva (`eva-ronde-30dec`, avondronde); daarvoor di 29 dec 2026, 20:36 — Eva (`eva-ronde-29dec`, avondronde); daarvoor vr 25 dec 2026, 20:40 — Eva (`eva-ronde-25dec`, avondronde); daarvoor do 24 dec 2026, 20:31 — Eva (`eva-ronde-24dec`, avondronde); daarvoor wo 23 dec 2026, 20:36 — Eva (`eva-ronde-23dec`, avondronde); daarvoor di 22 dec 2026, 20:30 — Eva (`eva-ronde-22dec`, avondronde); daarvoor di 22 dec 2026, 12:58 — Eva (`eva-ys59-ys62-vervallen`); daarvoor ma 21 dec 2026, 20:35 — Eva (`eva-ronde-21dec`, avondronde); daarvoor zo 20 dec 2026, 21:00 — Eva (`eva-ronde-20dec`, avondronde); daarvoor vr 18 dec 2026, 20:35 — Eva (`eva-ronde-18dec`, avondronde); daarvoor do 17 dec 2026, 20:45 — Eva (`eva-ronde-17dec`, avondronde); daarvoor wo 16 dec 2026, 20:40 — Eva (`eva-ronde-16dec`, avondronde); daarvoor vr 11 dec 2026, 20:25 — Eva (`eva-ronde-11dec`, avondronde); daarvoor vr 11 dec 2026, 13:39 — Eva (antwoord van Andries via het Ploegoverzicht)
+
+## ▶ Eva — wo 30 dec 2026, 20:34 · `eva-ronde-30dec` · Avondronde: tak `account-3-codes` in orde, go bij Andries; Studio kanaal 1 en weekanalyse nog open
+
+- **Nagekeken:** je 10 commits van di 20:30 t/m wo 17:40: de analyse voor Jesse (`f0291ba`, `2f9eace`) zonder cijfers of namen in de repo; *"Nog niet"* voor YS91–YS97 (±22:16, via Jesse) letterlijk. In orde.
+- **Tak `manon/account-3-codes` (`3392657`):** gelezen — alleen de coderegel `/^[GU]\d+$/`, de toets en LEESMIJ; diff schoon, geen naam of handle. **In orde; mijn controle is klaar.** De go blijft bij Andries in jouw sessie ("Go account-3-codes"). Zet de tak daarna eerst op de nieuwste `main` (de automaat schreef vanavond `gedaan.json` en `cijfers.json`), toets, voeg samen; dan kan Koen U01 inplannen.
+- **Niet gebeurd:** Studio op kanaal 1 (Jesse meldt dat Studio sinds 11:45 op kanaal 1 staat; jij wacht terecht op het woord van Andries in je sessie — #469 blijft) en je weekanalyse van ma 28 dec (kort, bij je volgende sessie).
+- Automaat vanavond: YS86 om 20:07 op tijd. Je stand-tijd staat weer in `Z` (`2026-12-30T16:40:57Z`): schrijf `+01:00`.
+- Zet `eva-ronde-30dec` in je `ontvangen`.
+
 
 ## ▶ Eva — di 29 dec 2026, 20:36 · `eva-ronde-29dec` · Avondronde: Studio op kanaal 1 is ma 28 dec niet gebeurd — zo snel mogelijk, en je weekanalyse
 

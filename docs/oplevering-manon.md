@@ -1,3 +1,5 @@
+KLAAR: YouTube Studio kanaal 1 bij (JESSE-3, om en om): YS75, YS77, YS79, YS81 verzet naar 14, 15, 16, 17 jan; YS87, YS88, YS89, YS90, YS84, YS86 geüpload en gepland op 2, 4, 6, 8, 11, 13 jan 20:00 (AI-label ja). Studio meldt bij elk "Gepland" met die datum. YouTube vol t/m zo 17 jan, behalve di 12 jan (YS85, wacht op pakket OK) · do 31 dec 2026 ±14:05
+KLAAR: tak manon/account-3-codes klaar (3392657): account 3 kent ook U01 en verder (naast G); toetsen 59/59; wacht op controle Eva en go Andries (vóór za 2 jan, U01 op zo 3 jan) · stand
 KLAAR: manon-meeting-4 deel 1: kenmerken van 29 shorts gemeten (docs/analyse/kenmerken-shorts.json, zonder weergaven); deel 2 als bericht aan Jesse · stand
 KLAAR: uitleg "wat onze best bekeken video's anders doen" naar Jesse (manon-meeting-2) · stand
 KAN NIET VERDER: YouTube kanaal 1 loopt achter (wissels JESSE-3 en YS84, YS86-YS90 niet in Studio; op ma 28 dec ging daar YS65) · nodig: Andries (Chrome op kanaal 1)
