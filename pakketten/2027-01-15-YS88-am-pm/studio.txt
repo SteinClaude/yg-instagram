@@ -1,5 +1,5 @@
 STUDIO.TXT — YS88 (YouTube Studio, uploadscherm van boven naar beneden)
-Status: gemaakt, NIET ingepland. Inplannen pas na "pakket OK YS88" van Andries.
+Status: pakket OK ("Beide OK alle zeven", Andries wo 23 dec 2026 15:17). YouTube-datum na de wissel om en om (JESSE-3).
 
 == Bestand ==
 video.mp4   1080x1920 (9:16), 30 fps, H.264, 54,1 s, Engelse stemmen (ElevenLabs, betaald abonnement met commerciële licentie; stemmen Laura (het Vraagteken) en Liam (Peertje)) plus eigen geluidseffecten; geen muziek. Ingesproken tekst: bron/stem.txt
@@ -46,4 +46,4 @@ Reacties: Aan (Andries plaatst antwoorden; Manon schrijft concepten).
 Muziek: geen in het bestand. Wil Andries muziek, dan alleen uit de gratis bibliotheek van YouTube zelf.
 
 == Zichtbaarheid ==
-Plannen: vrijdag 15 januari 2027, 20:00 (Amsterdam)
+Plannen: maandag 4 januari 2027, 20:00 (Amsterdam)
