@@ -1,13 +1,19 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-31T14:12:00+01:00",
+  "tijd": "2026-12-31T15:52:00+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
     "sinds": "2026-12-23T15:17:00+01:00"
   },
-  "status": "kan-niet-verder",
+  "status": "wacht",
   "af": [
+    {
+      "wat": "YS85 in YouTube Studio kanaal 1 gepland di 12 jan 2027 20:00 (Studio: Video gepland); kaart bijgewerkt",
+      "commits": [
+        "stand"
+      ]
+    },
     {
       "wat": "Tak manon/account-3-codes op main (U-codes account 3), 59/59",
       "commits": [
@@ -113,16 +119,15 @@
     "P1 YouTube Studio: 15 shorts ingepland (YS63, YS65, YS61, YS60, YS73–YS83; 27 dec 2026 – 10 jan 2027, elk 20:00); kaarten bijgewerkt",
     "YS77–YS83 gekeurd (\"Beide OK alle zeven\", Andries ma 21 dec ±20:04; 334b8af) en op Instagram ingepland, 4–10 jan 2027 elk 20:00 (b05eb90–d911c52)"
   ],
-  "bezig": "Kanaal 1 vol op Instagram t/m zo 17 jan (elke dag, met label). YouTube t/m zo 17 jan behalve di 12 jan (YS85).",
+  "bezig": "Kanaal 1 vol op YouTube en Instagram t/m zo 17 jan (elke dag 20:00, met AI-label).",
   "volgende": [
-    "YS85 op YouTube di 12 jan 20:00 zodra Studio weer op kanaal 1 staat (eerst kanaalnaam lezen).",
     "YS91-YS97: Andries zei \"Nog niet\" (di 29 dec ±22:16, via Jesse); wachten tot hij ja zegt of iets anders kiest.",
     "Na YS70 (do 24 dec 20:00): Andries kijkt in de app of het AI-label erop staat.",
     "Nieuwe tak (Eva punt 2-4, nu voor alle accounts): label teruglezen na plaatsen, label niet kunnen vergeten bij inplannen, grens in de regel te laat.",
     "P3 weekanalyse zodra Eva de cijfers heeft.",
     "Weekanalyse ma 28 dec (P3) nog maken; Studio-cijfers niet in de repo."
   ],
-  "kanNietVerder": "YS85 op YouTube (di 12 jan 20:00): Studio in Chrome staat op een ander kanaal dan kanaal 1 · nodig: Andries zet Studio weer op kanaal 1 en zegt het in de sessie",
+  "kanNietVerder": null,
   "vragen": [
     {
       "vraag": "Kijk je vrijdag na 20:00 (YS70 van do 24 dec) één keer in de Instagram-app of \"Gemaakt met AI\" erop staat?",
@@ -136,6 +141,14 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2026-12-31T15:48:00+01:00",
+      "wat": "YouTube Studio (Chrome van Andries): kanaal 1 nagelezen op het dashboard (eigen shorts), YS85 geüpload (video-upload.mp4) en gepland di 12 jan 2027 20:00; Studio meldt \"Video gepland\" 12 januari 2027 om 20:00. AI-label ja, niet voor kinderen, Engels, Educatief. Tabblad gesloten."
+    },
+    {
+      "tijd": "2026-12-31T15:45:00+01:00",
+      "wat": "Andries in de sessie: \"Staat op kanaal 1\" (Studio weer op kanaal 1)."
+    },
     {
       "tijd": "2026-12-31T13:57:00+01:00",
       "wat": "Andries in de sessie: \"go de aanpasing van de acount 3 codes mogen live\" (go tak manon/account-3-codes)."
