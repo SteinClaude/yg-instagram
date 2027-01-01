@@ -1,3 +1,4 @@
+KLAAR: voorraad kanaal 1 nagekeken: 17 shorts ingepland t/m zo 17 jan op YouTube en Instagram; daarna leeg; vraag aan Andries of YS91-YS97 nu mogen · vr 1 jan 2027
 KLAAR: YS85 in YouTube Studio kanaal 1 gepland di 12 jan 2027 20:00 (Studio: "Video gepland", 12 januari 2027 om 20:00; AI-label ja, niet voor kinderen, Engels, Educatief). Kanaal 1 nu elke dag vol op YouTube en Instagram t/m zo 17 jan · do 31 dec 2026 ±15:48
 KAN NIET VERDER: YS85 op YouTube (di 12 jan 20:00) kan niet, Studio in Chrome staat op een ander kanaal dan kanaal 1 · nodig: Andries zet Studio weer op kanaal 1 en zegt het in de sessie · do 31 dec 2026 ±14:10
 KLAAR: YS85 pakket OK ("ook ok voor ygpakket 85", Andries do 31 dec 2026 ±13:58); reel en omslag opnieuw uit de nieuwe video; Instagram ingetrokken (9c0e367) en opnieuw ingepland di 12 jan 20:00 met AI-label (2496a3f) · do 31 dec 2026 ±14:08

@@ -1,6 +1,6 @@
 {
   "lid": "manon",
-  "tijd": "2026-12-31T15:52:00+01:00",
+  "tijd": "2027-01-01T20:49:04+01:00",
   "sessie": {
     "id": "c02a810c-8ecd-4e99-9222-2bd2e0dc2f0a",
     "plek": "pc",
@@ -130,6 +130,16 @@
   "kanNietVerder": null,
   "vragen": [
     {
+      "vraag": "Voorraad kanaal 1 loopt t/m zo 17 jan. Mag ik nu YS91-YS97 (18-24 jan) maken?",
+      "aan": "andries",
+      "keuzes": [
+        "Ja, begin nu",
+        "Nog niet"
+      ],
+      "advies": "Nu beginnen: keuren rond 5-6 jan, ruim vóór 18 jan.",
+      "blokkeert": true
+    },
+    {
       "vraag": "Kijk je vrijdag na 20:00 (YS70 van do 24 dec) één keer in de Instagram-app of \"Gemaakt met AI\" erop staat?",
       "aan": "andries",
       "keuzes": [
@@ -141,6 +151,10 @@
     }
   ],
   "buitenGit": [
+    {
+      "tijd": "2027-01-01T20:49:04+01:00",
+      "wat": "Andries in de sessie: \"voorraad voor  kanaal?\" — antwoord: 17 shorts ingepland t/m zo 17 jan (YouTube en Instagram); daarna niets; gevraagd of YS91-YS97 nu mogen."
+    },
     {
       "tijd": "2026-12-31T15:48:00+01:00",
       "wat": "YouTube Studio (Chrome van Andries): kanaal 1 nagelezen op het dashboard (eigen shorts), YS85 geüpload (video-upload.mp4) en gepland di 12 jan 2027 20:00; Studio meldt \"Video gepland\" 12 januari 2027 om 20:00. AI-label ja, niet voor kinderen, Engels, Educatief. Tabblad gesloten."
