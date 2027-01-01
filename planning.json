@@ -2566,6 +2566,24 @@
       "aiLabel": true
     },
     {
+      "id": "2027-01-04-k3-u02",
+      "datum": "2027-01-04",
+      "tijd": "18:00",
+      "soort": "bericht",
+      "taal": "en",
+      "account": "account-3",
+      "beeld": [
+        "account-3/U02.mp4"
+      ],
+      "omslag": "account-3/U02.jpg",
+      "omslagMs": 1533,
+      "titel": "Account 3 U02: boiling water on a frozen windshield",
+      "tekst": "boiling water on a frozen windshield\n\nMom is waiting. Enzo has a kettle, a coffee card and zero patience.\n\nCartoon ice. In real life: don't pour hot water on a frozen windshield. It can crack the glass (AAA calls it thermal shock). Start the engine, set the heater to defrost and use a plastic scraper once the ice starts to melt. Keep the tailpipe clear of snow.\n\nSources: AAA Minneapolis (11 Nov 2021), RAC (17 Nov 2021), CDC on clear tailpipes.\n\nAll visuals are original animation. Voices: AI-generated.\n\n#animation #comedy #cartoon #winter #mom",
+      "inhaaluren": 18,
+      "eenmalig": true,
+      "aiLabel": true
+    },
+    {
       "id": "2027-01-04-k1-ys88",
       "datum": "2027-01-04",
       "tijd": "20:00",
